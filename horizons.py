@@ -1,6 +1,8 @@
 """Aynı uzunlukta, örtüşmeyen geçmiş dönemlerle akış büyüklüğü karşılaştırması."""
 from bisect import bisect_right
 from datetime import timedelta
+from math import isfinite
+from statistics import median
 from radar import month
 
 PERIODS = {"1H": 0, "1A": 1, "3A": 3, "1Y": 12}
@@ -24,6 +26,24 @@ def describe(value, past):
     return f"{level} {direction}", round(rank,1)
 
 
+ROBUST_Z_BASIS = "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+ROBUST_Z_MIN_REFERENCES = 10
+
+def robust_flow(value, past):
+    """Signed flow deviation, excluding the current period; no fabricated scale."""
+    valid = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool) and isfinite(v)
+    score = None
+    if valid(value) and len(past) >= ROBUST_Z_MIN_REFERENCES and all(valid(v) for v in past):
+        center = median(past)
+        mad = median(abs(v-center) for v in past)
+        if mad > 0:
+            z = (value-center)/(1.4826*mad)
+            if isfinite(z):
+                score = round(z, 6)
+    return dict(robust_z_signed=score, robust_z_reference_count=len(past),
+                robust_z_basis=ROBUST_Z_BASIS)
+
+
 def analyze(dates, days, unit):
     end = days[-1]
     result = {}
@@ -45,7 +65,8 @@ def analyze(dates, days, unit):
                 past.append(value)
         strength, pct = describe(current,past) if current is not None else ("Veri eksik",None)
         result[key] = dict(net_usd_m=None if current is None else round(current,3), strength=strength,
-                           magnitude_percentile=pct, reference_count=len(past))
+                           magnitude_percentile=pct, reference_count=len(past),
+                           **robust_flow(current,past))
     return result
 
 
