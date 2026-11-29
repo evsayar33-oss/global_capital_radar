@@ -1,6 +1,6 @@
 # Varlıklar arası sermaye takibi
 
-2026-11-28 · Araştırma
+2026-11-29 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 

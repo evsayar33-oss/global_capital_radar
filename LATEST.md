@@ -1,4 +1,4 @@
-# Sermaye radarı · 2026-11-28
+# Sermaye radarı · 2026-11-29
 
 ## Gözlenen yabancı net alımları
 
