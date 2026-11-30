@@ -32,7 +32,7 @@
     "source": "ISHARES_HISTORY"
   },
   "GLD/1G": {
-    "asof": "2026-11-25",
+    "asof": "2026-11-27",
     "direction": "Giriş",
     "source": "SPDR_GOLD_HISTORY"
   },
@@ -95,7 +95,7 @@
     "source": "ISHARES_HISTORY"
   },
   "GLD/1H": {
-    "asof": "2026-11-25",
+    "asof": "2026-11-27",
     "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY"
   },
@@ -140,7 +140,7 @@
     "source": "ISHARES_HISTORY"
   },
   "GLD/1A": {
-    "asof": "2026-11-25",
+    "asof": "2026-11-27",
     "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY"
   },
@@ -185,7 +185,7 @@
     "source": "ISHARES_HISTORY"
   },
   "GLD/3A": {
-    "asof": "2026-11-25",
+    "asof": "2026-11-27",
     "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY"
   },
@@ -230,7 +230,7 @@
     "source": "ISHARES_HISTORY"
   },
   "GLD/1Y": {
-    "asof": "2026-11-25",
+    "asof": "2026-11-27",
     "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY"
   },
