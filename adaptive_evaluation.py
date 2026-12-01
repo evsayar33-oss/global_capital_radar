@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 from adaptive_flow import BASE, BUY, REDUCE, WAIT, METHODS, ELIGIBLE, VERSION
 from horizons import PERIODS
 from radar import month
+import independent_forward
 
 ROOT = Path(__file__).resolve().parent
 COSTS = (.10,.30,.50) # percentage points per round trip, assumptions
@@ -151,14 +152,20 @@ def evaluate_tracks(tracks, *, exploratory=False):
 
 
 def run(reports,series,today,replay_data,errors,*,root=ROOT):
+    reports=list(reports)
     ledger=root/"history/adaptive_forward_ledger.json"
     frozen=json.loads(ledger.read_text()) if ledger.exists() else {}
     prospective=collect(reports,series,today,existing=frozen)
     atomic(ledger,prospective)
+    independent_ledger=root/"history/adaptive_independent_ledger.json"
+    independent=json.loads(independent_ledger.read_text()) if independent_ledger.exists() else {"schema":independent_forward.SCHEMA,"tracks":{}}
+    independent_results=independent_forward.advance(independent,reports,series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
+    atomic(independent_ledger,independent)
     historical=collect(replay_data,series,today,replay=True)
     report=dict(version=VERSION,evaluated_at=datetime.now(timezone.utc).isoformat(),
                 cost_assumptions_pp=list(COSTS),price_errors=errors,
                 prospective=evaluate_tracks(prospective),
+                independent_prospective=independent_results,
                 exploratory_current_vintage=evaluate_tracks(historical,exploratory=True),
                 promotion="SHADOW_ONLY_NO_PRODUCTION_CHANGE",
                 note="Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.")
@@ -174,6 +181,7 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT):
         lines.append("\nNo matured V2 forward sample.")
     if not historical:
         lines.append("\nNo usable matured exploratory replay.")
+    lines.append("\nIndependent method observations (no promotion): "+str(len(independent_results))+" tracks; see history/adaptive_results.json and history/adaptive_independent_ledger.json.")
     lines.append("\nFull model coverage, scores and cost sensitivity: history/adaptive_results.json.")
     (root/"ADAPTIVE.md").write_text("\n".join(lines)+"\n")
     return report

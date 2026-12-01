@@ -1,0 +1,70 @@
+"""Independent research marks. No promotion, no historical reconstruction.
+
+One pending observation per asset/horizon/method. Missing prices never reserve
+some other method's window. Frozen paired promotion tests remain independent.
+"""
+from datetime import date, timedelta
+from adaptive_flow import METHODS, BUY, REDUCE, WAIT, VERSION
+from horizons import PERIODS
+from radar import month
+
+SCHEMA="global-independent-forward-v1"
+
+def limit(day,key):
+    entry=day+timedelta(days=5)
+    target=entry+timedelta(days=7) if key=="1H" else month(entry,PERIODS[key])
+    return target+timedelta(days=6)
+
+def advance(state,reports,series,today,*,outcome,score,summary,costs):
+    if state.get("schema")!=SCHEMA:raise ValueError("independent forward schema")
+    tracks=state["tracks"]
+    # Settle once per frozen mark; allow delay until the originally specified
+    # window ends, then record unavailable evidence explicitly and move on.
+    for key,track in tracks.items():
+        sym,h,method=key.split("/")
+        row=track.get("pending")
+        if not row:continue
+        day=date.fromisoformat(row["registered"])
+        mark=outcome(series.get(sym,{}),series.get("SGOV",{}),day,h,today)
+        if mark:
+            end,excess=mark
+            track["completed"].append({**row,"end":str(end),"excess_pp":excess,"status":"EXACT"})
+        elif today>=limit(day,h):
+            track["completed"].append({**row,"status":"MISSING_EXACT_WINDOW"})
+        else:continue
+        track["pending"]=None
+    # Only an actual current snapshot, not an archived replay, can originate
+    # a new observation. Start time is today, never pre-date registration.
+    if reports:
+        snapshot_day,report=max(reports,key=lambda item:item[0])
+        if today-timedelta(days=1)<=snapshot_day<=today:
+            for r in report.get("assets",[]):
+                if r.get("symbol")=="SGOV" or any(r.get(k) for k in ("error","stale","cached_source")):continue
+                for h,hs in r.get("horizons",{}).items():
+                    if hs.get("adaptive_version")!=VERSION or h not in PERIODS:continue
+                    source=r.get("flow_asof")
+                    if not source:continue
+                    for method in METHODS:
+                        key="/".join((r["symbol"],h,method))
+                        track=tracks.setdefault(key,{"last_source":None,"pending":None,"completed":[],"waiting":"WAITING_DATA"})
+                        action=(hs.get("adaptive_methods") or {}).get(method)
+                        if action not in (BUY,REDUCE,WAIT):
+                            track["waiting"]="WAITING_DATA";continue
+                        if track["pending"]:continue
+                        # Do not resample a flow release, or reuse a historical
+                        # date just because a method has become available.
+                        if track["last_source"]==source:continue
+                        last=track["completed"][-1] if track["completed"] else None
+                        if last and last.get("end") and today<=date.fromisoformat(last["end"]):continue
+                        track["pending"]={"registered":str(today),"source":source,"action":action}
+                        track["last_source"]=source
+                        track["waiting"]="OBSERVING"
+    result={}
+    for key,t in sorted(tracks.items()):
+        exact=[r for r in t["completed"] if r["status"]=="EXACT"]
+        result[key]={"registered":len(t["completed"])+int(t["pending"] is not None),"exact":len(exact),
+                     "unresolved":sum(r["status"]!="EXACT" for r in t["completed"]),
+                     "pending":t["pending"],"status":"OBSERVING" if t["pending"] else t["waiting"],
+                     "cost_stress":{str(c):summary([score(r["action"],r["excess_pp"],c) for r in exact]) for c in costs},
+                     "research_only":True,"promotion_allowed":False}
+    return result
