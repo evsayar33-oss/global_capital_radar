@@ -32,3 +32,25 @@ class Continuity(unittest.TestCase):
         new={'seen_at':'2026-01-01T11:00:00+00:00','assets':[{'symbol':'GLD','flow_asof':'new','horizons':{'1H':{'adaptive_version':VERSION,'adaptive_methods':{method:BUY}}}}]}
         result=advance(state,[(day,old),(day,new)],{},day,outcome=lambda *x:None,score=score,summary=summary,costs=(.1,))
         self.assertEqual(result['GLD/1H/'+method]['registered'],1)
+
+    def test_alternative_native_source_runs_without_primary(self):
+        from flow_continuity import observed
+        from alternative_forward import run,VERSION_ALT
+        day=date(2026,1,1)
+        days=[day-timedelta(days=i) for i in reversed(range(400)) if (day-timedelta(days=i)).weekday()<5]
+        end=days[-1];raw={d:(i%11+1)*1e6 for i,d in enumerate(days)}
+        aum={d:1e9+i*100000 for i,d in enumerate(days)}
+        c=observed('GLD','TEST_PROVIDER',raw,end,days,{},aum_history=aum)
+        self.assertIn('adaptive_features',c['horizons']['1H'])
+        self.assertIsNotNone(c['horizons']['1H']['adaptive_methods']['M01_raw_percentile'])
+        c2=observed('GLD','SECOND_PROVIDER',raw,end,days,{})
+        self.assertIsNone(c2['horizons']['1H']['adaptive_methods']['M02_aum_percentile'])
+        state={'schema':VERSION_ALT,'providers':{}}
+        report={'seen_at':str(end)+'T21:00:00+00:00','assets':[{'symbol':'GLD','error':'primary missing'}],
+                'continuity':{'assets':{'GLD':{'candidates':[c,c2]}}}}
+        result=run(state,[(end,report)],{},end,outcome=lambda *x:None,score=score,summary=summary,costs=(.1,))
+        self.assertEqual(result['TEST_PROVIDER']['GLD/1H/M01_raw_percentile']['registered'],1)
+        self.assertEqual(result['SECOND_PROVIDER']['GLD/1H/M01_raw_percentile']['registered'],1)
+        self.assertEqual(result['SECOND_PROVIDER']['GLD/1H/M02_aum_percentile']['registered'],0)
+        self.assertEqual(result['TEST_PROVIDER']['GLD/1H/M01_raw_percentile']['pending']['provider'],'TEST_PROVIDER')
+        self.assertEqual(result['TEST_PROVIDER']['GLD/1H/M01_raw_percentile']['pending']['registered'],str(end))

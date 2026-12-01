@@ -67,6 +67,9 @@ def advance(state,reports,series,today,*,outcome,score,summary,costs):
                         last=track["completed"][-1] if track["completed"] else None
                         if last and last.get("end") and today<=date.fromisoformat(last["end"]):continue
                         track["pending"]={"registered":str(today),"source":source,"action":action}
+                        if r.get("research_provider"):
+                            track["pending"].update(provider=r["research_provider"],source_digest=hs.get("adaptive_source_digest"),
+                                                    acquisition_seen_at=report.get("seen_at"),source_scope="SOURCE_SEPARATE_RESEARCH_ONLY")
                         track["last_source"]=source
                         track["waiting"]="OBSERVING"
     result={}

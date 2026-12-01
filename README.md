@@ -77,3 +77,7 @@ geçmiş yayın saati kanıtı değildir.
 - Yeni yöntem kanıtı yalnızca kayda alındığı tarihten sonraki gerçek fiyatlarla oluşur. Diğer yöntemlerin eksik fiyatları veya ilk 30 örneğe sıkışması yeni izleme dizisini engellemez. Sabit holdout ve işlem onayı değiştirilmedi.
 
 - Bağımsız yöntem kataloğu, kaynak hatası veya henüz hesaplanmamış vade olsa da gözlenen tüm varlıklar için oluşturulur. `WAITING_DATA` kaydı sonuç değildir. Aynı gün birden fazla anlık kayıt varsa son edinim kullanılır.
+
+### Kaynak bağımsız ileri araştırma
+
+`history/adaptive_alternative_forward.json` ve `alternative_source_prospective`: gerçek ETFIQ/ihraççı/diğer kaynakların kendi kesintisiz akış dizileri ve kendi tarihli AUM verileriyle aynı yüzdelik, standart/robust/EWMA z-skoru, ivme ve rejim formülleri ayrı ayrı çalışır. Eksik AUM, COT veya maliyet verisi uydurulmaz; yöntem WAITING_DATA durumunda kalır. Her sağlayıcı ayrı kayıtlanır. Kaynak ilk ediniminden sonraki fiyat penceresi kullanılır. Birincil kaynak sağlık hatası, üretim kararı ve PAPER/LIVE eşikleri değiştirilmez.

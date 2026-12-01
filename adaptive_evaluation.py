@@ -9,6 +9,7 @@ from adaptive_flow import BASE, BUY, REDUCE, WAIT, METHODS, ELIGIBLE, VERSION
 from horizons import PERIODS
 from radar import month
 import independent_forward
+import alternative_forward
 
 ROOT = Path(__file__).resolve().parent
 COSTS = (.10,.30,.50) # percentage points per round trip, assumptions
@@ -161,11 +162,16 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=
     independent=json.loads(independent_ledger.read_text()) if independent_ledger.exists() else {"schema":independent_forward.SCHEMA,"tracks":{}}
     independent_results=independent_forward.advance(independent,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
     atomic(independent_ledger,independent)
+    alternate_ledger=root/"history/adaptive_alternative_forward.json"
+    alternate=json.loads(alternate_ledger.read_text()) if alternate_ledger.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
+    alternate_results=alternative_forward.run(alternate,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
+    atomic(alternate_ledger,alternate)
     historical=collect(replay_data,series,today,replay=True)
     report=dict(version=VERSION,evaluated_at=datetime.now(timezone.utc).isoformat(),
                 cost_assumptions_pp=list(COSTS),price_errors=errors,
                 prospective=evaluate_tracks(prospective),
                 independent_prospective=independent_results,
+                alternative_source_prospective=alternate_results,
                 exploratory_current_vintage=evaluate_tracks(historical,exploratory=True),
                 promotion="SHADOW_ONLY_NO_PRODUCTION_CHANGE",
                 note="Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.")
@@ -182,6 +188,7 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=
     if not historical:
         lines.append("\nNo usable matured exploratory replay.")
     lines.append("\nIndependent method observations (no promotion): "+str(len(independent_results))+" tracks; see history/adaptive_results.json and history/adaptive_independent_ledger.json.")
+    lines.append("\nAlternative-source independent tracks: "+str(sum(len(r) for r in alternate_results.values()))+"; provider-specific, no production approval.")
     lines.append("\nFull model coverage, scores and cost sensitivity: history/adaptive_results.json.")
     (root/"ADAPTIVE.md").write_text("\n".join(lines)+"\n")
     return report
