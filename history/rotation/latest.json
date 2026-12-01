@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-01T03:49:48.690897+00:00",
+  "seen_at": "2026-12-01T12:00:09.477533+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -10,407 +10,278 @@
   "secondary_flow": {
     "source": "ETFIQ (etfiq.com)",
     "date": "2026-11-27",
-    "observed": 9,
+    "observed": 11,
     "same_date_comparisons": 0,
     "role": "SHADOW_CORROBORATION_ONLY"
   },
   "continuity": {
     "status": "DEGRADED_RESEARCH_AVAILABLE",
-    "alternative_count": 11,
-    "unavailable_count": 1,
-    "stale_reference_count": 2,
+    "alternative_count": 12,
+    "unavailable_count": 0,
+    "stale_reference_count": 0,
     "assets": {
       "SPY": {
         "status": "ALTERNATIVE_OBSERVED",
         "selected": {
           "daily_observation": {
-            "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-            "magnitude_percentile": null,
-            "reference_count": 22,
-            "robust_z_signed": null,
-            "robust_z_reference_count": 22,
-            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+            "strength": "Zayıf giriş",
+            "magnitude_percentile": 23.1,
+            "reference_count": 52,
+            "robust_z_signed": 0.356221,
+            "robust_z_reference_count": 52,
+            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+            "flow_aum_pct": 0.197260499122821,
+            "aum_asof": "2026-11-25"
           },
           "status": "OBSERVED",
           "symbol": "SPY",
-          "provider": "PWD_DAILY_ROUNDED",
+          "provider": "ETFIQ_HISTORY",
           "stale": false,
           "lag_sessions": 1,
           "flow_asof": "2026-11-27",
-          "daily_flow_usd": 1500000000.0,
-          "daily_count": 23,
-          "coverage_start": "2026-10-27",
+          "daily_flow_usd": 1505080565,
+          "daily_count": 400,
+          "coverage_start": "2025-04-28",
           "coverage_end": "2026-11-27",
           "horizons": {
             "1H": {
-              "net_usd_m": 9000.0,
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 3,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 3,
+              "net_usd_m": 8433.227,
+              "strength": "Olağan giriş",
+              "magnitude_percentile": 67.3,
+              "reference_count": 52,
+              "robust_z_signed": 0.811507,
+              "robust_z_reference_count": 52,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 48.913,
+              "directional_pressure_pct": 46.6922,
               "directional_sessions": 4,
               "positive_sessions_pct": 75.0,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
               "pressure_start": "2026-11-20",
               "pressure_end": "2026-11-27",
-              "action": "BEKLE · yuvarlanmış alternatif gözlem"
+              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "1A": {
-              "net_usd_m": 6100.0,
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
+              "net_usd_m": 5566.725,
+              "strength": "Olağan giriş",
+              "magnitude_percentile": 41.2,
+              "reference_count": 17,
+              "robust_z_signed": 0.468762,
+              "robust_z_reference_count": 17,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 7.052,
+              "directional_pressure_pct": 6.4412,
               "directional_sessions": 22,
               "positive_sessions_pct": 59.0909,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
               "pressure_start": "2026-10-27",
               "pressure_end": "2026-11-27",
-              "action": "BEKLE · yuvarlanmış alternatif gözlem"
+              "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+              "flow_aum_pct": 0.6831876817004509,
+              "aum_asof": "2026-10-27"
             },
             "3A": {
-              "net_usd_m": null,
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · yuvarlanmış alternatif gözlem"
-            },
-            "1Y": {
-              "net_usd_m": null,
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · yuvarlanmış alternatif gözlem"
-            }
-          },
-          "provenance": {
-            "source": "Private Wealth Daily",
-            "source_url": "https://www.privatewealthdaily.com/etf/SPY?r=1m",
-            "source_date": "2026-11-27",
-            "units": "USD",
-            "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "3dbd62c700aed8e5bbcb525116c5d5d7021055bf06e7b728278f93679f40cb75",
-            "historical_publication_time_verified": false,
-            "independent_corroboration": false,
-            "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
-          },
-          "start_aum_usd": null,
-          "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-          "action": "BEKLE · yuvarlanmış alternatif gözlem"
-        },
-        "candidates": [
-          {
-            "daily_observation": {
-              "strength": "Olağan çıkış",
-              "magnitude_percentile": 73.1,
-              "reference_count": 52,
-              "robust_z_signed": -0.983158,
-              "robust_z_reference_count": 52,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
-            },
-            "status": "STALE_REFERENCE",
-            "symbol": "SPY",
-            "provider": "ETFIQ_HISTORY",
-            "stale": true,
-            "lag_sessions": 2,
-            "flow_asof": "2026-11-25",
-            "daily_flow_usd": -4814040718,
-            "daily_count": 400,
-            "coverage_start": "2025-04-25",
-            "coverage_end": "2026-11-25",
-            "horizons": {
-              "1H": {
-                "net_usd_m": -6263.095,
-                "strength": "Olağan çıkış",
-                "magnitude_percentile": 59.6,
-                "reference_count": 52,
-                "robust_z_signed": -0.819334,
-                "robust_z_reference_count": 52,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": -21.0542,
-                "directional_sessions": 5,
-                "positive_sessions_pct": 40.0,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2026-11-18",
-                "pressure_end": "2026-11-25",
-                "action": "BEKLE · alternatif veri eski"
-              },
-              "1A": {
-                "net_usd_m": 490.321,
-                "strength": "Yatay",
-                "magnitude_percentile": 5.6,
-                "reference_count": 18,
-                "robust_z_signed": -0.154642,
-                "robust_z_reference_count": 18,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 0.5541,
-                "directional_sessions": 23,
-                "positive_sessions_pct": 52.1739,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2026-10-25",
-                "pressure_end": "2026-11-25",
-                "action": "BEKLE · alternatif veri eski"
-              },
-              "3A": {
-                "net_usd_m": 7635.144,
-                "strength": "Zayıf giriş",
-                "magnitude_percentile": 20.0,
-                "reference_count": 5,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 5,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 3.5253,
-                "directional_sessions": 65,
-                "positive_sessions_pct": 47.6923,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2026-08-25",
-                "pressure_end": "2026-11-25",
-                "action": "BEKLE · alternatif veri eski"
-              },
-              "1Y": {
-                "net_usd_m": 28072.63,
-                "strength": "Geçmiş yetersiz",
-                "magnitude_percentile": null,
-                "reference_count": 0,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 0,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 3.5471,
-                "directional_sessions": 251,
-                "positive_sessions_pct": 50.996,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2025-11-25",
-                "pressure_end": "2026-11-25",
-                "action": "BEKLE · alternatif veri eski"
-              }
-            },
-            "provenance": {
-              "source": "ETFIQ",
-              "source_url": "https://etfiq.com/data/flows/funds/spy.json",
-              "source_date": "2026-11-25",
-              "coverage_start": "2025-04-25",
-              "coverage_end": "2026-11-25",
-              "daily_count": 400,
-              "skipped_count": 0,
-              "units": "USD",
-              "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "a29dce6bceb97351adaf251406d808deeac8c16a8422699841af08003884c622",
-              "historical_publication_time_verified": false,
-              "license": "ETFIQ computed, attribution required",
-              "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
-            },
-            "start_aum_usd": null,
-            "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-            "action": "BEKLE · alternatif veri eski"
-          },
-          {
-            "daily_observation": {
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 22,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 22,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
-            },
-            "status": "OBSERVED",
-            "symbol": "SPY",
-            "provider": "PWD_DAILY_ROUNDED",
-            "stale": false,
-            "lag_sessions": 1,
-            "flow_asof": "2026-11-27",
-            "daily_flow_usd": 1500000000.0,
-            "daily_count": 23,
-            "coverage_start": "2026-10-27",
-            "coverage_end": "2026-11-27",
-            "horizons": {
-              "1H": {
-                "net_usd_m": 9000.0,
-                "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-                "magnitude_percentile": null,
-                "reference_count": 3,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 3,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 48.913,
-                "directional_sessions": 4,
-                "positive_sessions_pct": 75.0,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2026-11-20",
-                "pressure_end": "2026-11-27",
-                "action": "BEKLE · yuvarlanmış alternatif gözlem"
-              },
-              "1A": {
-                "net_usd_m": 6100.0,
-                "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-                "magnitude_percentile": null,
-                "reference_count": 0,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 0,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 7.052,
-                "directional_sessions": 22,
-                "positive_sessions_pct": 59.0909,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2026-10-27",
-                "pressure_end": "2026-11-27",
-                "action": "BEKLE · yuvarlanmış alternatif gözlem"
-              },
-              "3A": {
-                "net_usd_m": null,
-                "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-                "magnitude_percentile": null,
-                "reference_count": 0,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 0,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "action": "BEKLE · yuvarlanmış alternatif gözlem"
-              },
-              "1Y": {
-                "net_usd_m": null,
-                "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-                "magnitude_percentile": null,
-                "reference_count": 0,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 0,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "action": "BEKLE · yuvarlanmış alternatif gözlem"
-              }
-            },
-            "provenance": {
-              "source": "Private Wealth Daily",
-              "source_url": "https://www.privatewealthdaily.com/etf/SPY?r=1m",
-              "source_date": "2026-11-27",
-              "units": "USD",
-              "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "3dbd62c700aed8e5bbcb525116c5d5d7021055bf06e7b728278f93679f40cb75",
-              "historical_publication_time_verified": false,
-              "independent_corroboration": false,
-              "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
-            },
-            "start_aum_usd": null,
-            "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-            "action": "BEKLE · yuvarlanmış alternatif gözlem"
-          }
-        ],
-        "errors": {
-          "ETFIQ_DAILY": "ValueError: daily fund unavailable"
-        },
-        "stale_reference": {
-          "daily_observation": {
-            "strength": "Olağan çıkış",
-            "magnitude_percentile": 73.1,
-            "reference_count": 52,
-            "robust_z_signed": -0.983158,
-            "robust_z_reference_count": 52,
-            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
-          },
-          "status": "STALE_REFERENCE",
-          "symbol": "SPY",
-          "provider": "ETFIQ_HISTORY",
-          "stale": true,
-          "lag_sessions": 2,
-          "flow_asof": "2026-11-25",
-          "daily_flow_usd": -4814040718,
-          "daily_count": 400,
-          "coverage_start": "2025-04-25",
-          "coverage_end": "2026-11-25",
-          "horizons": {
-            "1H": {
-              "net_usd_m": -6263.095,
-              "strength": "Olağan çıkış",
-              "magnitude_percentile": 59.6,
-              "reference_count": 52,
-              "robust_z_signed": -0.819334,
-              "robust_z_reference_count": 52,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": -21.0542,
-              "directional_sessions": 5,
-              "positive_sessions_pct": 40.0,
-              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-11-18",
-              "pressure_end": "2026-11-25",
-              "action": "BEKLE · alternatif veri eski"
-            },
-            "1A": {
-              "net_usd_m": 490.321,
-              "strength": "Yatay",
-              "magnitude_percentile": 5.6,
-              "reference_count": 18,
-              "robust_z_signed": -0.154642,
-              "robust_z_reference_count": 18,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 0.5541,
-              "directional_sessions": 23,
-              "positive_sessions_pct": 52.1739,
-              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-10-25",
-              "pressure_end": "2026-11-25",
-              "action": "BEKLE · alternatif veri eski"
-            },
-            "3A": {
-              "net_usd_m": 7635.144,
-              "strength": "Zayıf giriş",
-              "magnitude_percentile": 20.0,
+              "net_usd_m": 6115.201,
+              "strength": "Olağan giriş",
+              "magnitude_percentile": 60.0,
               "reference_count": 5,
               "robust_z_signed": null,
               "robust_z_reference_count": 5,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 3.5253,
-              "directional_sessions": 65,
-              "positive_sessions_pct": 47.6923,
+              "directional_pressure_pct": 2.8435,
+              "directional_sessions": 64,
+              "positive_sessions_pct": 46.875,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-08-25",
-              "pressure_end": "2026-11-25",
-              "action": "BEKLE · alternatif veri eski"
+              "pressure_start": "2026-08-27",
+              "pressure_end": "2026-11-27",
+              "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+              "flow_aum_pct": 0.7492764662438743,
+              "aum_asof": "2026-08-27"
             },
             "1Y": {
-              "net_usd_m": 28072.63,
+              "net_usd_m": 31569.34,
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 0,
               "robust_z_signed": null,
               "robust_z_reference_count": 0,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 3.5471,
+              "directional_pressure_pct": 3.9914,
               "directional_sessions": 251,
-              "positive_sessions_pct": 50.996,
+              "positive_sessions_pct": 51.3944,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2025-11-25",
-              "pressure_end": "2026-11-25",
-              "action": "BEKLE · alternatif veri eski"
+              "pressure_start": "2025-11-27",
+              "pressure_end": "2026-11-27",
+              "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+              "flow_aum_pct": 4.5343280351380715,
+              "aum_asof": "2025-11-26"
             }
           },
           "provenance": {
             "source": "ETFIQ",
             "source_url": "https://etfiq.com/data/flows/funds/spy.json",
-            "source_date": "2026-11-25",
-            "coverage_start": "2025-04-25",
-            "coverage_end": "2026-11-25",
+            "source_date": "2026-11-27",
+            "coverage_start": "2025-04-28",
+            "coverage_end": "2026-11-27",
             "daily_count": 400,
             "skipped_count": 0,
             "units": "USD",
             "aum_basis": "ETFIQ-derived; not independently verified",
-            "source_digest": "a29dce6bceb97351adaf251406d808deeac8c16a8422699841af08003884c622",
+            "source_digest": "2392b8dec4207943b6d8dde6b69e51f507afeb032310ab146d5bfbf24022da11",
             "historical_publication_time_verified": false,
             "license": "ETFIQ computed, attribution required",
             "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
           },
           "start_aum_usd": null,
           "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-          "action": "BEKLE · alternatif veri eski"
+          "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
+        "candidates": [
+          {
+            "daily_observation": {
+              "strength": "Zayıf giriş",
+              "magnitude_percentile": 23.1,
+              "reference_count": 52,
+              "robust_z_signed": 0.356221,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+              "flow_aum_pct": 0.197260499122821,
+              "aum_asof": "2026-11-25"
+            },
+            "status": "OBSERVED",
+            "symbol": "SPY",
+            "provider": "ETFIQ_HISTORY",
+            "stale": false,
+            "lag_sessions": 1,
+            "flow_asof": "2026-11-27",
+            "daily_flow_usd": 1505080565,
+            "daily_count": 400,
+            "coverage_start": "2025-04-28",
+            "coverage_end": "2026-11-27",
+            "horizons": {
+              "1H": {
+                "net_usd_m": 8433.227,
+                "strength": "Olağan giriş",
+                "magnitude_percentile": 67.3,
+                "reference_count": 52,
+                "robust_z_signed": 0.811507,
+                "robust_z_reference_count": 52,
+                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+                "directional_pressure_pct": 46.6922,
+                "directional_sessions": 4,
+                "positive_sessions_pct": 75.0,
+                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
+                "pressure_start": "2026-11-20",
+                "pressure_end": "2026-11-27",
+                "action": "BEKLE · alternatif kaynak araştırma aşamasında"
+              },
+              "1A": {
+                "net_usd_m": 5566.725,
+                "strength": "Olağan giriş",
+                "magnitude_percentile": 41.2,
+                "reference_count": 17,
+                "robust_z_signed": 0.468762,
+                "robust_z_reference_count": 17,
+                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+                "directional_pressure_pct": 6.4412,
+                "directional_sessions": 22,
+                "positive_sessions_pct": 59.0909,
+                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
+                "pressure_start": "2026-10-27",
+                "pressure_end": "2026-11-27",
+                "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+                "flow_aum_pct": 0.6831876817004509,
+                "aum_asof": "2026-10-27"
+              },
+              "3A": {
+                "net_usd_m": 6115.201,
+                "strength": "Olağan giriş",
+                "magnitude_percentile": 60.0,
+                "reference_count": 5,
+                "robust_z_signed": null,
+                "robust_z_reference_count": 5,
+                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+                "directional_pressure_pct": 2.8435,
+                "directional_sessions": 64,
+                "positive_sessions_pct": 46.875,
+                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
+                "pressure_start": "2026-08-27",
+                "pressure_end": "2026-11-27",
+                "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+                "flow_aum_pct": 0.7492764662438743,
+                "aum_asof": "2026-08-27"
+              },
+              "1Y": {
+                "net_usd_m": 31569.34,
+                "strength": "Geçmiş yetersiz",
+                "magnitude_percentile": null,
+                "reference_count": 0,
+                "robust_z_signed": null,
+                "robust_z_reference_count": 0,
+                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+                "directional_pressure_pct": 3.9914,
+                "directional_sessions": 251,
+                "positive_sessions_pct": 51.3944,
+                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
+                "pressure_start": "2025-11-27",
+                "pressure_end": "2026-11-27",
+                "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+                "flow_aum_pct": 4.5343280351380715,
+                "aum_asof": "2025-11-26"
+              }
+            },
+            "provenance": {
+              "source": "ETFIQ",
+              "source_url": "https://etfiq.com/data/flows/funds/spy.json",
+              "source_date": "2026-11-27",
+              "coverage_start": "2025-04-28",
+              "coverage_end": "2026-11-27",
+              "daily_count": 400,
+              "skipped_count": 0,
+              "units": "USD",
+              "aum_basis": "ETFIQ-derived; not independently verified",
+              "source_digest": "2392b8dec4207943b6d8dde6b69e51f507afeb032310ab146d5bfbf24022da11",
+              "historical_publication_time_verified": false,
+              "license": "ETFIQ computed, attribution required",
+              "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
+            },
+            "start_aum_usd": null,
+            "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
+            "action": "BEKLE · alternatif kaynak araştırma aşamasında"
+          },
+          {
+            "daily_observation": {
+              "strength": "Geçmiş yetersiz",
+              "magnitude_percentile": null,
+              "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+              "flow_aum_pct": 0.197260499122821,
+              "aum_asof": "2026-11-25"
+            },
+            "status": "OBSERVED",
+            "symbol": "SPY",
+            "provider": "ETFIQ_DAILY",
+            "stale": false,
+            "lag_sessions": 1,
+            "flow_asof": "2026-11-27",
+            "daily_flow_usd": 1505080565,
+            "daily_count": 1,
+            "coverage_start": "2026-11-27",
+            "coverage_end": "2026-11-27",
+            "horizons": {},
+            "provenance": {
+              "source": "ETFIQ (etfiq.com)",
+              "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+              "units": "USD",
+              "historical_publication_time_verified": false
+            },
+            "start_aum_usd": 762991360000,
+            "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
+            "action": "BEKLE · alternatif kaynak araştırma aşamasında"
+          }
+        ],
+        "errors": {},
+        "stale_reference": null,
         "primary_usable": false,
         "production_eligible": false
       },
@@ -495,7 +366,7 @@
             "skipped_count": 4,
             "units": "USD",
             "aum_basis": "ETFIQ-derived; not independently verified",
-            "source_digest": "5427a0b7bba5bb4b9fcd440720ec491b59706912422ad599725e90e0573a61b0",
+            "source_digest": "39e1cd929f7581d362ce29a88f5210c45503d9758d957ea2549361890c5559a0",
             "historical_publication_time_verified": false,
             "license": "ETFIQ computed, attribution required",
             "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -584,7 +455,7 @@
               "skipped_count": 4,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "5427a0b7bba5bb4b9fcd440720ec491b59706912422ad599725e90e0573a61b0",
+              "source_digest": "39e1cd929f7581d362ce29a88f5210c45503d9758d957ea2549361890c5559a0",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -704,7 +575,7 @@
               "source_date": "2026-11-27",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "a3d02d46d334eca1e103bb262d943baadbb1233a17ec894221846afa59649fe9",
+              "source_sha256": "0fc7058e1f0516af9adab4af6288918f717ace297c86a1bc95c16d81ee44b354",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -723,31 +594,33 @@
         "status": "ALTERNATIVE_OBSERVED",
         "selected": {
           "daily_observation": {
-            "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-            "magnitude_percentile": null,
-            "reference_count": 22,
-            "robust_z_signed": null,
-            "robust_z_reference_count": 22,
-            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+            "strength": "Olağan çıkış",
+            "magnitude_percentile": 63.5,
+            "reference_count": 52,
+            "robust_z_signed": -0.962468,
+            "robust_z_reference_count": 52,
+            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+            "flow_aum_pct": -0.7370209771134087,
+            "aum_asof": "2026-11-25"
           },
           "status": "OBSERVED",
           "symbol": "DIA",
-          "provider": "PWD_DAILY_ROUNDED",
+          "provider": "ETFIQ_HISTORY",
           "stale": false,
           "lag_sessions": 1,
           "flow_asof": "2026-11-27",
-          "daily_flow_usd": -329200000.0,
-          "daily_count": 23,
-          "coverage_start": "2026-10-27",
+          "daily_flow_usd": -325844639,
+          "daily_count": 400,
+          "coverage_start": "2025-04-28",
           "coverage_end": "2026-11-27",
           "horizons": {
             "1H": {
-              "net_usd_m": -576.7,
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 3,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 3,
+              "net_usd_m": -569.112,
+              "strength": "Olağan çıkış",
+              "magnitude_percentile": 48.1,
+              "reference_count": 52,
+              "robust_z_signed": -0.571607,
+              "robust_z_reference_count": 52,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -100.0,
               "directional_sessions": 4,
@@ -755,192 +628,112 @@
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
               "pressure_start": "2026-11-20",
               "pressure_end": "2026-11-27",
-              "action": "BEKLE · yuvarlanmış alternatif gözlem"
+              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "1A": {
-              "net_usd_m": -109.8,
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
+              "net_usd_m": -64.261,
+              "strength": "Yatay",
+              "magnitude_percentile": 5.9,
+              "reference_count": 17,
+              "robust_z_signed": 0.125219,
+              "robust_z_reference_count": 17,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": -1.6356,
+              "directional_pressure_pct": -0.9586,
               "directional_sessions": 22,
               "positive_sessions_pct": 36.3636,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
               "pressure_start": "2026-10-27",
               "pressure_end": "2026-11-27",
-              "action": "BEKLE · yuvarlanmış alternatif gözlem"
+              "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+              "flow_aum_pct": -0.14000022657636144,
+              "aum_asof": "2026-10-27"
             },
             "3A": {
-              "net_usd_m": null,
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 0,
+              "net_usd_m": 946.902,
+              "strength": "Zayıf giriş",
+              "magnitude_percentile": 20.0,
+              "reference_count": 5,
               "robust_z_signed": null,
-              "robust_z_reference_count": 0,
+              "robust_z_reference_count": 5,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · yuvarlanmış alternatif gözlem"
+              "directional_pressure_pct": 4.9301,
+              "directional_sessions": 64,
+              "positive_sessions_pct": 43.75,
+              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
+              "pressure_start": "2026-08-27",
+              "pressure_end": "2026-11-27",
+              "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+              "flow_aum_pct": 2.06097392499792,
+              "aum_asof": "2026-08-27"
             },
             "1Y": {
-              "net_usd_m": null,
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
+              "net_usd_m": 191.709,
+              "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 0,
               "robust_z_signed": null,
               "robust_z_reference_count": 0,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · yuvarlanmış alternatif gözlem"
+              "directional_pressure_pct": 0.2046,
+              "directional_sessions": 251,
+              "positive_sessions_pct": 42.2311,
+              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
+              "pressure_start": "2025-11-27",
+              "pressure_end": "2026-11-27",
+              "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+              "flow_aum_pct": 0.4635294012199035,
+              "aum_asof": "2025-11-26"
             }
           },
           "provenance": {
-            "source": "Private Wealth Daily",
-            "source_url": "https://www.privatewealthdaily.com/etf/DIA?r=1m",
+            "source": "ETFIQ",
+            "source_url": "https://etfiq.com/data/flows/funds/dia.json",
             "source_date": "2026-11-27",
+            "coverage_start": "2025-04-28",
+            "coverage_end": "2026-11-27",
+            "daily_count": 400,
+            "skipped_count": 0,
             "units": "USD",
-            "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "3df85c1e0b10393ab200c765d7aa1a1d5a017f609f0d81e0bbc73810ea0e9e09",
+            "aum_basis": "ETFIQ-derived; not independently verified",
+            "source_digest": "c8edb7c14383b1276eba813531e83895a8c66faf7852d9bb5f54affd94f460d6",
             "historical_publication_time_verified": false,
-            "independent_corroboration": false,
-            "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
+            "license": "ETFIQ computed, attribution required",
+            "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
           },
           "start_aum_usd": null,
           "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-          "action": "BEKLE · yuvarlanmış alternatif gözlem"
+          "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "candidates": [
           {
             "daily_observation": {
-              "strength": "Zayıf çıkış",
-              "magnitude_percentile": 21.2,
+              "strength": "Olağan çıkış",
+              "magnitude_percentile": 63.5,
               "reference_count": 52,
-              "robust_z_signed": -0.20549,
+              "robust_z_signed": -0.962468,
               "robust_z_reference_count": 52,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
-            },
-            "status": "STALE_REFERENCE",
-            "symbol": "DIA",
-            "provider": "ETFIQ_HISTORY",
-            "stale": true,
-            "lag_sessions": 2,
-            "flow_asof": "2026-11-25",
-            "daily_flow_usd": -74949630,
-            "daily_count": 400,
-            "coverage_start": "2025-04-25",
-            "coverage_end": "2026-11-25",
-            "horizons": {
-              "1H": {
-                "net_usd_m": 284.093,
-                "strength": "Zayıf giriş",
-                "magnitude_percentile": 25.0,
-                "reference_count": 52,
-                "robust_z_signed": 0.435019,
-                "robust_z_reference_count": 52,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 34.6579,
-                "directional_sessions": 5,
-                "positive_sessions_pct": 20.0,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2026-11-18",
-                "pressure_end": "2026-11-25",
-                "action": "BEKLE · alternatif veri eski"
-              },
-              "1A": {
-                "net_usd_m": 209.909,
-                "strength": "Yatay",
-                "magnitude_percentile": 11.1,
-                "reference_count": 18,
-                "robust_z_signed": 0.342047,
-                "robust_z_reference_count": 18,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 3.113,
-                "directional_sessions": 23,
-                "positive_sessions_pct": 39.1304,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2026-10-25",
-                "pressure_end": "2026-11-25",
-                "action": "BEKLE · alternatif veri eski"
-              },
-              "3A": {
-                "net_usd_m": 1727.978,
-                "strength": "Olağanüstü giriş",
-                "magnitude_percentile": 100.0,
-                "reference_count": 5,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 5,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 8.839,
-                "directional_sessions": 65,
-                "positive_sessions_pct": 44.6154,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2026-08-25",
-                "pressure_end": "2026-11-25",
-                "action": "BEKLE · alternatif veri eski"
-              },
-              "1Y": {
-                "net_usd_m": 93.48,
-                "strength": "Geçmiş yetersiz",
-                "magnitude_percentile": null,
-                "reference_count": 0,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 0,
-                "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": 0.0997,
-                "directional_sessions": 251,
-                "positive_sessions_pct": 42.2311,
-                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-                "pressure_start": "2025-11-25",
-                "pressure_end": "2026-11-25",
-                "action": "BEKLE · alternatif veri eski"
-              }
-            },
-            "provenance": {
-              "source": "ETFIQ",
-              "source_url": "https://etfiq.com/data/flows/funds/dia.json",
-              "source_date": "2026-11-25",
-              "coverage_start": "2025-04-25",
-              "coverage_end": "2026-11-25",
-              "daily_count": 400,
-              "skipped_count": 0,
-              "units": "USD",
-              "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "657bfaeaf20e7ab2cd21aed925e775b1f3f8fc1325ac66ecbc462e8d7a0e9fc5",
-              "historical_publication_time_verified": false,
-              "license": "ETFIQ computed, attribution required",
-              "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
-            },
-            "start_aum_usd": null,
-            "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-            "action": "BEKLE · alternatif veri eski"
-          },
-          {
-            "daily_observation": {
-              "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-              "magnitude_percentile": null,
-              "reference_count": 22,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 22,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+              "flow_aum_pct": -0.7370209771134087,
+              "aum_asof": "2026-11-25"
             },
             "status": "OBSERVED",
             "symbol": "DIA",
-            "provider": "PWD_DAILY_ROUNDED",
+            "provider": "ETFIQ_HISTORY",
             "stale": false,
             "lag_sessions": 1,
             "flow_asof": "2026-11-27",
-            "daily_flow_usd": -329200000.0,
-            "daily_count": 23,
-            "coverage_start": "2026-10-27",
+            "daily_flow_usd": -325844639,
+            "daily_count": 400,
+            "coverage_start": "2025-04-28",
             "coverage_end": "2026-11-27",
             "horizons": {
               "1H": {
-                "net_usd_m": -576.7,
-                "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-                "magnitude_percentile": null,
-                "reference_count": 3,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 3,
+                "net_usd_m": -569.112,
+                "strength": "Olağan çıkış",
+                "magnitude_percentile": 48.1,
+                "reference_count": 52,
+                "robust_z_signed": -0.571607,
+                "robust_z_reference_count": 52,
                 "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
                 "directional_pressure_pct": -100.0,
                 "directional_sessions": 4,
@@ -948,168 +741,117 @@
                 "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
                 "pressure_start": "2026-11-20",
                 "pressure_end": "2026-11-27",
-                "action": "BEKLE · yuvarlanmış alternatif gözlem"
+                "action": "BEKLE · alternatif kaynak araştırma aşamasında"
               },
               "1A": {
-                "net_usd_m": -109.8,
-                "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-                "magnitude_percentile": null,
-                "reference_count": 0,
-                "robust_z_signed": null,
-                "robust_z_reference_count": 0,
+                "net_usd_m": -64.261,
+                "strength": "Yatay",
+                "magnitude_percentile": 5.9,
+                "reference_count": 17,
+                "robust_z_signed": 0.125219,
+                "robust_z_reference_count": 17,
                 "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "directional_pressure_pct": -1.6356,
+                "directional_pressure_pct": -0.9586,
                 "directional_sessions": 22,
                 "positive_sessions_pct": 36.3636,
                 "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
                 "pressure_start": "2026-10-27",
                 "pressure_end": "2026-11-27",
-                "action": "BEKLE · yuvarlanmış alternatif gözlem"
+                "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+                "flow_aum_pct": -0.14000022657636144,
+                "aum_asof": "2026-10-27"
               },
               "3A": {
-                "net_usd_m": null,
-                "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-                "magnitude_percentile": null,
-                "reference_count": 0,
+                "net_usd_m": 946.902,
+                "strength": "Zayıf giriş",
+                "magnitude_percentile": 20.0,
+                "reference_count": 5,
                 "robust_z_signed": null,
-                "robust_z_reference_count": 0,
+                "robust_z_reference_count": 5,
                 "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "action": "BEKLE · yuvarlanmış alternatif gözlem"
+                "directional_pressure_pct": 4.9301,
+                "directional_sessions": 64,
+                "positive_sessions_pct": 43.75,
+                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
+                "pressure_start": "2026-08-27",
+                "pressure_end": "2026-11-27",
+                "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+                "flow_aum_pct": 2.06097392499792,
+                "aum_asof": "2026-08-27"
               },
               "1Y": {
-                "net_usd_m": null,
-                "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
+                "net_usd_m": 191.709,
+                "strength": "Geçmiş yetersiz",
                 "magnitude_percentile": null,
                 "reference_count": 0,
                 "robust_z_signed": null,
                 "robust_z_reference_count": 0,
                 "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-                "action": "BEKLE · yuvarlanmış alternatif gözlem"
+                "directional_pressure_pct": 0.2046,
+                "directional_sessions": 251,
+                "positive_sessions_pct": 42.2311,
+                "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
+                "pressure_start": "2025-11-27",
+                "pressure_end": "2026-11-27",
+                "action": "BEKLE · alternatif kaynak araştırma aşamasında",
+                "flow_aum_pct": 0.4635294012199035,
+                "aum_asof": "2025-11-26"
               }
             },
             "provenance": {
-              "source": "Private Wealth Daily",
-              "source_url": "https://www.privatewealthdaily.com/etf/DIA?r=1m",
+              "source": "ETFIQ",
+              "source_url": "https://etfiq.com/data/flows/funds/dia.json",
               "source_date": "2026-11-27",
+              "coverage_start": "2025-04-28",
+              "coverage_end": "2026-11-27",
+              "daily_count": 400,
+              "skipped_count": 0,
               "units": "USD",
-              "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "3df85c1e0b10393ab200c765d7aa1a1d5a017f609f0d81e0bbc73810ea0e9e09",
+              "aum_basis": "ETFIQ-derived; not independently verified",
+              "source_digest": "c8edb7c14383b1276eba813531e83895a8c66faf7852d9bb5f54affd94f460d6",
               "historical_publication_time_verified": false,
-              "independent_corroboration": false,
-              "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
+              "license": "ETFIQ computed, attribution required",
+              "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
             },
             "start_aum_usd": null,
             "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-            "action": "BEKLE · yuvarlanmış alternatif gözlem"
-          }
-        ],
-        "errors": {
-          "ETFIQ_DAILY": "ValueError: daily fund unavailable"
-        },
-        "stale_reference": {
-          "daily_observation": {
-            "strength": "Zayıf çıkış",
-            "magnitude_percentile": 21.2,
-            "reference_count": 52,
-            "robust_z_signed": -0.20549,
-            "robust_z_reference_count": 52,
-            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+            "action": "BEKLE · alternatif kaynak araştırma aşamasında"
           },
-          "status": "STALE_REFERENCE",
-          "symbol": "DIA",
-          "provider": "ETFIQ_HISTORY",
-          "stale": true,
-          "lag_sessions": 2,
-          "flow_asof": "2026-11-25",
-          "daily_flow_usd": -74949630,
-          "daily_count": 400,
-          "coverage_start": "2025-04-25",
-          "coverage_end": "2026-11-25",
-          "horizons": {
-            "1H": {
-              "net_usd_m": 284.093,
-              "strength": "Zayıf giriş",
-              "magnitude_percentile": 25.0,
-              "reference_count": 52,
-              "robust_z_signed": 0.435019,
-              "robust_z_reference_count": 52,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 34.6579,
-              "directional_sessions": 5,
-              "positive_sessions_pct": 20.0,
-              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-11-18",
-              "pressure_end": "2026-11-25",
-              "action": "BEKLE · alternatif veri eski"
-            },
-            "1A": {
-              "net_usd_m": 209.909,
-              "strength": "Yatay",
-              "magnitude_percentile": 11.1,
-              "reference_count": 18,
-              "robust_z_signed": 0.342047,
-              "robust_z_reference_count": 18,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 3.113,
-              "directional_sessions": 23,
-              "positive_sessions_pct": 39.1304,
-              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-10-25",
-              "pressure_end": "2026-11-25",
-              "action": "BEKLE · alternatif veri eski"
-            },
-            "3A": {
-              "net_usd_m": 1727.978,
-              "strength": "Olağanüstü giriş",
-              "magnitude_percentile": 100.0,
-              "reference_count": 5,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 5,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 8.839,
-              "directional_sessions": 65,
-              "positive_sessions_pct": 44.6154,
-              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-08-25",
-              "pressure_end": "2026-11-25",
-              "action": "BEKLE · alternatif veri eski"
-            },
-            "1Y": {
-              "net_usd_m": 93.48,
+          {
+            "daily_observation": {
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 0,
               "robust_z_signed": null,
               "robust_z_reference_count": 0,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": 0.0997,
-              "directional_sessions": 251,
-              "positive_sessions_pct": 42.2311,
-              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2025-11-25",
-              "pressure_end": "2026-11-25",
-              "action": "BEKLE · alternatif veri eski"
-            }
-          },
-          "provenance": {
-            "source": "ETFIQ",
-            "source_url": "https://etfiq.com/data/flows/funds/dia.json",
-            "source_date": "2026-11-25",
-            "coverage_start": "2025-04-25",
-            "coverage_end": "2026-11-25",
-            "daily_count": 400,
-            "skipped_count": 0,
-            "units": "USD",
-            "aum_basis": "ETFIQ-derived; not independently verified",
-            "source_digest": "657bfaeaf20e7ab2cd21aed925e775b1f3f8fc1325ac66ecbc462e8d7a0e9fc5",
-            "historical_publication_time_verified": false,
-            "license": "ETFIQ computed, attribution required",
-            "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
-          },
-          "start_aum_usd": null,
-          "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-          "action": "BEKLE · alternatif veri eski"
-        },
+              "flow_aum_pct": -0.7370209771134087,
+              "aum_asof": "2026-11-25"
+            },
+            "status": "OBSERVED",
+            "symbol": "DIA",
+            "provider": "ETFIQ_DAILY",
+            "stale": false,
+            "lag_sessions": 1,
+            "flow_asof": "2026-11-27",
+            "daily_flow_usd": -325844639,
+            "daily_count": 1,
+            "coverage_start": "2026-11-27",
+            "coverage_end": "2026-11-27",
+            "horizons": {},
+            "provenance": {
+              "source": "ETFIQ (etfiq.com)",
+              "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+              "units": "USD",
+              "historical_publication_time_verified": false
+            },
+            "start_aum_usd": 44211040000,
+            "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
+            "action": "BEKLE · alternatif kaynak araştırma aşamasında"
+          }
+        ],
+        "errors": {},
+        "stale_reference": null,
         "primary_usable": false,
         "production_eligible": false
       },
@@ -1219,7 +961,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239710&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "5ef490afe1529c95deed15f30f07df92f548bfc4732e794895662f23d55ed672",
+            "source_sha256": "43abdca172dc8e4a9f7d0414bf0129f0509ae8da459a8cec901a5d795a4b0a6c",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -1338,7 +1080,7 @@
               "skipped_count": 0,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "23a633f96d6d5df83d07bf781a396e8df5dfc529f2d4aa7aeeb390d0d65e1b06",
+              "source_digest": "a92a2617b8a6dd536067e88f935a62bc2a7ad31e9e7e0bb62cede14348843278",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -1483,7 +1225,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239710&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "5ef490afe1529c95deed15f30f07df92f548bfc4732e794895662f23d55ed672",
+              "source_sha256": "43abdca172dc8e4a9f7d0414bf0129f0509ae8da459a8cec901a5d795a4b0a6c",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -1610,7 +1352,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "846eb600f4f2343945b5bf09c587aec2ef9bb30dda6dc457ea46d110d1beb9dc",
+            "source_sha256": "d7680b8c56fcf4d9368acf7bc45152ea44386131a66deb84d4e54b8c57b89040",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -1729,7 +1471,7 @@
               "skipped_count": 0,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "870b682ea04e5e5e0acf4b1cff75222e71245d74c843c564e8445144d7038ae3",
+              "source_digest": "ebac78df9bfc14150b4afb3b1da9173382447e19dad2a2320ff937fe282418cc",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -1874,7 +1616,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "846eb600f4f2343945b5bf09c587aec2ef9bb30dda6dc457ea46d110d1beb9dc",
+              "source_sha256": "d7680b8c56fcf4d9368acf7bc45152ea44386131a66deb84d4e54b8c57b89040",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2001,7 +1743,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "f9f05654f6e008019e8db6fdf0f86259e56218a5980dbf5b80565fdf39e53744",
+            "source_sha256": "623d1f18734aa9f23ce743b8731118799924e53f53e3ea33a54985f94f59a800",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2120,7 +1862,7 @@
               "skipped_count": 0,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "0466076d883227b7f3b870d53b6db25c697cef34a5de7d37fa32b5c361efa671",
+              "source_digest": "8f86a7ba6f91737f5fb354cbd16e1115083a39dbf21eea9d282ac4735427c716",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -2265,7 +2007,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "f9f05654f6e008019e8db6fdf0f86259e56218a5980dbf5b80565fdf39e53744",
+              "source_sha256": "623d1f18734aa9f23ce743b8731118799924e53f53e3ea33a54985f94f59a800",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2509,7 +2251,7 @@
               "skipped_count": 0,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "efbd569b1a3b9af327a0ca912568865e6ce1f8ff27800438320e4c96733a71fe",
+              "source_digest": "e266593dd5ca6914d858cbdb898ee568be463801358f578e43b3eb9cc25ffe85",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -2898,7 +2640,7 @@
               "skipped_count": 0,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "212fe65ad298de116d71f2aa346cba591bbb6f7097480804869d6c461a2845f5",
+              "source_digest": "faa89456cd0e1ca586bc8cd715b35566ea6a10e638a4bd82e62f74f0a77ae509",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3065,13 +2807,82 @@
         "production_eligible": false
       },
       "CPER": {
-        "status": "UNAVAILABLE",
-        "selected": null,
-        "candidates": [],
+        "status": "ALTERNATIVE_OBSERVED",
+        "selected": {
+          "daily_observation": {
+            "strength": "Geçmiş yetersiz",
+            "magnitude_percentile": null,
+            "reference_count": 0,
+            "robust_z_signed": null,
+            "robust_z_reference_count": 0,
+            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+          },
+          "status": "OBSERVED",
+          "symbol": "CPER",
+          "provider": "USCF_CREATION",
+          "stale": false,
+          "lag_sessions": 0,
+          "flow_asof": "2026-11-30",
+          "daily_flow_usd": 1646000.0,
+          "daily_count": 1,
+          "coverage_start": "2026-11-30",
+          "coverage_end": "2026-11-30",
+          "horizons": {},
+          "provenance": {
+            "first_seen_at": "2026-12-01T03:51:22.732880+00:00",
+            "source_url": "https://www.uscfinvestments.com/cper",
+            "creation_source_url": "https://www.uscfinvestments.com/holdings/cper",
+            "source_sha256": "eac9168b759aa1cfb53a5a5723878a04bf53580389cb04a415072c6f599e6e79",
+            "creation_source_sha256": "b351888c5656b3bda9a1005e2e6b7f48de0b0294074566e3ec76b08ccb68b2db",
+            "source": "USCF",
+            "units": "USD",
+            "estimate_basis": "published net created shares times same-date rounded NAV",
+            "publication_intraday_verified": false
+          },
+          "start_aum_usd": null,
+          "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
+          "action": "BEKLE · alternatif kaynak araştırma aşamasında"
+        },
+        "candidates": [
+          {
+            "daily_observation": {
+              "strength": "Geçmiş yetersiz",
+              "magnitude_percentile": null,
+              "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+            },
+            "status": "OBSERVED",
+            "symbol": "CPER",
+            "provider": "USCF_CREATION",
+            "stale": false,
+            "lag_sessions": 0,
+            "flow_asof": "2026-11-30",
+            "daily_flow_usd": 1646000.0,
+            "daily_count": 1,
+            "coverage_start": "2026-11-30",
+            "coverage_end": "2026-11-30",
+            "horizons": {},
+            "provenance": {
+              "first_seen_at": "2026-12-01T03:51:22.732880+00:00",
+              "source_url": "https://www.uscfinvestments.com/cper",
+              "creation_source_url": "https://www.uscfinvestments.com/holdings/cper",
+              "source_sha256": "eac9168b759aa1cfb53a5a5723878a04bf53580389cb04a415072c6f599e6e79",
+              "creation_source_sha256": "b351888c5656b3bda9a1005e2e6b7f48de0b0294074566e3ec76b08ccb68b2db",
+              "source": "USCF",
+              "units": "USD",
+              "estimate_basis": "published net created shares times same-date rounded NAV",
+              "publication_intraday_verified": false
+            },
+            "start_aum_usd": null,
+            "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
+            "action": "BEKLE · alternatif kaynak araştırma aşamasında"
+          }
+        ],
         "errors": {
           "ETFIQ_HISTORY": "ValueError: ETFIQ fund history stale/future",
           "ETFIQ_DAILY": "ValueError: daily fund unavailable",
-          "USCF_CREATION": "ValueError: source data stale, future or off calendar",
           "PWD_DAILY_ROUNDED": "ValueError: flow publication date missing"
         },
         "stale_reference": null,
@@ -3082,87 +2893,34 @@
         "status": "ALTERNATIVE_OBSERVED",
         "selected": {
           "daily_observation": {
-            "strength": "Yatay",
-            "magnitude_percentile": 0.0,
-            "reference_count": 5,
+            "strength": "Geçmiş yetersiz",
+            "magnitude_percentile": null,
+            "reference_count": 0,
             "robust_z_signed": null,
-            "robust_z_reference_count": 5,
-            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-            "flow_aum_pct": 0.0,
-            "aum_asof": "2026-11-25"
+            "robust_z_reference_count": 0,
+            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
           },
           "status": "OBSERVED",
           "symbol": "USO",
-          "provider": "ETFIQ_HISTORY",
+          "provider": "USCF_CREATION",
           "stale": false,
-          "lag_sessions": 1,
-          "flow_asof": "2026-11-27",
-          "daily_flow_usd": 0,
-          "daily_count": 6,
-          "coverage_start": "2026-11-19",
-          "coverage_end": "2026-11-27",
-          "horizons": {
-            "1H": {
-              "net_usd_m": -364.831,
-              "strength": "Geçmiş yetersiz",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": -55.1727,
-              "directional_sessions": 4,
-              "positive_sessions_pct": 50.0,
-              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-11-20",
-              "pressure_end": "2026-11-27",
-              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
-            },
-            "1A": {
-              "net_usd_m": null,
-              "strength": "Veri eksik",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
-            },
-            "3A": {
-              "net_usd_m": null,
-              "strength": "Veri eksik",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
-            },
-            "1Y": {
-              "net_usd_m": null,
-              "strength": "Veri eksik",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
-            }
-          },
+          "lag_sessions": 0,
+          "flow_asof": "2026-11-30",
+          "daily_flow_usd": -41130000.0,
+          "daily_count": 1,
+          "coverage_start": "2026-11-30",
+          "coverage_end": "2026-11-30",
+          "horizons": {},
           "provenance": {
-            "source": "ETFIQ",
-            "source_url": "https://etfiq.com/data/flows/funds/uso.json",
-            "source_date": "2026-11-27",
-            "coverage_start": "2026-11-19",
-            "coverage_end": "2026-11-27",
-            "daily_count": 6,
-            "skipped_count": 2,
+            "first_seen_at": "2026-12-01T03:51:22.732248+00:00",
+            "source_url": "https://www.uscfinvestments.com/uso",
+            "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
+            "source_sha256": "9aff57dd3a671450b9ae9365f73b2b11ee1eed2a9d060237af4567bcc18e7d9c",
+            "creation_source_sha256": "a88b7c51c2310d5649161587370c18200da72c9edf78243ca6fa025e3bb63135",
+            "source": "USCF",
             "units": "USD",
-            "aum_basis": "ETFIQ-derived; not independently verified",
-            "source_digest": "a70cc59f988a2f886145f73dc102ddb7b1449ef3f21ab5a134afe73cc6d4316a",
-            "historical_publication_time_verified": false,
-            "license": "ETFIQ computed, attribution required",
-            "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
+            "estimate_basis": "published net created shares times same-date rounded NAV",
+            "publication_intraday_verified": false
           },
           "start_aum_usd": null,
           "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
@@ -3248,7 +3006,7 @@
               "skipped_count": 2,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "a70cc59f988a2f886145f73dc102ddb7b1449ef3f21ab5a134afe73cc6d4316a",
+              "source_digest": "47494126935056094c4cd0538fcb200e8314b00c0fcf40d2afa93325c0e1e86f",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3288,10 +3046,44 @@
             "start_aum_usd": 1979570810,
             "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
             "action": "BEKLE · alternatif kaynak araştırma aşamasında"
+          },
+          {
+            "daily_observation": {
+              "strength": "Geçmiş yetersiz",
+              "magnitude_percentile": null,
+              "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+            },
+            "status": "OBSERVED",
+            "symbol": "USO",
+            "provider": "USCF_CREATION",
+            "stale": false,
+            "lag_sessions": 0,
+            "flow_asof": "2026-11-30",
+            "daily_flow_usd": -41130000.0,
+            "daily_count": 1,
+            "coverage_start": "2026-11-30",
+            "coverage_end": "2026-11-30",
+            "horizons": {},
+            "provenance": {
+              "first_seen_at": "2026-12-01T03:51:22.732248+00:00",
+              "source_url": "https://www.uscfinvestments.com/uso",
+              "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
+              "source_sha256": "9aff57dd3a671450b9ae9365f73b2b11ee1eed2a9d060237af4567bcc18e7d9c",
+              "creation_source_sha256": "a88b7c51c2310d5649161587370c18200da72c9edf78243ca6fa025e3bb63135",
+              "source": "USCF",
+              "units": "USD",
+              "estimate_basis": "published net created shares times same-date rounded NAV",
+              "publication_intraday_verified": false
+            },
+            "start_aum_usd": null,
+            "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
+            "action": "BEKLE · alternatif kaynak araştırma aşamasında"
           }
         ],
         "errors": {
-          "USCF_CREATION": "ValueError: source data stale, future or off calendar",
           "PWD_DAILY_ROUNDED": "ValueError: flow publication date missing"
         },
         "stale_reference": null,
@@ -3404,7 +3196,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=333011&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "8e95345899ea9208db987d712f0eb25b584fed29310984ce2e7a84b49e341a35",
+            "source_sha256": "de38dc895587d1b0f0849dd121d884749623812c176ce991a6d5d1abb4d52d41",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3523,7 +3315,7 @@
               "skipped_count": 0,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "6f6a9e03fa39b80962e44a828a33fea7310eae326d91d295cceb31aa293ab259",
+              "source_digest": "4fcc73bad2bf86343dcedcfb66782108e33918fd47ed1dca6c1ffb540b5df9b1",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3668,7 +3460,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=333011&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "8e95345899ea9208db987d712f0eb25b584fed29310984ce2e7a84b49e341a35",
+              "source_sha256": "de38dc895587d1b0f0849dd121d884749623812c176ce991a6d5d1abb4d52d41",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3795,7 +3587,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=337614&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "1c7697d69fd2ba191fc88d5fa913d306d736cf51d5ea539d524b3a1a71a73c61",
+            "source_sha256": "0d54de526afc0e35f84c134e30f084d3359469886ad5d5a654bd3a6d61785830",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3914,7 +3706,7 @@
               "skipped_count": 0,
               "units": "USD",
               "aum_basis": "ETFIQ-derived; not independently verified",
-              "source_digest": "c6226d8178b758a4fde41df5964083487e639282f4a3412a0c68b7a78dd5fdbd",
+              "source_digest": "39d8b1e4ee8c6623b8757bb90274898f74765d30ab5b551e17532de652aca1a7",
               "historical_publication_time_verified": false,
               "license": "ETFIQ computed, attribution required",
               "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -4059,7 +3851,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=337614&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "1c7697d69fd2ba191fc88d5fa913d306d736cf51d5ea539d524b3a1a71a73c61",
+              "source_sha256": "0d54de526afc0e35f84c134e30f084d3359469886ad5d5a654bd3a6d61785830",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -4110,9 +3902,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": 1.4717087604959156,
@@ -4132,9 +3928,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -3.0169889214063716,
@@ -4154,9 +3954,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -4.498605712653292,
@@ -4176,9 +3980,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": 8.404749089883556,
@@ -4188,16 +3996,16 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075766833421948,
+          "breadth_rsp_spy_pp": 7.075776180569804,
           "relative_rank": 3,
           "rank_count": 12
         }
       },
       "secondary_flow": {
-        "status": "UNAVAILABLE",
-        "flow_usd": null,
-        "start_aum_usd": null,
-        "start_aum_date": null,
+        "status": "OBSERVED",
+        "flow_usd": 1505080565,
+        "start_aum_usd": 762991360000,
+        "start_aum_date": "2026-11-25",
         "source_date": "2026-11-27"
       },
       "price_asof": "2026-11-30"
@@ -4232,9 +4040,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": 1.093650799008028,
@@ -4259,9 +4071,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -4.683625581499773,
@@ -4286,9 +4102,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -8.039053466079116,
@@ -4310,9 +4130,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": 6.781171249464268,
@@ -4322,7 +4146,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075766833421948,
+          "breadth_rsp_spy_pp": 7.075776180569804,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -4361,9 +4185,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": 2.345704955456518,
@@ -4383,9 +4211,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -1.766452816134545,
@@ -4405,9 +4237,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -4.818639568072946,
@@ -4427,28 +4263,32 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
-          "total_return_pct": 7.879918294622468,
-          "excess_sgov_pp": 4.142775159056411,
+          "total_return_pct": 7.8799042960068455,
+          "excess_sgov_pp": 4.142761160440789,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075766833421948,
+          "breadth_rsp_spy_pp": 7.075776180569804,
           "relative_rank": 4,
           "rank_count": 12
         }
       },
       "secondary_flow": {
-        "status": "UNAVAILABLE",
-        "flow_usd": null,
-        "start_aum_usd": null,
-        "start_aum_date": null,
+        "status": "OBSERVED",
+        "flow_usd": -325844639,
+        "start_aum_usd": 44211040000,
+        "start_aum_date": "2026-11-25",
         "source_date": "2026-11-27"
       },
       "price_asof": "2026-11-30"
@@ -4478,9 +4318,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": 2.9577843598956655,
@@ -4500,9 +4344,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -2.0513302345602558,
@@ -4522,9 +4370,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -7.247816057516065,
@@ -4544,9 +4396,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": 11.107448285323507,
@@ -4556,7 +4412,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075766833421948,
+          "breadth_rsp_spy_pp": 7.075776180569804,
           "relative_rank": 2,
           "rank_count": 12
         }
@@ -4593,9 +4449,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": 0.06955454615336087,
@@ -4614,9 +4474,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": 0.3087625038669328,
@@ -4635,9 +4499,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": 0.9573319156756854,
@@ -4656,9 +4524,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": 3.7371431355660567,
@@ -4706,9 +4578,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": -0.049038758951813755,
@@ -4727,9 +4603,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": 0.1031353714981087,
@@ -4748,9 +4628,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": 0.46752849203000046,
@@ -4769,13 +4653,17 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
-          "total_return_pct": 1.703170982728075,
-          "excess_sgov_pp": -2.0339721528379817,
+          "total_return_pct": 1.703141944991815,
+          "excess_sgov_pp": -2.0340011905742417,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -4819,9 +4707,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": -0.2612441132330279,
@@ -4840,9 +4732,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -6.64174629374571,
@@ -4861,9 +4757,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -18.767888185759183,
@@ -4882,9 +4782,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": -14.367848377016868,
@@ -4937,9 +4841,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": -0.28270524488033244,
@@ -4964,9 +4872,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -13.004483039222448,
@@ -4991,9 +4903,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -35.354883470278764,
@@ -5015,9 +4931,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": -24.23354827040982,
@@ -5071,9 +4991,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": -2.4549003174852424,
@@ -5097,9 +5021,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -15.414213586837677,
@@ -5123,9 +5051,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -16.864126381397426,
@@ -5146,9 +5078,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": 2.16852784823649,
@@ -5201,9 +5137,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": 3.081884066842555,
@@ -5227,9 +5167,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -18.574897986279115,
@@ -5253,9 +5197,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": 5.990751314791187,
@@ -5276,9 +5224,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": 93.42901619670978,
@@ -5331,9 +5283,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": -4.910458738846946,
@@ -5357,9 +5313,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -24.07749606653339,
@@ -5383,9 +5343,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -25.011396299066003,
@@ -5406,9 +5370,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": -36.139672829949674,
@@ -5456,9 +5424,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 0.3158
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": -15.0
+              "asof": "2026-11-27",
+              "change": 2.0
             }
           },
           "total_return_pct": -5.591177766939515,
@@ -5477,9 +5449,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 1.9118
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 7.0
+              "asof": "2026-11-27",
+              "change": 15.0
             }
           },
           "total_return_pct": -26.99325126916995,
@@ -5498,9 +5474,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 4.7566
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 41.0
+              "asof": "2026-11-27",
+              "change": 45.0
             }
           },
           "total_return_pct": -33.206312891281605,
@@ -5519,9 +5499,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-11-27",
+              "change": 2.2635
+            },
             "real_yield": {
-              "asof": "2026-11-25",
-              "change": 94.0
+              "asof": "2026-11-27",
+              "change": 102.0
             }
           },
           "total_return_pct": -46.53594453291539,

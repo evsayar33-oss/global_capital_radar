@@ -1,4 +1,4 @@
-# Sermaye radarı · 2026-11-30
+# Sermaye radarı · 2026-12-01
 
 ## Gözlenen yabancı net alımları
 
@@ -12,16 +12,16 @@ Milyon USD. Her satırın tarihi işlem ayını gösterir.
 
 Üç aylık medyan, milyon USD. İlk tahmin sabittir.
 
-- 2026-12-01 · FORTREASNET69995 · +63,813
-- 2026-12-01 · FORLTEQTYNET69995 · +67,116
-- 2026-12-01 · FORLTCORPNET69995 · +27,747
+- 2027-01-01 · FORTREASNET69995 · +63,813
+- 2027-01-01 · FORLTEQTYNET69995 · +67,116
+- 2027-01-01 · FORLTCORPNET69995 · +27,747
 Henüz sonuçlanmış ileri test yok.
 
 ## Makro koşullar
 
-- Risk iştahı (1A) · zayıflıyor · {'BAMLH0A0HYM2': 47.0, 'VIXCLS': 8.41, 'NFCI': 0.03}
+- Risk iştahı (1A) · zayıflıyor · {'BAMLH0A0HYM2': 50.0, 'VIXCLS': 6.29, 'NFCI': 0.03}
 - ABD kredi erişimi (3A) · karışık veya yatay · {'TOTLL': 1.9716, 'DRTSCILM': 1.7}
-- Dolar gücü (1A) · artıyor · {'DTWEXBGS': 2.0491, 'DEXJPUS': -0.3527, 'DEXUSEU': -2.2347}
+- Dolar gücü (1A) · artıyor · {'DTWEXBGS': 1.9118, 'DEXJPUS': -1.5131, 'DEXUSEU': -2.7235}
 
 ## Gösterge değişimleri
 
@@ -30,14 +30,14 @@ Henüz sonuçlanmış ileri test yok.
 |ABD Hazine kâğıtları|2026-09-01|82634|milyon USD|—|—|18821.0|107844.0|79533.0|
 |ABD hisseleri|2026-09-01|67116|milyon USD|—|—|-82814.0|-115537.0|-61574.0|
 |ABD uzun vadeli şirket ve belediye borcu|2026-09-01|27747|milyon USD|—|—|-22066.0|-11774.0|-10733.0|
-|Geniş dolar endeksi|2026-11-20|123.598|%|0.0587|0.7725|2.0491|4.5182|1.5687|
-|JPY/USD (bir yenin dolar değeri)|2026-11-20|0.00629882|%|0.6299|0.737|-0.3527|0.0567|-0.8503|
-|EUR/USD|2026-11-20|1.0981|%|0.0|-0.4803|-2.2347|-5.9765|-4.7945|
+|Geniş dolar endeksi|2026-11-27|123.988|%|-0.0929|0.3158|1.9118|4.7566|2.2635|
+|JPY/USD (bir yenin dolar değeri)|2026-11-23|0.00627825|%|-0.3265|0.2323|-1.5131|-0.2323|-1.6951|
+|EUR/USD|2026-11-23|1.0894|%|-0.7923|-0.9996|-2.7235|-6.7614|-5.319|
 |ABD M2|2026-10-01|23532.8|%|—|—|0.5061|1.5338|5.8934|
 |Banka kredileri ABD|2026-11-18|14267.3|%|—|0.0122|0.4224|1.9716|7.8315|
 |Büyük ve orta şirket kredi standartlarını sıkılaştıran net banka yüzdesi|2026-10-01|1.7|yüzde puan|—|—|—|1.7|-4.8|
-|Yüksek getirili ABD tahvili risk primi|2026-11-26|3.77|baz puan|0.0|25.0|47.0|110.0|77.0|
-|VIX|2026-11-26|26.8|puan|-1.49|-1.64|8.41|11.59|9.61|
+|Yüksek getirili ABD tahvili risk primi|2026-11-27|3.68|baz puan|-9.0|-8.0|50.0|105.0|68.0|
+|VIX|2026-11-27|23.81|puan|-2.99|-12.08|6.29|9.3|6.6|
 |Chicago Fed finansal koşullar|2026-11-20|-0.444|puan|—|0.006|0.03|0.098|0.059|
 |Brent petrol|2026-11-24|91.8|%|0.6579|-1.2266|-28.4489|-0.9816|41.6011|
 |Henry Hub doğal gaz|2026-11-24|3.3|%|0.6098|6.4516|18.705|16.6078|-20.4819|
@@ -48,10 +48,10 @@ Henüz sonuçlanmış ileri test yok.
 |ABD PCE|2026-10-01|132.703|%|—|—|0.3175|1.1571|3.8446|
 |ABD emtia üretici fiyat endeksi|2026-10-01|293.921|%|—|—|-0.1875|3.1892|12.7902|
 |Özel sektör saatlik ücret|2026-10-01|38|%|—|—|0.3698|0.9564|3.1208|
-|ABD 5 yıllık başabaş enflasyon|2026-11-27|2.16|baz puan|3.0|-2.0|-29.0|-15.0|-13.0|
-|ABD 2 yıllık tahvil faizi|2026-11-25|4.61|baz puan|-2.0|-19.0|-8.0|44.0|118.0|
-|ABD 10 yıllık reel faiz|2026-11-25|2.73|baz puan|-6.0|-15.0|7.0|41.0|94.0|
-|Gerçekleşen efektif Fed faizi|2026-11-26|3.88|baz puan|0.0|0.0|0.0|25.0|0.0|
+|ABD 5 yıllık başabaş enflasyon|2026-11-30|2.17|baz puan|1.0|2.0|-29.0|-13.0|-12.0|
+|ABD 2 yıllık tahvil faizi|2026-11-27|4.69|baz puan|8.0|6.0|-1.0|49.0|124.0|
+|ABD 10 yıllık reel faiz|2026-11-27|2.79|baz puan|6.0|2.0|15.0|45.0|102.0|
+|Gerçekleşen efektif Fed faizi|2026-11-27|3.88|baz puan|0.0|0.0|0.0|25.0|0.0|
 |ABD mal ithalatı nominal değer|2026-09-01|346879|%|—|—|1.2853|12.1787|26.4311|
 |ABD mal ihracatı nominal değer|2026-09-01|210968|%|—|—|2.4863|1.795|13.1408|
 |ICI haftalık fon akışı|Kaynak hatası|—|—|—|—|—|—|—|
@@ -60,6 +60,6 @@ Henüz sonuçlanmış ileri test yok.
 
 - IMF · {"error": "HTTP Error 403: Forbidden", "archive": "WEO 2026-10-13", "archived_forecast": {"2026": 4.7, "2027": 4.1}, "source": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026"}
 - Fed SEP · {"2026": 4.1, "2027": 4.1, "2028": 3.9, "2029": 3.6}
-- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQZ26.CBT", "target": "2026-12-01", "period": "2026-11-30", "value": 4.055000305175781, "changes": {"1G": 0.0, "1H": -1.0002, "1A": 5.0003, "3A": 9.0004, "1Y": 105.5}, "stale": false}
-- Dünya geniş para / GSYH (%) · {"freq": "Y", "change": "pp", "max_age": 1100, "period": "2024-01-01", "value": 135.663792466297, "changes": {"1Y": 0.2012}, "stale": false}
-- Census · ABD ham petrol ithalatı (USD) · {"freq": "M", "change": "pct", "max_age": 120, "source": "US Census API", "source_series": "HS 2709 / GEN_VAL_MO / all countries", "source_urls": ["https://api.census.gov/data/timeseries/intltrade/imports/hs"], "source_sha256": ["703efa0862bab688f9f4a5be259129d42b99bd57d7d68e6af21e3d29918f9bc8", "91adade6545ccfcf193dc9cb5bdee35e516acfb66fe595e8890d62c47a6e5434"], "observation_basis": "CUSTOMS_BASIS_CURRENT_MONTHLY_USD_NOT_BOP", "authenticated_request": true, "historical_vintage_verified": false, "publication_intraday_verified": false, "period": "2026-08-01", "value": 15620795604.0, "changes": {"1Y": 28.1267}, "stale": true}
+- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-01", "value": 4.1699981689453125, "changes": {"1G": 0.4997, "1H": 1.4999, "1A": 10.4996, "3A": 13.4995, "1Y": 114.4997}, "stale": false}
+- Dünya geniş para / GSYH (%) · {"error": "The read operation timed out"}
+- Census · ABD ham petrol ithalatı (USD) · {"freq": "M", "change": "pct", "max_age": 120, "source": "US Census API", "source_series": "HS 2709 / GEN_VAL_MO / all countries", "source_urls": ["https://api.census.gov/data/timeseries/intltrade/imports/hs"], "source_sha256": ["b5a0904573fdc83c40659ff8a14c970c134b723c49ff45e1692fd9c6861444e3", "66d91da9ad80d9b3a858edb0117e32fd5bcf2a077d4d5ecf0fbbdde93352fa00"], "observation_basis": "CUSTOMS_BASIS_CURRENT_MONTHLY_USD_NOT_BOP", "authenticated_request": true, "historical_vintage_verified": false, "publication_intraday_verified": false, "period": "2026-09-01", "value": 14467342501.0, "changes": {"1Y": 28.8544}, "stale": false}

@@ -100,15 +100,15 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
-|SPY|PWD_DAILY_ROUNDED|2026-11-27|1500000000.0|23|BEKLE · yuvarlanmış alternatif gözlem|
+|SPY|ETFIQ_HISTORY|2026-11-27|1505080565|400|BEKLE · alternatif kaynak araştırma aşamasında|
 |QQQ|ETFIQ_HISTORY|2026-11-27|1077653674|17|BEKLE · alternatif kaynak araştırma aşamasında|
-|DIA|PWD_DAILY_ROUNDED|2026-11-27|-329200000.0|23|BEKLE · yuvarlanmış alternatif gözlem|
+|DIA|ETFIQ_HISTORY|2026-11-27|-325844639|400|BEKLE · alternatif kaynak araştırma aşamasında|
 |IWM|ISHARES_HISTORY|2026-11-30|-54757527.400000006|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SGOV|ISHARES_HISTORY|2026-11-30|-216544749.2|1637|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SHY|ISHARES_HISTORY|2026-11-30|-24453401.4|6129|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |GLD|SPDR_GOLD_HISTORY|2026-11-30|535492568.22288513|4790|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
 |SLV|ISHARES_HISTORY|2026-11-30|0.0|3315|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|CPER|—|—|—|—|—|
-|USO|ETFIQ_HISTORY|2026-11-27|0|6|BEKLE · alternatif kaynak araştırma aşamasında|
+|CPER|USCF_CREATION|2026-11-30|1646000.0|1|BEKLE · alternatif kaynak araştırma aşamasında|
+|USO|USCF_CREATION|2026-11-30|-41130000.0|1|BEKLE · alternatif kaynak araştırma aşamasında|
 |IBIT|ISHARES_HISTORY|2026-11-30|-317994717.91999996|727|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |ETHA|ISHARES_HISTORY|2026-11-30|-55809583.12|611|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
