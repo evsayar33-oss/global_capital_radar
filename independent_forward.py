@@ -18,6 +18,16 @@ def limit(day,key):
 def advance(state,reports,series,today,*,outcome,score,summary,costs):
     if state.get("schema")!=SCHEMA:raise ValueError("independent forward schema")
     tracks=state["tracks"]
+    # The catalog is not conditional on a successful provider response or a
+    # computed method. Every known asset/horizon/method has a durable status.
+    symbols=set(series)
+    for _,report in reports:
+        symbols.update(r["symbol"] for r in report.get("assets",[]) if r.get("symbol"))
+        symbols.update(report.get("continuity",{}).get("assets",{}))
+    for sym in sorted(symbols-{"SGOV"}):
+        for h in PERIODS:
+            for method in METHODS:
+                tracks.setdefault("/".join((sym,h,method)),{"last_source":None,"pending":None,"completed":[],"waiting":"WAITING_DATA"})
     # Settle once per frozen mark; allow delay until the originally specified
     # window ends, then record unavailable evidence explicitly and move on.
     for key,track in tracks.items():
@@ -36,7 +46,7 @@ def advance(state,reports,series,today,*,outcome,score,summary,costs):
     # Only an actual current snapshot, not an archived replay, can originate
     # a new observation. Start time is today, never pre-date registration.
     if reports:
-        snapshot_day,report=max(reports,key=lambda item:item[0])
+        snapshot_day,report=max(reports,key=lambda item:(item[0],item[1].get("seen_at","")))
         if today-timedelta(days=1)<=snapshot_day<=today:
             for r in report.get("assets",[]):
                 if r.get("symbol")=="SGOV" or any(r.get(k) for k in ("error","stale","cached_source")):continue

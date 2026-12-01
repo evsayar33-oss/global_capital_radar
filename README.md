@@ -75,3 +75,5 @@ geçmiş yayın saati kanıtı değildir.
 - [ADAPTIVE.md](ADAPTIVE.md) ve `history/adaptive_results.json`: önceki sabit eşleştirilmiş değerlendirme ile yeni `independent_prospective` kayıtları ayrı.
 - `history/adaptive_independent_ledger.json`: her varlık/vade/yöntem ayrı sayaç ve bekleyen fiyat penceresi; eksik sonuç `MISSING_EXACT_WINDOW` olarak saklanır. Kaynağı henüz olmayan yöntem `WAITING_DATA`.
 - Yeni yöntem kanıtı yalnızca kayda alındığı tarihten sonraki gerçek fiyatlarla oluşur. Diğer yöntemlerin eksik fiyatları veya ilk 30 örneğe sıkışması yeni izleme dizisini engellemez. Sabit holdout ve işlem onayı değiştirilmedi.
+
+- Bağımsız yöntem kataloğu, kaynak hatası veya henüz hesaplanmamış vade olsa da gözlenen tüm varlıklar için oluşturulur. `WAITING_DATA` kaydı sonuç değildir. Aynı gün birden fazla anlık kayıt varsa son edinim kullanılır.

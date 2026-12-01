@@ -151,7 +151,7 @@ def evaluate_tracks(tracks, *, exploratory=False):
     return output
 
 
-def run(reports,series,today,replay_data,errors,*,root=ROOT):
+def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=None):
     reports=list(reports)
     ledger=root/"history/adaptive_forward_ledger.json"
     frozen=json.loads(ledger.read_text()) if ledger.exists() else {}
@@ -159,7 +159,7 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT):
     atomic(ledger,prospective)
     independent_ledger=root/"history/adaptive_independent_ledger.json"
     independent=json.loads(independent_ledger.read_text()) if independent_ledger.exists() else {"schema":independent_forward.SCHEMA,"tracks":{}}
-    independent_results=independent_forward.advance(independent,reports,series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
+    independent_results=independent_forward.advance(independent,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
     atomic(independent_ledger,independent)
     historical=collect(replay_data,series,today,replay=True)
     report=dict(version=VERSION,evaluated_at=datetime.now(timezone.utc).isoformat(),
