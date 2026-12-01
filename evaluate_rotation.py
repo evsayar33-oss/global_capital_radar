@@ -78,10 +78,17 @@ def main():
     series = {}
     replay_path=ROOT/"history/adaptive_replay.json"
     replay=json.loads(replay_path.read_text()) if replay_path.exists() else []
-    starts=[d for d,_,_ in pending]+[d for d,_ in reports]+[d for d,_ in adaptive_reports]+[date.fromisoformat(x["assumed_signal_day"]) for x in replay]
+    import alternative_forward
+    alternative_path=ROOT/"history/adaptive_alternative_forward.json"
+    alternative=json.loads(alternative_path.read_text()) if alternative_path.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
+    alt_inputs=alternative_forward.pending_inputs(alternative)
+    if independent_reports:
+        latest_day,latest_report=max(independent_reports,key=lambda x:(x[0],x[1].get("seen_at","")))
+        alt_inputs.extend((latest_day,r["symbol"]) for rows in alternative_forward.current_provider_rows(latest_report).values() for r in rows if r.get("horizons"))
+    starts=[d for d,_ in alt_inputs]+[d for d,_,_ in pending]+[d for d,_ in reports]+[d for d,_ in adaptive_reports]+[date.fromisoformat(x["assumed_signal_day"]) for x in replay]
     if starts:
         start=min(starts)
-        for sym in sorted({"SGOV"} | {r["symbol"] for _,_,r in pending} | {a["symbol"] for _,report in reports+adaptive_reports for a in report["assets"]} | {x["symbol"] for x in replay}):
+        for sym in sorted({"SGOV"} | {s for _,s in alt_inputs} | {r["symbol"] for _,_,r in pending} | {a["symbol"] for _,report in reports+adaptive_reports for a in report["assets"]} | {x["symbol"] for x in replay}):
             try:
                 series[sym] = prices(sym,start,today)
             except Exception as exc:

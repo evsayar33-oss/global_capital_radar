@@ -25,7 +25,7 @@ def suffix(raw,calendar):
         days.append(d)
     return {d:raw[d] for d in sorted(days)}
 
-def observed(symbol,provider,raw,today,calendar,meta,aum=None,*,retain_stale=False):
+def observed(symbol,provider,raw,today,calendar,meta,aum=None,*,retain_stale=False,aum_history=None):
     if not raw:raise ValueError("no source-native observations")
     if max(raw)>today or max(raw) not in calendar:
         raise ValueError("source data future or off calendar")
@@ -46,9 +46,24 @@ def observed(symbol,provider,raw,today,calendar,meta,aum=None,*,retain_stale=Fal
             old=current.get("net_usd_m")
             if old is None or abs(old-extra["net_usd_m"])<=0.001:
                 current.update(extra)
-    # No normalized flow feature when the source lacks an exact beginning AUM.
-    for v in h.values():
+    # Same frozen statistical formulas as the primary research method, but
+    # computed exclusively from this provider's contiguous source-native flow
+    # and same-provider AUM. Never fill a primary gap with another vintage.
+    from adaptive_flow import features, candidates, VERSION, PERIODS
+    import hashlib
+    native_aum={d:v/1e6 for d,v in (aum_history or {}).items() if d<=end and number(v) and v>0}
+    scaled={d:v/1e6 for d,v in raw.items()}
+    source_digest=hashlib.sha256(json.dumps({"flows":[[str(d),raw[d]] for d in days],"aum":[[str(d),native_aum[d]] for d in sorted(native_aum)]},separators=(',',':'),allow_nan=False).encode()).hexdigest()
+    for key,v in h.items():
         v["action"]=WAIT
+        if stale or key not in PERIODS:continue
+        f=features(scaled,days,native_aum,sorted(native_aum),end,key)
+        if f:
+            # The calendar-aligned raw sum must agree with the reported total.
+            if number(v.get("net_usd_m")) and abs(f["raw"]-v["net_usd_m"])<=.001:
+                v.update(adaptive_version=VERSION,adaptive_features=f,adaptive_methods=candidates(f),
+                         adaptive_source_digest=source_digest,adaptive_scope="SOURCE_SEPARATE_RESEARCH_ONLY")
+
     daily_past=[raw[d] for d in days[-53:-1]]
     daily_strength,daily_rank=describe(raw[end],daily_past)
     return dict(daily_observation=dict(strength=daily_strength,magnitude_percentile=daily_rank,reference_count=len(daily_past),
@@ -65,7 +80,7 @@ def etfiq_history(symbol,today,calendar,reader):
     from native_research import parse_history,FLOW_URL
     p=json.loads(reader(FLOW_URL+symbol.lower()+".json"))
     raw,aum,meta=parse_history(p,symbol,today,calendar)
-    result=observed(symbol,"ETFIQ_HISTORY",raw,today,calendar,meta,retain_stale=True)
+    result=observed(symbol,"ETFIQ_HISTORY",raw,today,calendar,meta,retain_stale=True,aum_history=aum)
     from horizons import boundary
     for key,h in result["horizons"].items():
         target=boundary(max(raw),key,1)

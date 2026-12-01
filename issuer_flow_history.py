@@ -79,7 +79,7 @@ def collect(symbol,today,calendar,reader):
         source_history_start=str(min(records)),source_history_end=str(max(records)),
         source_observations=len(records),skipped_discontinuities=skipped,
         historical_publication_time_verified=False,independent_corroboration=False)
-    result=observed(symbol,'ISHARES_HISTORY',raw,today,calendar,meta)
+    result=observed(symbol,'ISHARES_HISTORY',raw,today,calendar,meta,aum_history=aum)
     end=max(raw)
     prior=[d for d in calendar if d<end]
     if prior and prior[-1] in aum:
