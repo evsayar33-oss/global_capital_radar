@@ -1,5 +1,5 @@
 """Kamuya açık verilerden tarihli makro ve sermaye akışı raporu."""
-from ici import parse as parse_ici
+from ici import parse as parse_ici, workbook as ici_workbook
 import calendar
 import csv
 import io
@@ -246,9 +246,14 @@ def main():
         pairs = list(pool.map(lambda m: retrieve(m, today), catalog))
     rows = [r for r, data in pairs]
     try:
-        weekly = parse_ici(read("https://www.ici.org/research/stats/combined_flows"))
+        try:
+            weekly = parse_ici(read("https://www.ici.org/research/stats/combined_flows"))
+            source={"source":"ICI_PUBLIC_WEEKLY_RELEASE"}
+        except Exception as primary:
+            weekly,source=ici_workbook(today)
+            source["primary_error"]=type(primary).__name__+": "+str(primary)
         for name, data in weekly.items():
-            meta = dict(id="ICI_" + name, label="ICI fon akışı · " + name, freq="W", change="flow", max_age=17)
+            meta = dict(id="ICI_" + name, label="ICI fon akışı · " + name, freq="W", change="flow", max_age=17, **source)
             rows.append(summarize(meta, data, today))
     except Exception as exc:
         rows.append(dict(id="ICI", label="ICI haftalık fon akışı", error=str(exc)))

@@ -5,6 +5,8 @@ on:
     branches: ['main']
     paths:
       - 'adaptive_flow.py'
+      - 'ici.py'
+      - 'requirements-research.txt'
       - 'adaptive_evaluation.py'
       - 'secondary_sources.py'
       - 'rotation.py'
