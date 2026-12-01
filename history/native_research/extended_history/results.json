@@ -1,12 +1,12 @@
 {
-  "evaluated_at": "2026-11-27T22:58:45.111550+00:00",
+  "evaluated_at": "2026-12-01T05:10:50.008574+00:00",
   "policy": "MONTHLY_RESEARCH_ONLY_NO_DAILY_INTERPOLATION",
   "symbols": {
     "QQQ": {
-      "sparse_daily_count": 33,
-      "live_daily_count": 33,
+      "sparse_daily_count": 34,
+      "live_daily_count": 34,
       "daily_start": "2026-10-06",
-      "daily_end": "2026-11-25",
+      "daily_end": "2026-11-27",
       "monthly_count": 84,
       "live_monthly_count": 84,
       "monthly_start": "2019-07",
@@ -20,29 +20,29 @@
       "live_daily_count": 22,
       "daily_start": "2026-10-12",
       "daily_end": "2026-11-10",
-      "monthly_count": 23,
-      "live_monthly_count": 0,
+      "monthly_count": 24,
+      "live_monthly_count": 1,
       "monthly_start": "2024-11",
-      "monthly_end": "2026-09",
+      "monthly_end": "2026-10",
       "errors": [
         "SEC discovery: HTTP Error 403: Forbidden",
-        "issuer PDF 2026-10: invalid issuer PDF"
+        "issuer PDF 2026-11: invalid issuer PDF"
       ],
       "daily_history_contiguous": false,
       "production_eligible": false
     },
     "USO": {
-      "sparse_daily_count": 36,
-      "live_daily_count": 36,
+      "sparse_daily_count": 37,
+      "live_daily_count": 37,
       "daily_start": "2026-10-06",
-      "daily_end": "2026-11-25",
-      "monthly_count": 23,
-      "live_monthly_count": 0,
+      "daily_end": "2026-11-27",
+      "monthly_count": 24,
+      "live_monthly_count": 1,
       "monthly_start": "2024-11",
-      "monthly_end": "2026-09",
+      "monthly_end": "2026-10",
       "errors": [
         "SEC discovery: HTTP Error 403: Forbidden",
-        "issuer PDF 2026-10: invalid issuer PDF"
+        "issuer PDF 2026-11: invalid issuer PDF"
       ],
       "daily_history_contiguous": false,
       "production_eligible": false
