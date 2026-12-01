@@ -10,6 +10,6 @@ No matured V2 forward sample.
 
 No usable matured exploratory replay.
 
-Independent method observations (no promotion): 0 tracks; see history/adaptive_results.json and history/adaptive_independent_ledger.json.
+Independent method observations (no promotion): 572 tracks; see history/adaptive_results.json and history/adaptive_independent_ledger.json.
 
 Full model coverage, scores and cost sensitivity: history/adaptive_results.json.

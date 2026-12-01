@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-01T14:02:46.277592+00:00",
+  "seen_at": "2026-12-01T14:25:01.866013+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -575,7 +575,7 @@
               "source_date": "2026-11-27",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "ad21ffb372159bc62dc79e4497ead22e59dd160c9b8b5a21e5215ff9381cdb9e",
+              "source_sha256": "d3ce3ff66a83b7b9397b650badde3dfd69c17e6d31e68a2b17aebc5e49630830",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1743,7 +1743,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "623d1f18734aa9f23ce743b8731118799924e53f53e3ea33a54985f94f59a800",
+            "source_sha256": "d0614c213cbaf93a1dfb0855f6507b1d9f53aeeac7ac0770d4a6908b3da38b99",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2007,7 +2007,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "623d1f18734aa9f23ce743b8731118799924e53f53e3ea33a54985f94f59a800",
+              "source_sha256": "d0614c213cbaf93a1dfb0855f6507b1d9f53aeeac7ac0770d4a6908b3da38b99",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3990,13 +3990,13 @@
             }
           },
           "total_return_pct": 8.404749089883556,
-          "excess_sgov_pp": 4.667605954317499,
+          "excess_sgov_pp": 4.667614106727535,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075766833421948,
+          "breadth_rsp_spy_pp": 7.075776180569804,
           "relative_rank": 3,
           "rank_count": 12
         }
@@ -4139,14 +4139,14 @@
               "change": 102.0
             }
           },
-          "total_return_pct": 6.781171249464268,
-          "excess_sgov_pp": 3.0440281138982117,
+          "total_return_pct": 6.781160675338382,
+          "excess_sgov_pp": 3.0440256921823616,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075766833421948,
+          "breadth_rsp_spy_pp": 7.075776180569804,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -4246,8 +4246,8 @@
               "change": 45.0
             }
           },
-          "total_return_pct": -4.818628671051817,
-          "excess_sgov_pp": -5.775960586727503,
+          "total_return_pct": -4.818639568072946,
+          "excess_sgov_pp": -5.775971483748632,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -4273,13 +4273,13 @@
             }
           },
           "total_return_pct": 7.879918294622468,
-          "excess_sgov_pp": 4.142775159056411,
+          "excess_sgov_pp": 4.142783311466447,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075766833421948,
+          "breadth_rsp_spy_pp": 7.075776180569804,
           "relative_rank": 4,
           "rank_count": 12
         }
@@ -4406,13 +4406,13 @@
             }
           },
           "total_return_pct": 11.107448285323507,
-          "excess_sgov_pp": 7.37030514975745,
+          "excess_sgov_pp": 7.370313302167486,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075766833421948,
+          "breadth_rsp_spy_pp": 7.075776180569804,
           "relative_rank": 2,
           "rank_count": 12
         }
@@ -4533,7 +4533,7 @@
               "change": 102.0
             }
           },
-          "total_return_pct": 3.7371431355660567,
+          "total_return_pct": 3.7371349831560208,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -4662,8 +4662,8 @@
               "change": 102.0
             }
           },
-          "total_return_pct": 1.703170982728075,
-          "excess_sgov_pp": -2.0339721528379817,
+          "total_return_pct": 1.7031516242353995,
+          "excess_sgov_pp": -2.0339833589206213,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -4792,7 +4792,7 @@
             }
           },
           "total_return_pct": -14.367848377016868,
-          "excess_sgov_pp": -18.104991512582924,
+          "excess_sgov_pp": -18.104983360172888,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -4941,7 +4941,7 @@
             }
           },
           "total_return_pct": -24.23354827040982,
-          "excess_sgov_pp": -27.970691405975877,
+          "excess_sgov_pp": -27.97068325356584,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -5088,7 +5088,7 @@
             }
           },
           "total_return_pct": 2.16852784823649,
-          "excess_sgov_pp": -1.5686152873295667,
+          "excess_sgov_pp": -1.5686071349195307,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -5234,7 +5234,7 @@
             }
           },
           "total_return_pct": 93.42901619670978,
-          "excess_sgov_pp": 89.69187306114372,
+          "excess_sgov_pp": 89.69188121355376,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -5380,7 +5380,7 @@
             }
           },
           "total_return_pct": -36.139672829949674,
-          "excess_sgov_pp": -39.87681596551573,
+          "excess_sgov_pp": -39.87680781310569,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -5509,7 +5509,7 @@
             }
           },
           "total_return_pct": -46.53594453291539,
-          "excess_sgov_pp": -50.273087668481445,
+          "excess_sgov_pp": -50.273079516071405,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
