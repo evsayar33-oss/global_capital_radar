@@ -69,3 +69,9 @@ kaynak sıfır olarak doldurulmaz; tüketici ilk gerçek edinim zamanını ayrı
 kaydetmelidir. Bu dışa aktarım mevcut Radar kararlarını, Telegram biçimini,
 tahmin arşivlerini veya üretim yöntemini değiştirmez. Güncel vintage veri
 geçmiş yayın saati kanıtı değildir.
+
+## Araştırma Kapsamı ve Kontrol Alanı
+
+- [ADAPTIVE.md](ADAPTIVE.md) ve `history/adaptive_results.json`: önceki sabit eşleştirilmiş değerlendirme ile yeni `independent_prospective` kayıtları ayrı.
+- `history/adaptive_independent_ledger.json`: her varlık/vade/yöntem ayrı sayaç ve bekleyen fiyat penceresi; eksik sonuç `MISSING_EXACT_WINDOW` olarak saklanır. Kaynağı henüz olmayan yöntem `WAITING_DATA`.
+- Yeni yöntem kanıtı yalnızca kayda alındığı tarihten sonraki gerçek fiyatlarla oluşur. Diğer yöntemlerin eksik fiyatları veya ilk 30 örneğe sıkışması yeni izleme dizisini engellemez. Sabit holdout ve işlem onayı değiştirilmedi.
