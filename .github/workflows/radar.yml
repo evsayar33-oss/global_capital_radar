@@ -90,6 +90,10 @@ jobs:
         if: github.event_name != 'schedule' || github.event.schedule == '27 23 * * *'
         continue-on-error: true
         run: python3 evaluate_rotation.py
+      - id: alternative_evaluation
+        if: github.event_name == 'schedule' && github.event.schedule != '27 23 * * *'
+        continue-on-error: true
+        run: python3 evaluate_rotation.py --alternative-only
       - id: validation
         continue-on-error: true
         run: python3 validation.py
@@ -122,7 +126,7 @@ jobs:
           path: ${{ runner.temp }}/observation-recovery.patch
           if-no-files-found: warn
           retention-days: 30
-      - if: steps.collect.outcome == 'failure' || steps.rotation.outcome == 'failure' || steps.evaluation.outcome == 'failure' || steps.telegram.outcome == 'failure' || steps.validation.outcome == 'failure'
+      - if: steps.collect.outcome == 'failure' || steps.rotation.outcome == 'failure' || steps.evaluation.outcome == 'failure' || steps.alternative_evaluation.outcome == 'failure' || steps.telegram.outcome == 'failure' || steps.validation.outcome == 'failure'
         run: exit 1
       - name: Report runner capacity
         if: always()

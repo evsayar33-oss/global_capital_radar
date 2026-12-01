@@ -43,6 +43,46 @@ def measure(bars, cash, signal_day):
                 cash_return_pct=round(change(cash),4), excess_pp=round(change(bars)-change(cash),4))
 
 
+def alternative_only(*,root=ROOT,now=None,price_loader=prices):
+    """Poll-hour research: settle pending native tracks and register new releases.
+    Never overwrite primary evaluation timestamps or replay/promotion results.
+    """
+    import alternative_forward
+    from adaptive_evaluation import update_alternative, atomic
+    now=now or datetime.now(timezone.utc)
+    today=now.astimezone(NY).date()
+    latest=root/"history/rotation/latest.json"
+    report=json.loads(latest.read_text())
+    seen=datetime.fromisoformat(report["seen_at"])
+    if seen.tzinfo is None or seen>now:
+        raise ValueError("Invalid source acquisition timestamp")
+    day=seen.astimezone(NY).date()
+    path=root/"history/adaptive_alternative_forward.json"
+    state=json.loads(path.read_text()) if path.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
+    inputs=alternative_forward.pending_inputs(state)
+    if today-timedelta(days=1)<=day<=today:
+        inputs.extend((day,r["symbol"]) for rows in alternative_forward.current_provider_rows(report).values()
+                      for r in rows if r.get("horizons") and not r.get("stale"))
+    series,errors={},{}
+    if inputs:
+        start=min(d for d,_ in inputs)
+        for sym in sorted({"SGOV"}|{s for _,s in inputs}):
+            try:
+                series[sym]=price_loader(sym,start,today)
+                if not series[sym]:
+                    errors[sym]="NO_PRICE_BARS"
+            except Exception as exc:
+                errors[sym]=str(exc)
+    results=update_alternative([(day,report)],series,today,root=root)
+    result_path=root/"history/adaptive_results.json"
+    existing=json.loads(result_path.read_text()) if result_path.exists() else {}
+    existing.update(alternative_source_prospective=results,alternative_evaluated_at=now.isoformat(),
+                    alternative_price_errors=errors)
+    atomic(result_path,existing)
+    print("Provider-native research:",len(results),"providers;",sum(len(r) for r in results.values()),"tracks; price errors:",errors)
+    return int(bool(errors))
+
+
 def main():
     folder = ROOT/"history"/"rotation"
     ledger = folder/"outcomes.json"
@@ -134,4 +174,8 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--alternative-only",action="store_true")
+    args=parser.parse_args()
+    raise SystemExit(alternative_only() if args.alternative_only else main())

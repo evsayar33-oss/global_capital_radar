@@ -152,6 +152,15 @@ def evaluate_tracks(tracks, *, exploratory=False):
     return output
 
 
+def update_alternative(reports,series,today,*,root=ROOT):
+    """Advance only provider-native tracks, keeping primary ledgers untouched."""
+    ledger=root/"history/adaptive_alternative_forward.json"
+    state=json.loads(ledger.read_text()) if ledger.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
+    results=alternative_forward.run(state,list(reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
+    atomic(ledger,state)
+    return results
+
+
 def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=None):
     reports=list(reports)
     ledger=root/"history/adaptive_forward_ledger.json"
@@ -162,16 +171,14 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=
     independent=json.loads(independent_ledger.read_text()) if independent_ledger.exists() else {"schema":independent_forward.SCHEMA,"tracks":{}}
     independent_results=independent_forward.advance(independent,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
     atomic(independent_ledger,independent)
-    alternate_ledger=root/"history/adaptive_alternative_forward.json"
-    alternate=json.loads(alternate_ledger.read_text()) if alternate_ledger.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
-    alternate_results=alternative_forward.run(alternate,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
-    atomic(alternate_ledger,alternate)
+    alternate_results=update_alternative(reports if independent_reports is None else independent_reports,series,today,root=root)
     historical=collect(replay_data,series,today,replay=True)
     report=dict(version=VERSION,evaluated_at=datetime.now(timezone.utc).isoformat(),
                 cost_assumptions_pp=list(COSTS),price_errors=errors,
                 prospective=evaluate_tracks(prospective),
                 independent_prospective=independent_results,
                 alternative_source_prospective=alternate_results,
+                alternative_evaluated_at=datetime.now(timezone.utc).isoformat(),
                 exploratory_current_vintage=evaluate_tracks(historical,exploratory=True),
                 promotion="SHADOW_ONLY_NO_PRODUCTION_CHANGE",
                 note="Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.")
