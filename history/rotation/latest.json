@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-01T15:17:15.438704+00:00",
+  "seen_at": "2026-12-01T16:11:05.469334+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -971,7 +971,7 @@
               "source_date": "2026-11-27",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "fa404a9d76ae070937c08a23e11c9f179cdcadcd78bc3b7b4765802de8e97ca8",
+              "source_sha256": "2f43d560069a280c1053202c930d8d101b859dab9b7356bb3ab8d01716285323",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -7461,7 +7461,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075776180569804,
+          "breadth_rsp_spy_pp": 7.075766833421948,
           "relative_rank": 3,
           "rank_count": 12
         }
@@ -7611,7 +7611,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075776180569804,
+          "breadth_rsp_spy_pp": 7.075766833421948,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -7737,14 +7737,14 @@
               "change": 102.0
             }
           },
-          "total_return_pct": 7.879911295314201,
-          "excess_sgov_pp": 4.142776312158181,
+          "total_return_pct": 7.879918294622468,
+          "excess_sgov_pp": 4.142783311466447,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075776180569804,
+          "breadth_rsp_spy_pp": 7.075766833421948,
           "relative_rank": 4,
           "rank_count": 12
         }
@@ -7877,7 +7877,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.075776180569804,
+          "breadth_rsp_spy_pp": 7.075766833421948,
           "relative_rank": 2,
           "rank_count": 12
         }
