@@ -19,7 +19,7 @@ Henüz sonuçlanmış ileri test yok.
 
 ## Makro koşullar
 
-- Risk iştahı (1A) · zayıflıyor · {'BAMLH0A0HYM2': 50.0, 'VIXCLS': 6.29, 'NFCI': 0.03}
+- Risk iştahı (1A) · zayıflıyor · {'BAMLH0A0HYM2': 50.0, 'VIXCLS': 2.54, 'NFCI': 0.03}
 - ABD kredi erişimi (3A) · karışık veya yatay · {'TOTLL': 1.9716, 'DRTSCILM': 1.7}
 - Dolar gücü (1A) · artıyor · {'DTWEXBGS': 1.9118, 'DEXJPUS': -1.5131, 'DEXUSEU': -2.7235}
 
@@ -37,7 +37,7 @@ Henüz sonuçlanmış ileri test yok.
 |Banka kredileri ABD|2026-11-18|14267.3|%|—|0.0122|0.4224|1.9716|7.8315|
 |Büyük ve orta şirket kredi standartlarını sıkılaştıran net banka yüzdesi|2026-10-01|1.7|yüzde puan|—|—|—|1.7|-4.8|
 |Yüksek getirili ABD tahvili risk primi|2026-11-27|3.68|baz puan|-9.0|-8.0|50.0|105.0|68.0|
-|VIX|2026-11-27|23.81|puan|-2.99|-12.08|6.29|9.3|6.6|
+|VIX|2026-11-30|21.96|puan|-1.85|-4.66|2.54|7.53|5.61|
 |Chicago Fed finansal koşullar|2026-11-20|-0.444|puan|—|0.006|0.03|0.098|0.059|
 |Brent petrol|2026-11-24|91.8|%|0.6579|-1.2266|-28.4489|-0.9816|41.6011|
 |Henry Hub doğal gaz|2026-11-24|3.3|%|0.6098|6.4516|18.705|16.6078|-20.4819|
