@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T11:59:21.318832+00:00",
+  "as_of": "2026-12-01T14:02:38.386733+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -574,7 +574,15 @@
       "stale": false
     },
     "Dünya geniş para / GSYH (%)": {
-      "error": "The read operation timed out"
+      "freq": "Y",
+      "change": "pp",
+      "max_age": 1100,
+      "period": "2024-01-01",
+      "value": 135.663792466297,
+      "changes": {
+        "1Y": 0.2012
+      },
+      "stale": false
     },
     "Census · ABD ham petrol ithalatı (USD)": {
       "freq": "M",
