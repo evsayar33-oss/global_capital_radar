@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-01T16:11:05.469334+00:00",
+  "seen_at": "2026-12-01T19:42:05.800834+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -971,7 +971,7 @@
               "source_date": "2026-11-27",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "2f43d560069a280c1053202c930d8d101b859dab9b7356bb3ab8d01716285323",
+              "source_sha256": "d8fbe53b59cf4b6df8f19124cd5b4a4c7d3f8db7fc323a21d70141fb027692c8",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -7711,8 +7711,8 @@
               "change": 45.0
             }
           },
-          "total_return_pct": -4.818628671051817,
-          "excess_sgov_pp": -5.775960586727503,
+          "total_return_pct": -4.818639568072946,
+          "excess_sgov_pp": -5.775971483748632,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8127,8 +8127,8 @@
               "change": 102.0
             }
           },
-          "total_return_pct": 1.703170982728075,
-          "excess_sgov_pp": -2.033964000427946,
+          "total_return_pct": 1.7031613034808046,
+          "excess_sgov_pp": -2.033973679675216,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
