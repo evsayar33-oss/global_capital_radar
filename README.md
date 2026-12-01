@@ -59,3 +59,13 @@ Telegram, her varlık ve yatırım vadesi için son başarılı bildirimin akı�
 **Akış yönü bildirimi:** Her varlık ve vade için net akışın işareti bağımsız izlenir: Giriş, Çıkış veya Net sıfır. Yön değiştiğinde ayrı bir `YENİ AKIŞ YÖNÜ GÜNCELLEMESİ` listesi gönderilir: `Varlık (Sembol) = Yatırım vadesi - Yeni yön`. Aynı tarihli geçerli yön değişikliği de bildirilir. Tutar, güç veya kaynak değişikliği yönü değiştirmiyorsa bildirim yoktur. Eksik/eski gözlem yönü sıfırlamaz. İlk geçerli gözlem başlangıç kaydıdır; daha önce gönderilmiş tarih bildirimleri başlangıç yönü için kullanılır. Yön ve tarih teslimat kayıtları ayrıdır; birinin başarısız olması diğerinin kaydını değiştirmez.
 
 Otomatik yöntem etkinleştirme günlük değerlendirme sonunda history/method_selection.json dosyasına kaydedilir. Sonraki tarama varlık ve vade için doğrulanmış yöntemi kullanır. Seçim ve geri dönüşlerin gerekçeleri history/method_changes.json içinde tutulur. Eksik fiyat kaynağı nedeniyle önceki örneklerin hesaplanamaması mevcut seçimi silmez. Yeni yeterli değerlendirmede doğrulamayı geçemeyen yöntem için varsayılan flow_position kullanılır. Bu geçiş önceden tanımlı üç yöntem arasında gerçekleşir. Streamlit etkin yöntemi ve örnek sayısını gösterir. Tek başına yöntem/karar değişikliği bildirim üretmez; tarih veya net akış yönü değişmelidir.
+
+## Temel Eaverse ortak araştırma sözleşmesi
+
+`python research_export.py <checkout-commit-sha>` salt okunur JSON üretir.
+Rotasyon, makro, tarihli yerel piyasa verisi ve bağımsız adaptif araştırma
+aynı pakette **ayrı kaynak saatleri ve içerik SHA-256** ile sağlanır. Eksik
+kaynak sıfır olarak doldurulmaz; tüketici ilk gerçek edinim zamanını ayrıca
+kaydetmelidir. Bu dışa aktarım mevcut Radar kararlarını, Telegram biçimini,
+tahmin arşivlerini veya üretim yöntemini değiştirmez. Güncel vintage veri
+geçmiş yayın saati kanıtı değildir.
