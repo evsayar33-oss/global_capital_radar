@@ -52,6 +52,7 @@ def main():
     from horizon_evaluation import evaluate, extend_report
     reports = []
     adaptive_reports = []
+    independent_reports = []
     invalid = []
     pending = []
     for path in sorted(folder.glob("2*.json")):
@@ -62,6 +63,7 @@ def main():
             print(f"Invalid historical observation excluded: {path.name}: {exc}")
             continue
         day = datetime.fromisoformat(report["seen_at"]).astimezone(NY).date()
+        independent_reports.append((day,report))
         if any(h.get("adaptive_version") for a in report["assets"] for h in a.get("horizons",{}).values()):
             adaptive_reports.append((day,report))
         if (today-day).days >= 8 and (any(a.get("horizons",{}).get("1H",{}).get("early_methods") for a in report["assets"]) or any(h.get("action") in ("ALIM ADAYI","AZALTMA ADAYI") for a in report["assets"] for h in a.get("horizons",{}).values())):
@@ -120,7 +122,7 @@ def main():
         lines.append("Fiyat kaynağı erişim sorunu: "+", ".join(errors))
     (ROOT/"FORWARD.md").write_text("\n".join(lines)+"\n")
     from adaptive_evaluation import run as run_adaptive
-    run_adaptive(adaptive_reports,series,today,replay,errors,root=ROOT)
+    run_adaptive(adaptive_reports,series,today,replay,errors,root=ROOT,independent_reports=independent_reports)
     return int(bool(errors or invalid))
 
 
