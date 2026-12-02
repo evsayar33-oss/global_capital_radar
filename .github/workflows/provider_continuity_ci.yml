@@ -1,0 +1,23 @@
+name: Provider continuity regression and live probe
+on:
+  push:
+    branches: ['fix/provider-continuity-20261202']
+  pull_request:
+    paths: ['radar.py', 'source_continuity.py', 'test_source_continuity.py', 'history/source_receipts/**', 'requirements-research.txt', '.github/workflows/provider_continuity_ci.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-research.txt
+      - run: python -m unittest -v test_source_continuity test_ici_workbook
+      - name: Observe actual public-source reachability (not a synthetic success)
+        run: python source_continuity.py
