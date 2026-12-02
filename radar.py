@@ -155,7 +155,10 @@ def attach_last_verified(rows, history):
                     previous = old.get("last_verified")
                     if not previous:
                         continue
-                wanted.pop(key)["last_verified"] = previous
+                current = wanted.pop(key)
+                existing = current.get("last_verified") or {}
+                if (previous.get("period",""), previous.get("observed_at","")) > (existing.get("period",""), existing.get("observed_at","")):
+                    current["last_verified"] = previous
         except (OSError, ValueError, KeyError, TypeError):
             continue
 
@@ -181,6 +184,8 @@ def extras(today):
                 data = json.loads(read("https://www.imf.org/external/datamapper/api/v1/PCPIPCH/WEOWORLD"))
                 curve = data["values"]["PCPIPCH"]["WEOWORLD"]
                 out[key] = {str(y): float(curve[str(y)]) for y in (today.year, today.year + 1)}
+                if not all(math.isfinite(v) for v in out[key].values()):
+                    raise ValueError("invalid IMF DataMapper projection")
             elif key.startswith("Vadeli"):
                 out[key] = market_rate(today)
             elif key == "Fed SEP":
@@ -194,8 +199,16 @@ def extras(today):
         except Exception as exc:
             out[key] = {"error": str(exc)}
             if key == "IMF":
-                out[key].update(archive="WEO 2026-10-13", archived_forecast={"2026": 4.7, "2027": 4.1},
-                                source="https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026")
+                from source_continuity import imf_workbook
+                try:
+                    alternative = imf_workbook(today, read)
+                    out[key] = dict(alternative, primary_error=type(exc).__name__+": "+str(exc),
+                                    source_status="OFFICIAL_WEO_WORKBOOK")
+                except Exception as fallback:
+                    out[key]["alternative_error"] = type(fallback).__name__+": "+str(fallback)
+                    if today >= date(2026,10,13):
+                        out[key].update(archive="WEO 2026-10-13", archived_forecast={"2026": 4.7, "2027": 4.1},
+                                        source="https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026")
     return out
 
 
@@ -250,11 +263,27 @@ def ici_observations(today):
     primary_error = None
     try:
         try:
-            weekly = parse_ici(read("https://www.ici.org/research/stats/combined_flows"))
-            source = {"source":"ICI_PUBLIC_WEEKLY_RELEASE"}
+            from source_continuity import ICI_PRIMARY
+            import hashlib
+            raw=read(ICI_PRIMARY)
+            weekly = parse_ici(raw)
+            if any(max(rows)>today or (today-max(rows)).days>17 for rows in weekly.values()):
+                raise ValueError("ICI primary future or stale weekly observation")
+            source = {"source":"ICI_PUBLIC_WEEKLY_RELEASE","source_url":ICI_PRIMARY,
+                      "source_sha256":hashlib.sha256(raw.encode()).hexdigest()}
         except Exception as primary:
             primary_error = f"{type(primary).__name__}: {primary}"
-            weekly, source = ici_workbook(today)
+            try:
+                weekly, source = ici_workbook(today)
+                if any(max(rows)>today or (today-max(rows)).days>17 for rows in weekly.values()):
+                    raise ValueError("ICI workbook future or stale weekly observation")
+            except Exception as workbook_error:
+                from source_continuity import ici_global
+                try:
+                    weekly, source = ici_global(today,read)
+                    source["workbook_error"]=type(workbook_error).__name__+": "+str(workbook_error)
+                except Exception as global_error:
+                    raise ValueError(f"{workbook_error}; ICI Global: {global_error}") from global_error
             source["primary_error"] = primary_error
         if set(weekly) != set(ICI_GROUPS):
             raise ValueError("incomplete ICI weekly group identities")
@@ -263,11 +292,18 @@ def ici_observations(today):
                 for name in ICI_GROUPS]
     except Exception as exc:
         alternative_error = f"{type(exc).__name__}: {exc}"
-        return [dict(id="ICI_"+name, label="ICI fon akışı · "+name,
-                     freq="W", change="flow", max_age=17, source="ICI",
-                     error=alternative_error, primary_error=primary_error,
-                     alternative_error=alternative_error if primary_error else None)
-                for name in ICI_GROUPS]
+        from source_continuity import ici_receipt
+        receipts=ici_receipt(today)
+        rows=[dict(id="ICI_"+name, label="ICI fon akışı · "+name,
+                   freq="W", change="flow", max_age=17, source="ICI",
+                   error=alternative_error, primary_error=primary_error,
+                   alternative_error=alternative_error if primary_error else None)
+              for name in ICI_GROUPS]
+        for name,row in zip(ICI_GROUPS,rows):
+            if name in receipts:
+                values,meta=receipts[name]
+                row["last_verified"]=summarize(dict(freq="W",change="flow",max_age=17,**meta),values,today)
+        return rows
 
 def main():
     now = datetime.now(timezone.utc)
