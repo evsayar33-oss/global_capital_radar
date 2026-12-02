@@ -199,16 +199,14 @@ def extras(today):
         except Exception as exc:
             out[key] = {"error": str(exc)}
             if key == "IMF":
-                from source_continuity import imf_workbook
+                from source_continuity import imf_workbook, imf_receipt
                 try:
                     alternative = imf_workbook(today, read)
                     out[key] = dict(alternative, primary_error=type(exc).__name__+": "+str(exc),
                                     source_status="OFFICIAL_WEO_WORKBOOK")
                 except Exception as fallback:
                     out[key]["alternative_error"] = type(fallback).__name__+": "+str(fallback)
-                    if today >= date(2026,10,13):
-                        out[key].update(archive="WEO 2026-10-13", archived_forecast={"2026": 4.7, "2027": 4.1},
-                                        source="https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026")
+                    out[key].update(imf_receipt(today))
     return out
 
 

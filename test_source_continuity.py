@@ -64,3 +64,21 @@ class ProviderContinuityTests(unittest.TestCase):
         url="https://data.imf.org/download/WEOApr2027all.xlsx"
         self.assertEqual(weo_links(f'<a href="{url}">WEO</a>',date(2027,4,30)),(date(2027,4,1),url))
         self.assertEqual(weo_links(f'<a href="{url}">WEO</a>',DAY)[1],WEO_OCT_2026)
+
+    def test_isolated_receipt_branch_data_only(self):
+        import json
+        import os
+        from tempfile import TemporaryDirectory
+        from source_continuity import ROOT,imf_receipt
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            record=json.loads((ROOT/"history/source_receipts/ici_2026-11-25.json").read_text())
+            record["publication_date"]="2026-12-02"
+            # Same fixture numbers under a new date solely to test selection.
+            # Not persisted or used as source evidence.
+            (root/"ici_2026-12-02.json").write_text(json.dumps(record))
+            with patch.dict(os.environ,{"GCR_RECEIPT_ROOT":tmp}):
+                receipt=ici_receipt(DAY)
+                self.assertEqual(receipt["Domestic"][1]["publication_date"],"2026-12-02")
+                self.assertEqual(imf_receipt(DAY)["archived_forecast"],{"2026":4.7,"2027":4.1})
+                self.assertFalse(imf_receipt(date(2026,12,1)))
