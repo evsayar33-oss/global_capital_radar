@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 12,
-  "alternative_unavailable": 0,
-  "checked_at": "2026-12-02T18:23:39.650417+00:00",
+  "alternative_count": 7,
+  "alternative_unavailable": 5,
+  "checked_at": "2026-12-02T21:38:41.914933+00:00",
   "assets": [
     {
       "asset": "SPY",
