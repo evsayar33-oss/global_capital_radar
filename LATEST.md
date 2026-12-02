@@ -1,4 +1,4 @@
-# Sermaye radarı · 2026-12-01
+# Sermaye radarı · 2026-12-02
 
 ## Gözlenen yabancı net alımları
 
@@ -49,17 +49,21 @@ Henüz sonuçlanmış ileri test yok.
 |ABD emtia üretici fiyat endeksi|2026-10-01|293.921|%|—|—|-0.1875|3.1892|12.7902|
 |Özel sektör saatlik ücret|2026-10-01|38|%|—|—|0.3698|0.9564|3.1208|
 |ABD 5 yıllık başabaş enflasyon|2026-11-30|2.17|baz puan|1.0|2.0|-29.0|-13.0|-12.0|
-|ABD 2 yıllık tahvil faizi|2026-11-27|4.69|baz puan|8.0|6.0|-1.0|49.0|124.0|
-|ABD 10 yıllık reel faiz|2026-11-27|2.79|baz puan|6.0|2.0|15.0|45.0|102.0|
-|Gerçekleşen efektif Fed faizi|2026-11-27|3.88|baz puan|0.0|0.0|0.0|25.0|0.0|
+|ABD 2 yıllık tahvil faizi|2026-11-30|4.74|baz puan|5.0|11.0|18.0|40.0|127.0|
+|ABD 10 yıllık reel faiz|2026-11-30|2.78|baz puan|-1.0|-1.0|18.0|36.0|99.0|
+|Gerçekleşen efektif Fed faizi|2026-11-30|3.89|baz puan|1.0|1.0|1.0|26.0|0.0|
 |ABD mal ithalatı nominal değer|2026-09-01|346879|%|—|—|1.2853|12.1787|26.4311|
 |ABD mal ihracatı nominal değer|2026-09-01|210968|%|—|—|2.4863|1.795|13.1408|
-|ICI haftalık fon akışı|Kaynak hatası|—|—|—|—|—|—|—|
+|ICI fon akışı · Domestic|Kaynak hatası · son kayıt 2026-11-11: 31505|—|—|—|—|—|—|—|
+|ICI fon akışı · World|Kaynak hatası · son kayıt 2026-11-11: 5515|—|—|—|—|—|—|—|
+|ICI fon akışı · Hybrid|Kaynak hatası · son kayıt 2026-11-11: -4147|—|—|—|—|—|—|—|
+|ICI fon akışı · Bond|Kaynak hatası · son kayıt 2026-11-11: 1671|—|—|—|—|—|—|—|
+|ICI fon akışı · Commodity|Kaynak hatası · son kayıt 2026-11-11: -228|—|—|—|—|—|—|—|
 
 ## Projeksiyonlar ve küresel para
 
 - IMF · {"error": "HTTP Error 403: Forbidden", "archive": "WEO 2026-10-13", "archived_forecast": {"2026": 4.7, "2027": 4.1}, "source": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026"}
 - Fed SEP · {"2026": 4.1, "2027": 4.1, "2028": 3.9, "2029": 3.6}
-- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-01", "value": 4.1750030517578125, "changes": {"1G": 1.0002, "1H": 2.0004, "1A": 11.0001, "3A": 13.9999, "1Y": 115.0002}, "stale": false}
+- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-02", "value": 4.180000305175781, "changes": {"1G": 0.0, "1H": 4.0001, "1A": 10.5003, "3A": 16.0004, "1Y": 117.5003}, "stale": false}
 - Dünya geniş para / GSYH (%) · {"freq": "Y", "change": "pp", "max_age": 1100, "period": "2024-01-01", "value": 135.663792466297, "changes": {"1Y": 0.2012}, "stale": false}
 - Census · ABD ham petrol ithalatı (USD) · {"freq": "M", "change": "pct", "max_age": 120, "source": "US Census API", "source_series": "HS 2709 / GEN_VAL_MO / all countries", "source_urls": ["https://api.census.gov/data/timeseries/intltrade/imports/hs"], "source_sha256": ["b5a0904573fdc83c40659ff8a14c970c134b723c49ff45e1692fd9c6861444e3", "66d91da9ad80d9b3a858edb0117e32fd5bcf2a077d4d5ecf0fbbdde93352fa00"], "observation_basis": "CUSTOMS_BASIS_CURRENT_MONTHLY_USD_NOT_BOP", "authenticated_request": true, "historical_vintage_verified": false, "publication_intraday_verified": false, "period": "2026-09-01", "value": 14467342501.0, "changes": {"1Y": 28.8544}, "stale": false}

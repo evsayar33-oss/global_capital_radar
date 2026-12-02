@@ -1,6 +1,6 @@
 # Varlıklar arası sermaye takibi
 
-2026-12-01 · Araştırma
+2026-12-02 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 
@@ -100,15 +100,15 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
-|SPY|ETFIQ_HISTORY|2026-11-27|1505080565|400|BEKLE · alternatif kaynak araştırma aşamasında|
-|QQQ|ETFIQ_HISTORY|2026-11-27|1077653674|17|BEKLE · alternatif kaynak araştırma aşamasında|
-|DIA|ETFIQ_HISTORY|2026-11-27|-325844639|400|BEKLE · alternatif kaynak araştırma aşamasında|
-|IWM|ISHARES_HISTORY|2026-11-30|-54757527.400000006|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|SGOV|ISHARES_HISTORY|2026-11-30|-216544749.2|1637|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|SHY|ISHARES_HISTORY|2026-11-30|-24453401.4|6129|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|GLD|SPDR_GOLD_HISTORY|2026-11-30|535492568.22288513|4790|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
-|SLV|ISHARES_HISTORY|2026-11-30|0.0|3315|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SPY|PWD_DAILY_ROUNDED|2026-11-30|1900000000.0|21|BEKLE · yuvarlanmış alternatif gözlem|
+|QQQ|PWD_DAILY_ROUNDED|2026-11-30|262899999.99999997|21|BEKLE · yuvarlanmış alternatif gözlem|
+|DIA|PWD_DAILY_ROUNDED|2026-11-30|0.0|21|BEKLE · yuvarlanmış alternatif gözlem|
+|IWM|ISHARES_HISTORY|2026-12-01|-1004893132.5500001|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SGOV|ISHARES_HISTORY|2026-12-01|-1340408018.25|1638|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SHY|ISHARES_HISTORY|2026-12-01|-24336767.999999996|6130|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|GLD|SPDR_GOLD_HISTORY|2026-12-01|-99812636.1227417|4791|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
+|SLV|ISHARES_HISTORY|2026-12-01|61952687.8|3316|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |CPER|USCF_CREATION|2026-11-30|1646000.0|1|BEKLE · alternatif kaynak araştırma aşamasında|
 |USO|USCF_CREATION|2026-11-30|-41130000.0|1|BEKLE · alternatif kaynak araştırma aşamasında|
-|IBIT|ISHARES_HISTORY|2026-11-30|-317994717.91999996|727|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|ETHA|ISHARES_HISTORY|2026-11-30|-55809583.12|611|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|IBIT|ISHARES_HISTORY|2026-12-01|-427154320.32|728|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|ETHA|ISHARES_HISTORY|2026-12-01|-103674649.6|612|BEKLE · resmî pay/NAV kaynaklı akış tahmini|

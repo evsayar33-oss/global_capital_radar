@@ -1,6 +1,6 @@
 {
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-01T19:54:21.647603+00:00",
+  "evaluated_at": "2026-12-02T09:20:51.401838+00:00",
   "cost_assumptions_pp": [
     0.1,
     0.3,
@@ -42346,6 +42346,1046 @@
         "research_only": true,
         "promotion_allowed": false
       },
+      "DIA/1A/M00_flow_position": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M01_raw_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M02_aum_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M03_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M04_robust_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M05_ewma_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M06_acceleration": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M07_persistence": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M08_cot_anomaly": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M09_cross_asset": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M10_regime": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M11_cost_proxy": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1A/M12_ensemble": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M00_flow_position": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M01_raw_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M02_aum_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M03_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M04_robust_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M05_ewma_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M06_acceleration": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M07_persistence": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M08_cot_anomaly": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M09_cross_asset": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M10_regime": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M11_cost_proxy": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1H/M12_ensemble": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M00_flow_position": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M01_raw_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M02_aum_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M03_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M04_robust_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M05_ewma_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M06_acceleration": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M07_persistence": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M08_cot_anomaly": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M09_cross_asset": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M10_regime": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M11_cost_proxy": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/1Y/M12_ensemble": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M00_flow_position": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M01_raw_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M02_aum_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M03_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M04_robust_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M05_ewma_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M06_acceleration": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M07_persistence": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M08_cot_anomaly": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M09_cross_asset": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M10_regime": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M11_cost_proxy": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "DIA/3A/M12_ensemble": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
       "QQQ/1A/M00_flow_position": {
         "registered": 0,
         "exact": 0,
@@ -43367,6 +44407,1046 @@
         "promotion_allowed": false
       },
       "QQQ/3A/M12_ensemble": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M00_flow_position": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M01_raw_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M02_aum_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M03_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M04_robust_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M05_ewma_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M06_acceleration": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M07_persistence": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M08_cot_anomaly": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M09_cross_asset": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M10_regime": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M11_cost_proxy": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1A/M12_ensemble": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M00_flow_position": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M01_raw_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M02_aum_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M03_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M04_robust_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M05_ewma_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M06_acceleration": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M07_persistence": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M08_cot_anomaly": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M09_cross_asset": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M10_regime": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M11_cost_proxy": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1H/M12_ensemble": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M00_flow_position": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M01_raw_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M02_aum_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M03_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M04_robust_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M05_ewma_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M06_acceleration": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M07_persistence": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M08_cot_anomaly": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M09_cross_asset": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M10_regime": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M11_cost_proxy": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/1Y/M12_ensemble": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M00_flow_position": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M01_raw_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M02_aum_percentile": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M03_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M04_robust_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M05_ewma_zscore": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M06_acceleration": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M07_persistence": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M08_cot_anomaly": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M09_cross_asset": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M10_regime": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M11_cost_proxy": {
+        "registered": 0,
+        "exact": 0,
+        "unresolved": 0,
+        "pending": null,
+        "status": "WAITING_DATA",
+        "cost_stress": {
+          "0.1": {
+            "n": 0
+          },
+          "0.3": {
+            "n": 0
+          },
+          "0.5": {
+            "n": 0
+          }
+        },
+        "research_only": true,
+        "promotion_allowed": false
+      },
+      "SPY/3A/M12_ensemble": {
         "registered": 0,
         "exact": 0,
         "unresolved": 0,
@@ -47832,7 +49912,7 @@
       }
     }
   },
-  "alternative_evaluated_at": "2026-12-01T19:54:21.647618+00:00",
+  "alternative_evaluated_at": "2026-12-02T09:20:51.401848+00:00",
   "exploratory_current_vintage": {},
   "promotion": "SHADOW_ONLY_NO_PRODUCTION_CHANGE",
   "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method."

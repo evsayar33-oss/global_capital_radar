@@ -12,6 +12,6 @@ No usable matured exploratory replay.
 
 Independent method observations (no promotion): 572 tracks; see history/adaptive_results.json and history/adaptive_independent_ledger.json.
 
-Alternative-source independent tracks: 1716; provider-specific, no production approval.
+Alternative-source independent tracks: 1820; provider-specific, no production approval.
 
 Full model coverage, scores and cost sensitivity: history/adaptive_results.json.
