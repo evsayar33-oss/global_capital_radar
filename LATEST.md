@@ -19,7 +19,7 @@ Henüz sonuçlanmış ileri test yok.
 
 ## Makro koşullar
 
-- Risk iştahı (1A) · zayıflıyor · {'BAMLH0A0HYM2': 16.0, 'VIXCLS': 2.54, 'NFCI': 0.03}
+- Risk iştahı (1A) · karışık veya yatay · {'BAMLH0A0HYM2': 7.0, 'VIXCLS': -0.16, 'NFCI': 0.059}
 - ABD kredi erişimi (3A) · karışık veya yatay · {'TOTLL': 1.9716, 'DRTSCILM': 1.7}
 - Dolar gücü (1A) · artıyor · {'DTWEXBGS': 1.9118, 'DEXJPUS': -1.5131, 'DEXUSEU': -2.7235}
 
@@ -36,10 +36,10 @@ Henüz sonuçlanmış ileri test yok.
 |ABD M2|2026-10-01|23532.8|%|—|—|0.5061|1.5338|5.8934|
 |Banka kredileri ABD|2026-11-18|14267.3|%|—|0.0122|0.4224|1.9716|7.8315|
 |Büyük ve orta şirket kredi standartlarını sıkılaştıran net banka yüzdesi|2026-10-01|1.7|yüzde puan|—|—|—|1.7|-4.8|
-|Yüksek getirili ABD tahvili risk primi|2026-11-30|3.6|baz puan|-8.0|-3.0|16.0|100.0|68.0|
-|VIX|2026-11-30|21.96|puan|-1.85|-4.66|2.54|7.53|5.61|
-|Chicago Fed finansal koşullar|2026-11-20|-0.444|puan|—|0.006|0.03|0.098|0.059|
-|Brent petrol|2026-11-24|91.8|%|0.6579|-1.2266|-28.4489|-0.9816|41.6011|
+|Yüksek getirili ABD tahvili risk primi|2026-12-01|3.51|baz puan|-9.0|-21.0|7.0|86.0|57.0|
+|VIX|2026-12-01|19.26|puan|-2.7|-7.1|-0.16|2.92|2.02|
+|Chicago Fed finansal koşullar|2026-11-27|-0.407|puan|—|0.013|0.059|0.138|0.1|
+|Brent petrol|2026-12-01|98.28|%|-0.8575|7.0588|-18.2022|2.3537|53.0364|
 |Henry Hub doğal gaz|2026-11-24|3.3|%|0.6098|6.4516|18.705|16.6078|-20.4819|
 |ABD ithalat fiyat endeksi|2026-10-01|153.8|%|—|—|1.0512|2.6702|—|
 |ABD TÜFE|2026-10-01|337.476|%|—|—|0.3503|1.4011|—|
@@ -64,6 +64,6 @@ Henüz sonuçlanmış ileri test yok.
 
 - IMF · {"error": "HTTP Error 403: Forbidden", "alternative_error": "HTTPError: HTTP Error 403: Forbidden", "archive": "WEO 2026-10-13", "archived_forecast": {"2026": 4.7, "2027": 4.1}, "source": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026", "alternate_source_urls": ["https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf"], "observed_at": "2026-12-02T10:04:36.077797+00:00", "receipt_sha256": "968b8050be33df0081c5aa4b9f157ce62f039157c5a0c7272e20100edbc65418", "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL", "stale": false}
 - Fed SEP · {"2026": 4.1, "2027": 4.1, "2028": 3.9, "2029": 3.6}
-- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-02", "value": 4.180000305175781, "changes": {"1G": 0.0, "1H": 4.0001, "1A": 10.5003, "3A": 16.0004, "1Y": 117.5003}, "stale": false}
+- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-02", "value": 4.1750030517578125, "changes": {"1G": -0.4997, "1H": 3.5004, "1A": 10.0006, "3A": 15.5006, "1Y": 117.0006}, "stale": false}
 - Dünya geniş para / GSYH (%) · {"freq": "Y", "change": "pp", "max_age": 1100, "period": "2024-01-01", "value": 135.663792466297, "changes": {"1Y": 0.2012}, "stale": false}
 - Census · ABD ham petrol ithalatı (USD) · {"freq": "M", "change": "pct", "max_age": 120, "source": "US Census API", "source_series": "HS 2709 / GEN_VAL_MO / all countries", "source_urls": ["https://api.census.gov/data/timeseries/intltrade/imports/hs"], "source_sha256": ["b5a0904573fdc83c40659ff8a14c970c134b723c49ff45e1692fd9c6861444e3", "66d91da9ad80d9b3a858edb0117e32fd5bcf2a077d4d5ecf0fbbdde93352fa00"], "observation_basis": "CUSTOMS_BASIS_CURRENT_MONTHLY_USD_NOT_BOP", "authenticated_request": true, "historical_vintage_verified": false, "publication_intraday_verified": false, "period": "2026-09-01", "value": 14467342501.0, "changes": {"1Y": 28.8544}, "stale": false}
