@@ -341,26 +341,26 @@
     "telegram_message_id": 4
   },
   "SPY/3A/ETFIQ_HISTORY": {
-    "asof": "2026-11-27",
-    "start": "2026-08-27",
+    "asof": "2026-11-30",
+    "start": "2026-08-30",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Olağan giriş",
-    "net_usd_m": 6115.201,
+    "net_usd_m": 7702.013,
     "percentile": 60.0,
     "references": 5,
     "confirmation": null,
-    "telegram_message_id": 27
+    "telegram_message_id": 31
   },
   "DIA/3A/ETFIQ_HISTORY": {
-    "asof": "2026-11-27",
-    "start": "2026-08-27",
+    "asof": "2026-11-30",
+    "start": "2026-08-30",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Zayıf giriş",
-    "net_usd_m": 946.902,
-    "percentile": 20.0,
+    "net_usd_m": 893.381,
+    "percentile": 40.0,
     "references": 5,
     "confirmation": null,
-    "telegram_message_id": 27
+    "telegram_message_id": 31
   },
   "IWM/3A/ETFIQ_HISTORY": {
     "asof": "2026-11-23",
@@ -440,26 +440,26 @@
     "telegram_message_id": 5
   },
   "SPY/1Y/ETFIQ_HISTORY": {
-    "asof": "2026-11-27",
-    "start": "2025-11-27",
+    "asof": "2026-11-30",
+    "start": "2025-11-30",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Geçmiş yetersiz",
-    "net_usd_m": 31569.34,
+    "net_usd_m": 32780.297,
     "percentile": null,
     "references": 0,
     "confirmation": null,
-    "telegram_message_id": 27
+    "telegram_message_id": 31
   },
   "DIA/1Y/ETFIQ_HISTORY": {
-    "asof": "2026-11-27",
-    "start": "2025-11-27",
+    "asof": "2026-11-30",
+    "start": "2025-11-30",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Geçmiş yetersiz",
-    "net_usd_m": 191.709,
+    "net_usd_m": -45.458,
     "percentile": null,
     "references": 0,
     "confirmation": null,
-    "telegram_message_id": 27
+    "telegram_message_id": 31
   },
   "IWM/1Y/ETFIQ_HISTORY": {
     "asof": "2026-11-23",
@@ -1221,14 +1221,14 @@
     "telegram_message_id": 25
   },
   "USO/1H/ETFIQ_HISTORY": {
-    "asof": "2026-11-27",
-    "start": "2026-11-20",
+    "asof": "2026-11-30",
+    "start": "2026-11-23",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Geçmiş yetersiz",
-    "net_usd_m": -364.831,
+    "net_usd_m": 120.571,
     "percentile": null,
     "references": 0,
     "confirmation": null,
-    "telegram_message_id": 25
+    "telegram_message_id": 31
   }
 }
