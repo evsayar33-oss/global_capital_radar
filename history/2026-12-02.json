@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T10:00:46.909033+00:00",
+  "as_of": "2026-12-02T10:07:08.493938+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -699,7 +699,14 @@
         "2026": 4.7,
         "2027": 4.1
       },
-      "source": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026"
+      "source": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026",
+      "alternate_source_urls": [
+        "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf"
+      ],
+      "observed_at": "2026-12-02T10:04:36.077797+00:00",
+      "receipt_sha256": "968b8050be33df0081c5aa4b9f157ce62f039157c5a0c7272e20100edbc65418",
+      "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+      "stale": false
     },
     "Fed SEP": {
       "2026": 4.1,

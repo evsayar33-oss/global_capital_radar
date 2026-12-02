@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-02T10:00:55.855665+00:00",
+  "seen_at": "2026-12-02T10:07:13.607825+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -167,7 +167,7 @@
             "source_date": "2026-11-30",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "5d41068d2e077ddcf7ea87741e454ea2b9f61337ddfe0da883fd6440b58f836e",
+            "source_sha256": "9256dc4def0380f8fa4cfa3039c95e99316ee5c28aef278d41661e330842968b",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -466,7 +466,7 @@
               "source_date": "2026-11-30",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "5d41068d2e077ddcf7ea87741e454ea2b9f61337ddfe0da883fd6440b58f836e",
+              "source_sha256": "9256dc4def0380f8fa4cfa3039c95e99316ee5c28aef278d41661e330842968b",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -739,7 +739,7 @@
             "source_date": "2026-11-30",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "b8dad6d979afaa18c565ac1ae02e353d513299124f251a22d97afe9d68f8ed09",
+            "source_sha256": "d678e82e20bfe984f99a43aff8dfdeb6f87e1dbe7b8075b78880896d881a9cff",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1014,7 +1014,7 @@
               "source_date": "2026-11-30",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "b8dad6d979afaa18c565ac1ae02e353d513299124f251a22d97afe9d68f8ed09",
+              "source_sha256": "d678e82e20bfe984f99a43aff8dfdeb6f87e1dbe7b8075b78880896d881a9cff",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1263,7 +1263,7 @@
             "source_date": "2026-11-30",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "5d34c490b1a2d42cf6591cc3a5a12be9ea353a8f9fa22827b9d2ae2e86b474bb",
+            "source_sha256": "18a58a6af77087d1b052542b7edb9d6ae9912dba815bff60ef5fa0995d1ea2cd",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1562,7 +1562,7 @@
               "source_date": "2026-11-30",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "5d34c490b1a2d42cf6591cc3a5a12be9ea353a8f9fa22827b9d2ae2e86b474bb",
+              "source_sha256": "18a58a6af77087d1b052542b7edb9d6ae9912dba815bff60ef5fa0995d1ea2cd",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -7684,8 +7684,8 @@
               "change": 99.0
             }
           },
-          "total_return_pct": 9.071734443673197,
-          "excess_sgov_pp": 5.677600607664691,
+          "total_return_pct": 9.071745281026988,
+          "excess_sgov_pp": 5.677611445018482,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -7791,8 +7791,8 @@
               "change": 36.0
             }
           },
-          "total_return_pct": -3.171251344992454,
-          "excess_sgov_pp": -3.7907669584695824,
+          "total_return_pct": -3.171262584165757,
+          "excess_sgov_pp": -3.7907781976428856,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -7817,8 +7817,8 @@
               "change": 99.0
             }
           },
-          "total_return_pct": 9.130488475406828,
-          "excess_sgov_pp": 5.736354639398322,
+          "total_return_pct": 9.130481337219276,
+          "excess_sgov_pp": 5.73634750121077,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -8207,8 +8207,8 @@
               "change": 99.0
             }
           },
-          "total_return_pct": 1.2910141188089197,
-          "excess_sgov_pp": -2.1031197171995863,
+          "total_return_pct": 1.291004470517576,
+          "excess_sgov_pp": -2.10312936549093,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
