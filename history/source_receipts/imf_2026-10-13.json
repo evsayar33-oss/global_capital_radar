@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-12-02T10:04:36.077797+00:00",
+  "publication_date": "2026-10-13",
+  "series": "PCPIPCH/WEOWORLD",
+  "units": "annual percent change",
+  "sources": [
+    "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026",
+    "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf"
+  ],
+  "forecast": {
+    "2026": 4.7,
+    "2027": 4.1
+  },
+  "capture_method": "Manually verified official report and full report PDF public publication, December 2 2026; separate archive, not live API observation."
+}

@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 import math
+import os
 from pathlib import Path
 import re
 from urllib.parse import urljoin, urlsplit
@@ -38,15 +39,26 @@ def ici_global(today, reader):
                       upstream_id="ICI", observation_basis="CURRENT_PUBLISHED_ESTIMATE")
 
 
+def receipt_paths(prefix,root):
+    paths=list((root/"history/source_receipts").glob(prefix+"_*.json"))
+    external=os.environ.get("GCR_RECEIPT_ROOT")
+    if external:
+        paths.extend(Path(external).glob(prefix+"_*.json"))
+    # Select by immutable publication date, never by file-system mtime.
+    return sorted(paths,key=lambda p:p.name,reverse=True)
+
+
 def ici_receipt(today, root=ROOT):
     """Last verified publisher data, never a successful live poll or current signal."""
     result = {}
-    for p in sorted((root/"history/source_receipts").glob("ici_*.json"), reverse=True):
+    for p in receipt_paths("ici",root):
         try:
             raw = p.read_bytes()
             data = json.loads(raw)
             seen = datetime.fromisoformat(data["observed_at"])
             published = date.fromisoformat(data["publication_date"])
+            if p.name != f"ici_{published}.json":
+                raise ValueError("receipt filename mismatch")
             if (seen.tzinfo is None or seen.date() > today or published > seen.date()
                 or data["sources"] != [ICI_PRIMARY, ICI_GLOBAL]
                 or data["units"] != "USD millions"
@@ -75,6 +87,36 @@ def ici_receipt(today, root=ROOT):
         except (OSError,ValueError,KeyError,TypeError):
             continue
     return result
+
+
+def imf_receipt(today,root=ROOT):
+    """Only dated, verified official published forecasts; not current API health."""
+    for p in receipt_paths("imf",root):
+        try:
+            raw=p.read_bytes()
+            data=json.loads(raw)
+            seen=datetime.fromisoformat(data["observed_at"])
+            d=date.fromisoformat(data["publication_date"])
+            if (p.name!=f"imf_{d}.json" or seen.tzinfo is None or seen.date()>today
+                    or d>seen.date() or data["series"]!="PCPIPCH/WEOWORLD"
+                    or data["units"]!="annual percent change"):
+                raise ValueError("WEO receipt identity/chronology")
+            sources=data["sources"]
+            if len(set(sources))<2 or any(urlsplit(u).scheme!="https" or
+                    urlsplit(u).netloc not in ("www.imf.org","imf.org","data.imf.org") for u in sources):
+                raise ValueError("WEO receipt publisher identity")
+            forecasts=data["forecast"]
+            if (set(forecasts)!={str(d.year),str(d.year+1)} or any(
+                type(v) not in (int,float) or not math.isfinite(v) for v in forecasts.values())):
+                raise ValueError("WEO receipt forecast identity")
+            return dict(archive="WEO "+str(d),archived_forecast=forecasts,source=sources[0],
+                        alternate_source_urls=sources[1:],observed_at=seen.isoformat(),
+                        receipt_sha256=hashlib.sha256(raw).hexdigest(),
+                        observation_basis="OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+                        stale=(today-d).days>200 or not {str(today.year),str(today.year+1)}<=set(forecasts))
+        except (OSError,ValueError,TypeError,KeyError):
+            continue
+    return {}
 
 
 class Links(HTMLParser):
