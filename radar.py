@@ -237,6 +237,38 @@ def conditions(rows):
     return results
 
 
+
+ICI_GROUPS = ("Domestic", "World", "Hybrid", "Bond", "Commodity")
+
+
+def ici_observations(today):
+    """Preserve each registered series identity when both ICI transports fail.
+
+    Failed rows contain no current value. attach_last_verified can then display
+    their original separately dated evidence without feeding forecasts.
+    """
+    primary_error = None
+    try:
+        try:
+            weekly = parse_ici(read("https://www.ici.org/research/stats/combined_flows"))
+            source = {"source":"ICI_PUBLIC_WEEKLY_RELEASE"}
+        except Exception as primary:
+            primary_error = f"{type(primary).__name__}: {primary}"
+            weekly, source = ici_workbook(today)
+            source["primary_error"] = primary_error
+        if set(weekly) != set(ICI_GROUPS):
+            raise ValueError("incomplete ICI weekly group identities")
+        return [summarize(dict(id="ICI_"+name, label="ICI fon akışı · "+name,
+                               freq="W", change="flow", max_age=17, **source), weekly[name], today)
+                for name in ICI_GROUPS]
+    except Exception as exc:
+        alternative_error = f"{type(exc).__name__}: {exc}"
+        return [dict(id="ICI_"+name, label="ICI fon akışı · "+name,
+                     freq="W", change="flow", max_age=17, source="ICI",
+                     error=alternative_error, primary_error=primary_error,
+                     alternative_error=alternative_error if primary_error else None)
+                for name in ICI_GROUPS]
+
 def main():
     now = datetime.now(timezone.utc)
     today = now.date()
@@ -245,18 +277,7 @@ def main():
     with ThreadPoolExecutor(max_workers=4) as pool:
         pairs = list(pool.map(lambda m: retrieve(m, today), catalog))
     rows = [r for r, data in pairs]
-    try:
-        try:
-            weekly = parse_ici(read("https://www.ici.org/research/stats/combined_flows"))
-            source={"source":"ICI_PUBLIC_WEEKLY_RELEASE"}
-        except Exception as primary:
-            weekly,source=ici_workbook(today)
-            source["primary_error"]=type(primary).__name__+": "+str(primary)
-        for name, data in weekly.items():
-            meta = dict(id="ICI_" + name, label="ICI fon akışı · " + name, freq="W", change="flow", max_age=17, **source)
-            rows.append(summarize(meta, data, today))
-    except Exception as exc:
-        rows.append(dict(id="ICI", label="ICI haftalık fon akışı", error=str(exc)))
+    rows.extend(ici_observations(today))
     extra = extras(today)
     # Customs-basis commodity imports are separately named, never substitute BOP.
     if os.getenv("CENSUS_API_KEY"):

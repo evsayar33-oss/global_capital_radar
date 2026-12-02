@@ -25,3 +25,29 @@ class ICIWorkbookTests(unittest.TestCase):
         rows=self.rows();rows[5][5]="Other"
         with self.assertRaises(ValueError):parse_weekly_sheet(Sheet(rows),date(2026,12,1))
         with self.assertRaises(ValueError):parse_weekly_sheet(Sheet(self.rows()),date(2026,11,17))
+
+    def test_outage_preserves_each_series_and_archived_value_only(self):
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from radar import ici_observations, attach_last_verified, ICI_GROUPS
+        day=date(2026,12,1)
+        with patch("radar.read",side_effect=OSError("public page blocked")), \
+             patch("radar.ici_workbook",side_effect=OSError("workbook blocked")):
+            rows=ici_observations(day)
+        self.assertEqual({r["id"] for r in rows},{"ICI_"+name for name in ICI_GROUPS})
+        self.assertTrue(all(r["error"] and "public page blocked" in r["primary_error"]
+                            and "workbook blocked" in r["alternative_error"]
+                            and "value" not in r and "period" not in r for r in rows))
+        with TemporaryDirectory() as tmp:
+            history=Path(tmp)
+            (history/"2026-11-22.json").write_text(json.dumps({
+                "as_of":"2026-11-22T00:00:00+00:00",
+                "indicators":[{"id":"ICI_Domestic","period":"2026-11-11","value":-12,
+                               "stale":False,"source":"ICI_PUBLIC_WEEKLY_RELEASE"}]}))
+            attach_last_verified(rows,history)
+        self.assertEqual(rows[0]["last_verified"]["value"],-12)
+        self.assertEqual(rows[0]["last_verified"]["period"],"2026-11-11")
+        self.assertNotIn("value",rows[0])
+        self.assertNotIn("last_verified",rows[1])
