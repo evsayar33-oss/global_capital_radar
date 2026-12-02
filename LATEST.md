@@ -54,15 +54,15 @@ Henüz sonuçlanmış ileri test yok.
 |Gerçekleşen efektif Fed faizi|2026-11-30|3.89|baz puan|1.0|1.0|1.0|26.0|0.0|
 |ABD mal ithalatı nominal değer|2026-09-01|346879|%|—|—|1.2853|12.1787|26.4311|
 |ABD mal ihracatı nominal değer|2026-09-01|210968|%|—|—|2.4863|1.795|13.1408|
-|ICI fon akışı · Domestic|Kaynak hatası · son kayıt 2026-11-11: 31505|—|—|—|—|—|—|—|
-|ICI fon akışı · World|Kaynak hatası · son kayıt 2026-11-11: 5515|—|—|—|—|—|—|—|
-|ICI fon akışı · Hybrid|Kaynak hatası · son kayıt 2026-11-11: -4147|—|—|—|—|—|—|—|
-|ICI fon akışı · Bond|Kaynak hatası · son kayıt 2026-11-11: 1671|—|—|—|—|—|—|—|
-|ICI fon akışı · Commodity|Kaynak hatası · son kayıt 2026-11-11: -228|—|—|—|—|—|—|—|
+|ICI fon akışı · Domestic|Kaynak hatası · son kayıt 2026-11-18: 38230|—|—|—|—|—|—|—|
+|ICI fon akışı · World|Kaynak hatası · son kayıt 2026-11-18: 17614|—|—|—|—|—|—|—|
+|ICI fon akışı · Hybrid|Kaynak hatası · son kayıt 2026-11-18: -3294|—|—|—|—|—|—|—|
+|ICI fon akışı · Bond|Kaynak hatası · son kayıt 2026-11-18: -5115|—|—|—|—|—|—|—|
+|ICI fon akışı · Commodity|Kaynak hatası · son kayıt 2026-11-18: 289|—|—|—|—|—|—|—|
 
 ## Projeksiyonlar ve küresel para
 
-- IMF · {"error": "HTTP Error 403: Forbidden", "archive": "WEO 2026-10-13", "archived_forecast": {"2026": 4.7, "2027": 4.1}, "source": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026"}
+- IMF · {"error": "HTTP Error 403: Forbidden", "alternative_error": "HTTPError: HTTP Error 403: Forbidden", "archive": "WEO 2026-10-13", "archived_forecast": {"2026": 4.7, "2027": 4.1}, "source": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026"}
 - Fed SEP · {"2026": 4.1, "2027": 4.1, "2028": 3.9, "2029": 3.6}
 - Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-02", "value": 4.180000305175781, "changes": {"1G": 0.0, "1H": 4.0001, "1A": 10.5003, "3A": 16.0004, "1Y": 117.5003}, "stale": false}
 - Dünya geniş para / GSYH (%) · {"freq": "Y", "change": "pp", "max_age": 1100, "period": "2024-01-01", "value": 135.663792466297, "changes": {"1Y": 0.2012}, "stale": false}

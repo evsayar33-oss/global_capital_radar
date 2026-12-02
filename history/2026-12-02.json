@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T09:20:32.529951+00:00",
+  "as_of": "2026-12-02T10:00:46.909033+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -541,19 +541,28 @@
       "change": "flow",
       "max_age": 17,
       "source": "ICI",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "primary_error": "HTTPError: HTTP Error 403: Forbidden",
-      "alternative_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "last_verified": {
-        "period": "2026-11-11",
-        "value": 31505,
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": 38230,
         "changes": {
-          "1H": 19592
+          "1H": 6724
         },
-        "source": null,
-        "source_series": null,
-        "observation_basis": null,
-        "observed_at": "2026-11-22T08:51:56.391540+00:00"
+        "stale": false
       }
     },
     {
@@ -563,19 +572,28 @@
       "change": "flow",
       "max_age": 17,
       "source": "ICI",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "primary_error": "HTTPError: HTTP Error 403: Forbidden",
-      "alternative_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "last_verified": {
-        "period": "2026-11-11",
-        "value": 5515,
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": 17614,
         "changes": {
-          "1H": -6
+          "1H": 12099
         },
-        "source": null,
-        "source_series": null,
-        "observation_basis": null,
-        "observed_at": "2026-11-22T08:51:56.391540+00:00"
+        "stale": false
       }
     },
     {
@@ -585,19 +603,28 @@
       "change": "flow",
       "max_age": 17,
       "source": "ICI",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "primary_error": "HTTPError: HTTP Error 403: Forbidden",
-      "alternative_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "last_verified": {
-        "period": "2026-11-11",
-        "value": -4147,
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": -3294,
         "changes": {
-          "1H": -1386
+          "1H": 853
         },
-        "source": null,
-        "source_series": null,
-        "observation_basis": null,
-        "observed_at": "2026-11-22T08:51:56.391540+00:00"
+        "stale": false
       }
     },
     {
@@ -607,19 +634,28 @@
       "change": "flow",
       "max_age": 17,
       "source": "ICI",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "primary_error": "HTTPError: HTTP Error 403: Forbidden",
-      "alternative_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "last_verified": {
-        "period": "2026-11-11",
-        "value": 1671,
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": -5115,
         "changes": {
-          "1H": -682
+          "1H": -6823
         },
-        "source": null,
-        "source_series": null,
-        "observation_basis": null,
-        "observed_at": "2026-11-22T08:51:56.391540+00:00"
+        "stale": false
       }
     },
     {
@@ -629,25 +665,35 @@
       "change": "flow",
       "max_age": 17,
       "source": "ICI",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "primary_error": "HTTPError: HTTP Error 403: Forbidden",
-      "alternative_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
       "last_verified": {
-        "period": "2026-11-11",
-        "value": -228,
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": 289,
         "changes": {
-          "1H": -358
+          "1H": 517
         },
-        "source": null,
-        "source_series": null,
-        "observation_basis": null,
-        "observed_at": "2026-11-22T08:51:56.391540+00:00"
+        "stale": false
       }
     }
   ],
   "expectations": {
     "IMF": {
       "error": "HTTP Error 403: Forbidden",
+      "alternative_error": "HTTPError: HTTP Error 403: Forbidden",
       "archive": "WEO 2026-10-13",
       "archived_forecast": {
         "2026": 4.7,
