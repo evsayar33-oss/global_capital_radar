@@ -81,3 +81,10 @@ geçmiş yayın saati kanıtı değildir.
 ### Kaynak bağımsız ileri araştırma
 
 `history/adaptive_alternative_forward.json` ve `alternative_source_prospective`: gerçek ETFIQ/ihraççı/diğer kaynakların kendi kesintisiz akış dizileri ve kendi tarihli AUM verileriyle aynı yüzdelik, standart/robust/EWMA z-skoru, ivme ve rejim formülleri ayrı ayrı çalışır. Eksik AUM, COT veya maliyet verisi uydurulmaz; yöntem WAITING_DATA durumunda kalır. Her sağlayıcı ayrı kayıtlanır. Kaynak ilk ediniminden sonraki fiyat penceresi kullanılır. Birincil kaynak sağlık hatası, üretim kararı ve PAPER/LIVE eşikleri değiştirilmez.
+
+
+## Araştırma kapsamı — ortak Superlab kontrolü
+
+- [Native research Actions](../../actions/workflows/native_strategy_research.yml): `research_scope.json` teknik, temel/olay, hesaplama, yön, işlem, sentez, bağımsız doğrulama ve kapasite boyutlarını ayırır. `IMPLEMENTATION_PRESENT_NOT_TEST_PROOF` gerçek test sonucu değildir.
+- Yerel veri yalnız kendi repo iş akışında; tek gerçek kaynak, sınırlı iş paketleri, mevcut guardian arşivi. PAPER ve LIVE onayından bağımsız.
+- Global: mevcut temel akış yöntemlerinin ikili/üçlü uyum, çoğunluk, karşıtlık ve ters kontrolleri; birincil akıştan bağımsız ileri SGOV-referans ölçümleri. Mevcut Telegram yönü ve seçim kapısı değişmez.

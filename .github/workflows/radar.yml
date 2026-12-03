@@ -8,6 +8,7 @@ on:
       - 'ici.py'
       - 'requirements-research.txt'
       - 'adaptive_evaluation.py'
+      - 'synthesis_forward.py'
       - 'secondary_sources.py'
       - 'rotation.py'
       - 'flow_continuity.py'
