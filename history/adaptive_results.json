@@ -1,6 +1,6 @@
 {
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-02T18:23:39.546032+00:00",
+  "evaluated_at": "2026-12-03T19:54:57.862300+00:00",
   "cost_assumptions_pp": [
     0.1,
     0.3,
@@ -11448,6 +11448,367 @@
       },
       "research_only": true,
       "promotion_allowed": false
+    }
+  },
+  "synthesis_prospective": {
+    "schema": "flow_synthesis_forward_v1",
+    "planned_per_asset_horizon": 1378,
+    "asset_horizons": 44,
+    "paper_approved": false,
+    "live_allowed": false,
+    "track_summary": {
+      "SPY/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SPY/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SPY/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SPY/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "QQQ/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "QQQ/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "QQQ/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "QQQ/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "DIA/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "DIA/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "DIA/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "DIA/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "IWM/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "IWM/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "IWM/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "IWM/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SHY/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SHY/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SHY/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SHY/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "GLD/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "GLD/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "GLD/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "GLD/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SLV/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SLV/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SLV/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "SLV/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "CPER/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "CPER/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "CPER/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "CPER/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "USO/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "USO/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "USO/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "USO/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "IBIT/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "IBIT/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "IBIT/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "IBIT/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "ETHA/1H": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "ETHA/1A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "ETHA/3A": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      },
+      "ETHA/1Y": {
+        "pending": 0,
+        "settled_ranks": 0,
+        "exact": 0,
+        "active": 0,
+        "missing": 0,
+        "blocked_checks": 0
+      }
     }
   },
   "alternative_source_prospective": {
@@ -49912,9 +50273,8 @@
       }
     }
   },
-  "alternative_evaluated_at": "2026-12-03T15:51:45.983280+00:00",
+  "alternative_evaluated_at": "2026-12-03T19:54:57.862315+00:00",
   "exploratory_current_vintage": {},
   "promotion": "SHADOW_ONLY_NO_PRODUCTION_CHANGE",
-  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.",
-  "alternative_price_errors": {}
+  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method."
 }

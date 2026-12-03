@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-03T15:51:28.267653+00:00",
+  "seen_at": "2026-12-03T19:54:42.732932+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -134,7 +134,7 @@
             "source_date": "2026-12-01",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "a710843b38e23115db157544382775db9d89082e0d516394962a6fbf8fef3b3d",
+            "source_sha256": "66709df1d44af927f62b8dbbe88bccb19b6540edeaf5a76579724ccaba58091a",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -400,7 +400,7 @@
               "source_date": "2026-12-01",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "a710843b38e23115db157544382775db9d89082e0d516394962a6fbf8fef3b3d",
+              "source_sha256": "66709df1d44af927f62b8dbbe88bccb19b6540edeaf5a76579724ccaba58091a",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -640,7 +640,7 @@
             "source_date": "2026-12-01",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "eb11b934bca2e609783f3248be2b4383dd88addd22e0647f72bdc66c580fd137",
+            "source_sha256": "fd45c29236007c9d2850056e5d3a3f4a5b6186c843b03801a7d443b4228d478f",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -882,7 +882,7 @@
               "source_date": "2026-12-01",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "eb11b934bca2e609783f3248be2b4383dd88addd22e0647f72bdc66c580fd137",
+              "source_sha256": "fd45c29236007c9d2850056e5d3a3f4a5b6186c843b03801a7d443b4228d478f",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1098,7 +1098,7 @@
             "source_date": "2026-12-01",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "ee900592cd886f4108f835e442d254428b5ecee6e44b2c7d7e1e1094ee95af37",
+            "source_sha256": "d2284f27078f9653530f4ca17b6f32b2505b3ce92785c2778b2ca65d2f75b4ce",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1364,7 +1364,7 @@
               "source_date": "2026-12-01",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "ee900592cd886f4108f835e442d254428b5ecee6e44b2c7d7e1e1094ee95af37",
+              "source_sha256": "d2284f27078f9653530f4ca17b6f32b2505b3ce92785c2778b2ca65d2f75b4ce",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -7185,8 +7185,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": 3.0919454119012757,
@@ -7211,8 +7211,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -1.7604029602660387,
@@ -7237,8 +7237,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -3.1974051380339596,
@@ -7263,12 +7263,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": 9.581574372420398,
-          "excess_sgov_pp": 6.18746522670095,
+          "excess_sgov_pp": 6.187448982755583,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -7323,8 +7323,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": 5.099934923946514,
@@ -7354,8 +7354,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -2.1773945447876586,
@@ -7385,8 +7385,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -5.962116771645154,
@@ -7413,12 +7413,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": 7.619042924365993,
-          "excess_sgov_pp": 4.224933778646545,
+          "excess_sgov_pp": 4.224917534701178,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -7468,8 +7468,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": 2.2622531941726365,
@@ -7494,8 +7494,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -1.1859541631227932,
@@ -7520,8 +7520,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -3.0424233454523497,
@@ -7546,12 +7546,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": 9.42145954350757,
-          "excess_sgov_pp": 6.027350397788122,
+          "excess_sgov_pp": 6.027334153842755,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -7601,8 +7601,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": 3.0126106484976933,
@@ -7627,8 +7627,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -0.7773924603634463,
@@ -7653,8 +7653,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -5.549679712495226,
@@ -7679,12 +7679,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
-          "total_return_pct": 14.118363553958325,
-          "excess_sgov_pp": 10.724254408238878,
+          "total_return_pct": 14.11837072857056,
+          "excess_sgov_pp": 10.724245338905746,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -7732,8 +7732,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": -0.2582460622192695,
@@ -7757,8 +7757,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -0.00995931116207771,
@@ -7782,8 +7782,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": 0.6295381152174873,
@@ -7807,11 +7807,11 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
-          "total_return_pct": 3.3941091457194483,
+          "total_return_pct": 3.394125389664815,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -7861,8 +7861,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": -0.6491900823851204,
@@ -7886,8 +7886,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -0.42965685987567115,
@@ -7911,8 +7911,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -0.04268606281244702,
@@ -7936,12 +7936,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
-          "total_return_pct": 1.204891534059116,
-          "excess_sgov_pp": -2.1892176116603324,
+          "total_return_pct": 1.2049011683269883,
+          "excess_sgov_pp": -2.1892242213378266,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -7990,8 +7990,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": 2.4309027815963002,
@@ -8015,8 +8015,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -7.255631322334743,
@@ -8040,8 +8040,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -16.726251383227908,
@@ -8065,12 +8065,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": -13.384461284821281,
-          "excess_sgov_pp": -16.77857043054073,
+          "excess_sgov_pp": -16.778586674486096,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8124,8 +8124,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": 8.490570499824068,
@@ -8155,8 +8155,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -11.674346566713844,
@@ -8186,8 +8186,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -31.86050413417092,
@@ -8214,12 +8214,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": -24.242425765439847,
-          "excess_sgov_pp": -27.636534911159295,
+          "excess_sgov_pp": -27.636551155104662,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8274,8 +8274,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": 3.5066233872753427,
@@ -8304,8 +8304,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -14.528822863069413,
@@ -8334,8 +8334,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -14.874772160371307,
@@ -8361,12 +8361,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": 4.698202131008156,
-          "excess_sgov_pp": 1.3040929852887073,
+          "excess_sgov_pp": 1.3040767413433407,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -8420,8 +8420,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": 3.981705160140936,
@@ -8450,8 +8450,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -7.273531432697911,
@@ -8480,8 +8480,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": 3.0534984086104,
@@ -8507,12 +8507,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": 107.20799577970568,
-          "excess_sgov_pp": 103.81388663398623,
+          "excess_sgov_pp": 103.81387039004088,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -8566,8 +8566,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": -1.0272922725451772,
@@ -8596,8 +8596,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -22.21452731807325,
@@ -8626,8 +8626,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -22.996116657429745,
@@ -8653,12 +8653,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": -34.7396895381167,
-          "excess_sgov_pp": -38.13379868383615,
+          "excess_sgov_pp": -38.133814927781515,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8707,8 +8707,8 @@
               "change": 0.3158
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": -1.0
+              "asof": "2026-12-01",
+              "change": 9.0
             }
           },
           "total_return_pct": -0.9955390926037033,
@@ -8732,8 +8732,8 @@
               "change": 1.9118
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 18.0
+              "asof": "2026-12-01",
+              "change": 28.0
             }
           },
           "total_return_pct": -25.522271057462763,
@@ -8757,8 +8757,8 @@
               "change": 4.7566
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 36.0
+              "asof": "2026-12-01",
+              "change": 44.0
             }
           },
           "total_return_pct": -30.212373313660812,
@@ -8782,12 +8782,12 @@
               "change": 2.2635
             },
             "real_yield": {
-              "asof": "2026-11-30",
-              "change": 99.0
+              "asof": "2026-12-01",
+              "change": 103.0
             }
           },
           "total_return_pct": -44.039683698153894,
-          "excess_sgov_pp": -47.43379284387334,
+          "excess_sgov_pp": -47.43380908781871,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
