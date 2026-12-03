@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 7,
-  "alternative_unavailable": 5,
-  "checked_at": "2026-12-02T21:38:41.914933+00:00",
+  "alternative_count": 11,
+  "alternative_unavailable": 1,
+  "checked_at": "2026-12-03T15:51:47.595696+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -158,11 +158,11 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-01T03:50:24.699193+00:00",
+    "evaluated_at": "2026-12-03T10:39:18.914544+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
-      "SHFE_copper_warrant": "OBSERVED",
+      "SHFE_copper_warrant": "UNAVAILABLE",
       "TBF3_TFF": "NO_CURRENT_COT_SERIES",
       "issuer_USO": "OBSERVED",
       "issuer_CPER": "OBSERVED",
@@ -171,14 +171,15 @@
       "ALFRED": "OBSERVED_DATE_VINTAGE",
       "WTI_CLOSE_PAIR": "OBSERVED_DELAYED_CLOSE_PAIR",
       "TBILL_AUCTION": "OBSERVED_AUCTION_CONTEXT",
-      "TREASURY_REAL_YIELD": "OBSERVED_CURRENT_PUBLICATION",
-      "WTI_USL_PAIR": "UNAVAILABLE",
+      "TREASURY_REAL_YIELD": "UNAVAILABLE",
+      "WTI_USL_PAIR": "OBSERVED_ISSUER_VALUATION_PAIR",
       "TBF3": "NO_CURRENT_COT_SERIES",
       "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
     },
     "errors": {
+      "SHFE_copper_warrant": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261202/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>",
       "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
-      "WTI_USL_PAIR": "ValueError: USL stale or unfinished session"
+      "TREASURY_REAL_YIELD": "HTTPError: HTTP Error 404: Not Found"
     },
     "scope": "RESEARCH_ONLY_NOT_PRODUCTION_CONFIRMATION"
   },
