@@ -4,10 +4,10 @@ on:
     - cron: '27 6 * * *'
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ['scripts/repo_guardian.py', 'scripts/resource_probe.py', 'scripts/test_repo_guardian.py', '.github/workflows/repository_guardian.yml']
+    branches: [main, 'fix/guardian-*']
+    paths: ['requirements-research.txt', 'scripts/repo_guardian.py', 'scripts/resource_probe.py', 'scripts/test_repo_guardian.py', '.github/workflows/repository_guardian.yml']
   pull_request:
-    paths: ['scripts/repo_guardian.py', 'scripts/resource_probe.py', 'scripts/test_repo_guardian.py', '.github/workflows/repository_guardian.yml']
+    paths: ['requirements-research.txt', 'scripts/repo_guardian.py', 'scripts/resource_probe.py', 'scripts/test_repo_guardian.py', '.github/workflows/repository_guardian.yml']
 permissions:
   contents: read
 concurrency:
@@ -28,7 +28,7 @@ jobs:
         continue-on-error: true
         run: python3 scripts/resource_probe.py start
       - run: python3 scripts/test_repo_guardian.py
-      - run: python3 -m pip install exchange-calendars==4.13.1 pandas==2.2.3
+      - run: python3 -m pip install -r requirements-research.txt
       - run: python3 -m unittest -q
       - name: Report runner capacity
         if: always()
