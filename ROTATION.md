@@ -100,9 +100,9 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
-|SPY|PWD_DAILY_ROUNDED|2026-12-01|-5900000000.0|21|BEKLE · yuvarlanmış alternatif gözlem|
-|QQQ|PWD_DAILY_ROUNDED|2026-12-01|-3800000000.0|21|BEKLE · yuvarlanmış alternatif gözlem|
-|DIA|PWD_DAILY_ROUNDED|2026-12-01|457700000.0|21|BEKLE · yuvarlanmış alternatif gözlem|
+|SPY|—|—|—|—|—|
+|QQQ|—|—|—|—|—|
+|DIA|—|—|—|—|—|
 |IWM|ISHARES_HISTORY|2026-12-02|-927359013.0999999|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SGOV|ISHARES_HISTORY|2026-12-02|1887841987.6|1639|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SHY|ISHARES_HISTORY|2026-12-02|-8109473.699999999|6131|BEKLE · resmî pay/NAV kaynaklı akış tahmini|

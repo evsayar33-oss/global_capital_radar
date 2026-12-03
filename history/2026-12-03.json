@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T19:54:32.306001+00:00",
+  "as_of": "2026-12-03T22:13:15.735694+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -422,14 +422,14 @@
       "source_series": "T5YIE",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-02",
-      "value": 2.19,
+      "period": "2026-12-03",
+      "value": 2.15,
       "changes": {
-        "1G": -1.0,
-        "1H": 6.0,
-        "1A": -20.0,
-        "3A": -16.0,
-        "1Y": -11.0
+        "1G": -4.0,
+        "1H": 2.0,
+        "1A": -24.0,
+        "3A": -22.0,
+        "1Y": -14.0
       },
       "stale": false
     },
@@ -443,14 +443,14 @@
       "source_series": "DGS2",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-01",
-      "value": 4.84,
+      "period": "2026-12-02",
+      "value": 4.86,
       "changes": {
-        "1G": 10.0,
-        "1H": 21.0,
-        "1A": 28.0,
-        "3A": 45.0,
-        "1Y": 130.0
+        "1G": 2.0,
+        "1H": 25.0,
+        "1A": 27.0,
+        "3A": 47.0,
+        "1Y": 135.0
       },
       "stale": false
     },
@@ -464,14 +464,14 @@
       "source_series": "DFII10",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-01",
-      "value": 2.88,
+      "period": "2026-12-02",
+      "value": 2.91,
       "changes": {
-        "1G": 10.0,
-        "1H": 9.0,
-        "1A": 28.0,
-        "3A": 44.0,
-        "1Y": 103.0
+        "1G": 3.0,
+        "1H": 18.0,
+        "1A": 29.0,
+        "3A": 46.0,
+        "1Y": 106.0
       },
       "stale": false
     },
@@ -485,7 +485,7 @@
       "source_series": "DFF",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-01",
+      "period": "2026-12-02",
       "value": 3.89,
       "changes": {
         "1G": 0.0,
@@ -721,13 +721,13 @@
       "contract": "ZQF27.CBT",
       "target": "2027-01-01",
       "period": "2026-12-03",
-      "value": 4.1699981689453125,
+      "value": 4.1750030517578125,
       "changes": {
-        "1G": -0.5005,
-        "1H": 2.9999,
-        "1A": 8.4999,
-        "3A": 20.9999,
-        "1Y": 118.9995
+        "1G": 0.0,
+        "1H": 3.5004,
+        "1A": 9.0004,
+        "3A": 21.5004,
+        "1Y": 119.5
       },
       "stale": false
     },
