@@ -1,1 +1,209 @@
-{}
+{
+  "SPY/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": 5.319435771993897,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": "BEKLE",
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "BEKLE",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ],
+  "QQQ/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": 8.214635961852569,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": null,
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "BEKLE",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ],
+  "DIA/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": 4.4056035929072035,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": "BEKLE",
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "BEKLE",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ],
+  "IWM/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": 5.468102007629705,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": "BEKLE",
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "ALIM ADAYI",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ],
+  "SHY/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": -0.47381361502824015,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": "BEKLE",
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "BEKLE",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ],
+  "GLD/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": 5.719860117659703,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": "BEKLE",
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "BEKLE",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ],
+  "SLV/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": 14.465129804168363,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": "BEKLE",
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "BEKLE",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ],
+  "IBIT/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": 2.8342878299636443,
+      "methods": {
+        "M00_flow_position": "AZALTMA ADAYI",
+        "M01_raw_percentile": "AZALTMA ADAYI",
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "AZALTMA ADAYI",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ],
+  "ETHA/1H": [
+    {
+      "day": "2026-11-24",
+      "end": "2026-12-02",
+      "source": "2026-11-20",
+      "excess_pp": 2.660258517761327,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": "BEKLE",
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "AZALTMA ADAYI",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
+  ]
+}
