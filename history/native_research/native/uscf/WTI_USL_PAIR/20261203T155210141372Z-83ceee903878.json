@@ -1,0 +1,31 @@
+{
+  "status": "OBSERVED_ISSUER_VALUATION_PAIR",
+  "source": "USCF USL published holdings",
+  "source_url": "https://www.uscfinvestments.com/holdings/usl",
+  "source_date": "2026-12-02",
+  "front_contract": {
+    "contract": "CLF27.NYM",
+    "delivery_month": "2027-01",
+    "contracts": 48,
+    "valuation_usd_per_barrel": 86.99,
+    "market_value_usd": 4175520.0
+  },
+  "next_contract": {
+    "contract": "CLG27.NYM",
+    "delivery_month": "2027-02",
+    "contracts": 47,
+    "valuation_usd_per_barrel": 85.81,
+    "market_value_usd": 4033070.0
+  },
+  "front_valuation_usd_per_barrel": 86.99,
+  "next_valuation_usd_per_barrel": 85.81,
+  "front_minus_next_usd_per_barrel": 1.1799999999999926,
+  "official_settlement_verified": false,
+  "roll_calendar_verified": false,
+  "role": "ISSUER_VALUATION_CONTEXT_ONLY",
+  "production_proxy_allowed": false,
+  "source_sha256": "8523292ab5fee47af8be109606f2879986213db1c8f344224ac832a3489bb07e",
+  "transport": "RENDERED_HTTP_200",
+  "first_seen_at": "2026-12-03T15:52:10.141372+00:00",
+  "source_digest": "5da1a00f76c2a097bc6d6fa9b8912ba08d7ee6559a7eb177eb3af81e93078c10"
+}

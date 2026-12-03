@@ -510,12 +510,12 @@
         "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.04324511330219272,
-    "quoted_spread_bps": 0.01881278177992334,
+    "basis_pct": -0.05004454514458967,
+    "quoted_spread_bps": 0.018339521393243317,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-03T10:39:23.077000+00:00",
+    "basis_asof": "2026-12-03T15:52:18.260000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-03T10:39:24.118000+00:00",
+    "quote_asof": "2026-12-03T15:52:18.230000+00:00",
     "spread_status": "OBSERVED"
   },
   "ETH": {
@@ -1029,18 +1029,26 @@
         "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.04118346908625892,
-    "quoted_spread_bps": 0.06540757092776243,
+    "basis_pct": -0.06227386801676005,
+    "quoted_spread_bps": 0.06231209010322562,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-03T10:39:24.081000+00:00",
+    "basis_asof": "2026-12-03T15:52:18.096000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-03T10:39:23.822000+00:00",
+    "quote_asof": "2026-12-03T15:52:17.963000+00:00",
     "spread_status": "OBSERVED"
   },
   "SHFE_copper_warrant": {
-    "status": "UNAVAILABLE",
+    "status": "OBSERVED",
     "source": "SHFE",
-    "error": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261202/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>"
+    "source_date": "2026-12-03",
+    "units": "metric tonnes",
+    "on_warrant_tonnes": 2020,
+    "change_tonnes": 0,
+    "regions": 4,
+    "scope": "SHFE copper warrants only; not COMEX inventories",
+    "source_sha256": "c06d62fc74e0c85fc49fd63fe7b41184b403dfbc5911846958c4b5521d590e21",
+    "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261203&query_params=dailystock",
+    "transport": "RENDERED_HTTP_200"
   },
   "TBF3_TFF": {
     "status": "NO_CURRENT_COT_SERIES",
@@ -1079,10 +1087,10 @@
     "calculated_aum_usd": 1870950006.3100002,
     "source_url": "https://www.uscfinvestments.com/uso",
     "publication_intraday_verified": false,
-    "source_sha256": "e85c76b0ac569d4744cd530eea4751bad83bec2a0953cf584283c3fc47f7baf1",
+    "source_sha256": "77091f821e1c0715b974fcd793cbc775571f7a9d56942ed9d71abf20ff677de0",
     "transport": "RENDERED_HTTP_200",
     "net_created_shares": -500000,
-    "creation_source_sha256": "d97a2ba43aecc7611216a3ddecd01c4e520d1ed1c97d4137aeea6d27dc174fab",
+    "creation_source_sha256": "e77d7ad3e6a61608fa842cfc370a5dd0dc6c1427d523bef96747915413054cfb",
     "creation_status": "OBSERVED",
     "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
     "creation_transport": "RENDERED_HTTP_200",
@@ -1104,7 +1112,7 @@
     "calculated_aum_usd": 498167999.99999994,
     "source_url": "https://www.uscfinvestments.com/cper",
     "publication_intraday_verified": false,
-    "source_sha256": "b67beadf45d2592430ef7a2a014b55ed66f310df855f40dec93078c6e0b70a6a",
+    "source_sha256": "f82e19b49e23fba89be3f8f1d1e0e2ad7d3e241a87726133511e4abfe4d9285b",
     "transport": "RENDERED_HTTP_200",
     "creation_status": "UNAVAILABLE",
     "creation_error": "creation dated observation missing",
@@ -1127,7 +1135,7 @@
     "flow_eligible": false,
     "source_url": "https://www.invesco.com/qqq-etf/en/about.html",
     "publication_intraday_verified": false,
-    "source_sha256": "6609cc46bacace43b45abb31747fece2fdbc3794ada9ca8d09b27c2308a6160e",
+    "source_sha256": "4acf0084b0280ae1f00b4acfe36fe17ab2427be93f6c105fba84e1d3f4a664fd",
     "transport": "RENDERED_HTTP_200",
     "adjacent_creation_estimate_usd": null
   },
@@ -2794,13 +2802,13 @@
       "contract": "CLF27.NYM",
       "delivery_month": "2027-01",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-      "source_sha256": "5950f7e170128f7c9c839abd314d12dc0672269d41200b15544891bbcccb13c3"
+      "source_sha256": "e4ddd3c227c915216fbf95e2c49c5cbb8ccc93bc88b12a68daeae5a0641c55ca"
     },
     "next_contract": {
       "contract": "CLG27.NYM",
       "delivery_month": "2027-02",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-      "source_sha256": "aec6c837ff76b9d55ed560d064205234eb9c3504406f94ce9ec53b4760854a64"
+      "source_sha256": "2cd5416f948815ce2f13a20dadf8ecdffd01f1c16abc3785ce164751646857fd"
     },
     "front_close_usd_per_barrel": 86.98999786376953,
     "next_close_usd_per_barrel": 85.80999755859375,
@@ -2858,7 +2866,7 @@
     "roll_calendar_verified": false,
     "role": "ISSUER_VALUATION_CONTEXT_ONLY",
     "production_proxy_allowed": false,
-    "source_sha256": "bc7a6b594ccd5e55767ceaab1b5d1301a21ed70d49c80781bbb04a80112904b7",
+    "source_sha256": "8523292ab5fee47af8be109606f2879986213db1c8f344224ac832a3489bb07e",
     "transport": "RENDERED_HTTP_200"
   },
   "TBF3": {
