@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 11,
-  "alternative_unavailable": 1,
-  "checked_at": "2026-12-04T13:34:31.492224+00:00",
+  "alternative_count": 7,
+  "alternative_unavailable": 5,
+  "checked_at": "2026-12-04T21:29:15.644675+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -16,7 +16,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "QQQ",
@@ -25,7 +25,7 @@
       "cached": false,
       "stale": false,
       "missing_horizons": [],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "DIA",
@@ -39,7 +39,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "IWM",
@@ -53,7 +53,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "SGOV",
@@ -81,7 +81,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "GLD",
@@ -95,7 +95,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "SLV",
@@ -104,7 +104,7 @@
       "cached": false,
       "stale": false,
       "missing_horizons": [],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "CPER",
@@ -113,7 +113,7 @@
       "cached": false,
       "stale": false,
       "missing_horizons": [],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "USO",
@@ -122,7 +122,7 @@
       "cached": false,
       "stale": false,
       "missing_horizons": [],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "IBIT",
@@ -133,7 +133,7 @@
       "missing_horizons": [
         "1Y"
       ],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     },
     {
       "asset": "ETHA",
@@ -147,7 +147,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-24"
+      "cot_date": "2026-12-01"
     }
   ],
   "open_integrations": [
@@ -191,17 +191,17 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": "PWD_DAILY_ROUNDED",
-        "research_only_date": "2026-12-02",
+        "research_only_provider": null,
+        "research_only_date": null,
         "last_stale_provider": "ETFIQ_HISTORY",
-        "last_stale_date": "2026-12-01"
+        "last_stale_date": "2026-12-02"
       },
       "QQQ": {
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": "PWD_DAILY_ROUNDED",
-        "research_only_date": "2026-12-02",
+        "research_only_provider": null,
+        "research_only_date": null,
         "last_stale_provider": null,
         "last_stale_date": null
       },
@@ -209,10 +209,10 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": "PWD_DAILY_ROUNDED",
-        "research_only_date": "2026-12-02",
+        "research_only_provider": null,
+        "research_only_date": null,
         "last_stale_provider": "ETFIQ_HISTORY",
-        "last_stale_date": "2026-12-01"
+        "last_stale_date": "2026-12-02"
       },
       "IWM": {
         "causes": [
@@ -220,8 +220,8 @@
         ],
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-03",
-        "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-02"
       },
       "SGOV": {
         "causes": [
@@ -230,7 +230,7 @@
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-03",
         "last_stale_provider": "ETFIQ_HISTORY",
-        "last_stale_date": "2026-12-01"
+        "last_stale_date": "2026-12-02"
       },
       "SHY": {
         "causes": [
@@ -238,8 +238,8 @@
         ],
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-03",
-        "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-02"
       },
       "GLD": {
         "causes": [
@@ -247,8 +247,8 @@
         ],
         "research_only_provider": "SPDR_GOLD_HISTORY",
         "research_only_date": "2026-12-03",
-        "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-02"
       },
       "SLV": {
         "causes": [
@@ -256,8 +256,8 @@
         ],
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-03",
-        "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-02"
       },
       "CPER": {
         "causes": [
@@ -272,10 +272,10 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_HISTORY",
-        "research_only_date": "2026-12-02",
-        "last_stale_provider": null,
-        "last_stale_date": null
+        "research_only_provider": null,
+        "research_only_date": null,
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-02"
       },
       "IBIT": {
         "causes": [
@@ -283,8 +283,8 @@
         ],
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-03",
-        "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-02"
       },
       "ETHA": {
         "causes": [
@@ -292,8 +292,8 @@
         ],
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-03",
-        "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-02"
       }
     }
   }
