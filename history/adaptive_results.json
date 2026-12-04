@@ -1,6 +1,6 @@
 {
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-04T09:40:48.884195+00:00",
+  "evaluated_at": "2026-12-04T11:37:24.746321+00:00",
   "cost_assumptions_pp": [
     0.1,
     0.3,
@@ -50273,7 +50273,7 @@
       }
     }
   },
-  "alternative_evaluated_at": "2026-12-04T09:40:48.884205+00:00",
+  "alternative_evaluated_at": "2026-12-04T11:37:24.746336+00:00",
   "exploratory_current_vintage": {},
   "promotion": "SHADOW_ONLY_NO_PRODUCTION_CHANGE",
   "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method."
