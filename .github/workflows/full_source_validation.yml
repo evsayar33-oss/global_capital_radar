@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m pip install xlrd==2.0.2
+      - run: python -m pip install -r requirements.txt -r requirements-research.txt
       - run: python -m unittest -v
   live_acceptance:
     runs-on: ubuntu-24.04
@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: |
-          python -m pip install xlrd==2.0.2 playwright==1.56.0
+          python -m pip install -r requirements-research.txt playwright==1.56.0
           python -m playwright install --with-deps chromium
           command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
           date -u +'%Y-%m-%dT%H:%M:%S+00:00' > "$RUNNER_TEMP/started"
@@ -70,6 +70,10 @@ jobs:
         id: evaluation
         continue-on-error: true
         run: python evaluate_rotation.py
+      - name: Actual alternative-only evaluation (no production writes)
+        id: alternative_evaluation
+        continue-on-error: true
+        run: python evaluate_rotation.py --alternative-only
       - name: Actual validation
         id: validation
         continue-on-error: true
@@ -99,4 +103,5 @@ jobs:
           test '${{ steps.macro.outcome }}' = success
           test '${{ steps.rotation.outcome }}' = success
           test '${{ steps.evaluation.outcome }}' = success
+          test '${{ steps.alternative_evaluation.outcome }}' = success
           test '${{ steps.validation.outcome }}' = success
