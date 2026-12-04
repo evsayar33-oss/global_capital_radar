@@ -137,7 +137,7 @@ def issuer_history(root,symbol,today,calendar,now):
     return observed(symbol,"USCF_CREATION",raw,today,calendar,
                     dict(provenance[max(raw)],source="USCF",units="USD",
                          estimate_basis="published net created shares times same-date rounded NAV",
-                         publication_intraday_verified=False))
+                         publication_intraday_verified=False),retain_stale=True)
 
 def enrich_matching_daily(candidates):
     """Same ETFIQ publisher, exact day and flow; no cross-provider stitching."""

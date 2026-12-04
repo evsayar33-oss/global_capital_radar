@@ -168,3 +168,37 @@ class HorizonRecoveryTests(unittest.TestCase):
         self.assertEqual(len(result["assets"]["QQQ"]["candidates"]),2)
         self.assertNotIn("1A",missing_horizons(result["assets"]["QQQ"]["candidates"]))
 
+
+class BlockedPrimaryTests(unittest.TestCase):
+    def test_exact_issuer_reference_is_kept_but_never_selected_when_stale(self):
+        calendar=[date(2026,11,30),date(2026,12,1),date(2026,12,2),date(2026,12,3)]
+        today=date(2026,12,4)
+        now=datetime(2026,12,4,8,tzinfo=timezone.utc)
+        record=dict(status="OBSERVED",creation_status="OBSERVED",symbol="CPER",upstream_id="USCF",
+            shares_precision="exact_integer",source_date="2026-11-30",
+            first_seen_at="2026-12-01T04:00:00+00:00",net_created_shares=50000,
+            nav_usd=32.92,estimated_creation_usd=1646000)
+        with tempfile.TemporaryDirectory() as td:
+            p=Path(td)/"history/native_research/issuer_snapshots"
+            p.mkdir(parents=True)
+            (p/"CPER.json").write_text(json.dumps({"2026-11-30":record}))
+            r=issuer_history(Path(td),"CPER",today,calendar,now)
+        self.assertEqual(r["status"],"STALE_REFERENCE")
+        self.assertEqual(r["flow_asof"],"2026-11-30")
+        self.assertEqual(r["daily_flow_usd"],1646000)
+        self.assertEqual(r["horizons"],{})
+        self.assertIsNone(choose([r]))
+
+    def test_quality_keeps_distinct_http_failure_and_alternative_status(self):
+        from validation import flow_quality
+        checks=[dict(asset="CPER",source_error="HTTP Error 403: Forbidden",cached=False,stale=False),
+                dict(asset="SPY",source_error="HTTP Error 403: Forbidden",cached=False,stale=False),
+                dict(asset="GLD",source_error=None,cached=False,stale=False)]
+        alternate={"assets":{"CPER":{"selected":None,"stale_reference":{"provider":"USCF_CREATION","flow_asof":"2026-11-30"}},
+                             "SPY":{"selected":{"provider":"PWD_DAILY_ROUNDED","flow_asof":"2026-12-02"}}}}
+        out=flow_quality(checks,alternate)
+        self.assertEqual(out["primary_blocked_count"],2)
+        self.assertEqual(out["primary_blocked_assets"]["CPER"]["causes"],["PRIMARY_HTTP_403"])
+        self.assertIsNone(out["primary_blocked_assets"]["CPER"]["research_only_provider"])
+        self.assertEqual(out["primary_blocked_assets"]["CPER"]["last_stale_date"],"2026-11-30")
+        self.assertEqual(out["primary_blocked_assets"]["SPY"]["research_only_provider"],"PWD_DAILY_ROUNDED")
