@@ -1,8 +1,8 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-04T17:33:30.263961+00:00",
+  "observed_at": "2026-12-04T20:14:16.893188+00:00",
   "metrics": {
-    "repository_bytes": 1303552,
+    "repository_bytes": 1346560,
     "cache_bytes": 0,
     "artifact_bytes": 202705,
     "artifact_count": 21,
@@ -25,6 +25,7 @@
   "archive_candidates": 0,
   "archive_pending": 0,
   "workflow_states": {
+    ".github/workflows/critical_incidents.yml": "active",
     ".github/workflows/dashboard_ci.yml": "active",
     ".github/workflows/direct_macro_smoke.yml": "active",
     ".github/workflows/filing_history.yml": "active",
