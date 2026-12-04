@@ -7,7 +7,7 @@ import json
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,datetime,timedelta,timezone
 from zoneinfo import ZoneInfo
-from horizons import analyze
+from horizons import analyze, describe, robust_flow
 from secondary_sources import number,parse_etfiq,ETFIQ_URL
 
 WAIT="BEKLE · alternatif kaynak araştırma aşamasında"
@@ -25,7 +25,7 @@ def suffix(raw,calendar):
         days.append(d)
     return {d:raw[d] for d in sorted(days)}
 
-def observed(symbol,provider,raw,today,calendar,meta,aum=None,*,retain_stale=False):
+def observed(symbol,provider,raw,today,calendar,meta,aum=None,*,retain_stale=False,aum_history=None):
     if not raw:raise ValueError("no source-native observations")
     if max(raw)>today or max(raw) not in calendar:
         raise ValueError("source data future or off calendar")
@@ -38,10 +38,37 @@ def observed(symbol,provider,raw,today,calendar,meta,aum=None,*,retain_stale=Fal
     if not all(number(v) for v in raw.values()):raise ValueError("nonfinite source flow")
     days=sorted(raw);end=days[-1]
     h=analyze(raw,days,1e-6) if len(days)>=5 else {}
-    # No normalized flow feature when the source lacks an exact beginning AUM.
-    for v in h.values():
+    from flow_metrics import daily_window
+    for key in ("1H","1A","3A","1Y"):
+        extra=daily_window(raw,calendar,end,key)
+        if extra:
+            current=h.setdefault(key,dict(strength="Geçmiş yetersiz",magnitude_percentile=None,reference_count=0))
+            old=current.get("net_usd_m")
+            if old is None or abs(old-extra["net_usd_m"])<=0.001:
+                current.update(extra)
+    # Same frozen statistical formulas as the primary research method, but
+    # computed exclusively from this provider's contiguous source-native flow
+    # and same-provider AUM. Never fill a primary gap with another vintage.
+    from adaptive_flow import features, candidates, VERSION, PERIODS
+    import hashlib
+    native_aum={d:v/1e6 for d,v in (aum_history or {}).items() if d<=end and number(v) and v>0}
+    scaled={d:v/1e6 for d,v in raw.items()}
+    source_digest=hashlib.sha256(json.dumps({"flows":[[str(d),raw[d]] for d in days],"aum":[[str(d),native_aum[d]] for d in sorted(native_aum)]},separators=(',',':'),allow_nan=False).encode()).hexdigest()
+    for key,v in h.items():
         v["action"]=WAIT
-    return dict(status="STALE_REFERENCE" if stale else "OBSERVED",symbol=symbol,provider=provider,
+        if stale or key not in PERIODS:continue
+        f=features(scaled,days,native_aum,sorted(native_aum),end,key)
+        if f:
+            # The calendar-aligned raw sum must agree with the reported total.
+            if number(v.get("net_usd_m")) and abs(f["raw"]-v["net_usd_m"])<=.001:
+                v.update(adaptive_version=VERSION,adaptive_features=f,adaptive_methods=candidates(f),
+                         adaptive_source_digest=source_digest,adaptive_scope="SOURCE_SEPARATE_RESEARCH_ONLY")
+
+    daily_past=[raw[d] for d in days[-53:-1]]
+    daily_strength,daily_rank=describe(raw[end],daily_past)
+    return dict(daily_observation=dict(strength=daily_strength,magnitude_percentile=daily_rank,reference_count=len(daily_past),
+                                       **robust_flow(raw[end],daily_past)),
+                status="STALE_REFERENCE" if stale else "OBSERVED",symbol=symbol,provider=provider,
                 stale=stale,lag_sessions=sum(d>end for d in calendar),
                 flow_asof=str(end),daily_flow_usd=raw[end],daily_count=len(raw),
                 coverage_start=str(days[0]),coverage_end=str(end),
@@ -53,7 +80,7 @@ def etfiq_history(symbol,today,calendar,reader):
     from native_research import parse_history,FLOW_URL
     p=json.loads(reader(FLOW_URL+symbol.lower()+".json"))
     raw,aum,meta=parse_history(p,symbol,today,calendar)
-    result=observed(symbol,"ETFIQ_HISTORY",raw,today,calendar,meta,retain_stale=True)
+    result=observed(symbol,"ETFIQ_HISTORY",raw,today,calendar,meta,retain_stale=True,aum_history=aum)
     from horizons import boundary
     for key,h in result["horizons"].items():
         target=boundary(max(raw),key,1)
@@ -72,9 +99,11 @@ def etfiq_daily(symbol,today,calendar,daily):
     prior=[x for x in calendar if x<d]
     if not prior or str(max(prior))!=r.get("start_aum_date"):
         raise ValueError("daily beginning AUM date not previous session")
-    return observed(symbol,"ETFIQ_DAILY",{d:r["flow_usd"]},today,calendar,
+    result=observed(symbol,"ETFIQ_DAILY",{d:r["flow_usd"]},today,calendar,
                     dict(source="ETFIQ (etfiq.com)",source_url=ETFIQ_URL,units="USD",
                          historical_publication_time_verified=False),r["start_aum_usd"],retain_stale=True)
+    result["daily_observation"].update(flow_aum_pct=100*r["flow_usd"]/r["start_aum_usd"],aum_asof=r["start_aum_date"])
+    return result
 
 def issuer_history(root,symbol,today,calendar,now):
     # Use only first-observed dated issuer evidence, not retrospective revised values.
@@ -108,13 +137,34 @@ def issuer_history(root,symbol,today,calendar,now):
     return observed(symbol,"USCF_CREATION",raw,today,calendar,
                     dict(provenance[max(raw)],source="USCF",units="USD",
                          estimate_basis="published net created shares times same-date rounded NAV",
-                         publication_intraday_verified=False))
+                         publication_intraday_verified=False),retain_stale=True)
+
+def enrich_matching_daily(candidates):
+    """Same ETFIQ publisher, exact day and flow; no cross-provider stitching."""
+    daily=next((x for x in candidates if x.get("provider")=="ETFIQ_DAILY"),None)
+    if not daily:
+        return
+    d=daily.get("daily_observation") or {}
+    if not number(d.get("flow_aum_pct")) or not d.get("aum_asof"):
+        return
+    for h in candidates:
+        if (h.get("provider")=="ETFIQ_HISTORY" and h.get("flow_asof")==daily.get("flow_asof")
+            and h.get("daily_flow_usd")==daily.get("daily_flow_usd")):
+            h.setdefault("daily_observation",{}).update(flow_aum_pct=d["flow_aum_pct"],aum_asof=d["aum_asof"])
+
+
+def missing_horizons(candidates):
+    return {key for key in ("1H","1A","3A","1Y")
+            if not any(x.get("status")=="OBSERVED" and not x.get("stale")
+                       and number((x.get("horizons") or {}).get(key,{}).get("net_usd_m"))
+                       for x in candidates)}
+
 
 def choose(candidates):
     # Prefer the most recent observed source; at the same date prefer a
     # complete source-native history, then exact published issuer creation.
     # The non-selected observations are retained for comparison, not merged.
-    order={"ETFIQ_HISTORY":1,"ETFIQ_DAILY":0,"USCF_CREATION":2,"PWD_DAILY_ROUNDED":-1,"FARSIDE_DAILY":0}
+    order={"ETFIQ_HISTORY":1,"ETFIQ_DAILY":0,"USCF_CREATION":2,"PWD_DAILY_ROUNDED":-1,"FARSIDE_DAILY":0,"ISHARES_HISTORY":3,"SPDR_GOLD_HISTORY":3}
     candidates=[c for c in candidates if c.get("status")=="OBSERVED" and not c.get("stale")]
     return max(candidates,key=lambda x:(x["flow_asof"],x["daily_count"]>=5,
                                        order[x["provider"]])) if candidates else None
@@ -134,10 +184,17 @@ def collect(root,assets,today,calendar,reader,now):
         if daily is None:errors["ETFIQ_DAILY"]=daily_error
         else:attempt("ETFIQ_DAILY",lambda:etfiq_daily(sym,today,calendar,daily))
         if sym in ("USO","CPER"):attempt("USCF_CREATION",lambda:issuer_history(root,sym,today,calendar,now))
-        if not choose(candidates):
+        from issuer_flow_history import FUNDS, collect as issuer_collect
+        if sym in FUNDS:
+            attempt("ISHARES_HISTORY",lambda:issuer_collect(sym,today,calendar,reader))
+        if sym=="GLD":
+            from gold_flow_history import collect as gold_collect
+            attempt("SPDR_GOLD_HISTORY",lambda:gold_collect(today,calendar))
+        enrich_matching_daily(candidates)
+        if not choose(candidates) or missing_horizons(candidates):
             from public_flow_source import collect as public_collect
             attempt("PWD_DAILY_ROUNDED",lambda:public_collect(sym,today,calendar,reader))
-        if sym in ("IBIT","ETHA") and not choose(candidates):
+        if sym in ("IBIT","ETHA") and (not choose(candidates) or missing_horizons(candidates)):
             from public_flow_source import farside
             attempt("FARSIDE_DAILY",lambda:farside(sym,today,calendar,reader))
         selected=choose(candidates)
@@ -155,15 +212,32 @@ def collect(root,assets,today,calendar,reader,now):
                 alternative_count=count,unavailable_count=unavailable,stale_reference_count=stale_count,assets=result,
                 policy="NO_MIXING_NO_PRODUCTION_PROMOTION")
 
+def session_calendar(today,now):
+    # A trading calendar is not a price feed. Include only closed NYSE
+    # sessions, including early closes, and never infer missing flow values.
+    import exchange_calendars as xcals
+    import pandas as pd
+    if now.tzinfo is None or now.astimezone(NY).date()!=today:
+        raise ValueError("invalid session clock")
+    cal=xcals.get_calendar("XNYS",start=str(today-timedelta(days=25*366)),end=str(today+timedelta(days=7)))
+    # Range endpoints can be holidays/weekends, or outside the first/last
+    # actual session of a bounded calendar. Filter actual session labels.
+    first=today-timedelta(days=25*366)
+    schedule=cal.schedule
+    closes=pd.to_datetime(schedule["close"],utc=True)
+    return [label.date() for label,close in zip(schedule.index,closes,strict=True)
+            if first<=label.date()<=today and close<=pd.Timestamp(now)]
+
+
 def live(root,assets,today,reader,now):
-    from evaluate_rotation import prices
     try:
-        # Calendar only: no return/price confirmation enters flow signals.
-        bars=prices("SGOV",today-timedelta(days=850),today)
-        calendar=sorted(d for d,v in bars.items() if v)
-        return collect(root,assets,today,calendar,reader,now)
+        calendar=session_calendar(today,now)
+        report=collect(root,assets,today,calendar,reader,now)
+        report["calendar_source"]="exchange_calendars XNYS"
+        return report
     except Exception as exc:
         return dict(status="UNAVAILABLE",reason=type(exc).__name__+": "+str(exc),assets={})
+
 
 def main():
     from rotation import ASSETS
@@ -187,4 +261,5 @@ def main():
     return 0 if count>=8 and full>=8 else 1
 
 if __name__=="__main__":raise SystemExit(main())
+
 

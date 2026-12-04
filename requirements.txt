@@ -1,1 +1,2 @@
+# Streamlit deployment: UI only. Research dependencies are isolated.
 streamlit>=1.51,<2

@@ -8,6 +8,9 @@ from zoneinfo import ZoneInfo
 from adaptive_flow import BASE, BUY, REDUCE, WAIT, METHODS, ELIGIBLE, VERSION
 from horizons import PERIODS
 from radar import month
+import independent_forward
+import alternative_forward
+import synthesis_forward
 
 ROOT = Path(__file__).resolve().parent
 COSTS = (.10,.30,.50) # percentage points per round trip, assumptions
@@ -150,15 +153,41 @@ def evaluate_tracks(tracks, *, exploratory=False):
     return output
 
 
-def run(reports,series,today,replay_data,errors,*,root=ROOT):
+def update_alternative(reports,series,today,*,root=ROOT):
+    """Advance only provider-native tracks, keeping primary ledgers untouched."""
+    ledger=root/"history/adaptive_alternative_forward.json"
+    state=json.loads(ledger.read_text()) if ledger.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
+    results=alternative_forward.run(state,list(reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
+    atomic(ledger,state)
+    return results
+
+
+def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=None):
+    reports=list(reports)
     ledger=root/"history/adaptive_forward_ledger.json"
     frozen=json.loads(ledger.read_text()) if ledger.exists() else {}
     prospective=collect(reports,series,today,existing=frozen)
     atomic(ledger,prospective)
+    independent_ledger=root/"history/adaptive_independent_ledger.json"
+    independent=json.loads(independent_ledger.read_text()) if independent_ledger.exists() else {"schema":independent_forward.SCHEMA,"tracks":{}}
+    independent_results=independent_forward.advance(independent,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
+    atomic(independent_ledger,independent)
+    alternate_results=update_alternative(reports if independent_reports is None else independent_reports,series,today,root=root)
+    synthesis_ledger=root/"history/adaptive_synthesis_forward.json"
+    try:
+        combined=json.loads(synthesis_ledger.read_text()) if synthesis_ledger.exists() else {"schema":synthesis_forward.VERSION,"tracks":{}}
+        synthesis_results=synthesis_forward.advance(combined,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score)
+        atomic(synthesis_ledger,combined)
+    except Exception as exc:
+        synthesis_results={"status":"WAITING_NATIVE_RESEARCH","reason":type(exc).__name__,"paper_approved":False}
     historical=collect(replay_data,series,today,replay=True)
     report=dict(version=VERSION,evaluated_at=datetime.now(timezone.utc).isoformat(),
                 cost_assumptions_pp=list(COSTS),price_errors=errors,
                 prospective=evaluate_tracks(prospective),
+                independent_prospective=independent_results,
+                synthesis_prospective=synthesis_results,
+                alternative_source_prospective=alternate_results,
+                alternative_evaluated_at=datetime.now(timezone.utc).isoformat(),
                 exploratory_current_vintage=evaluate_tracks(historical,exploratory=True),
                 promotion="SHADOW_ONLY_NO_PRODUCTION_CHANGE",
                 note="Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.")
@@ -174,6 +203,8 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT):
         lines.append("\nNo matured V2 forward sample.")
     if not historical:
         lines.append("\nNo usable matured exploratory replay.")
+    lines.append("\nIndependent method observations (no promotion): "+str(len(independent_results))+" tracks; see history/adaptive_results.json and history/adaptive_independent_ledger.json.")
+    lines.append("\nAlternative-source independent tracks: "+str(sum(len(r) for r in alternate_results.values()))+"; provider-specific, no production approval.")
     lines.append("\nFull model coverage, scores and cost sensitivity: history/adaptive_results.json.")
     (root/"ADAPTIVE.md").write_text("\n".join(lines)+"\n")
     return report

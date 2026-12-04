@@ -30,7 +30,7 @@ SPY, QQQ, IWM ve DIA kendi endeks fonlarının talebini gösterir. SGOV kısa va
 
 ETF Database verisinden günlük net akımlar alınır. Rapor dönem içindeki akımları toplar. Son gözlem tarihi her satırda görünür. Haftalık yüzdelik, fonun son haftaki akışını önceki 52 haftalık dağılımda konumlandırır. Büyük ve küçük fonların kendi geçmişine göre olağandışı hareketi böyle incelenebilir. Açık pozisyonun yüzdesi olarak CFTC ticari olmayan net uzun pozisyonu (uzun eksi kısa) hesaplanır. Haftalık değişim yüzde puandır. Türev pozisyonu nakit akışına eklenmez. CFTC tarihi pozisyon tarihidir. Arşivdeki seen_at sistemin ilk kullanabileceği zamanı gösterir.
 
-Haftalık ve aylık nakit akışı pozitifse GİRİŞ İZLE, negatifse ÇIKIŞ İZLE. Vadeli pozisyon değişimi de aynı yöndeyse ALIM ADAYI veya AZALTMA ADAYI etiketi verilir. SGOV için vadeli teyit kullanılmaz. Çelişkili akışlar BEKLE, yetersiz veya gecikmiş veri ayrı durum üretir. Aday etiketleri ileriye dönük araştırma içindir. İşlem getirisi ve maliyet sonrası başarı henüz doğrulanmadı. Telegram ve Streamlit yayını sonraki aşamadır.
+Haftalık ve aylık nakit akışı pozitifse GİRİŞ İZLE, negatifse ÇIKIŞ İZLE. Vadeli pozisyon değişimi de aynı yöndeyse ALIM ADAYI veya AZALTMA ADAYI etiketi verilir. SGOV için vadeli teyit kullanılmaz. Çelişkili akışlar BEKLE, yetersiz veya gecikmiş veri ayrı durum üretir. Aday etiketleri ileriye dönük araştırma içindir. İşlem getirisi ve maliyet sonrası başarı henüz doğrulanmadı. Telegram ve Streamlit kaydedilen ortak varlık raporunu kullanır.
 
 Kaynaklar
 - https://etfdb.com/etf/GLD/ (diğer fonlar için her kayıtta kaynak URL bulunur)
@@ -44,7 +44,7 @@ ROTATION.md içinde 1 hafta, 1 ay, 3 ay ve 1 yıl için ayrı tablo bulunur. Mut
 ## Streamlit ve Telegram kurulumu
 Streamlit Community Cloud üzerinde repo ve main dalını seçin. Giriş dosyası streamlit_app.py. Sayfa kaydedilmiş raporu okur. Sonuçlar GitHub Actions çalıştıkça güncellenir.
 
-GitHub Settings → Secrets and variables → Actions → New repository secret altında TELEGRAM_BOT_TOKEN (BotFather tarafından verilen anahtar) ve TELEGRAM_CHAT_ID (hedef sohbetin sayısal kimliği) tanımlanır. Kişisel sohbet için önce bota /start gönderin. Ardından radar iş akışını elle çalıştırabilirsiniz. Telegram adımı bugünün varlık raporu kaydedildikten sonra vade özetini gönderir. İki secret da boşsa adımı atlar.
+GitHub Settings → Secrets and variables → Actions → New repository secret altında TELEGRAM_BOT_TOKEN (BotFather tarafından verilen anahtar) ve TELEGRAM_CHAT_ID (hedef sohbetin sayısal kimliği) tanımlanır. Kişisel sohbet için önce bota /start gönderin. Ardından radar iş akışını elle çalıştırabilirsiniz. Telegram adımı bugünün varlık raporu kaydedildikten sonra akış tarihi ve akış yönü güncellemelerini iki ayrı kısa mesaj türüyle bildirir. İki secret da boşsa adımı atlar.
 
 SGOV için en yakın vadeli araç CME 13 haftalık bono kontratı TBF3’tür. Fiyatı 100 eksi iskonto faizidir. 22 Kasım 2026 incelemesinde CFTC Legacy ve TFF Futures Only veri kümelerinin 2025 başından itibaren yayımlanan piyasa listelerinde bono kontratına ait pozisyon serisi bulunamadı. SGOV fon akışı gösterilir, pozisyon teyidi eksik kalır. Kaynak: https://www.cmegroup.com/markets/interest-rates/stirs/us-t-bill/specs.html
 
@@ -54,6 +54,37 @@ Fiyat bağlamı SGOV ile aynı kapanış tarihinde dağıtım ve bölünme düze
 
 Öncü yöntem deneyi early-v1 üç yöntemi aynı tarihlerde izler. Akış, akış + vadeli pozisyon, akışın komşu vadede sürmesi. Yeni kayıtlar karar anında dondurulur. Eski raporlara sonradan aday eklenmez. Fiyat giriş şartı değildir. Her varlık ve vadede örtüşmeyen dönemler puanlanır. BEKLE puanı sıfırdır. Toplam geçiş maliyeti 10 baz puan varsayılmıştır. En az 30 dönem gerekir. İlk dönemlerde seçilen yöntem son 10 dönemde sınanır. Son 10 dönemin en az yedisinde pozitif puan ve ortalama için yaklaşık iki standart hatalık alt sınırın pozitif olması seçim şartıdır. Bu araştırma eşikleri başarı garantisi vermez. Yıllık vadede yeterli bağımsız gözlem çok uzun sürede oluşur. history/method_selection.json seçimi kaydeder. Doğrulama yeterli olana kadar mevcut yöntem kullanılır.
 
-Telegram ilk kez güçlü giriş oluştuğunda, giriş olağanüstü seviyeye geçtiğinde veya ekonomik karar değiştiğinde bildirim gönderir. İlk kurulumda güçlü girişler gönderilir, diğer kararlar başlangıç olarak kaydedilir. Veri arızası karar değişimi bildirimi üretmez. Kaynak hataları Actions ve history/validation.json içinde görünür. API başarısından sonra gönderim durumu dosyaya kaydedilir. Ağ yanıtının kaybolduğu veya GitHub kaydının başarısız olduğu istisnalarda yeniden gönderim oluşabilir. Kapsam kontrolü tamamlanmamış kaynakları açıkça listeler.
+Telegram, her varlık ve yatırım vadesi için son başarılı bildirimin akış tarihinden daha yeni bir kaynak gözlemi bulunduğunda tek kısa liste gönderir. Biçim: `Varlık (Sembol) = YYYY-MM-DD - Giriş/Çıkış/Net sıfır - Yatırım vadesi`. Bir günde farklı vadelerin yönleri farklı olabilir; her geçerli vade ayrı satırdır. Aynı tarihli revizyon, sağlayıcı değişikliği veya eski gözlem yeni bildirim üretmez. Geçerli yeni tarih yoksa tarih mesajı gönderilmez. Veri arızaları Actions ve history/validation.json içinde görünür. Mevcut kaynak bazlı makbuz kayıtları korunur; tarih kontrolü kaynaklar arasında ortak yapılır. API başarısından sonra gönderim durumu dosyaya kaydedilir. Ağ yanıtının kaybolduğu veya GitHub kaydının başarısız olduğu istisnalarda yeniden gönderim oluşabilir.
 
-Otomatik yöntem etkinleştirme günlük değerlendirme sonunda history/method_selection.json dosyasına kaydedilir. Sonraki tarama varlık ve vade için doğrulanmış yöntemi kullanır. Seçim ve geri dönüşlerin gerekçeleri history/method_changes.json içinde tutulur. Eksik fiyat kaynağı nedeniyle önceki örneklerin hesaplanamaması mevcut seçimi silmez. Yeni yeterli değerlendirmede doğrulamayı geçemeyen yöntem için varsayılan flow_position kullanılır. Bu geçiş önceden tanımlı üç yöntem arasında gerçekleşir. Streamlit etkin yöntemi ve örnek sayısını gösterir. Karar değişirse Telegram'ın mevcut karar değişimi filtresi çalışır.
+**Akış yönü bildirimi:** Her varlık ve vade için net akışın işareti bağımsız izlenir: Giriş, Çıkış veya Net sıfır. Yön değiştiğinde ayrı bir `YENİ AKIŞ YÖNÜ GÜNCELLEMESİ` listesi gönderilir: `Varlık (Sembol) = Yatırım vadesi - Yeni yön`. Aynı tarihli geçerli yön değişikliği de bildirilir. Tutar, güç veya kaynak değişikliği yönü değiştirmiyorsa bildirim yoktur. Eksik/eski gözlem yönü sıfırlamaz. İlk geçerli gözlem başlangıç kaydıdır; daha önce gönderilmiş tarih bildirimleri başlangıç yönü için kullanılır. Yön ve tarih teslimat kayıtları ayrıdır; birinin başarısız olması diğerinin kaydını değiştirmez.
+
+Otomatik yöntem etkinleştirme günlük değerlendirme sonunda history/method_selection.json dosyasına kaydedilir. Sonraki tarama varlık ve vade için doğrulanmış yöntemi kullanır. Seçim ve geri dönüşlerin gerekçeleri history/method_changes.json içinde tutulur. Eksik fiyat kaynağı nedeniyle önceki örneklerin hesaplanamaması mevcut seçimi silmez. Yeni yeterli değerlendirmede doğrulamayı geçemeyen yöntem için varsayılan flow_position kullanılır. Bu geçiş önceden tanımlı üç yöntem arasında gerçekleşir. Streamlit etkin yöntemi ve örnek sayısını gösterir. Tek başına yöntem/karar değişikliği bildirim üretmez; tarih veya net akış yönü değişmelidir.
+
+## Temel Eaverse ortak araştırma sözleşmesi
+
+`python research_export.py <checkout-commit-sha>` salt okunur JSON üretir.
+Rotasyon, makro, tarihli yerel piyasa verisi ve bağımsız adaptif araştırma
+aynı pakette **ayrı kaynak saatleri ve içerik SHA-256** ile sağlanır. Eksik
+kaynak sıfır olarak doldurulmaz; tüketici ilk gerçek edinim zamanını ayrıca
+kaydetmelidir. Bu dışa aktarım mevcut Radar kararlarını, Telegram biçimini,
+tahmin arşivlerini veya üretim yöntemini değiştirmez. Güncel vintage veri
+geçmiş yayın saati kanıtı değildir.
+
+## Araştırma Kapsamı ve Kontrol Alanı
+
+- [ADAPTIVE.md](ADAPTIVE.md) ve `history/adaptive_results.json`: önceki sabit eşleştirilmiş değerlendirme ile yeni `independent_prospective` kayıtları ayrı.
+- `history/adaptive_independent_ledger.json`: her varlık/vade/yöntem ayrı sayaç ve bekleyen fiyat penceresi; eksik sonuç `MISSING_EXACT_WINDOW` olarak saklanır. Kaynağı henüz olmayan yöntem `WAITING_DATA`.
+- Yeni yöntem kanıtı yalnızca kayda alındığı tarihten sonraki gerçek fiyatlarla oluşur. Diğer yöntemlerin eksik fiyatları veya ilk 30 örneğe sıkışması yeni izleme dizisini engellemez. Sabit holdout ve işlem onayı değiştirilmedi.
+
+- Bağımsız yöntem kataloğu, kaynak hatası veya henüz hesaplanmamış vade olsa da gözlenen tüm varlıklar için oluşturulur. `WAITING_DATA` kaydı sonuç değildir. Aynı gün birden fazla anlık kayıt varsa son edinim kullanılır.
+
+### Kaynak bağımsız ileri araştırma
+
+`history/adaptive_alternative_forward.json` ve `alternative_source_prospective`: gerçek ETFIQ/ihraççı/diğer kaynakların kendi kesintisiz akış dizileri ve kendi tarihli AUM verileriyle aynı yüzdelik, standart/robust/EWMA z-skoru, ivme ve rejim formülleri ayrı ayrı çalışır. Eksik AUM, COT veya maliyet verisi uydurulmaz; yöntem WAITING_DATA durumunda kalır. Her sağlayıcı ayrı kayıtlanır. Kaynak ilk ediniminden sonraki fiyat penceresi kullanılır. Birincil kaynak sağlık hatası, üretim kararı ve PAPER/LIVE eşikleri değiştirilmez.
+
+
+## Araştırma kapsamı — ortak Superlab kontrolü
+
+- [Native research Actions](../../actions/workflows/native_strategy_research.yml): `research_scope.json` teknik, temel/olay, hesaplama, yön, işlem, sentez, bağımsız doğrulama ve kapasite boyutlarını ayırır. `IMPLEMENTATION_PRESENT_NOT_TEST_PROOF` gerçek test sonucu değildir.
+- Yerel veri yalnız kendi repo iş akışında; tek gerçek kaynak, sınırlı iş paketleri, mevcut guardian arşivi. PAPER ve LIVE onayından bağımsız.
+- Global: mevcut temel akış yöntemlerinin ikili/üçlü uyum, çoğunluk, karşıtlık ve ters kontrolleri; birincil akıştan bağımsız ileri SGOV-referans ölçümleri. Mevcut Telegram yönü ve seçim kapısı değişmez.

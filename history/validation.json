@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 2,
-  "alternative_unavailable": 10,
-  "checked_at": "2026-11-25T11:23:19.940329+00:00",
+  "alternative_count": 11,
+  "alternative_unavailable": 1,
+  "checked_at": "2026-12-04T09:40:48.968288+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -16,7 +16,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "QQQ",
@@ -25,7 +25,7 @@
       "cached": false,
       "stale": false,
       "missing_horizons": [],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "DIA",
@@ -39,7 +39,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "IWM",
@@ -53,7 +53,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "SGOV",
@@ -81,7 +81,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "GLD",
@@ -95,7 +95,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "SLV",
@@ -104,7 +104,7 @@
       "cached": false,
       "stale": false,
       "missing_horizons": [],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "CPER",
@@ -113,7 +113,7 @@
       "cached": false,
       "stale": false,
       "missing_horizons": [],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "USO",
@@ -122,7 +122,7 @@
       "cached": false,
       "stale": false,
       "missing_horizons": [],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "IBIT",
@@ -133,7 +133,7 @@
       "missing_horizons": [
         "1Y"
       ],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     },
     {
       "asset": "ETHA",
@@ -147,7 +147,7 @@
         "3A",
         "1Y"
       ],
-      "cot_date": "2026-11-17"
+      "cot_date": "2026-11-24"
     }
   ],
   "open_integrations": [
@@ -158,7 +158,7 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-11-24T23:00:58.390968+00:00",
+    "evaluated_at": "2026-12-03T15:52:10.141372+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
@@ -171,16 +171,130 @@
       "ALFRED": "OBSERVED_DATE_VINTAGE",
       "WTI_CLOSE_PAIR": "OBSERVED_DELAYED_CLOSE_PAIR",
       "TBILL_AUCTION": "OBSERVED_AUCTION_CONTEXT",
-      "TREASURY_REAL_YIELD": "OBSERVED_CURRENT_PUBLICATION",
+      "TREASURY_REAL_YIELD": "UNAVAILABLE",
       "WTI_USL_PAIR": "OBSERVED_ISSUER_VALUATION_PAIR",
       "TBF3": "NO_CURRENT_COT_SERIES",
       "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
     },
     "errors": {
-      "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden"
+      "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
+      "TREASURY_REAL_YIELD": "HTTPError: HTTP Error 404: Not Found"
     },
     "scope": "RESEARCH_ONLY_NOT_PRODUCTION_CONFIRMATION"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
-  "selection": "30 bağımsız örnek öncesi yöntem seçilmez"
+  "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
+  "flow_quality": {
+    "primary_blocked_count": 12,
+    "primary_blocked_assets": {
+      "SPY": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-02",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-01"
+      },
+      "QQQ": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-02",
+        "last_stale_provider": null,
+        "last_stale_date": null
+      },
+      "DIA": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-02",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-01"
+      },
+      "IWM": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "ISHARES_HISTORY",
+        "research_only_date": "2026-12-03",
+        "last_stale_provider": null,
+        "last_stale_date": null
+      },
+      "SGOV": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "ISHARES_HISTORY",
+        "research_only_date": "2026-12-03",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-01"
+      },
+      "SHY": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "ISHARES_HISTORY",
+        "research_only_date": "2026-12-03",
+        "last_stale_provider": null,
+        "last_stale_date": null
+      },
+      "GLD": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "SPDR_GOLD_HISTORY",
+        "research_only_date": "2026-12-03",
+        "last_stale_provider": null,
+        "last_stale_date": null
+      },
+      "SLV": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "ISHARES_HISTORY",
+        "research_only_date": "2026-12-03",
+        "last_stale_provider": null,
+        "last_stale_date": null
+      },
+      "CPER": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": null,
+        "research_only_date": null,
+        "last_stale_provider": "USCF_CREATION",
+        "last_stale_date": "2026-11-30"
+      },
+      "USO": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "ETFIQ_HISTORY",
+        "research_only_date": "2026-12-02",
+        "last_stale_provider": null,
+        "last_stale_date": null
+      },
+      "IBIT": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "ISHARES_HISTORY",
+        "research_only_date": "2026-12-03",
+        "last_stale_provider": null,
+        "last_stale_date": null
+      },
+      "ETHA": {
+        "causes": [
+          "PRIMARY_HTTP_403"
+        ],
+        "research_only_provider": "ISHARES_HISTORY",
+        "research_only_date": "2026-12-03",
+        "last_stale_provider": null,
+        "last_stale_date": null
+      }
+    }
+  }
 }

@@ -101,3 +101,104 @@ class StaleReferenceTests(unittest.TestCase):
         with patch('native_research.parse_history',return_value=(raw,{date(2026,11,16):100000000},{})):
             r=flow_continuity.etfiq_history('SPY',date(2026,11,25),calendar,lambda url:'{}')
         self.assertNotIn('flow_aum_pct',r['horizons']['1H'])
+
+
+class SessionCalendarTests(unittest.TestCase):
+    def test_no_price_dependency_and_early_close(self):
+        from flow_continuity import session_calendar,live
+        today=date(2026,11,27)
+        before=datetime(2026,11,27,17,59,tzinfo=timezone.utc)
+        after=datetime(2026,11,27,18,1,tzinfo=timezone.utc)
+        self.assertEqual(session_calendar(today,before)[-1],date(2026,11,25))
+        self.assertEqual(session_calendar(today,after)[-1],today)
+        self.assertNotIn(date(2026,11,26),session_calendar(today,after))
+        with patch("evaluate_rotation.prices",side_effect=RuntimeError("HTTP 429")), \
+             patch("flow_continuity.collect",return_value={"assets":{}}) as collect_mock:
+            result=live(Path("."),[],today,lambda url:"{}",after)
+        self.assertEqual(result["calendar_source"],"exchange_calendars XNYS")
+        self.assertEqual(collect_mock.call_args.args[3][-1],today)
+
+    def test_non_session_bounds_and_weekend(self):
+        from flow_continuity import session_calendar
+        today=date(2026,11,29)
+        now=datetime(2026,11,29,14,tzinfo=timezone.utc)
+        sessions=session_calendar(today,now)
+        self.assertEqual(sessions[-1],date(2026,11,27))
+        self.assertTrue(all(d.weekday()<5 for d in sessions))
+        self.assertGreaterEqual(sessions[0],today-timedelta(days=25*366))
+
+    def test_regular_close_boundary(self):
+        from flow_continuity import session_calendar
+        today=date(2026,11,25)
+        self.assertEqual(session_calendar(today,datetime(2026,11,25,20,59,tzinfo=timezone.utc))[-1],
+                         date(2026,11,24))
+        self.assertEqual(session_calendar(today,datetime(2026,11,25,21,1,tzinfo=timezone.utc))[-1],today)
+
+
+class HorizonRecoveryTests(unittest.TestCase):
+    def test_daily_aum_same_source_exact_match_only(self):
+        from flow_continuity import enrich_matching_daily
+        today=date(2026,11,24)
+        days=[date(2026,11,d) for d in (16,17,18,19,20,23)]
+        daily=etfiq_daily("SPY",today,days,{"source_date":"2026-11-23","funds":{"SPY":{
+            "status":"OBSERVED","flow_usd":-20,"start_aum_usd":1000,"start_aum_date":"2026-11-20"}}})
+        self.assertEqual(daily["daily_observation"]["flow_aum_pct"],-2)
+        history=observed("SPY","ETFIQ_HISTORY",{d:-20 for d in days},today,days,{})
+        other=dict(history,provider="OTHER",daily_observation={})
+        mismatch=dict(history,daily_flow_usd=-21,daily_observation={})
+        enrich_matching_daily([daily,history,other,mismatch])
+        self.assertEqual(history["daily_observation"]["flow_aum_pct"],-2)
+        self.assertEqual(history["daily_observation"]["aum_asof"],"2026-11-20")
+        self.assertNotIn("flow_aum_pct",other["daily_observation"])
+        self.assertNotIn("flow_aum_pct",mismatch["daily_observation"])
+
+    def test_short_history_still_attempts_independent_source(self):
+        from flow_continuity import missing_horizons
+        day=date(2026,11,23)
+        days=[date(2026,11,d) for d in (16,17,18,19,20,23)]
+        current=observed("QQQ","ETFIQ_HISTORY",{d:100 for d in days},day,days,{})
+        alternate=dict(current,provider="PWD_DAILY_ROUNDED",
+                       horizons={"1A":{"net_usd_m":123}})
+        self.assertIn("1A",missing_horizons([current]))
+        with patch("flow_continuity.etfiq_history",return_value=current), \
+             patch("public_flow_source.collect",return_value=alternate) as fallback:
+            result=collect(Path("."),[{"symbol":"QQQ","error":"403"}],day,days,
+                           lambda _:"{}",datetime(2026,11,23,23,tzinfo=timezone.utc))
+        fallback.assert_called_once()
+        self.assertEqual(len(result["assets"]["QQQ"]["candidates"]),2)
+        self.assertNotIn("1A",missing_horizons(result["assets"]["QQQ"]["candidates"]))
+
+
+class BlockedPrimaryTests(unittest.TestCase):
+    def test_exact_issuer_reference_is_kept_but_never_selected_when_stale(self):
+        calendar=[date(2026,11,30),date(2026,12,1),date(2026,12,2),date(2026,12,3)]
+        today=date(2026,12,4)
+        now=datetime(2026,12,4,8,tzinfo=timezone.utc)
+        record=dict(status="OBSERVED",creation_status="OBSERVED",symbol="CPER",upstream_id="USCF",
+            shares_precision="exact_integer",source_date="2026-11-30",
+            first_seen_at="2026-12-01T04:00:00+00:00",net_created_shares=50000,
+            nav_usd=32.92,estimated_creation_usd=1646000)
+        with tempfile.TemporaryDirectory() as td:
+            p=Path(td)/"history/native_research/issuer_snapshots"
+            p.mkdir(parents=True)
+            (p/"CPER.json").write_text(json.dumps({"2026-11-30":record}))
+            r=issuer_history(Path(td),"CPER",today,calendar,now)
+        self.assertEqual(r["status"],"STALE_REFERENCE")
+        self.assertEqual(r["flow_asof"],"2026-11-30")
+        self.assertEqual(r["daily_flow_usd"],1646000)
+        self.assertEqual(r["horizons"],{})
+        self.assertIsNone(choose([r]))
+
+    def test_quality_keeps_distinct_http_failure_and_alternative_status(self):
+        from validation import flow_quality
+        checks=[dict(asset="CPER",source_error="HTTP Error 403: Forbidden",cached=False,stale=False),
+                dict(asset="SPY",source_error="HTTP Error 403: Forbidden",cached=False,stale=False),
+                dict(asset="GLD",source_error=None,cached=False,stale=False)]
+        alternate={"assets":{"CPER":{"selected":None,"stale_reference":{"provider":"USCF_CREATION","flow_asof":"2026-11-30"}},
+                             "SPY":{"selected":{"provider":"PWD_DAILY_ROUNDED","flow_asof":"2026-12-02"}}}}
+        out=flow_quality(checks,alternate)
+        self.assertEqual(out["primary_blocked_count"],2)
+        self.assertEqual(out["primary_blocked_assets"]["CPER"]["causes"],["PRIMARY_HTTP_403"])
+        self.assertIsNone(out["primary_blocked_assets"]["CPER"]["research_only_provider"])
+        self.assertEqual(out["primary_blocked_assets"]["CPER"]["last_stale_date"],"2026-11-30")
+        self.assertEqual(out["primary_blocked_assets"]["SPY"]["research_only_provider"],"PWD_DAILY_ROUNDED")

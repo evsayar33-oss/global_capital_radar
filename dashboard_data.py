@@ -161,3 +161,65 @@ def rotation_rows(assets, key, expired=False):
                      "Etkin yöntem":"Devre dışı · kaynak kullanılamıyor" if any(asset.get(k) for k in ("error","stale","cached_source")) else h.get("selected_method") or "Varsayılan · doğrulama sürüyor","Yöntem örnek sayısı":h.get("method_samples"),
                      "Karar":"BEKLE · rapor eski" if expired else h.get("action","BEKLE"),"Akış tarihi":asset.get("flow_asof"),"Vadeli tarih":h.get("cot_end") or asset.get("cot_asof"),"CFTC pozisyon farkı (puan)":h.get("cot_change_pp"),"Birincil kaynak hatası":asset.get("error"),"Fiyat tarihi":asset.get("price_asof"),"Eksik veri açıklaması":missing_reason(asset,h)})
     return rows
+
+
+def expectation_rows(expectations):
+    """Project year-keyed forecasts without inventing a scalar or a date."""
+    rows = []
+    for name, item in expectations.items():
+        status = "Kaynak hatası" if item.get("error") else "Eski" if item.get("stale") else "Gözlem"
+        years = {k: v for k, v in item.items() if re.fullmatch(r"\d{4}", k)}
+        archive = item.get("archived_forecast") or {}
+        if years or archive:
+            for year, value in sorted(years.items()):
+                rows.append({"Gösterge": name, "Dönem": year, "Değer": value,
+                             "Durum": status, "Hata": item.get("error"), "Kaynak": item.get("source")})
+            for year, value in sorted(archive.items()):
+                rows.append({"Gösterge": name, "Dönem": year, "Değer": value,
+                             "Durum": "Arşiv · güncel kaynak doğrulanmadı", "Hata": item.get("error"),
+                             "Kaynak": item.get("source"), "Arşiv": item.get("archive")})
+        else:
+            rows.append({"Gösterge": name, "Dönem": item.get("period"), "Değer": item.get("value"),
+                         "Durum": status, "Hata": item.get("error"), "Kaynak": item.get("source")})
+    return rows
+
+
+def overview_rows(assets, continuity, key, expired=False):
+    """The displayed horizon and notification use the same source-separated observation."""
+    from flow_view import observation,HORIZONS
+    rows=[]
+    for asset in assets:
+        o=observation(asset,continuity,key,expired); h=o["h"]
+        rows.append({"Fon":asset["symbol"],"Varlık":asset["asset"],"Vade":HORIZONS[key],
+                     "Akış kaynağı":o["source"],"Vade başlangıç sınırı":o["period_start"],
+                     "Akış tarihi":o["asof"],"Vade net milyon USD":h.get("net_usd_m"),
+                     "Akış yönü":o.get("direction","Veri eksik"),
+                     "Akış / başlangıç fon büyüklüğü %":h.get("flow_aum_pct"),
+                     "Akış gücü":h.get("strength","Veri eksik"),"Yüzdelik":h.get("magnitude_percentile"),
+                     "Yönsel akış baskısı %":h.get("directional_pressure_pct"),"Pozitif akış seansı %":h.get("positive_sessions_pct"),"Ölçülen seans":h.get("directional_sessions"),
+                     "Geçmiş dönem":h.get("reference_count"),"Veri durumu":o["status"],
+                     "Veri hassasiyeti":o.get("precision"),"Karar":o["action"],
+                     "Eksik veri açıklaması":o["explanation"]})
+    return rows
+
+
+def monthly_reference_rows(root,key,asof):
+    from datetime import datetime
+    from flow_metrics import monthly_reference
+    try:
+        clock=datetime.fromisoformat(asof)
+    except (TypeError,ValueError):
+        return []
+    rows=[]
+    for symbol in ("QQQ","CPER","USO"):
+        records,error=read_report(root,"native_research/extended_history/monthly_"+symbol+".json")
+        if error:continue
+        for r in monthly_reference(records,symbol,key,clock):
+            rows.append({"Fon":symbol,"Kaynak":r["source"],"Belge":r["form"],
+                         "Dönem başlangıcı":r["start"],"Dönem sonu":r["end"],
+                         "Yayımlanabilir tarih":r["available"],"İlk kayıt":r["first_seen"],
+                         "Net milyon USD":r["net_usd_m"],"Akış / başlangıç AUM %":r["flow_aum_pct"],
+                         "Beyan edilen brüt akış baskısı %":r["reported_gross_pressure_pct"],
+                         "Geçmiş bağımsız dönem":r["reference_count"],"Tarihsel yüzdelik":r["magnitude_percentile"],
+                         "Tarihsel akış gücü":r["strength"],"Durum":"ARŞİV · güncel hareketli vade değil"})
+    return rows

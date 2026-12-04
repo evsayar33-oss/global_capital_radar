@@ -1,5 +1,5 @@
 """Kamuya açık verilerden tarihli makro ve sermaye akışı raporu."""
-from ici import parse as parse_ici
+from ici import parse as parse_ici, workbook as ici_workbook
 import calendar
 import csv
 import io
@@ -155,7 +155,10 @@ def attach_last_verified(rows, history):
                     previous = old.get("last_verified")
                     if not previous:
                         continue
-                wanted.pop(key)["last_verified"] = previous
+                current = wanted.pop(key)
+                existing = current.get("last_verified") or {}
+                if (previous.get("period",""), previous.get("observed_at","")) > (existing.get("period",""), existing.get("observed_at","")):
+                    current["last_verified"] = previous
         except (OSError, ValueError, KeyError, TypeError):
             continue
 
@@ -181,6 +184,8 @@ def extras(today):
                 data = json.loads(read("https://www.imf.org/external/datamapper/api/v1/PCPIPCH/WEOWORLD"))
                 curve = data["values"]["PCPIPCH"]["WEOWORLD"]
                 out[key] = {str(y): float(curve[str(y)]) for y in (today.year, today.year + 1)}
+                if not all(math.isfinite(v) for v in out[key].values()):
+                    raise ValueError("invalid IMF DataMapper projection")
             elif key.startswith("Vadeli"):
                 out[key] = market_rate(today)
             elif key == "Fed SEP":
@@ -194,8 +199,14 @@ def extras(today):
         except Exception as exc:
             out[key] = {"error": str(exc)}
             if key == "IMF":
-                out[key].update(archive="WEO 2026-10-13", archived_forecast={"2026": 4.7, "2027": 4.1},
-                                source="https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026")
+                from source_continuity import imf_workbook, imf_receipt
+                try:
+                    alternative = imf_workbook(today, read)
+                    out[key] = dict(alternative, primary_error=type(exc).__name__+": "+str(exc),
+                                    source_status="OFFICIAL_WEO_WORKBOOK")
+                except Exception as fallback:
+                    out[key]["alternative_error"] = type(fallback).__name__+": "+str(fallback)
+                    out[key].update(imf_receipt(today))
     return out
 
 
@@ -237,6 +248,61 @@ def conditions(rows):
     return results
 
 
+
+ICI_GROUPS = ("Domestic", "World", "Hybrid", "Bond", "Commodity")
+
+
+def ici_observations(today):
+    """Preserve each registered series identity when both ICI transports fail.
+
+    Failed rows contain no current value. attach_last_verified can then display
+    their original separately dated evidence without feeding forecasts.
+    """
+    primary_error = None
+    try:
+        try:
+            from source_continuity import ICI_PRIMARY
+            import hashlib
+            raw=read(ICI_PRIMARY)
+            weekly = parse_ici(raw)
+            if any(max(rows)>today or (today-max(rows)).days>17 for rows in weekly.values()):
+                raise ValueError("ICI primary future or stale weekly observation")
+            source = {"source":"ICI_PUBLIC_WEEKLY_RELEASE","source_url":ICI_PRIMARY,
+                      "source_sha256":hashlib.sha256(raw.encode()).hexdigest()}
+        except Exception as primary:
+            primary_error = f"{type(primary).__name__}: {primary}"
+            try:
+                weekly, source = ici_workbook(today)
+                if any(max(rows)>today or (today-max(rows)).days>17 for rows in weekly.values()):
+                    raise ValueError("ICI workbook future or stale weekly observation")
+            except Exception as workbook_error:
+                from source_continuity import ici_global
+                try:
+                    weekly, source = ici_global(today,read)
+                    source["workbook_error"]=type(workbook_error).__name__+": "+str(workbook_error)
+                except Exception as global_error:
+                    raise ValueError(f"{workbook_error}; ICI Global: {global_error}") from global_error
+            source["primary_error"] = primary_error
+        if set(weekly) != set(ICI_GROUPS):
+            raise ValueError("incomplete ICI weekly group identities")
+        return [summarize(dict(id="ICI_"+name, label="ICI fon akışı · "+name,
+                               freq="W", change="flow", max_age=17, **source), weekly[name], today)
+                for name in ICI_GROUPS]
+    except Exception as exc:
+        alternative_error = f"{type(exc).__name__}: {exc}"
+        from source_continuity import ici_receipt
+        receipts=ici_receipt(today)
+        rows=[dict(id="ICI_"+name, label="ICI fon akışı · "+name,
+                   freq="W", change="flow", max_age=17, source="ICI",
+                   error=alternative_error, primary_error=primary_error,
+                   alternative_error=alternative_error if primary_error else None)
+              for name in ICI_GROUPS]
+        for name,row in zip(ICI_GROUPS,rows):
+            if name in receipts:
+                values,meta=receipts[name]
+                row["last_verified"]=summarize(dict(freq="W",change="flow",max_age=17,**meta),values,today)
+        return rows
+
 def main():
     now = datetime.now(timezone.utc)
     today = now.date()
@@ -245,13 +311,7 @@ def main():
     with ThreadPoolExecutor(max_workers=4) as pool:
         pairs = list(pool.map(lambda m: retrieve(m, today), catalog))
     rows = [r for r, data in pairs]
-    try:
-        weekly = parse_ici(read("https://www.ici.org/research/stats/combined_flows"))
-        for name, data in weekly.items():
-            meta = dict(id="ICI_" + name, label="ICI fon akışı · " + name, freq="W", change="flow", max_age=17)
-            rows.append(summarize(meta, data, today))
-    except Exception as exc:
-        rows.append(dict(id="ICI", label="ICI haftalık fon akışı", error=str(exc)))
+    rows.extend(ici_observations(today))
     extra = extras(today)
     # Customs-basis commodity imports are separately named, never substitute BOP.
     if os.getenv("CENSUS_API_KEY"):

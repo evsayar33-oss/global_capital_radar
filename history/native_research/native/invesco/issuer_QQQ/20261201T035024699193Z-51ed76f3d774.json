@@ -1,0 +1,23 @@
+{
+  "status": "OBSERVED",
+  "symbol": "QQQ",
+  "source": "Invesco",
+  "upstream_id": "Invesco",
+  "source_date": "2026-11-29",
+  "nav_usd": null,
+  "shares": 701650000.0,
+  "shares_unit": "shares",
+  "shares_precision": "rounded",
+  "reported_aum_usd": 456390000000.0,
+  "calculated_aum_usd": null,
+  "aum_precision": "rounded",
+  "snapshot_only": true,
+  "flow_eligible": false,
+  "source_url": "https://www.invesco.com/qqq-etf/en/about.html",
+  "publication_intraday_verified": false,
+  "source_sha256": "8cc2d08b3aebc9bda643f799a7427c37ff70ed0373f3ace52f5cb7e9264adab1",
+  "transport": "RENDERED_HTTP_200",
+  "adjacent_creation_estimate_usd": null,
+  "first_seen_at": "2026-12-01T03:50:24.699193+00:00",
+  "source_digest": "c12278ed649910cc89189eb6e9bb3896adf6d8b16d00495b450cfacf61cb226f"
+}

@@ -5,28 +5,44 @@ on:
     branches: ['main']
     paths:
       - 'adaptive_flow.py'
+      - 'ici.py'
+      - 'requirements-research.txt'
       - 'adaptive_evaluation.py'
+      - 'synthesis_forward.py'
       - 'secondary_sources.py'
       - 'rotation.py'
       - 'flow_continuity.py'
+      - 'issuer_flow_history.py'
+      - 'gold_flow_history.py'
+      - 'test_gold_flow_history.py'
+      - 'test_issuer_flow_history.py'
       - 'public_flow_source.py'
       - 'test_public_flow_source.py'
       - 'experiments.py'
       - 'validation.py'
       - 'streamlit_app.py'
       - 'radar.py'
+      - 'source_continuity.py'
+      - 'history/source_receipts/**'
       - 'macro_sources.py'
       - 'keyed_sources.py'
       - 'dashboard_data.py'
+      - 'flow_view.py'
+      - 'telegram_report.py'
       - 'price_context.py'
       - 'evaluate_rotation.py'
       - '.github/workflows/radar.yml'
   pull_request:
     paths:
       - '**.py'
+      - 'requirements.txt'
+      - 'requirements-research.txt'
       - '.github/workflows/radar.yml'
   schedule:
     - cron: '27 23 * * *'
+    # Source polling during US publication hours; full macro/evaluation stays daily.
+    - cron: '17 13-22 * * 1-5'
+    - cron: '17 0-3 * * 2-6'
 permissions:
   contents: write
 concurrency:
@@ -43,7 +59,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python3 -m pip install -r requirements.txt
+      - run: python3 -m pip install -r requirements.txt -r requirements-research.txt
       - run: python3 -m unittest -v
   research:
     if: github.event_name != 'pull_request'
@@ -60,8 +76,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - run: python3 -m pip install -r requirements-research.txt
       - run: python3 -m unittest -v
+      - name: Load independently verified publication receipts (data only)
+        if: github.event_name != 'schedule' || github.event.schedule == '27 23 * * *'
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          receipt_root="$RUNNER_TEMP/verified-source-receipts"
+          mkdir -p "$receipt_root"
+          git fetch --no-tags --depth=1 origin refs/heads/source-receipts
+          git ls-tree -r --name-only FETCH_HEAD history/source_receipts | while IFS= read -r p; do
+            if [[ "$p" =~ ^history/source_receipts/(ici|imf)_[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$ ]]; then
+              size=$(git cat-file -s "FETCH_HEAD:$p")
+              if (( size > 65536 )); then echo "::warning::Receipt too large: $p"; continue; fi
+              git show "FETCH_HEAD:$p" > "$receipt_root/${p##*/}"
+            fi
+          done
+          echo "GCR_RECEIPT_ROOT=$receipt_root" >> "$GITHUB_ENV"
       - id: collect
+        if: github.event_name != 'schedule' || github.event.schedule == '27 23 * * *'
         continue-on-error: true
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
@@ -74,8 +109,13 @@ jobs:
         continue-on-error: true
         run: python3 rotation.py
       - id: evaluation
+        if: github.event_name != 'schedule' || github.event.schedule == '27 23 * * *'
         continue-on-error: true
         run: python3 evaluate_rotation.py
+      - id: alternative_evaluation
+        if: github.event_name == 'schedule' && github.event.schedule != '27 23 * * *'
+        continue-on-error: true
+        run: python3 evaluate_rotation.py --alternative-only
       - id: validation
         continue-on-error: true
         run: python3 validation.py
@@ -108,7 +148,7 @@ jobs:
           path: ${{ runner.temp }}/observation-recovery.patch
           if-no-files-found: warn
           retention-days: 30
-      - if: steps.collect.outcome == 'failure' || steps.rotation.outcome == 'failure' || steps.evaluation.outcome == 'failure' || steps.telegram.outcome == 'failure' || steps.validation.outcome == 'failure'
+      - if: steps.collect.outcome == 'failure' || steps.rotation.outcome == 'failure' || steps.evaluation.outcome == 'failure' || steps.alternative_evaluation.outcome == 'failure' || steps.telegram.outcome == 'failure' || steps.validation.outcome == 'failure'
         run: exit 1
       - name: Report runner capacity
         if: always()
@@ -116,4 +156,5 @@ jobs:
         run: |
           probe="$RUNNER_TEMP/repo-resource-$GITHUB_RUN_ID-$GITHUB_JOB/probe.py"
           if test -f "$probe"; then python3 "$probe" finish; else echo "::warning::Resource telemetry unavailable"; fi
+
 

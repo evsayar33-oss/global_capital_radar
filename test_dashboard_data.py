@@ -86,3 +86,79 @@ class DashboardOutageTests(unittest.TestCase):
         self.assertEqual(row['Günlük net USD'],0)
         self.assertIn('ESKİ',row['Durum'])
         self.assertEqual(row['Karar'],'BEKLE · alternatif veri eski')
+
+
+class ObservedProjectionTests(unittest.TestCase):
+    def test_year_keyed_expectations_and_archived_values(self):
+        from dashboard_data import expectation_rows
+        rows=expectation_rows({"Fed SEP":{"2026":4.1,"2027":4.0},
+            "IMF":{"error":"403","archive":"WEO","archived_forecast":{"2026":4.7}},
+            "Future":{"period":"2026-11-25","value":0}})
+        self.assertEqual([(r["Dönem"],r["Değer"]) for r in rows[:2]],[("2026",4.1),("2027",4.0)])
+        self.assertIn("Arşiv",rows[2]["Durum"])
+        self.assertEqual(rows[2]["Hata"],"403")
+        self.assertEqual(rows[3]["Değer"],0)
+
+    def test_overview_never_mixes_failed_primary_with_alternative(self):
+        from dashboard_data import overview_rows
+        asset={"asset":"S&P","symbol":"SPY","error":"403","horizons":{"1H":{"net_usd_m":999}}}
+        obs={"provider":"ETFIQ_HISTORY","flow_asof":"2026-11-23","daily_flow_usd":100,
+             "status":"OBSERVED","horizons":{"1H":{"net_usd_m":2,"flow_aum_pct":0}}}
+        continuity={"assets":{"SPY":{"selected":obs,"status":"ALTERNATIVE_OBSERVED"}}}
+        row=overview_rows([asset],continuity,"1H")[0]
+        self.assertEqual(row["Vade net milyon USD"],2)
+        self.assertEqual(row["Akış / başlangıç fon büyüklüğü %"],0)
+        self.assertIn("üretim onayı yok",row["Karar"])
+        self.assertIsNone(overview_rows([asset],{},"1H")[0]["Vade net milyon USD"])
+        self.assertIsNone(overview_rows([asset],continuity,"1Y")[0]["Vade net milyon USD"])
+
+
+class HorizonObservationTests(unittest.TestCase):
+    def test_source_selection_uses_requested_horizon_not_daily_winner(self):
+        from dashboard_data import overview_rows
+        asset={"asset":"Oil","symbol":"USO","error":"403"}
+        short={"provider":"USCF_CREATION","status":"OBSERVED","flow_asof":"2026-11-24","daily_flow_usd":1000000}
+        long={"provider":"ETFIQ_HISTORY","status":"OBSERVED","flow_asof":"2026-11-23",
+              "daily_flow_usd":2000000,"horizons":{"1H":{"net_usd_m":11},"1A":{"net_usd_m":22},
+                                                  "3A":{"net_usd_m":33},"1Y":{"net_usd_m":44}}}
+        c={"assets":{"USO":{"selected":short,"candidates":[short,long]}}}
+        for key,value in (("1G",1),("1H",11),("1A",22),("3A",33),("1Y",44)):
+            r=overview_rows([asset],c,key)[0]
+            self.assertEqual(r["Vade net milyon USD"],value)
+            self.assertEqual(r["Akış kaynağı"],"USCF_CREATION" if key=="1G" else "ETFIQ_HISTORY")
+        self.assertEqual(overview_rows([asset],c,"1A")[0]["Vade başlangıç sınırı"],"2026-10-23")
+
+    def test_live_snapshot_all_horizons_streamlit(self):
+        try:
+            from streamlit.testing.v1 import AppTest
+        except ImportError:
+            self.skipTest("Streamlit unavailable")
+        from dashboard_data import overview_rows
+        root=Path(__file__).parent
+        report=json.loads((root/"history/rotation/latest.json").read_text())
+        app=AppTest.from_file(str(root/"streamlit_app.py")).run(timeout=30)
+        for key in ("1G","1H","1A","3A","1Y"):
+            app.radio[0].set_value(key).run(timeout=30)
+            self.assertFalse(app.exception)
+            actual=app.dataframe[0].value.set_index("Fon")
+            expected=overview_rows(report["assets"],report.get("continuity",{}),key)
+            for row in expected:
+                value=row["Vade net milyon USD"]
+                got=actual.loc[row["Fon"],"Vade net milyon USD"]
+                if value is None:
+                    import pandas as pd
+                    self.assertTrue(pd.isna(got))
+                else:
+                    self.assertAlmostEqual(got,value)
+
+
+    def test_daily_prefers_verified_same_date_aum(self):
+        from flow_view import observation
+        a={"asset":"SPY","symbol":"SPY","error":"403"}
+        h={"provider":"ETFIQ_HISTORY","status":"OBSERVED","flow_asof":"2026-11-23",
+           "daily_flow_usd":100,"daily_count":400,"daily_observation":{"reference_count":52}}
+        d={"provider":"ETFIQ_DAILY","status":"OBSERVED","flow_asof":"2026-11-23",
+           "daily_flow_usd":100,"daily_count":1,"daily_observation":{"flow_aum_pct":0.1}}
+        o=observation(a,{"assets":{"SPY":{"selected":h,"candidates":[h,d]}}},"1G")
+        self.assertEqual(o["h"]["flow_aum_pct"],0.1)
+        self.assertEqual(o["source"],"ETFIQ_DAILY")

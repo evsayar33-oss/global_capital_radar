@@ -1,0 +1,13 @@
+{
+  "status": "OBSERVED_DATE_VINTAGE",
+  "series": "DFII10",
+  "vintage": "2026-11-29",
+  "source": "FRED API / ALFRED",
+  "source_url": "https://api.stlouisfed.org/fred/series/observations",
+  "source_sha256": "a92a0d8b5dbea08ced3f0213916a9223b5bf2bf0b40b6289d8e7343edf6d7105",
+  "realtime_interval_verified": true,
+  "publication_intraday_verified": false,
+  "role": "DATE_VINTAGE_RESEARCH_ONLY",
+  "first_seen_at": "2026-12-01T03:50:24.699193+00:00",
+  "source_digest": "c9e8ba42c574f313ceed354f3d7a1a631c5228cbc96a391b001f120f9bf0ebba"
+}

@@ -1,6 +1,6 @@
 {
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-11-24T23:00:58.390968+00:00",
+  "evaluated_at": "2026-12-03T15:52:10.141372+00:00",
   "source": "ETFIQ (etfiq.com)",
   "price_errors": {},
   "coverage": [
@@ -10,14 +10,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/spy.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "41128555df1aaa0171677ff1f39630dea58c0bf93f4668dffa53b847e9a38851",
+        "source_digest": "9dbe161b9ae0197e19aaa07d52dcf14f74ae861286eb747410532a68c35ce08f",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -36,14 +36,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/qqq.json",
-        "source_date": "2026-11-20",
+        "source_date": "2026-11-30",
         "coverage_start": "2026-11-04",
-        "coverage_end": "2026-11-20",
-        "daily_count": 13,
+        "coverage_end": "2026-11-30",
+        "daily_count": 18,
         "skipped_count": 4,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "fc3272e689024d67157215aeb5a1bbd8b192dfb02de99504a0c396fc1476e5be",
+        "source_digest": "b1252e028d71fb2df0e87bea568bb8974845779df869f907e6164617b946bbf5",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -62,14 +62,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/dia.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "f619d1579156e76aa08b29f3ab50482a7ddb7cef077bd37d2373f1ed13e434dc",
+        "source_digest": "f41ae77240fa79405c71994a0d27a380180790597d59a96a1bec869ad03f4d3f",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -88,14 +88,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/iwm.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "0a228323b28f914bb84ee9cb5eee114630c556d1ec1623d6dadcda8fe037acc5",
+        "source_digest": "2a8bd149309b30042e6ab96cb761ddf9b20142daf932190c7d2496bbc4a834fc",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -114,14 +114,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/sgov.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "64b8a1dd114706d1b6f552e6578833605a0aecb4b915a98b2f55fa19c3629505",
+        "source_digest": "6ca9ee220eab0228ae058aa94a8cf2a09e8ae6b7543bcc4e215d52818dd78193",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -140,14 +140,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/shy.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "85b848b13ee7327f598dc2e1d990b76a2c1a23674c3d474682f7d9f3607a8793",
+        "source_digest": "aa8e876fe42c698a4f561d2fc8a2f1582b2a89d955a123f24a38697eee7bff0c",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -166,14 +166,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/gld.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "e5245157757ee3800d2f981a391c4ac45e7bc5088448e7f9ee2b3af4d108cb6f",
+        "source_digest": "878ffac3794ee6d0e196c46962b24e2d17a0c55f8b545ba38d522f3948c9bf62",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -192,14 +192,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/slv.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "67f8b1f41847e8c68c573907634f1dc836fea0ca25d166b581dd3916d3fdb658",
+        "source_digest": "41bdf8539c419ef7585f4829b1e580383831fd5d996e4e7f055e76bf698400c7",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -221,10 +221,29 @@
     },
     {
       "symbol": "USO",
-      "status": "UNAVAILABLE",
-      "provenance": null,
-      "error": "ValueError: insufficient contiguous daily observations",
-      "model_coverage": {}
+      "status": "OBSERVED",
+      "provenance": {
+        "source": "ETFIQ",
+        "source_url": "https://etfiq.com/data/flows/funds/uso.json",
+        "source_date": "2026-11-30",
+        "coverage_start": "2026-11-19",
+        "coverage_end": "2026-11-30",
+        "daily_count": 7,
+        "skipped_count": 2,
+        "units": "USD",
+        "aum_basis": "ETFIQ-derived; not independently verified",
+        "source_digest": "6094dc848486fb91c6541a58ca8e160e63948c106e17b97ac6279c14e8304d6c",
+        "historical_publication_time_verified": false,
+        "license": "ETFIQ computed, attribution required",
+        "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
+      },
+      "error": null,
+      "model_coverage": {
+        "1H": 2,
+        "1A": 0,
+        "3A": 0,
+        "1Y": 0
+      }
     },
     {
       "symbol": "IBIT",
@@ -232,14 +251,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/ibit.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "8178ae9020155f92678e33899b1ee0a5d1e5102114b504e344baa4fb0fb7879f",
+        "source_digest": "2762f635f8fc3a5e74561a900669833f5ac2e88f6ef82239ec2e0abf94188608",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -258,14 +277,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/etha.json",
-        "source_date": "2026-11-20",
-        "coverage_start": "2025-04-22",
-        "coverage_end": "2026-11-20",
+        "source_date": "2026-11-30",
+        "coverage_start": "2025-04-29",
+        "coverage_end": "2026-11-30",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "bb772cface0436a46353af55f68e8cacab4b36d51ad6432616cf355e7aa09f9d",
+        "source_digest": "b274923490d34a87a2b6327cf081bc7869d2b815c1a72a8dd4ee993531e07c65",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -279,7 +298,2168 @@
       }
     }
   ],
-  "prospective": {},
+  "prospective": {
+    "SPY/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    },
+    "QQQ/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    },
+    "DIA/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    },
+    "IWM/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 1,
+          "hit_rate": 1.0,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 5.368102007629705,
+              "positive": 1,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 5.168102007629705,
+              "positive": 1,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 4.968102007629705,
+              "positive": 1,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    },
+    "SHY/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    },
+    "GLD/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    },
+    "SLV/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    },
+    "IBIT/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 1,
+          "hit_rate": 0.0,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": -2.9342878299636443,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": -3.134287829963644,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": -3.3342878299636443,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 1,
+          "active": 1,
+          "hit_rate": 0.0,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": -2.9342878299636443,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": -3.134287829963644,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": -3.3342878299636443,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 1,
+          "hit_rate": 0.0,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": -2.9342878299636443,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": -3.134287829963644,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": -3.3342878299636443,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    },
+    "ETHA/1H": {
+      "independent_periods": 1,
+      "models": {
+        "M00_flow_position": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M01_raw_percentile": {
+          "available": 1,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M02_aum_percentile": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M03_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M04_robust_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M05_ewma_zscore": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M06_acceleration": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M07_persistence": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M08_cot_anomaly": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M09_cross_asset": {
+          "available": 1,
+          "active": 1,
+          "hit_rate": 0.0,
+          "cost_stress": {
+            "0.1": {
+              "n": 1,
+              "mean_pp": -2.760258517761327,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.3": {
+              "n": 1,
+              "mean_pp": -2.9602585177613268,
+              "positive": 0,
+              "lower95_pp": null
+            },
+            "0.5": {
+              "n": 1,
+              "mean_pp": -3.160258517761327,
+              "positive": 0,
+              "lower95_pp": null
+            }
+          }
+        },
+        "M10_regime": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M12_ensemble": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        },
+        "M11_cost_proxy": {
+          "available": 0,
+          "active": 0,
+          "hit_rate": null,
+          "cost_stress": {
+            "0.1": {
+              "n": 0
+            },
+            "0.3": {
+              "n": 0
+            },
+            "0.5": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "status": "INSUFFICIENT"
+    }
+  },
   "exploratory": {
     "SPY/1H": {
       "independent_periods": 38,
@@ -302,26 +2482,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 11,
-          "hit_rate": 0.36363636363636365,
+          "active": 10,
+          "hit_rate": 0.4,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.22084408106492012,
+              "mean_pp": -0.03986667005908198,
               "positive": 4,
-              "lower95_pp": -0.5303938831201674
+              "lower95_pp": -0.2968005209265693
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.27873881790702537,
+              "mean_pp": -0.0924982490064504,
               "positive": 3,
-              "lower95_pp": -0.5999741045585515
+              "lower95_pp": -0.35334359818688765
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.33663355474913065,
+              "mean_pp": -0.14512982795381882,
               "positive": 3,
-              "lower95_pp": -0.6717030090672503
+              "lower95_pp": -0.41285394307640233
             }
           }
         },
@@ -525,26 +2705,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 12,
-          "hit_rate": 0.25,
+          "active": 14,
+          "hit_rate": 0.5,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.05664854493676477,
-              "positive": 3,
-              "lower95_pp": -0.22264528012937512
+              "mean_pp": 0.05282983912387961,
+              "positive": 7,
+              "lower95_pp": -0.1772653136511064
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.11980643967360688,
-              "positive": 3,
-              "lower95_pp": -0.2931903271942444
+              "mean_pp": -0.020854371402436164,
+              "positive": 7,
+              "lower95_pp": -0.2500364415972901
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.182964334410449,
-              "positive": 3,
-              "lower95_pp": -0.3683388527407374
+              "mean_pp": -0.09453858192875196,
+              "positive": 6,
+              "lower95_pp": -0.3269988991035753
             }
           }
         },
@@ -748,26 +2928,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 10,
-          "hit_rate": 0.2,
+          "active": 13,
+          "hit_rate": 0.6153846153846154,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.2839486062650378,
-              "positive": 2,
-              "lower95_pp": -0.6333510739471522
+              "mean_pp": 0.0744776885551138,
+              "positive": 8,
+              "lower95_pp": -0.3128448654374869
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.33658018521240624,
-              "positive": 2,
-              "lower95_pp": -0.6993151943999343
+              "mean_pp": 0.006056635923534881,
+              "positive": 6,
+              "lower95_pp": -0.37984302086529864
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.38921176415977465,
-              "positive": 2,
-              "lower95_pp": -0.7669443448565411
+              "mean_pp": -0.06236441670804407,
+              "positive": 6,
+              "lower95_pp": -0.449259481413709
             }
           }
         },
@@ -971,26 +3151,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 8,
-          "hit_rate": 0.125,
+          "active": 15,
+          "hit_rate": 0.4,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.042001232381373474,
-              "positive": 1,
-              "lower95_pp": -0.08048463102677803
+              "mean_pp": -0.004621537270994885,
+              "positive": 6,
+              "lower95_pp": -0.041163775161355665
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.0841064955392682,
-              "positive": 0,
-              "lower95_pp": -0.14367451896411626
+              "mean_pp": -0.08356890569204752,
+              "positive": 2,
+              "lower95_pp": -0.13300330470639893
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.12621175869716295,
+              "mean_pp": -0.16251627411310016,
               "positive": 0,
-              "lower95_pp": -0.2098553623097748
+              "lower95_pp": -0.23692521150987492
             }
           }
         },
@@ -1194,26 +3374,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 7,
-          "hit_rate": 0.42857142857142855,
+          "active": 11,
+          "hit_rate": 0.7272727272727273,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.31893509400836306,
-              "positive": 3,
-              "lower95_pp": -0.9266954429275985
+              "mean_pp": 0.7028334764140423,
+              "positive": 8,
+              "lower95_pp": -0.05568860314336843
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.355777199271521,
-              "positive": 3,
-              "lower95_pp": -0.9728690905917634
+              "mean_pp": 0.644938739571937,
+              "positive": 7,
+              "lower95_pp": -0.10036000540953383
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.3926193045346789,
-              "positive": 3,
-              "lower95_pp": -1.0198994557814935
+              "mean_pp": 0.5870440027298317,
+              "positive": 7,
+              "lower95_pp": -0.14595878973082543
             }
           }
         },
@@ -1417,26 +3597,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 10,
-          "hit_rate": 0.4,
+          "active": 11,
+          "hit_rate": 0.5454545454545454,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": 0.6920659089070846,
-              "positive": 4,
-              "lower95_pp": -1.0309886813703029
+              "mean_pp": -0.04444325495946271,
+              "positive": 6,
+              "lower95_pp": -1.6763174186634104
             },
             "0.3": {
               "n": 38,
-              "mean_pp": 0.6394343299597162,
-              "positive": 4,
-              "lower95_pp": -1.0776981835308024
+              "mean_pp": -0.10233799180156805,
+              "positive": 6,
+              "lower95_pp": -1.7348755719349258
             },
             "0.5": {
               "n": 38,
-              "mean_pp": 0.5868027510123478,
-              "positive": 4,
-              "lower95_pp": -1.124857738061988
+              "mean_pp": -0.1602327286436733,
+              "positive": 6,
+              "lower95_pp": -1.7939563941759473
             }
           }
         },
@@ -1640,26 +3820,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 11,
-          "hit_rate": 0.45454545454545453,
+          "active": 8,
+          "hit_rate": 0.375,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": 0.25764548047644253,
-              "positive": 5,
-              "lower95_pp": -0.5927437893007208
+              "mean_pp": -0.05483381903397252,
+              "positive": 3,
+              "lower95_pp": -0.5332436002518581
             },
             "0.3": {
               "n": 38,
-              "mean_pp": 0.19975074363433726,
-              "positive": 5,
-              "lower95_pp": -0.6466612827439764
+              "mean_pp": -0.09693908219186725,
+              "positive": 3,
+              "lower95_pp": -0.577942246854101
             },
             "0.5": {
               "n": 38,
-              "mean_pp": 0.14185600679223195,
-              "positive": 5,
-              "lower95_pp": -0.7015733779418178
+              "mean_pp": -0.139044345349762,
+              "positive": 3,
+              "lower95_pp": -0.6240522789264624
             }
           }
         },
@@ -1863,26 +4043,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 12,
-          "hit_rate": 0.5,
+          "active": 8,
+          "hit_rate": 0.875,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.48296070735023533,
-              "positive": 6,
-              "lower95_pp": -1.7089532505490834
+              "mean_pp": 1.107693967863983,
+              "positive": 7,
+              "lower95_pp": -0.28706485607275156
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.5461186020870775,
-              "positive": 6,
-              "lower95_pp": -1.7780596644443332
+              "mean_pp": 1.0655887047060884,
+              "positive": 7,
+              "lower95_pp": -0.3163389140415218
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.6092764968239196,
-              "positive": 6,
-              "lower95_pp": -1.8478621941020377
+              "mean_pp": 1.0234834415481935,
+              "positive": 7,
+              "lower95_pp": -0.3459968378032896
             }
           }
         },
@@ -2086,26 +4266,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 3,
-          "hit_rate": 0.3333333333333333,
+          "active": 2,
+          "hit_rate": 0.5,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -1.4509384337133204,
+              "mean_pp": 0.007032194625407819,
               "positive": 1,
-              "lower95_pp": -5.77610420177088
+              "lower95_pp": -0.0868404720539148
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -1.5509384337133205,
+              "mean_pp": -0.059634472041258844,
               "positive": 1,
-              "lower95_pp": -5.902685108860562
+              "lower95_pp": -0.17880156112506065
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -1.6509384337133206,
-              "positive": 1,
-              "lower95_pp": -6.030859178216946
+              "mean_pp": -0.1263011387079255,
+              "positive": 0,
+              "lower95_pp": -0.30864294662412595
             }
           }
         },
@@ -2309,26 +4489,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 1,
-          "hit_rate": 0.0,
+          "active": 3,
+          "hit_rate": 0.6666666666666666,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -0.5508843306165689,
-              "positive": 0,
-              "lower95_pp": -1.630617618625044
+              "mean_pp": 0.09936172615718591,
+              "positive": 2,
+              "lower95_pp": -0.8938845865699319
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.5842176639499023,
-              "positive": 0,
-              "lower95_pp": -1.729284285291711
+              "mean_pp": -0.0006382738428140448,
+              "positive": 2,
+              "lower95_pp": -0.9900588706861368
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.6175509972832356,
-              "positive": 0,
-              "lower95_pp": -1.8279509519583774
+              "mean_pp": -0.10063827384281405,
+              "positive": 2,
+              "lower95_pp": -1.0939833282773643
             }
           }
         },
@@ -2532,26 +4712,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 0,
-          "hit_rate": null,
+          "active": 1,
+          "hit_rate": 0.0,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.0,
+              "mean_pp": -0.8357316516042489,
               "positive": 0,
-              "lower95_pp": 0.0
+              "lower95_pp": -2.473765688748577
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.0,
+              "mean_pp": -0.8690649849375823,
               "positive": 0,
-              "lower95_pp": 0.0
+              "lower95_pp": -2.5724323554152435
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.0,
+              "mean_pp": -0.9023983182709157,
               "positive": 0,
-              "lower95_pp": 0.0
+              "lower95_pp": -2.6710990220819104
             }
           }
         },
@@ -2755,26 +4935,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 3,
-          "hit_rate": 0.3333333333333333,
+          "active": 0,
+          "hit_rate": null,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.03341727456763574,
-              "positive": 1,
-              "lower95_pp": -0.0662021285734031
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.06658272543236425,
-              "positive": 1,
-              "lower95_pp": -0.1782617001904432
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.16658272543236427,
+              "mean_pp": 0.0,
               "positive": 0,
-              "lower95_pp": -0.34090071453232623
+              "lower95_pp": 0.0
             }
           }
         },
@@ -2983,21 +5163,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -0.1904872503880513,
+              "mean_pp": -0.3718331115365956,
               "positive": 1,
-              "lower95_pp": -0.9898406566089606
+              "lower95_pp": -3.1703506766435328
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.25715391705471796,
+              "mean_pp": -0.4384997782032623,
               "positive": 1,
-              "lower95_pp": -1.084694503938278
+              "lower95_pp": -3.251809790328609
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.3238205837213846,
+              "mean_pp": -0.505166444869929,
               "positive": 1,
-              "lower95_pp": -1.186571996391585
+              "lower95_pp": -3.335605440619457
             }
           }
         },
@@ -3201,26 +5381,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 0,
-          "hit_rate": null,
+          "active": 3,
+          "hit_rate": 0.3333333333333333,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": -3.659120085213026,
+              "positive": 1,
+              "lower95_pp": -11.599026628491561
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": -3.7591200852130267,
+              "positive": 1,
+              "lower95_pp": -11.734837867630572
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": -3.8591200852130263,
+              "positive": 1,
+              "lower95_pp": -11.871448009951607
             }
           }
         },
@@ -3424,26 +5604,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 0,
-          "hit_rate": null,
+          "active": 2,
+          "hit_rate": 0.5,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": 0.1109441173619885,
+              "positive": 1,
+              "lower95_pp": -1.731728693835218
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": 0.04427745069532193,
+              "positive": 1,
+              "lower95_pp": -1.7940755561478807
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": -0.0223892159713448,
+              "positive": 1,
+              "lower95_pp": -1.8601322580301884
             }
           }
         },
@@ -3652,21 +5832,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -2.0630358074379482,
+              "mean_pp": -0.10825506826773189,
               "positive": 0,
-              "lower95_pp": -6.1065859900163275
+              "lower95_pp": -0.32043500207248643
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -2.0963691407712814,
+              "mean_pp": -0.14158840160106523,
               "positive": 0,
-              "lower95_pp": -6.205252656682994
+              "lower95_pp": -0.4191016687391531
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -2.1297024741046147,
+              "mean_pp": -0.17492173493439855,
               "positive": 0,
-              "lower95_pp": -6.30391932334966
+              "lower95_pp": -0.5177683354058198
             }
           }
         },
@@ -3862,13 +6042,14 @@
     "ALFRED": "OBSERVED_DATE_VINTAGE",
     "WTI_CLOSE_PAIR": "OBSERVED_DELAYED_CLOSE_PAIR",
     "TBILL_AUCTION": "OBSERVED_AUCTION_CONTEXT",
-    "TREASURY_REAL_YIELD": "OBSERVED_CURRENT_PUBLICATION",
+    "TREASURY_REAL_YIELD": "UNAVAILABLE",
     "WTI_USL_PAIR": "OBSERVED_ISSUER_VALUATION_PAIR",
     "TBF3": "NO_CURRENT_COT_SERIES",
     "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
   },
   "native_errors": {
-    "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden"
+    "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
+    "TREASURY_REAL_YIELD": "HTTPError: HTTP Error 404: Not Found"
   },
   "native_substatus": {
     "BTC": {
@@ -3885,7 +6066,8 @@
       "creation_status": "OBSERVED"
     },
     "issuer_CPER": {
-      "creation_status": "OBSERVED"
+      "creation_status": "UNAVAILABLE",
+      "creation_error": "creation dated observation missing"
     },
     "issuer_QQQ": {},
     "COMEX_copper": {},

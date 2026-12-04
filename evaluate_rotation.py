@@ -43,6 +43,46 @@ def measure(bars, cash, signal_day):
                 cash_return_pct=round(change(cash),4), excess_pp=round(change(bars)-change(cash),4))
 
 
+def alternative_only(*,root=ROOT,now=None,price_loader=prices):
+    """Poll-hour research: settle pending native tracks and register new releases.
+    Never overwrite primary evaluation timestamps or replay/promotion results.
+    """
+    import alternative_forward
+    from adaptive_evaluation import update_alternative, atomic
+    now=now or datetime.now(timezone.utc)
+    today=now.astimezone(NY).date()
+    latest=root/"history/rotation/latest.json"
+    report=json.loads(latest.read_text())
+    seen=datetime.fromisoformat(report["seen_at"])
+    if seen.tzinfo is None or seen>now:
+        raise ValueError("Invalid source acquisition timestamp")
+    day=seen.astimezone(NY).date()
+    path=root/"history/adaptive_alternative_forward.json"
+    state=json.loads(path.read_text()) if path.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
+    inputs=alternative_forward.pending_inputs(state)
+    if today-timedelta(days=1)<=day<=today:
+        inputs.extend((day,r["symbol"]) for rows in alternative_forward.current_provider_rows(report).values()
+                      for r in rows if r.get("horizons") and not r.get("stale"))
+    series,errors={},{}
+    if inputs:
+        start=min(d for d,_ in inputs)
+        for sym in sorted({"SGOV"}|{s for _,s in inputs}):
+            try:
+                series[sym]=price_loader(sym,start,today)
+                if not series[sym]:
+                    errors[sym]="NO_PRICE_BARS"
+            except Exception as exc:
+                errors[sym]=str(exc)
+    results=update_alternative([(day,report)],series,today,root=root)
+    result_path=root/"history/adaptive_results.json"
+    existing=json.loads(result_path.read_text()) if result_path.exists() else {}
+    existing.update(alternative_source_prospective=results,alternative_evaluated_at=now.isoformat(),
+                    alternative_price_errors=errors)
+    atomic(result_path,existing)
+    print("Provider-native research:",len(results),"providers;",sum(len(r) for r in results.values()),"tracks; price errors:",errors)
+    return int(bool(errors))
+
+
 def main():
     folder = ROOT/"history"/"rotation"
     ledger = folder/"outcomes.json"
@@ -52,6 +92,7 @@ def main():
     from horizon_evaluation import evaluate, extend_report
     reports = []
     adaptive_reports = []
+    independent_reports = []
     invalid = []
     pending = []
     for path in sorted(folder.glob("2*.json")):
@@ -62,6 +103,7 @@ def main():
             print(f"Invalid historical observation excluded: {path.name}: {exc}")
             continue
         day = datetime.fromisoformat(report["seen_at"]).astimezone(NY).date()
+        independent_reports.append((day,report))
         if any(h.get("adaptive_version") for a in report["assets"] for h in a.get("horizons",{}).values()):
             adaptive_reports.append((day,report))
         if (today-day).days >= 8 and (any(a.get("horizons",{}).get("1H",{}).get("early_methods") for a in report["assets"]) or any(h.get("action") in ("ALIM ADAYI","AZALTMA ADAYI") for a in report["assets"] for h in a.get("horizons",{}).values())):
@@ -76,10 +118,17 @@ def main():
     series = {}
     replay_path=ROOT/"history/adaptive_replay.json"
     replay=json.loads(replay_path.read_text()) if replay_path.exists() else []
-    starts=[d for d,_,_ in pending]+[d for d,_ in reports]+[d for d,_ in adaptive_reports]+[date.fromisoformat(x["assumed_signal_day"]) for x in replay]
+    import alternative_forward
+    alternative_path=ROOT/"history/adaptive_alternative_forward.json"
+    alternative=json.loads(alternative_path.read_text()) if alternative_path.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
+    alt_inputs=alternative_forward.pending_inputs(alternative)
+    if independent_reports:
+        latest_day,latest_report=max(independent_reports,key=lambda x:(x[0],x[1].get("seen_at","")))
+        alt_inputs.extend((latest_day,r["symbol"]) for rows in alternative_forward.current_provider_rows(latest_report).values() for r in rows if r.get("horizons"))
+    starts=[d for d,_ in alt_inputs]+[d for d,_,_ in pending]+[d for d,_ in reports]+[d for d,_ in adaptive_reports]+[date.fromisoformat(x["assumed_signal_day"]) for x in replay]
     if starts:
         start=min(starts)
-        for sym in sorted({"SGOV"} | {r["symbol"] for _,_,r in pending} | {a["symbol"] for _,report in reports+adaptive_reports for a in report["assets"]} | {x["symbol"] for x in replay}):
+        for sym in sorted({"SGOV"} | {s for _,s in alt_inputs} | {r["symbol"] for _,_,r in pending} | {a["symbol"] for _,report in reports+adaptive_reports for a in report["assets"]} | {x["symbol"] for x in replay}):
             try:
                 series[sym] = prices(sym,start,today)
             except Exception as exc:
@@ -120,9 +169,13 @@ def main():
         lines.append("Fiyat kaynağı erişim sorunu: "+", ".join(errors))
     (ROOT/"FORWARD.md").write_text("\n".join(lines)+"\n")
     from adaptive_evaluation import run as run_adaptive
-    run_adaptive(adaptive_reports,series,today,replay,errors,root=ROOT)
+    run_adaptive(adaptive_reports,series,today,replay,errors,root=ROOT,independent_reports=independent_reports)
     return int(bool(errors or invalid))
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--alternative-only",action="store_true")
+    args=parser.parse_args()
+    raise SystemExit(alternative_only() if args.alternative_only else main())

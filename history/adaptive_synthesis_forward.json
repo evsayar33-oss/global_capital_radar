@@ -1,0 +1,357 @@
+{
+  "schema": "flow_synthesis_forward_v1",
+  "tracks": {
+    "SPY/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SPY/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SPY/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SPY/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "QQQ/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "QQQ/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "QQQ/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "QQQ/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "DIA/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "DIA/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "DIA/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "DIA/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "IWM/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "IWM/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "IWM/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "IWM/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SHY/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SHY/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SHY/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SHY/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "GLD/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "GLD/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "GLD/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "GLD/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SLV/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SLV/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SLV/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "SLV/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "CPER/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "CPER/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "CPER/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "CPER/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "USO/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "USO/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "USO/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "USO/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "IBIT/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "IBIT/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "IBIT/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "IBIT/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "ETHA/1H": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "ETHA/1A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "ETHA/3A": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    },
+    "ETHA/1Y": {
+      "cursor": 0,
+      "source": null,
+      "visited": "0",
+      "pending": {},
+      "stats": {},
+      "blocked_checks": 0
+    }
+  }
+}
