@@ -92,6 +92,10 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 |Ether|-8526.556|—|—|Güç ölçülemedi|TEYİTSİZ · kaynak okunamadı|BEKLE · kaynak kullanılamıyor|
 
 
+## Birincil kaynak erişimi
+
+HTTP 403 · sonraki yoklama en erken 2026-12-05T16:41:50.546472+00:00.
+
 ## Alternatif kaynak sürekliliği
 
 Birincil kaynak veya strateji kararı yerine geçmez. ETFIQ ve USCF geçmişleri birleştirilmez.

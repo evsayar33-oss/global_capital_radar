@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-05T13:52:34.383646+00:00",
+  "seen_at": "2026-12-05T14:41:50.546472+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -700,7 +700,7 @@
             "source_date": "2026-12-03",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "f0d19ee8268958163b1d2915ba9f20d03122cd9b4c4fcc7e2b6064d05ec13365",
+            "source_sha256": "a44e6c29615c4d90dd446ca300db17e37621269e964df27bb7a08c8e64889260",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -887,7 +887,7 @@
               "source_date": "2026-12-03",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "f0d19ee8268958163b1d2915ba9f20d03122cd9b4c4fcc7e2b6064d05ec13365",
+              "source_sha256": "a44e6c29615c4d90dd446ca300db17e37621269e964df27bb7a08c8e64889260",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -7377,6 +7377,10 @@
       "cot_change_pp": 0.421,
       "error": "HTTP Error 403: Forbidden",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": -11652.04,
@@ -7481,13 +7485,13 @@
             }
           },
           "total_return_pct": 7.531530339356962,
-          "excess_sgov_pp": 4.116839344916734,
+          "excess_sgov_pp": 4.116823102591316,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040156199838268,
+          "breadth_rsp_spy_pp": 9.040165634321085,
           "relative_rank": 3,
           "rank_count": 12
         }
@@ -7510,6 +7514,10 @@
       "cot_change_pp": 0.509,
       "error": "HTTP Error 403: Forbidden",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": -1286.458,
@@ -7631,13 +7639,13 @@
             }
           },
           "total_return_pct": 5.545434329551391,
-          "excess_sgov_pp": 2.1307433351111627,
+          "excess_sgov_pp": 2.1307270927857447,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040156199838268,
+          "breadth_rsp_spy_pp": 9.040165634321085,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -7658,8 +7666,12 @@
       "cot_code": "124603",
       "cot_asof": "2026-12-01",
       "cot_change_pp": -4.372,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": 551.9,
@@ -7764,13 +7776,13 @@
             }
           },
           "total_return_pct": 7.481840329838718,
-          "excess_sgov_pp": 4.06714933539849,
+          "excess_sgov_pp": 4.067133093073072,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040156199838268,
+          "breadth_rsp_spy_pp": 9.040165634321085,
           "relative_rank": 4,
           "rank_count": 12
         }
@@ -7791,8 +7803,12 @@
       "cot_code": "239742",
       "cot_asof": "2026-12-01",
       "cot_change_pp": -4.564,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": -202.49,
@@ -7897,13 +7913,13 @@
             }
           },
           "total_return_pct": 10.635411380957315,
-          "excess_sgov_pp": 7.220720386517087,
+          "excess_sgov_pp": 7.220704144191669,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040156199838268,
+          "breadth_rsp_spy_pp": 9.040165634321085,
           "relative_rank": 2,
           "rank_count": 12
         }
@@ -7922,8 +7938,12 @@
       "asset": "ABD Hazine bonosu · 0–3 ay",
       "cash_source": "https://etfdb.com/etf/SGOV/",
       "cot_code": null,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": 829.863,
@@ -8024,7 +8044,7 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 3.414690994440228,
+          "total_return_pct": 3.414707236765646,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -8051,8 +8071,12 @@
       "cot_code": "042601",
       "cot_asof": "2026-12-01",
       "cot_change_pp": -3.336,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": 0.0,
@@ -8153,8 +8177,8 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 1.379361691047154,
-          "excess_sgov_pp": -2.035329303393074,
+          "total_return_pct": 1.3793423869636223,
+          "excess_sgov_pp": -2.035364849802024,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8180,8 +8204,12 @@
       "cot_code": "088691",
       "cot_asof": "2026-12-01",
       "cot_change_pp": 1.123,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": -723.356,
@@ -8283,7 +8311,7 @@
             }
           },
           "total_return_pct": -10.389275104852192,
-          "excess_sgov_pp": -13.80396609929242,
+          "excess_sgov_pp": -13.80398234161784,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8309,8 +8337,12 @@
       "cot_code": "084691",
       "cot_asof": "2026-12-01",
       "cot_change_pp": -0.11,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": 51.575,
@@ -8432,7 +8464,7 @@
             }
           },
           "total_return_pct": -19.397212956734656,
-          "excess_sgov_pp": -22.811903951174884,
+          "excess_sgov_pp": -22.811920193500303,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8459,8 +8491,12 @@
       "cot_code": "085692",
       "cot_asof": "2026-12-01",
       "cot_change_pp": -0.425,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": -11.938,
@@ -8579,7 +8615,7 @@
             }
           },
           "total_return_pct": 2.1619947660588057,
-          "excess_sgov_pp": -1.2526962283814225,
+          "excess_sgov_pp": -1.2527124707068404,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8605,8 +8641,12 @@
       "cot_code": "067651",
       "cot_asof": "2026-12-01",
       "cot_change_pp": -0.627,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": -54.725,
@@ -8725,7 +8765,7 @@
             }
           },
           "total_return_pct": 94.11682730893651,
-          "excess_sgov_pp": 90.70213631449627,
+          "excess_sgov_pp": 90.70212007217086,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -8751,8 +8791,12 @@
       "cot_code": "133741",
       "cot_asof": "2026-12-01",
       "cot_change_pp": 2.895,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": -148.663,
@@ -8871,7 +8915,7 @@
             }
           },
           "total_return_pct": -47.53380286100125,
-          "excess_sgov_pp": -50.94849385544148,
+          "excess_sgov_pp": -50.94851009776689,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8897,8 +8941,12 @@
       "cot_code": "146021",
       "cot_asof": "2026-12-01",
       "cot_change_pp": 3.766,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
+      "primary_poll": {
+        "status": "DEFERRED_ACCESS_DENIED",
+        "http_status": 403
+      },
       "flow_asof": "2026-11-19",
       "net_usd_m": {
         "1G": -17.423,
@@ -9000,7 +9048,7 @@
             }
           },
           "total_return_pct": -51.325199449134374,
-          "excess_sgov_pp": -54.7398904435746,
+          "excess_sgov_pp": -54.73990668590002,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9019,5 +9067,15 @@
       },
       "price_asof": "2026-12-04"
     }
-  ]
+  ],
+  "primary_source_poll": {
+    "status": "ACCESS_DENIED",
+    "http_status": 403,
+    "probe_symbols": [
+      "SPY",
+      "QQQ"
+    ],
+    "observed_at": "2026-12-05T14:41:50.546472+00:00",
+    "retry_at": "2026-12-05T16:41:50.546472+00:00"
+  }
 }
