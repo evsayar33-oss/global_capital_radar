@@ -113,6 +113,18 @@ def fred_series(key,now,r=read):
     kind='model_estimate' if key=='THREEFYTP10' else 'official_observation'
     return receipt(key,url,period_end(latest,freq),vals,raw,now,age,published,kind),rows
 
+ECB_FX={'ECB_USD_EUR':'USD','ECB_JPY_EUR':'JPY'}
+def ecb_fx(key,now,r):
+    import csv,io
+    currency=ECB_FX[key];url='https://data-api.ecb.europa.eu/service/data/EXR/D.'+currency+'.EUR.SP00.A?format=csvdata&lastNObservations=30'
+    raw=r(url);rows={}
+    for x in csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))):
+        if x.get('CURRENCY')!=currency or x.get('CURRENCY_DENOM')!='EUR' or x.get('FREQ')!='D':continue
+        d=day(x['TIME_PERIOD']);n=number(x['OBS_VALUE'])
+        if d<now.date() and n>0:rows[d]=n
+    if not rows:raise ValueError('no completed ECB reference rate')
+    latest=max(rows);return receipt(key,url,latest,{'value':rows[latest],'series_date':str(latest),'unit':currency+'/EUR','basis':'ECB reference rate, not FRED H10 observation'},raw,now,10),rows
+
 def fiscal(path,params,r):
     url=BASE+path+'?'+urlencode(params);raw=r(url); obj=data_json(raw)
     rows=obj['data']; meta=obj.get('meta',{})
@@ -139,34 +151,52 @@ def auction_rows(rows,now,col):
     data=[]; keys=set()
     for x in rows:
         try:
-            d=day(x[col]); t=number(field(x,'total_tendered','total_tendered_amt','total_tendered_amount')); a=number(field(x,'total_accepted','total_accepted_amt','total_accepted_amount')); c=number(field(x,'comp_accepted','comp_accepted_amt','competitive_accepted_amt','competitive_accepted_amount')); i=number(field(x,'indirect_bidder_accepted','indirect_bidder_accepted_amt','indirect_bidder_accepted_amount')); direct=number(field(x,'direct_bidder_accepted','direct_bidder_accepted_amt','direct_bidder_accepted_amount'))
+            d=day(x[col]);typ=field(x,'security_type','security_desc','security_type_desc');term=field(x,'security_term','security_term_desc','security_term_cd','security_desc')
+            if col=='comp_auction_close_date':
+                # New schema: recognized/awarded inside the offering, not grand total incl outside allotments.
+                # Require agreement with Treasury's published bid-to-cover ratio before interpreting the amounts.
+                t=number(x['total_par_inside_recog']);a=number(x['total_par_inside_awarded']);btc=number(x['bid_to_cover_ratio'])
+                if a<=0 or abs(t/a-btc)>.02:continue
+                i=number(x['indir_bid_comp_par_awarded']);direct=number(x['dir_bid_comp_par_awarded']);primary=number(x['prim_deal_comp_par_awarded']);c=i+direct+primary
+                if min(i,direct,primary)<0 or c>a*1.00001:continue
+                basis='Treasury V2 inside par recognized / awarded, agrees with reported bid-to-cover; competitive awarded by bidder class'
+            else:
+                t=number(x['total_tendered']);a=number(x['total_accepted']);c=number(x['comp_accepted']);i=number(x['indirect_bidder_accepted']);direct=number(x['direct_bidder_accepted']);btc=None;basis='legacy total tendered/accepted and competitive accepted'
             if not (d<now.date() and t>=a>0 and c>0 and 0<=i<=c and 0<=direct<=c and i+direct<=c*1.00001):continue
             k=(str(d),x['cusip']);
-            if k in keys:raise ValueError('duplicate auction')
-            keys.add(k);data.append(dict(date=str(d),cusip=x['cusip'],security_type=field(x,'security_type','security_desc','security_type_desc'),security_term=field(x,'security_term','security_term_desc','security_term_cd'),tendered=t,accepted=a,competitive=c,indirect=i,direct=direct))
-        except (KeyError,TypeError,ValueError):continue
+            if k in keys:continue
+            keys.add(k);data.append(dict(date=str(d),cusip=x['cusip'],security_type=typ,security_term=term,tendered=t,accepted=a,competitive=c,indirect=i,direct=direct,published_bid_to_cover=btc,basis=basis))
+        except (KeyError,TypeError,ValueError,ZeroDivisionError):continue
     return data
 
 def mspd(now,r):
-    end=month_end(now.date().replace(day=1)-timedelta(days=1)); prior=month_end(end.replace(day=1)-timedelta(days=1)); summaries=[]; raws=[]
+    end=month_end(now.date().replace(day=1)-timedelta(days=1)); prior=month_end(end.replace(day=1)-timedelta(days=1)); summaries=[]; raws=[];summary_url=None
     for d in (end,prior):
-        u,b,rows=fiscal('v1/debt/mspd/mspd_table_1',{'filter':'record_date:eq:'+str(d),'page[size]':200},r)
         try:
+            u,b,rows=fiscal('v1/debt/mspd/mspd_table_1',{'filter':'record_date:eq:'+str(d),'page[size]':200},r)
             total=next(x for x in rows if x['security_type_desc'].strip().lower()=='total marketable'); bill=next(x for x in rows if x['security_type_desc'].strip().lower()=='marketable' and x['security_class_desc'].strip().lower()=='bills')
             def amount(x):return number(x['total_mil_amt'] if 'total_mil_amt' in x else x['total_debt_amt'] if 'total_debt_amt' in x else number(x['debt_held_public_mil_amt'])+number(x['intragov_hold_mil_amt']))*1e6
-            summaries.append({'date':str(d),'marketable_usd':amount(total),'bills_usd':amount(bill)});raws.append(b)
-        except (KeyError,StopIteration,ValueError):continue
+            summaries.append({'date':str(d),'marketable_usd':amount(total),'bills_usd':amount(bill)});raws.append(b);summary_url=u if summary_url is None else summary_url
+        except (KeyError,StopIteration,ValueError,HTTPError):continue
     if not summaries:raise ValueError('no exact monthly MSPD totals')
-    d=day(summaries[0]['date']);url,raw,rows=fiscal('v1/debt/mspd/mspd_table_3_market',{'filter':'record_date:eq:'+str(d),'page[size]':10000},r)
-    seen=set(); buckets={str(n):0.0 for n in (30,90,365,1095,1825)}; principal=0.; fixed=0.; coupon_sum=0.; fixed_due={str(n):{'principal_usd':0.,'coupon_weighted_usd_pct':0.} for n in (365,1095)}; count=0
-    for x in rows:
-        try:
+    d=day(summaries[0]['date']);default={'monthly_totals':summaries,'constituent_count':0,'coverage_ratio':None,'constituent_reconciled':False,'constituent_principal_usd':None,'maturity_buckets_usd':None,'fixed_coupon_principal_usd':None,'fixed_coupon_sum_usd_pct':None,'fixed_coupon_due':None,'constituents_sha256':None}
+    try:
+        url,raw,rows=fiscal('v1/debt/mspd/mspd_table_3_market',{'filter':'record_date:eq:'+str(d),'page[size]':10000},r)
+        seen={}; buckets={str(n):0.0 for n in (30,90,365,1095,1825)}; principal=0.; fixed=0.; coupon_sum=0.; fixed_due={str(n):{'principal_usd':0.,'coupon_weighted_usd_pct':0.} for n in (365,1095)};count=0;bad=0;ambiguous=0
+        for x in rows:
             cusip=x.get('cusip',x.get('security_class2_desc'))
             if not re.fullmatch(r'[A-Z0-9]{9}',str(cusip)):continue
-            m=day(x['maturity_date']); a=number(x['outstanding_amt'])*1e6
-            if m<=d or a<=0:continue
-            if cusip in seen:raise ValueError('duplicate MSPD CUSIP')
-            seen.add(cusip);count+=1;principal+=a
+            try:
+                m=day(x['maturity_date'])
+                if m<=d:continue
+                a=number(x['outstanding_amt'])*1e6
+                if a<=0:continue
+            except (ValueError,KeyError,TypeError):bad+=1;continue
+            ident=(str(m),a,x.get('interest_rate_pct'),x.get('security_class1_desc'))
+            if cusip in seen:
+                if seen[cusip]!=ident:ambiguous+=1
+                continue
+            seen[cusip]=ident;count+=1;principal+=a
             for n in buckets:
                 if (m-d).days<=int(n):buckets[n]+=a
             kind=str(x.get('security_class1_desc',x.get('security_class_desc',x.get('security_type_desc','')))).lower()
@@ -174,12 +204,12 @@ def mspd(now,r):
                 rate=number(x['interest_rate_pct']);fixed+=a;coupon_sum+=a*rate
                 for n,v in fixed_due.items():
                     if (m-d).days<=int(n):v['principal_usd']+=a;v['coupon_weighted_usd_pct']+=a*rate
-        except (KeyError,TypeError):continue
-    # No partial or nonreconciled maturity denominator is treated as full coverage.
-    total=summaries[0]['marketable_usd']
-    reconciled=count>=100 and .98<=principal/total<=1.02
-    vals={'monthly_totals':summaries,'constituent_count':count,'coverage_ratio':principal/total,'constituent_reconciled':reconciled,'constituent_principal_usd':principal if reconciled else None,'maturity_buckets_usd':buckets if reconciled else None,'fixed_coupon_principal_usd':fixed if reconciled else None,'fixed_coupon_sum_usd_pct':coupon_sum if reconciled else None,'fixed_coupon_due':fixed_due if reconciled else None,'constituents_sha256':sha(raw)}
-    return receipt('mspd',url,str(d),vals,b''.join(raws)+raw,now,75)
+        total=summaries[0]['marketable_usd'];reconciled=count>=100 and .98<=principal/total<=1.02 and not ambiguous and not bad
+        vals={**default,'constituent_count':count,'coverage_ratio':principal/total,'constituent_reconciled':reconciled,'constituent_principal_usd':principal if reconciled else None,'maturity_buckets_usd':buckets if reconciled else None,'fixed_coupon_principal_usd':fixed if reconciled else None,'fixed_coupon_sum_usd_pct':coupon_sum if reconciled else None,'fixed_coupon_due':fixed_due if reconciled else None,'constituents_sha256':sha(raw),'malformed_security_rows':bad,'ambiguous_duplicate_cusips':ambiguous,'monthly_totals_source_url':summary_url}
+        return receipt('mspd',url,str(d),vals,b''.join(raws)+raw,now,75)
+    except Exception as e:
+        # Keep valid official monthly totals even if the more granular maturity universe fails.
+        return receipt('mspd',summary_url,str(d),{**default,'constituent_error':type(e).__name__},b''.join(raws),now,75)
 
 def mts(now,r):
     url,raw,rows=fiscal('v1/accounting/mts/mts_table_3',{'filter':'record_date:gte:'+str(now.date()-timedelta(days=450)),'page[size]':5000,'sort':'-record_date'},r)
@@ -403,6 +433,8 @@ def collect(now,previous=None,reader=read):
         try:
             if name in FRED:
                 x,h=fred_series(name,now,reader);return name,x,h,None
+            if name in ECB_FX:
+                x,h=ecb_fx(name,now,reader);return name,x,h,None
             old=prev.get(name)
             if name in SLOW and old and old.get('source_type')!='PUBLIC_PRIMARY_EXCERPT_REVIEWED' and old.get('status')=='OBSERVED' and (now.date()-day(old['first_seen_at'])).days<SLOW[name] and (now.date()-day(old['period_end'])).days<=old['max_age_days']:
                 return name,old,None,None
@@ -413,7 +445,7 @@ def collect(now,previous=None,reader=read):
                 x={**old,'status':x['status']}
             return name,x,None,type(e).__name__
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for name,x,h,err in pool.map(one,[*FRED,*ADAPTERS]):
+        for name,x,h,err in pool.map(one,[*FRED,*ECB_FX,*ADAPTERS]):
             if err:errors[name]=err
             if x:sources[name]=x
             if h:histories[name]=h

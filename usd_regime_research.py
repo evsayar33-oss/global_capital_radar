@@ -79,6 +79,14 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
             d=max(h);a=h[d]; old=max((x for x in h if d-timedelta(days=11)<=x<=d-timedelta(days=7)),default=None)
             if old:add(feature,pct(a,h[old]),[r],{'current':a,'prior':h[old],'date':str(d),'prior_date':str(old)})
     for key,feat in [('DTWEXBGS','nominal_usd_7d_pct'),('DEXJPUS','fx_jpy_7d_pct'),('DEXUSEU','fx_eur_7d_pct')]:daily_change(key,feat)
+    # Distinct official ECB reference-rate observations are a research-only alternative to stale H10.
+    eu,ej=get('ECB_USD_EUR'),get('ECB_JPY_EUR');ue=histories.get('ECB_USD_EUR',{});je=histories.get('ECB_JPY_EUR',{})
+    if 'fx_eur_7d_pct' not in features and eu and ue:
+        d=max(ue);p=max((x for x in ue if d-timedelta(days=11)<=x<=d-timedelta(days=7)),default=None)
+        if p:add('fx_eur_7d_pct',pct(ue[d],ue[p]),[eu],{'current':ue[d],'prior':ue[p],'date':str(d),'prior_date':str(p),'basis':'ECB USD/EUR reference rate, research alternative'},event=sha(['ECB_USD_EUR',str(d)]))
+    if 'fx_jpy_7d_pct' not in features and eu and ej and ue.keys()&je.keys():
+        days=ue.keys()&je.keys();d=max(days);p=max((x for x in days if d-timedelta(days=11)<=x<=d-timedelta(days=7)),default=None)
+        if p:add('fx_jpy_7d_pct',pct(je[d]/ue[d],je[p]/ue[p]),[eu,ej],{'current':je[d]/ue[d],'prior':je[p]/ue[p],'date':str(d),'prior_date':str(p),'basis':'ECB matched same-date JPY/EUR divided by USD/EUR, research alternative','jpy_eur_current':je[d],'usd_eur_current':ue[d],'jpy_eur_prior':je[p],'usd_eur_prior':ue[p]},event=sha(['ECB_JPY_USD',str(d)]))
     for k,n,f in [('RTWEXBGS',3,'real_usd_3m_pct'),('RTWEXBGS',12,'real_usd_12m_pct'),('GDP',12,'nominal_gdp_yoy_pct')]:
         r=get(k);v=raw(k)
         if r and v.get(f'prior_{n}m'):
@@ -108,11 +116,13 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
     if all(get(k) for k in ('FYFSGDA188S','FYOIGDA188S')):
         a,b=get('FYFSGDA188S'),get('FYOIGDA188S')
         if a['period_end']==b['period_end']:add('primary_balance_gdp_pct',series('FYFSGDA188S')+series('FYOIGDA188S'),[a,b],{'balance_gdp_pct':series('FYFSGDA188S'),'interest_gdp_pct':series('FYOIGDA188S')})
-    # Fiscal-year end debt, same vintage period, net-interest effective cost proxy.
-    if fi:
-        year=s.day(fi['period_end']).year;h={s.period_end(k,'quarterly'):v for k,v in histories.get('FYGFDPUN',{}).items()};q=date(year,9,30);prior=date(year-1,9,30)
-        if get('FYGFDPUN') and q in h and prior in h and h[q]+h[prior]>0:
-            a=series('FYOINT');b=(h[q]+h[prior])/2;add('effective_interest_pct',100*a/b,[fi,get('FYGFDPUN')],{'interest_musd':a,'mean_fy_boundary_debt_musd':b,'basis':'annual net interest / avg public debt'})
+    # Use most recent exactly matched full fiscal year, never a partial current Q3.
+    if fi and get('FYGFDPUN'):
+        h={s.period_end(k,'quarterly'):v for k,v in histories.get('FYGFDPUN',{}).items()};annual={s.period_end(k,'annual'):v for k,v in histories.get('FYOINT',{}).items()}
+        for q,a in sorted(annual.items(),reverse=True):
+            prior=date(q.year-1,9,30)
+            if (now.date()-q).days<=520 and q in h and prior in h and h[q]+h[prior]>0:
+                b=(h[q]+h[prior])/2;add('effective_interest_pct',100*a/b,[fi,get('FYGFDPUN')],{'interest_musd':a,'mean_fy_boundary_debt_musd':b,'fiscal_year_end':str(q),'prior_fiscal_year_end':str(prior),'basis':'most recent matched annual net interest / avg public debt'},event=sha(['effective_interest',str(q)]));break
     if 'effective_interest_pct' in features and 'nominal_gdp_yoy_pct' in features:
         add('r_minus_g_pp',features['effective_interest_pct']-features['nominal_gdp_yoy_pct'],inp={'effective_interest_pct':features['effective_interest_pct'],'nominal_gdp_yoy_pct':features['nominal_gdp_yoy_pct']},event=sha([event_keys['effective_interest_pct'],event_keys['nominal_gdp_yoy_pct']]))
     if get('mts'):

@@ -46,6 +46,24 @@ class Tests(unittest.TestCase):
   r=u.assemble(T,{'mspd':x},{},{})
   self.assertEqual(r['features']['net_bill_stock_change_usd'],10)
   self.assertNotIn('marketable_refi_365d_pct',r['features'])
+ def test_new_auction_schema_and_official_ratio(self):
+  x={'comp_auction_close_date':'2026-12-03','security_type':'Bill','security_desc':'13 Week','cusip':'912345678','total_par_inside_recog':'250','total_par_inside_awarded':'100','bid_to_cover_ratio':'2.50','indir_bid_comp_par_awarded':'60','dir_bid_comp_par_awarded':'10','prim_deal_comp_par_awarded':'20'}
+  r=s.auction_rows([x],T,'comp_auction_close_date');self.assertEqual(r[0]['competitive'],90);self.assertEqual(r[0]['tendered']/r[0]['accepted'],2.5)
+  x['bid_to_cover_ratio']='3';self.assertFalse(s.auction_rows([x],T,'comp_auction_close_date'))
+ def test_mspd_table1_not_lost_on_constituent_error(self):
+  def read(u):
+   if 'mspd_table_3' in u:raise OSError()
+   bill=20 if '2026-11-30' in u else 10
+   return s.canonical({'data':[{'security_type_desc':'Marketable','security_class_desc':'Bills','total_mil_amt':bill},{'security_type_desc':'Total Marketable','security_class_desc':'_','total_mil_amt':100}],'meta':{'total-pages':1}})
+  m=s.mspd(T,read);self.assertFalse(m['values']['constituent_reconciled']);r=u.assemble(T,{'mspd':m},{},{});self.assertEqual(r['features']['net_bill_stock_change_usd'],1e7)
+ def test_exact_fy_prior_when_latest_not_matched(self):
+  h={'FYOINT':{date(2026,9,30):12,date(2025,9,30):10},'FYGFDPUN':{date(2026,4,1):130,date(2025,7,1):110,date(2024,7,1):90}}
+  src={'FYOINT':rec('FYOINT',{'value':12},'2026-09-30',520),'FYGFDPUN':rec('FYGFDPUN',{'value':130},'2026-06-30',210)}
+  r=u.assemble(T,src,h,{});self.assertEqual(r['features']['effective_interest_pct'],10);self.assertEqual(r['formula_inputs']['effective_interest_pct']['fiscal_year_end'],'2025-09-30')
+ def test_ecb_cross_exact_date(self):
+  d=date(2026,12,4);p=date(2026,11,27);e=rec('ECB_USD_EUR',{'value':1.2},str(d),10);j=rec('ECB_JPY_EUR',{'value':180},str(d),10)
+  r=u.assemble(T,{'ECB_USD_EUR':e,'ECB_JPY_EUR':j},{'ECB_USD_EUR':{d:1.2,p:1.1},'ECB_JPY_EUR':{d:180,p:165}},{})
+  self.assertAlmostEqual(r['features']['fx_jpy_7d_pct'],0);self.assertIn('ECB',r['formula_inputs']['fx_jpy_7d_pct']['basis'])
  def test_missing_no_synthetic(self):
   a=u.assemble(T,{}, {},{'tether':'HTTPError'});self.assertFalse(a['features']);self.assertEqual(a['status'],'PARTIAL');self.assertIsNone(a['unresolved']['cross_currency_basis']);self.assertEqual(u.evaluate([a])['pending_tracks'],0)
 if __name__=='__main__':unittest.main()
