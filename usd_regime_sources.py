@@ -1,0 +1,346 @@
+"""Bounded, first-observed, public official USD fiscal source adapters.
+No protected source bypass, no fabricated release clock, no raw document archive.
+"""
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
+from html.parser import HTMLParser
+from urllib.parse import urlencode, urljoin, urlparse
+from urllib.request import urlopen, Request
+from urllib.error import HTTPError
+import hashlib, json, math, os, re, statistics, xml.etree.ElementTree as ET
+
+BASE='https://api.fiscaldata.treasury.gov/services/api/fiscal_service/'
+TIC_INDEX='https://home.treasury.gov/data/treasury-international-capital-tic-system/tic-press-releases-by-topic'
+TIC_SEED='https://home.treasury.gov/news/press-releases/sb0693'
+COFER_SEED='https://data.imf.org/en/news/imf%20data%20brief%20september%2030'
+TETHER='https://tether.to/en/transparency/?tab=reports'
+LLAMA='https://stablecoins.llama.fi/stablecoins?includePrices=true'
+SEC='https://www.sec.gov/Archives/edgar/data/'
+SEC_CIRCLE='https://data.sec.gov/submissions/CIK0001876042.json'
+SEC_FUND='https://data.sec.gov/submissions/CIK0000844779.json'
+CIRCLE_SEED='https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm'
+FUND_SEEDS=[SEC+'844779/000119312526451092/primary_doc.xml',SEC+'844779/000119312526416631/primary_doc.xml']
+# series -> period cadence, as-of max age (days), source unit
+FRED={
+ 'CPIAUCSL':('monthly',100,'index'), 'CPIAUCNS':('monthly',100,'index'),
+ 'RTWEXBGS':('monthly',75,'index'), 'DTWEXBGS':('daily',10,'index'),
+ 'DEXJPUS':('daily',10,'JPY/USD'), 'DEXUSEU':('daily',10,'USD/EUR'),
+ 'GDP':('quarterly',210,'USD billion SAAR'), 'FYGFDPUN':('quarterly',210,'USD million'),
+ 'FYGFGDQ188S':('quarterly',210,'% GDP'), 'FYFR':('annual',520,'USD million FY'),
+ 'FYFSD':('annual',520,'USD million FY'), 'FYOINT':('annual',520,'USD million FY'),
+ 'FYFRGDA188S':('annual',520,'% GDP'), 'FYFSGDA188S':('annual',520,'% GDP'),
+ 'FYOIGDA188S':('annual',520,'% GDP'), 'SOFR':('daily',8,'%'),
+ 'EFFR':('daily',8,'%'), 'TGCRRATE':('daily',8,'%'), 'BGCRRATE':('daily',8,'%'),
+ 'SOFRVOL':('daily',8,'USD billion'), 'SWPT':('weekly',15,'USD million'),
+ 'THREEFYTP10':('daily',14,'% model estimate'), 'DGS10':('daily',8,'%'),
+ 'DGS3MO':('daily',8,'%'), 'DFII10':('daily',8,'%'), 'T10YIE':('daily',8,'%'),
+}
+LIMIT=12*1024*1024
+
+def canonical(x):return json.dumps(x,sort_keys=True,separators=(',',':'),allow_nan=False).encode()
+def sha(x):return hashlib.sha256(x if isinstance(x,bytes) else canonical(x)).hexdigest()
+def number(x):
+    if x is None or isinstance(x,bool):raise ValueError('missing number')
+    n=float(str(x).strip().replace(',','').replace('$','').replace('%',''))
+    if not math.isfinite(n):raise ValueError('nonfinite')
+    return n
+
+def day(x):return date.fromisoformat(str(x)[:10])
+def month_end(d):return date(d.year+(d.month==12),d.month%12+1,1)-timedelta(days=1)
+def period_end(d,freq):
+    if freq=='monthly':return month_end(d)
+    if freq=='quarterly':return month_end(date(d.year,((d.month-1)//3+1)*3,1))
+    if freq=='annual':return date(d.year,9,30) # OMB fiscal-year series
+    return d
+
+def read(url):
+    # SEC identifies the public project; optional real contact provided via repository secret.
+    agent='GlobalCapitalRadar research https://github.com/evsayar33-oss/global_capital_radar'
+    if os.getenv('SEC_CONTACT') and urlparse(url).hostname in ('data.sec.gov','www.sec.gov'):agent+=' '+os.environ['SEC_CONTACT']
+    with urlopen(Request(url,headers={'User-Agent':agent,'Accept-Encoding':'identity'}),timeout=14) as r:
+        raw=r.read(LIMIT+1)
+    if len(raw)>LIMIT:raise ValueError('bounded response exceeded')
+    return raw
+
+def data_json(raw):return json.loads(raw)
+def receipt(name,url,period,values,raw,now,age,published_at=None,kind='official_observation'):
+    p=day(period)
+    if p>now.date() or (published_at and day(published_at)>now.date()):raise ValueError('future source')
+    # Unknown publication time is never invented. Only first_seen_at authorizes prospective use.
+    return dict(name=name,source_url=url,period_end=p.isoformat(),published_at=published_at,
+                first_seen_at=now.isoformat(),ingested_at=now.isoformat(),source_sha256=sha(raw),
+                values=values,source_type=kind,status='STALE' if (now.date()-p).days>age else 'OBSERVED',max_age_days=age,
+                point_in_time_basis='FIRST_OBSERVED_NOT_HISTORICAL_BACKFILL')
+
+def fred_series(key,now,r=read):
+    freq,age,unit=FRED[key]; secret=os.getenv('FRED_API_KEY'); start=str(now.date()-timedelta(days=1900))
+    url='https://fred.stlouisfed.org/series/'+key
+    published=None; vintage='CURRENT_VINTAGE_FIRST_OBSERVED'
+    if secret:
+        # Yesterday's ALFRED real-time vintage prevents same-day timestamp ambiguity.
+        v=str(now.date()-timedelta(days=1))
+        query=urlencode(dict(series_id=key,api_key=secret,file_type='json',observation_start=start,realtime_start=v,realtime_end=v))
+        try:
+            raw=r('https://api.stlouisfed.org/fred/series/observations?'+query)
+            obs=data_json(raw)['observations']; rows={day(o['date']):number(o['value']) for o in obs if o['value'] not in ('.','')}
+            if not rows:raise ValueError('empty vintage')
+            vintage='ALFRED_AS_OF_'+v
+        except Exception:rows={}
+    else:rows={}
+    if not rows:
+        import csv,io
+        raw=r('https://fred.stlouisfed.org/graph/fredgraph.csv?'+urlencode(dict(id=key,cosd=start)))
+        table=csv.DictReader(io.StringIO(raw.decode('utf-8-sig')))
+        if key not in (table.fieldnames or []):raise ValueError('wrong FRED series')
+        rows={day(x[table.fieldnames[0]]):number(x[key]) for x in table if x[key] not in ('','.')} 
+    cutoff=now.date()-timedelta(days=1)
+    rows={d:n for d,n in rows.items() if period_end(d,freq)<=cutoff}
+    if not rows:raise ValueError('no completed observations')
+    latest=max(rows); vals={'value':rows[latest],'series_date':latest.isoformat(),'unit':unit,'vintage':vintage}
+    # Keep only useful exact prior values, never full daily series.
+    if freq in ('monthly','quarterly'):
+        for months in (1,3,12):
+            y,m=divmod(latest.year*12+latest.month-1-months,12); old=date(y,m+1,latest.day)
+            if old in rows:vals[f'prior_{months}m']={'date':old.isoformat(),'value':rows[old]}
+    kind='model_estimate' if key=='THREEFYTP10' else 'official_observation'
+    return receipt(key,url,period_end(latest,freq),vals,raw,now,age,published,kind),rows
+
+def fiscal(path,params,r):
+    url=BASE+path+'?'+urlencode(params);raw=r(url); obj=data_json(raw)
+    rows=obj['data']; meta=obj.get('meta',{})
+    if not isinstance(rows,list) or int(meta.get('total-pages',1))>1:raise ValueError('incomplete page')
+    return url,raw,rows
+
+def auctions(now,r):
+    url,raw,rows=fiscal('v1/accounting/od/auctions_query',{'filter':'auction_date:gte:'+str(now.date()-timedelta(days=35))+',auction_date:lt:'+str(now.date()),'page[size]':500,'sort':'-auction_date'},r)
+    data=[]; keys=set()
+    for x in rows:
+        try:
+            d=day(x['auction_date']); t=number(x['total_tendered']); a=number(x['total_accepted']); c=number(x['comp_accepted']); i=number(x['indirect_bidder_accepted']); direct=number(x['direct_bidder_accepted'])
+            if not (d<now.date() and t>=a>0 and c>0 and 0<=i<=c and 0<=direct<=c and i+direct<=c*1.00001):continue
+            k=(str(d),x['cusip']);
+            if k in keys:raise ValueError('duplicate auction')
+            keys.add(k);data.append(dict(date=str(d),cusip=x['cusip'],security_type=x['security_type'],security_term=x['security_term'],tendered=t,accepted=a,competitive=c,indirect=i,direct=direct))
+        except (KeyError,TypeError,ValueError):continue
+    if not data:raise ValueError('no completed auction with required fields')
+    return receipt('auctions',url,max(x['date'] for x in data),{'rows':data,'wi_yield':None,'auction_tail':None},raw,now,12)
+
+def mspd(now,r):
+    end=month_end(now.date().replace(day=1)-timedelta(days=1)); prior=month_end(end.replace(day=1)-timedelta(days=1)); summaries=[]; raws=[]
+    for d in (end,prior):
+        u,b,rows=fiscal('v1/debt/mspd/mspd_table_1',{'filter':'record_date:eq:'+str(d),'page[size]':200},r)
+        try:
+            total=next(x for x in rows if x['security_type_desc'].strip().lower()=='total marketable'); bill=next(x for x in rows if x['security_type_desc'].strip().lower()=='marketable' and x['security_class_desc'].strip().lower()=='bills')
+            def amount(x):return number(x['total_mil_amt'] if 'total_mil_amt' in x else x['total_debt_amt'] if 'total_debt_amt' in x else number(x['debt_held_public_mil_amt'])+number(x['intragov_hold_mil_amt']))*1e6
+            summaries.append({'date':str(d),'marketable_usd':amount(total),'bills_usd':amount(bill)});raws.append(b)
+        except (KeyError,StopIteration,ValueError):continue
+    if not summaries:raise ValueError('no exact monthly MSPD totals')
+    d=day(summaries[0]['date']);url,raw,rows=fiscal('v1/debt/mspd/mspd_table_3_market',{'filter':'record_date:eq:'+str(d),'page[size]':10000},r)
+    seen=set(); buckets={str(n):0.0 for n in (30,90,365,1095,1825)}; principal=0.; fixed=0.; coupon_sum=0.; fixed_due={str(n):{'principal_usd':0.,'coupon_weighted_usd_pct':0.} for n in (365,1095)}; count=0
+    for x in rows:
+        try:
+            cusip=x['cusip']; m=day(x['maturity_date']); a=number(x['outstanding_amt'])*1e6
+            if not re.fullmatch(r'[A-Z0-9]{9}',str(cusip)) or m<=d or a<=0:continue
+            if cusip in seen:raise ValueError('duplicate MSPD CUSIP')
+            seen.add(cusip);count+=1;principal+=a
+            for n in buckets:
+                if (m-d).days<=int(n):buckets[n]+=a
+            kind=str(x.get('security_class1_desc',x.get('security_class_desc',x.get('security_type_desc','')))).lower()
+            if kind in ('notes','bonds','treasury notes','treasury bonds'):
+                rate=number(x['interest_rate_pct']);fixed+=a;coupon_sum+=a*rate
+                for n,v in fixed_due.items():
+                    if (m-d).days<=int(n):v['principal_usd']+=a;v['coupon_weighted_usd_pct']+=a*rate
+        except (KeyError,TypeError):continue
+    # No partial or nonreconciled maturity denominator is treated as full coverage.
+    total=summaries[0]['marketable_usd']
+    if count<100 or not (.98<=principal/total<=1.02):raise ValueError('MSPD constituent total does not reconcile')
+    vals={'monthly_totals':summaries,'constituent_count':count,'constituent_principal_usd':principal,'maturity_buckets_usd':buckets,'fixed_coupon_principal_usd':fixed,'fixed_coupon_sum_usd_pct':coupon_sum,'fixed_coupon_due':fixed_due,'constituents_sha256':sha(raw)}
+    return receipt('mspd',url,str(d),vals,b''.join(raws)+raw,now,75)
+
+def mts(now,r):
+    url,raw,rows=fiscal('v1/accounting/mts/mts_table_3',{'filter':'record_date:gte:'+str(now.date()-timedelta(days=450)),'page[size]':5000,'sort':'-record_date'},r)
+    groups={}
+    for x in rows:
+        d=day(x['record_date']); label=' '.join(str(x.get('classification_desc','')).lower().split());
+        if label not in ('total receipts','total outlays','net interest'):continue
+        val=x.get('current_month_rcpt_outly_amt')
+        if val in (None,'null',''):continue
+        g=groups.setdefault(d,{})
+        if label in g:raise ValueError('duplicate monthly total')
+        g[label]=number(val)*1e6  # MTS table reports USD millions
+    complete=sorted((d,g) for d,g in groups.items() if d<now.date() and len(g)==3 and g['total receipts']>0)
+    if len(complete)<12:raise ValueError('MTS twelve complete monthly periods unavailable')
+    recent=complete[-12:]; months=[d.year*12+d.month for d,_ in recent]
+    if any(b-a!=1 for a,b in zip(months,months[1:])):raise ValueError('MTS month gap')
+    return receipt('mts',url,recent[-1][0],{'months':[{'date':str(d),'receipts_usd':g['total receipts'],'outlays_usd':g['total outlays'],'net_interest_usd':g['net interest']} for d,g in recent]},raw,now,75)
+
+class HTML(HTMLParser):
+    def __init__(self):super().__init__(convert_charrefs=True);self.words=[];self.links=[];self.skip=0
+    def handle_starttag(self,tag,attrs):
+        if tag in ('script','style'):self.skip+=1
+        if tag=='a':
+            a=dict(attrs).get('href');
+            if a:self.links.append(a)
+    def handle_endtag(self,tag):
+        if tag in ('script','style') and self.skip:self.skip-=1
+    def handle_data(self,s):
+        if not self.skip and s.strip():self.words.append(' '.join(s.split()))
+def html(raw):
+    h=HTML();h.feed(raw.decode('utf-8',errors='replace'));return h
+
+def english_date(s):return datetime.strptime(s,'%B %d, %Y').date()
+def tic_parse(raw,now,url):
+    t=' '.join(html(raw).words); m=re.search(r'Treasury International Capital \(TIC\) data for ([A-Za-z]+) (20\d\d)',t,re.I)
+    if not m:raise ValueError('TIC period missing')
+    period=month_end(datetime.strptime(m.group(1)+' '+m.group(2),'%B %Y').date());
+    p=re.search(r'net foreign private (inflows|outflows) (?:were|of) \$([\d,.]+) billion',t,re.I);o=re.search(r'net foreign official (inflows|outflows) (?:were|of) \$([\d,.]+) billion',t,re.I)
+    if not p or not o:raise ValueError('TIC official/private labels missing')
+    sign=lambda x:number(x.group(2))*1e9*(1 if x.group(1).lower()=='inflows' else -1)
+    v={'official_net_usd':sign(o),'private_net_usd':sign(p),'measure':'total TIC flow, NOT Treasury-only','country_attribution':'custody_based','treasury_only_official_usd':None,'treasury_only_private_usd':None}
+    return receipt('tic',url,period,v,raw,now,100)
+
+def tic(now,r):
+    # Index lists primary release URLs. Limit to latest candidates; explicit seed is a real known release.
+    urls=[]
+    try:
+        h=html(r(TIC_INDEX)); urls=[urljoin(TIC_INDEX,x) for x in h.links if re.search(r'/news/press-releases/[a-z]+\d+/?$',x)]
+    except Exception:pass
+    out=[]
+    for u in list(dict.fromkeys([TIC_SEED]+urls[:5])):
+        if urlparse(u).hostname!='home.treasury.gov':continue
+        try:out.append(tic_parse(r(u),now,u))
+        except Exception:continue
+    if not out:raise ValueError('no TIC release parsed')
+    return max(out,key=lambda a:a['period_end'])
+
+def cofer(now,r):
+    # Discover IMF COFER news links, then use verified current starting release; stale if discovery fails.
+    links=[]
+    try:links=html(r('https://data.imf.org/en/news')).links
+    except Exception:pass
+    urls=[COFER_SEED]+[urljoin('https://data.imf.org',x) for x in links if ('cofer' in x.lower() or 'data%20brief' in x.lower())][:5]
+    out=[]
+    for u in dict.fromkeys(urls):
+        try:
+            if urlparse(u).hostname!='data.imf.org':continue
+            raw=r(u);t=' '.join(html(raw).words)
+            p=re.search(r'foreign exchange reserves (?:increased|decreased|rose|fell) to \$([\d.]+) trillion in (20\d\d)Q([1-4])',t,re.I)
+            s=re.search(r"dollar[’']?s? share of global foreign exchange reserves (?:declined|increased|rose|fell) to ([\d.]+) percent, from ([\d.]+) percent",t,re.I)
+            if not p or not s:continue
+            d=month_end(date(int(p.group(2)),int(p.group(3))*3,1));val={'total_fx_reserves_usd':number(p.group(1))*1e12,'usd_share_pct':number(s.group(1)),'previous_share_pct':number(s.group(2)),'not_gold':True}
+            out.append(receipt('cofer',u,d,val,raw,now,210))
+        except Exception:continue
+    if not out:raise ValueError('COFER release not parsed')
+    return max(out,key=lambda x:x['period_end'])
+
+def tether(now,r):
+    raw=r(TETHER); t=' '.join(html(raw).words)
+    p=re.search(r'(?:Most recent Reserves report as of|Reserves as of) ([A-Za-z]+ \d{1,2}, 20\d\d)',t,re.I)
+    a=re.search(r'Total Assets\s*\d*\s*\$([\d,.]+)',t,re.I);l=re.search(r'Total Liabilities\s*\d*\s*\$([\d,.]+)',t,re.I)
+    pat=lambda label:re.search(r'([\d.]+)%\s*'+label,t,re.I)
+    cash=pat(r'Cash\s*&\s*Cash Equivalents\s*&\s*Other Short-Term Deposits'); bill=pat(r'U\.S\. Treasury Bills'); overnight=pat(r'Overnight Reverse Repurchase Agreements'); term=pat(r'Term Reverse Repurchase Agreements')
+    if not all((p,a,l,cash,bill,overnight,term)):raise ValueError('Tether disclosure structure missing')
+    v=dict(assets_usd=number(a.group(1)),liabilities_usd=number(l.group(1)),cash_bucket_pct=number(cash.group(1)),bill_of_cash_pct=number(bill.group(1)),overnight_repo_of_cash_pct=number(overnight.group(1)),term_repo_of_cash_pct=number(term.group(1)),basis='issuer disclosed rounded percentages; repo collateral not ownership')
+    if not 0<v['liabilities_usd']<=v['assets_usd'] or not 0<v['cash_bucket_pct']<=100 or sum(v[k] for k in ('bill_of_cash_pct','overnight_repo_of_cash_pct','term_repo_of_cash_pct'))>100.01:raise ValueError('reserve weights invalid')
+    return receipt('tether',TETHER,english_date(p.group(1)),v,raw,now,160,kind='issuer_disclosure')
+
+def sec_filings(url,cik,forms,r):
+    obj=data_json(r(url))['filings']['recent']; out=[]
+    for i,f in enumerate(obj['form']):
+        if f in forms:
+            acc=obj['accessionNumber'][i].replace('-','');doc=obj['primaryDocument'][i].split('/')[-1];out.append((SEC+str(cik)+'/'+acc+'/'+doc,obj['filingDate'][i],obj['reportDate'][i]))
+    return out
+
+def circle(now,r):
+    candidates=[]
+    try:candidates=sec_filings(SEC_CIRCLE,1876042,('10-Q','10-K'),r)[:2]
+    except Exception:pass
+    candidates.append((CIRCLE_SEED,None,None)); out=[]
+    for u,p,rd in dict.fromkeys(candidates):
+        try:
+            raw=r(u);t=' '.join(html(raw).words)
+            m=re.search(r'For the quarterly period ended\s+([A-Za-z]+ \d{1,2},?\s+20\d\d)',t,re.I)
+            d=day(rd) if rd else english_date(m.group(1));
+            # SEC 10-Q asset-class table explicitly expressed in USD millions.
+            if not re.search(r'\(in millions, except percentages\)',t,re.I):continue
+            s=re.search(r'Asset Class\s+Fair Value[^\n]{0,300}?Cash\s+\$?\s*([\d,.]+)\s+.{0,220}?U\.S\. Treasury securities\s+\$?\s*([\d,.]+)\s+.{0,220}?Circle Reserve Fund\s+\$?\s*([\d,.]+)',t,re.I)
+            if not s:continue
+            v=dict(cash_usd=number(s.group(1))*1e6,direct_treasury_usd=number(s.group(2))*1e6,mmf_usd=number(s.group(3))*1e6,basis='SEC 10-Q reserve asset class fair value, USD millions')
+            if min(v[k] for k in ('cash_usd','direct_treasury_usd','mmf_usd'))<0:continue
+            out.append(receipt('circle',u,d,v,raw,now,160,p,'SEC_10Q'))
+        except Exception:continue
+    if not out:raise ValueError('Circle SEC reserve table not parsed')
+    return max(out,key=lambda x:x['period_end'])
+
+def strip_namespace(root):
+    for el in root.iter():el.tag=el.tag.split('}')[-1]
+    return root
+
+def fund_parse(raw,now,u,published=None):
+    root=strip_namespace(ET.fromstring(raw))
+    if root.findtext('.//seriesId')!='S000077205' or root.findtext('.//nameOfSeries')!='Circle Reserve Fund':raise ValueError('wrong SEC fund series')
+    d=day(root.findtext('.//reportDate')); amounts={};count=0
+    # N-MFP portfolio security blocks: each contains exactly one category and market value.
+    for el in root.iter():
+        kids={c.tag:c.text for c in el if len(c)==0}; cat=next((kids[k] for k in ('investmentCategory','securityCategory','investmentCategoryType') if k in kids),None)
+        val=next((kids[k] for k in ('includingValueOfAnySponsorSupport','securityValue','valueOfPortfolioSecurity','marketValue') if k in kids),None)
+        if cat is None or val is None:continue
+        n=number(val)
+        if n<0:raise ValueError('negative holding')
+        cat=' '.join(cat.lower().split());amounts[cat]=amounts.get(cat,0)+n;count+=1
+    net=next((root.findtext('.//'+k) for k in ('netAssetsOfSeries','netAssets','netAssetsOfSeriesAmount') if root.findtext('.//'+k)),None)
+    nav=number(net);total=sum(amounts.values())
+    if count<5 or not .9<=total/nav<=1.05:raise ValueError('N-MFP portfolio not reconciled')
+    ust=sum(v for k,v in amounts.items() if k in ('u.s. treasury debt','us treasury debt','u.s. treasury securities'))
+    repo=sum(v for k,v in amounts.items() if 'repurchase agreement' in k and 'treasury' in k)
+    if not ust or ust+repo>nav*1.05:raise ValueError('N-MFP classification missing')
+    return receipt('circle_mmf',u,d,dict(nav_usd=nav,category_usd=amounts,holdings_count=count,treasury_usd=ust,treasury_repo_usd=repo),raw,now,75,published,'SEC_N-MFP')
+
+def fund(now,r):
+    # Known exact series filings first, then bounded recent EDGAR submissions, never guess issuer.
+    cand=[]
+    try:cand=sec_filings(SEC_FUND,844779,('N-MFP3','N-MFP3/A'),r)[:16]
+    except Exception:pass
+    cand=[(u,None,None) for u in FUND_SEEDS]+cand[:6]; out=[]
+    for u,p,rd in dict.fromkeys(cand):
+        try:
+            out.append(fund_parse(r(u),now,u,p))
+            if len({x['period_end'] for x in out})>=2 and (now.date()-max(day(x['period_end']) for x in out)).days<=35:break
+        except HTTPError as e:
+            if e.code in (403,429):break
+        except Exception:continue
+    if not out:raise ValueError('N-MFP actual fund holdings not verified')
+    latest=max(out,key=lambda x:x['period_end']);latest={**latest,'matched_period_receipts':[x for x in out if x['period_end']!=latest['period_end']]}
+    return latest
+
+def stable_tokens(now,r):
+    raw=r(LLAMA); obj=data_json(raw); vals=[]; seen=set()
+    for x in obj['peggedAssets']:
+        if x.get('pegType')!='peggedUSD':continue
+        ident=str(x['id']); supply=number(x['circulating']['peggedUSD']);
+        if ident in seen or supply<0:raise ValueError('duplicate/negative token')
+        seen.add(ident);price=x.get('price');vals.append({'id':ident,'symbol':x['symbol'],'units':supply,'price_usd':number(price) if price is not None else None})
+    if len(vals)<10 or sum(x['units'] for x in vals)<=0:raise ValueError('token universe incomplete')
+    # Provider supplies a current snapshot, not a historically dated close or issuer classification.
+    return receipt('stable_tokens',LLAMA,now.date(),{'tokens':vals},raw,now,2,kind='provider_snapshot_token_not_issuer')
+
+SLOW={'mspd':7,'mts':7,'tic':7,'cofer':7,'tether':7,'circle':7,'circle_mmf':7}
+ADAPTERS={'auctions':auctions,'mspd':mspd,'mts':mts,'tic':tic,'cofer':cofer,'tether':tether,'circle':circle,'circle_mmf':fund,'stable_tokens':stable_tokens}
+
+def collect(now,previous=None,reader=read):
+    prev=(previous or {}).get('sources',{});sources={}; histories={};errors={}
+    def one(name):
+        try:
+            if name in FRED:
+                x,h=fred_series(name,now,reader);return name,x,h,None
+            old=prev.get(name)
+            if name in SLOW and old and old.get('status')=='OBSERVED' and (now.date()-day(old['first_seen_at'])).days<SLOW[name]:
+                return name,old,None,None
+            x=ADAPTERS[name](now,reader);return name,x,None,None
+        except Exception as e:return name,None,None,type(e).__name__
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for name,x,h,err in pool.map(one,[*FRED,*ADAPTERS]):
+            if err:errors[name]=err
+            if x:sources[name]=x
+            if h:histories[name]=h
+    return sources,histories,errors
