@@ -1,0 +1,762 @@
+{
+  "as_of": "2026-12-05T04:36:00.438602+00:00",
+  "indicators": [
+    {
+      "id": "FORTREASNET69995",
+      "label": "ABD Hazine kâğıtları",
+      "freq": "M",
+      "change": "flow",
+      "max_age": "100",
+      "source": "FRED API",
+      "source_series": "FORTREASNET69995",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-09-01",
+      "value": 82634.0,
+      "changes": {
+        "1A": 18821.0,
+        "3A": 107844.0,
+        "1Y": 79533.0
+      },
+      "stale": false
+    },
+    {
+      "id": "FORLTEQTYNET69995",
+      "label": "ABD hisseleri",
+      "freq": "M",
+      "change": "flow",
+      "max_age": "100",
+      "source": "FRED API",
+      "source_series": "FORLTEQTYNET69995",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-09-01",
+      "value": 67116.0,
+      "changes": {
+        "1A": -82814.0,
+        "3A": -115537.0,
+        "1Y": -61574.0
+      },
+      "stale": false
+    },
+    {
+      "id": "FORLTCORPNET69995",
+      "label": "ABD uzun vadeli şirket ve belediye borcu",
+      "freq": "M",
+      "change": "flow",
+      "max_age": "100",
+      "source": "FRED API",
+      "source_series": "FORLTCORPNET69995",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-09-01",
+      "value": 27747.0,
+      "changes": {
+        "1A": -22066.0,
+        "3A": -11774.0,
+        "1Y": -10733.0
+      },
+      "stale": false
+    },
+    {
+      "id": "DTWEXBGS",
+      "label": "Geniş dolar endeksi",
+      "freq": "D",
+      "change": "pct",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "DTWEXBGS",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-11-27",
+      "value": 123.9881,
+      "changes": {
+        "1G": -0.0929,
+        "1H": 0.3158,
+        "1A": 1.9118,
+        "3A": 4.7566,
+        "1Y": 2.2635
+      },
+      "stale": false
+    },
+    {
+      "id": "DEXJPUS",
+      "label": "JPY/USD (bir yenin dolar değeri)",
+      "freq": "D",
+      "change": "inverse",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "DEXJPUS",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-11-23",
+      "value": 0.006278252134605726,
+      "changes": {
+        "1G": -0.3265,
+        "1H": 0.2323,
+        "1A": -1.5131,
+        "3A": -0.2323,
+        "1Y": -1.6951
+      },
+      "stale": true
+    },
+    {
+      "id": "DEXUSEU",
+      "label": "EUR/USD",
+      "freq": "D",
+      "change": "pct",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "DEXUSEU",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-11-23",
+      "value": 1.0894,
+      "changes": {
+        "1G": -0.7923,
+        "1H": -0.9996,
+        "1A": -2.7235,
+        "3A": -6.7614,
+        "1Y": -5.319
+      },
+      "stale": true
+    },
+    {
+      "id": "M2SL",
+      "label": "ABD M2",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "90",
+      "source": "FRED API",
+      "source_series": "M2SL",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-10-01",
+      "value": 23532.8,
+      "changes": {
+        "1A": 0.5061,
+        "3A": 1.5338,
+        "1Y": 5.8934
+      },
+      "stale": false
+    },
+    {
+      "id": "TOTLL",
+      "label": "Banka kredileri ABD",
+      "freq": "W",
+      "change": "pct",
+      "max_age": "30",
+      "source": "FRED API",
+      "source_series": "TOTLL",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-11-25",
+      "value": 14289.0001,
+      "changes": {
+        "1H": 0.1517,
+        "1A": 0.4949,
+        "3A": 1.8204,
+        "1Y": 7.8722
+      },
+      "stale": false
+    },
+    {
+      "id": "DRTSCILM",
+      "label": "Büyük ve orta şirket kredi standartlarını sıkılaştıran net banka yüzdesi",
+      "freq": "Q",
+      "change": "pp",
+      "max_age": "175",
+      "source": "FRED API",
+      "source_series": "DRTSCILM",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-10-01",
+      "value": 1.7,
+      "changes": {
+        "3A": 1.7,
+        "1Y": -4.8
+      },
+      "stale": false
+    },
+    {
+      "id": "BAMLH0A0HYM2",
+      "label": "Yüksek getirili ABD tahvili risk primi",
+      "freq": "D",
+      "change": "bp",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "BAMLH0A0HYM2",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-12-03",
+      "value": 3.48,
+      "changes": {
+        "1G": 0.0,
+        "1H": -29.0,
+        "1A": 8.0,
+        "3A": 83.0,
+        "1Y": 59.0
+      },
+      "stale": false
+    },
+    {
+      "id": "VIXCLS",
+      "label": "VIX",
+      "freq": "D",
+      "change": "points",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "VIXCLS",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-12-03",
+      "value": 18.46,
+      "changes": {
+        "1G": 0.08,
+        "1H": -8.34,
+        "1A": -2.37,
+        "3A": 4.14,
+        "1Y": 2.38
+      },
+      "stale": false
+    },
+    {
+      "id": "NFCI",
+      "label": "Chicago Fed finansal koşullar",
+      "freq": "W",
+      "change": "points",
+      "max_age": "30",
+      "source": "FRED API",
+      "source_series": "NFCI",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-11-27",
+      "value": -0.407,
+      "changes": {
+        "1H": 0.013,
+        "1A": 0.059,
+        "3A": 0.138,
+        "1Y": 0.1
+      },
+      "stale": false
+    },
+    {
+      "id": "DCOILBRENTEU",
+      "label": "Brent petrol",
+      "freq": "D",
+      "change": "pct",
+      "max_age": "15",
+      "source": "FRED API",
+      "source_series": "DCOILBRENTEU",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-12-01",
+      "value": 98.28,
+      "changes": {
+        "1G": -0.8575,
+        "1H": 7.0588,
+        "1A": -18.2022,
+        "3A": 2.3537,
+        "1Y": 53.0364
+      },
+      "stale": false
+    },
+    {
+      "id": "DHHNGSP",
+      "label": "Henry Hub doğal gaz",
+      "freq": "D",
+      "change": "pct",
+      "max_age": "15",
+      "source": "FRED API",
+      "source_series": "DHHNGSP",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-12-01",
+      "value": 3.14,
+      "changes": {
+        "1G": 1.2903,
+        "1H": -4.8485,
+        "1A": 29.7521,
+        "3A": 8.2759,
+        "1Y": -38.189
+      },
+      "stale": false
+    },
+    {
+      "id": "IR",
+      "label": "ABD ithalat fiyat endeksi",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "90",
+      "source": "FRED API",
+      "source_series": "IR",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-10-01",
+      "value": 153.8,
+      "changes": {
+        "1A": 1.0512,
+        "3A": 2.6702
+      },
+      "stale": false
+    },
+    {
+      "id": "CPIAUCSL",
+      "label": "ABD TÜFE",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "75",
+      "source": "FRED API",
+      "source_series": "CPIAUCSL",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-10-01",
+      "value": 337.476,
+      "changes": {
+        "1A": 0.3503,
+        "3A": 1.4011
+      },
+      "stale": false
+    },
+    {
+      "id": "CPILFESL",
+      "label": "ABD çekirdek TÜFE",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "75",
+      "source": "FRED API",
+      "source_series": "CPILFESL",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-10-01",
+      "value": 339.9,
+      "changes": {
+        "1A": 0.2963,
+        "3A": 0.9237
+      },
+      "stale": false
+    },
+    {
+      "id": "PCEPILFE",
+      "label": "ABD çekirdek PCE",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "90",
+      "source": "FRED API",
+      "source_series": "PCEPILFE",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-10-01",
+      "value": 131.312,
+      "changes": {
+        "1A": 0.2925,
+        "3A": 0.8944,
+        "1Y": 3.2611
+      },
+      "stale": false
+    },
+    {
+      "id": "PCEPI",
+      "label": "ABD PCE",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "90",
+      "source": "FRED API",
+      "source_series": "PCEPI",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-10-01",
+      "value": 132.703,
+      "changes": {
+        "1A": 0.3175,
+        "3A": 1.1571,
+        "1Y": 3.8446
+      },
+      "stale": false
+    },
+    {
+      "id": "PPIACO",
+      "label": "ABD emtia üretici fiyat endeksi",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "90",
+      "source": "FRED API",
+      "source_series": "PPIACO",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-10-01",
+      "value": 293.921,
+      "changes": {
+        "1A": -0.1875,
+        "3A": 3.1892,
+        "1Y": 12.7902
+      },
+      "stale": false
+    },
+    {
+      "id": "CES0500000003",
+      "label": "Özel sektör saatlik ücret",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "75",
+      "source": "FRED API",
+      "source_series": "CES0500000003",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-11-01",
+      "value": 38.1,
+      "changes": {
+        "1A": 0.2104,
+        "3A": 0.9004,
+        "1Y": 2.973
+      },
+      "stale": false
+    },
+    {
+      "id": "T5YIE",
+      "label": "ABD 5 yıllık başabaş enflasyon",
+      "freq": "D",
+      "change": "bp",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "T5YIE",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-12-04",
+      "value": 2.12,
+      "changes": {
+        "1G": -3.0,
+        "1H": -4.0,
+        "1A": -18.0,
+        "3A": -25.0,
+        "1Y": -21.0
+      },
+      "stale": false
+    },
+    {
+      "id": "DGS2",
+      "label": "ABD 2 yıllık tahvil faizi",
+      "freq": "D",
+      "change": "bp",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "DGS2",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-12-03",
+      "value": 4.86,
+      "changes": {
+        "1G": 0.0,
+        "1H": 25.0,
+        "1A": 25.0,
+        "3A": 52.0,
+        "1Y": 137.0
+      },
+      "stale": false
+    },
+    {
+      "id": "DFII10",
+      "label": "ABD 10 yıllık reel faiz",
+      "freq": "D",
+      "change": "bp",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "DFII10",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-12-03",
+      "value": 2.95,
+      "changes": {
+        "1G": 4.0,
+        "1H": 22.0,
+        "1A": 30.0,
+        "3A": 53.0,
+        "1Y": 113.0
+      },
+      "stale": false
+    },
+    {
+      "id": "DFF",
+      "label": "Gerçekleşen efektif Fed faizi",
+      "freq": "D",
+      "change": "bp",
+      "max_age": "10",
+      "source": "FRED API",
+      "source_series": "DFF",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-12-03",
+      "value": 3.89,
+      "changes": {
+        "1G": 0.0,
+        "1H": 1.0,
+        "1A": 1.0,
+        "3A": 26.0,
+        "1Y": 0.0
+      },
+      "stale": false
+    },
+    {
+      "id": "BOPGIMP",
+      "label": "ABD mal ithalatı nominal değer",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "100",
+      "source": "FRED API",
+      "source_series": "BOPGIMP",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-09-01",
+      "value": 346879.0,
+      "changes": {
+        "1A": 1.2853,
+        "3A": 12.1787,
+        "1Y": 26.4311
+      },
+      "stale": false
+    },
+    {
+      "id": "BOPGEXP",
+      "label": "ABD mal ihracatı nominal değer",
+      "freq": "M",
+      "change": "pct",
+      "max_age": "100",
+      "source": "FRED API",
+      "source_series": "BOPGEXP",
+      "observation_basis": "CURRENT_VINTAGE",
+      "historical_vintage_verified": false,
+      "period": "2026-09-01",
+      "value": 210968.0,
+      "changes": {
+        "1A": 2.4863,
+        "3A": 1.795,
+        "1Y": 13.1408
+      },
+      "stale": false
+    },
+    {
+      "id": "ICI_Domestic",
+      "label": "ICI fon akışı · Domestic",
+      "freq": "W",
+      "change": "flow",
+      "max_age": 17,
+      "source": "ICI",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "last_verified": {
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": 38230,
+        "changes": {
+          "1H": 6724
+        },
+        "stale": false
+      }
+    },
+    {
+      "id": "ICI_World",
+      "label": "ICI fon akışı · World",
+      "freq": "W",
+      "change": "flow",
+      "max_age": 17,
+      "source": "ICI",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "last_verified": {
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": 17614,
+        "changes": {
+          "1H": 12099
+        },
+        "stale": false
+      }
+    },
+    {
+      "id": "ICI_Hybrid",
+      "label": "ICI fon akışı · Hybrid",
+      "freq": "W",
+      "change": "flow",
+      "max_age": 17,
+      "source": "ICI",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "last_verified": {
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": -3294,
+        "changes": {
+          "1H": 853
+        },
+        "stale": false
+      }
+    },
+    {
+      "id": "ICI_Bond",
+      "label": "ICI fon akışı · Bond",
+      "freq": "W",
+      "change": "flow",
+      "max_age": 17,
+      "source": "ICI",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "last_verified": {
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": -5115,
+        "changes": {
+          "1H": -6823
+        },
+        "stale": false
+      }
+    },
+    {
+      "id": "ICI_Commodity",
+      "label": "ICI fon akışı · Commodity",
+      "freq": "W",
+      "change": "flow",
+      "max_age": 17,
+      "source": "ICI",
+      "error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "alternative_error": "ValueError: HTTP Error 403: Forbidden; ICI Global: HTTP Error 403: Forbidden",
+      "last_verified": {
+        "freq": "W",
+        "change": "flow",
+        "max_age": 17,
+        "source": "ICI_OFFICIAL_PUBLICATION_VERIFIED_RECEIPT",
+        "source_url": "https://www.ici.org/research/stats/combined_flows",
+        "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
+        "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+        "publication_date": "2026-11-25",
+        "observed_at": "2026-12-02T09:56:42.229725+00:00",
+        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "upstream_id": "ICI",
+        "research_only": true,
+        "period": "2026-11-18",
+        "value": 289,
+        "changes": {
+          "1H": 517
+        },
+        "stale": false
+      }
+    }
+  ],
+  "expectations": {
+    "IMF": {
+      "error": "HTTP Error 403: Forbidden",
+      "alternative_error": "HTTPError: HTTP Error 403: Forbidden",
+      "archive": "WEO 2026-10-13",
+      "archived_forecast": {
+        "2026": 4.7,
+        "2027": 4.1
+      },
+      "source": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026",
+      "alternate_source_urls": [
+        "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf"
+      ],
+      "observed_at": "2026-12-02T10:04:36.077797+00:00",
+      "receipt_sha256": "968b8050be33df0081c5aa4b9f157ce62f039157c5a0c7272e20100edbc65418",
+      "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
+      "stale": false
+    },
+    "Fed SEP": {
+      "2026": 4.1,
+      "2027": 4.1,
+      "2028": 3.9,
+      "2029": 3.6
+    },
+    "Vadeli Fed fonları (%)": {
+      "freq": "D",
+      "change": "bp",
+      "max_age": 7,
+      "contract": "ZQF27.CBT",
+      "target": "2027-01-01",
+      "period": "2026-12-04",
+      "value": 4.165000915527344,
+      "changes": {
+        "1G": -1.0002,
+        "1H": 2.0004,
+        "1A": 7.0,
+        "3A": 18.0,
+        "1Y": 112.5
+      },
+      "stale": false
+    },
+    "Dünya geniş para / GSYH (%)": {
+      "error": "HTTP Error 400: Bad Request"
+    },
+    "Census · ABD ham petrol ithalatı (USD)": {
+      "freq": "M",
+      "change": "pct",
+      "max_age": 120,
+      "source": "US Census API",
+      "source_series": "HS 2709 / GEN_VAL_MO / all countries",
+      "source_urls": [
+        "https://api.census.gov/data/timeseries/intltrade/imports/hs"
+      ],
+      "source_sha256": [
+        "b5a0904573fdc83c40659ff8a14c970c134b723c49ff45e1692fd9c6861444e3",
+        "66d91da9ad80d9b3a858edb0117e32fd5bcf2a077d4d5ecf0fbbdde93352fa00"
+      ],
+      "observation_basis": "CUSTOMS_BASIS_CURRENT_MONTHLY_USD_NOT_BOP",
+      "authenticated_request": true,
+      "historical_vintage_verified": false,
+      "publication_intraday_verified": false,
+      "period": "2026-09-01",
+      "value": 14467342501.0,
+      "changes": {
+        "1Y": 28.8544
+      },
+      "stale": false
+    }
+  }
+}
