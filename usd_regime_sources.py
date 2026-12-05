@@ -3,6 +3,7 @@ No protected source bypass, no fabricated release clock, no raw document archive
 """
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
+from decimal import Decimal, InvalidOperation
 from html.parser import HTMLParser
 from urllib.parse import urlencode, urljoin, urlparse
 from urllib.request import urlopen, Request
@@ -365,40 +366,79 @@ def strip_namespace(root):
 
 def fund_parse(raw,now,u,published=None):
     root=strip_namespace(ET.fromstring(raw))
-    if root.findtext('.//seriesId')!='S000077205' or root.findtext('.//nameOfSeries')!='Circle Reserve Fund':raise ValueError('wrong SEC fund series')
-    d=day(root.findtext('.//reportDate')); amounts={};count=0
-    # N-MFP portfolio security blocks: each contains exactly one category and market value.
-    for el in root.iter():
-        kids={c.tag:c.text for c in el if len(c)==0}; cat=next((kids[k] for k in ('investmentCategory','securityCategory','investmentCategoryType') if k in kids),None)
-        val=next((kids[k] for k in ('includingValueOfAnySponsorSupport','securityValue','valueOfPortfolioSecurity','marketValue') if k in kids),None)
-        if cat is None or val is None:continue
-        n=number(val)
-        if n<0:raise ValueError('negative holding')
-        cat=' '.join(cat.lower().split());amounts[cat]=amounts.get(cat,0)+n;count+=1
-    net=next((root.findtext('.//'+k) for k in ('netAssetsOfSeries','netAssets','netAssetsOfSeriesAmount') if root.findtext('.//'+k)),None)
-    nav=number(net);total=sum(amounts.values())
-    if count<5 or not .9<=total/nav<=1.05:raise ValueError('N-MFP portfolio not reconciled')
-    ust=sum(v for k,v in amounts.items() if k in ('u.s. treasury debt','us treasury debt','u.s. treasury securities'))
-    repo=sum(v for k,v in amounts.items() if 'repurchase agreement' in k and 'treasury' in k)
-    if not ust or ust+repo>nav*1.05:raise ValueError('N-MFP classification missing')
-    return receipt('circle_mmf',u,d,dict(nav_usd=nav,category_usd=amounts,holdings_count=count,treasury_usd=ust,treasury_repo_usd=repo),raw,now,75,published,'SEC_N-MFP')
+    if (root.findtext('.//seriesId')!='S000077205' or
+            root.findtext('.//nameOfSeries')!='Circle Reserve Fund' or
+            root.findtext('.//submissionType') not in ('N-MFP3','N-MFP3/A')):
+        raise ValueError('wrong SEC fund filing or series')
+    d=day(root.findtext('.//reportDate'))
+    if d!=month_end(d):
+        raise ValueError('invalid N-MFP reporting month')
+    def usd(value):
+        try: v=Decimal(value or '')
+        except InvalidOperation as exc: raise ValueError('invalid N-MFP USD amount') from exc
+        if not v.is_finite() or v<0: raise ValueError('invalid N-MFP USD amount')
+        return v
+    def exact(elem,path):
+        fields=elem.findall(path)
+        if len(fields)!=1 or fields[0].text is None: raise ValueError('missing or duplicate N-MFP field')
+        return fields[0].text
+    amounts={}; rows=root.findall('.//scheduleOfPortfolioSecuritiesInfo')
+    # Only Schedule of Portfolio Securities top-level positions. Repo collateral
+    # inside a position describes security, not another asset held by the fund.
+    for el in rows:
+        cat=' '.join(exact(el,'investmentCategory').lower().split())
+        value=usd(exact(el,'includingValueOfAnySponsorSupport'))
+        amounts[cat]=amounts.get(cat,Decimal(0))+value
+    nav=usd(exact(root,'.//netAssetOfSeries')); reported=usd(exact(root,'.//totalValuePortfolioSecurities'))
+    cash=usd(exact(root,'.//cash')); other=usd(exact(root,'.//totalValueOtherAssets'))
+    liabilities=usd(exact(root,'.//totalValueLiabilities'))
+    total=sum(amounts.values(),Decimal(0))
+    cost=usd(exact(root,'.//amortizedCostPortfolioSecurities'))
+    adjust=cash+other-liabilities
+    nav_basis=next((k for k,v in (('market_value',reported),('amortized_cost',cost))
+                    if abs(v+adjust-nav)<=Decimal('.01')),None)
+    if len(rows)<5 or nav<=0 or abs(total-reported)>Decimal('.01') or nav_basis is None:
+        raise ValueError('N-MFP holdings or NAV not reconciled')
+    ust=amounts.get('u.s. treasury debt',Decimal(0))
+    repo=amounts.get('u.s. treasury repurchase agreement, if collateralized only by u.s. treasuries (including strips) and cash',Decimal(0))
+    if ust<=0 or ust+repo>nav*Decimal('1.005'):
+        raise ValueError('N-MFP classification missing')
+    return receipt('circle_mmf',u,d,dict(nav_usd=float(nav),category_usd={k:float(v) for k,v in amounts.items()},
+        holdings_count=len(rows),treasury_usd=float(ust),treasury_repo_usd=float(repo),
+        portfolio_usd=float(total),amortized_cost_usd=float(cost),nav_basis=nav_basis,
+        cash_usd=float(cash),other_assets_usd=float(other),liabilities_usd=float(liabilities)),
+        raw,now,75,published,'SEC_N-MFP')
 
 def fund(now,r):
-    # Known exact series filings first, then bounded recent EDGAR submissions, never guess issuer.
-    cand=[]
-    try:cand=sec_filings(SEC_FUND,844779,('N-MFP3','N-MFP3/A'),r)[:16]
-    except Exception:pass
-    cand=[(u,None,None) for u in FUND_SEEDS]+cand[:6]; out=[]
-    for u,p,rd in dict.fromkeys(cand):
+    # Retrieve only known series filings; use SEC acceptance times when provided.
+    candidates=[]; published={}
+    try:
+        index=data_json(r(SEC_FUND))['filings']['recent']
+        for i,form in enumerate(index['form']):
+            if form not in ('N-MFP3','N-MFP3/A') or index['primaryDocument'][i].split('/')[-1]!='primary_doc.xml': continue
+            accession=index['accessionNumber'][i].replace('-','')
+            if not re.fullmatch(r'[0-9]{18}',accession): continue
+            url=SEC+'844779/'+accession+'/primary_doc.xml'
+            ts=index.get('acceptanceDateTime',[])
+            try:
+                when=datetime.fromisoformat(ts[i].replace('Z','+00:00'))
+                if when.tzinfo is None or when>now: continue
+                published[url]=when.isoformat()
+            except (IndexError,ValueError,TypeError): pass
+            if len(candidates)<6: candidates.append(url)
+    except Exception: pass
+    out={}
+    for url in dict.fromkeys(FUND_SEEDS+candidates):
         try:
-            out.append(fund_parse(r(u),now,u,p))
-            if len({x['period_end'] for x in out})>=2 and (now.date()-max(day(x['period_end']) for x in out)).days<=35:break
+            row=fund_parse(r(url),now,url,published.get(url))
+            key=row['period_end']; old=out.get(key)
+            if old is None or (row['published_at'] or '')>(old['published_at'] or ''): out[key]=row
         except HTTPError as e:
             if e.code in (403,429):break
-        except Exception:continue
+        except (ValueError,ET.ParseError,TypeError,KeyError,OSError):continue
     if not out:raise ValueError('N-MFP actual fund holdings not verified')
-    latest=max(out,key=lambda x:x['period_end']);latest={**latest,'matched_period_receipts':[x for x in out if x['period_end']!=latest['period_end']]}
-    return latest
+    latest=max(out)
+    return {**out[latest],'matched_period_receipts':[x for d,x in sorted(out.items()) if d!=latest]}
 
 def stable_tokens(now,r):
     raw=r(LLAMA); obj=data_json(raw); vals=[]; seen=set()
