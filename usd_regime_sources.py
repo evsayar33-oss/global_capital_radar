@@ -87,6 +87,11 @@ def fred_series(key,now,r=read):
             vintage='ALFRED_AS_OF_'+v
         except Exception:rows={}
     else:rows={}
+    if not rows and key=='BGCRRATE':
+        u='https://markets.newyorkfed.org/api/rates/secured/bgcr/last/260.json'
+        try:
+            raw=r(u);rows={day(x['effectiveDate']):number(x['percentRate']) for x in data_json(raw)['refRates']};url=u;vintage='NYFED_FIRST_OBSERVED'
+        except Exception:rows={}
     if not rows:
         import csv,io
         raw=r('https://fred.stlouisfed.org/graph/fredgraph.csv?'+urlencode(dict(id=key,cosd=start)))
@@ -334,7 +339,7 @@ def collect(now,previous=None,reader=read):
             if name in FRED:
                 x,h=fred_series(name,now,reader);return name,x,h,None
             old=prev.get(name)
-            if name in SLOW and old and old.get('status')=='OBSERVED' and (now.date()-day(old['first_seen_at'])).days<SLOW[name]:
+            if name in SLOW and old and old.get('status')=='OBSERVED' and (now.date()-day(old['first_seen_at'])).days<SLOW[name] and (now.date()-day(old['period_end'])).days<=old['max_age_days']:
                 return name,old,None,None
             x=ADAPTERS[name](now,reader);return name,x,None,None
         except Exception as e:return name,None,None,type(e).__name__
@@ -344,3 +349,32 @@ def collect(now,previous=None,reader=read):
             if x:sources[name]=x
             if h:histories[name]=h
     return sources,histories,errors
+
+# Public parse diagnostics. These emit field/label names and tiny public excerpts only,
+# never FRED keys, full documents, or private credentials.
+def probe():
+    now=datetime.now(timezone.utc);end=month_end(now.date().replace(day=1)-timedelta(days=1))
+    tasks={
+      'auctions':BASE+'v1/accounting/od/auctions_query?'+urlencode({'sort':'-auction_date','page[size]':5}),
+      'mspd1':BASE+'v1/debt/mspd/mspd_table_1?'+urlencode({'filter':'record_date:eq:'+str(end),'page[size]':100}),
+      'mspd3':BASE+'v1/debt/mspd/mspd_table_3_market?'+urlencode({'filter':'record_date:eq:'+str(end),'page[size]':5}),
+      'mts':BASE+'v1/accounting/mts/mts_table_3?'+urlencode({'sort':'-record_date','page[size]':200}),
+      'tether':TETHER,'circle':CIRCLE_SEED,'mmf':FUND_SEEDS[1],
+      'nyfed_bgcr':'https://markets.newyorkfed.org/api/rates/secured/bgcr/last/5.json'}
+    def one(name,url):
+        try:
+            raw=read(url)
+            if name in ('auctions','mspd1','mspd3','mts','nyfed_bgcr'):
+                x=data_json(raw);rs=x.get('data',x.get('refRates',[]));
+                if name=='mts':result=[{k:v for k,v in row.items() if k in ('classification_desc','current_month_rcpt_outly_amt','record_date')} for row in rs if any(t in str(row.get('classification_desc','')).lower() for t in ('interest','total','receipt','outlay'))][:30]
+                elif name=='mspd1':result=rs[:10]
+                else:result=rs[:1]
+                return name,{'keys':list(rs[0]) if rs else [],'sample':result,'meta':x.get('meta',{})}
+            if name=='mmf':
+                root=strip_namespace(ET.fromstring(raw));return name,{'tags':sorted({e.tag for e in root.iter() if any(t in e.tag.lower() for t in ('asset','category','value','security','portfolio'))})[:100]}
+            t=' '.join(html(raw).words);labels=('Total Assets','Cash & Cash Equivalents','U.S. Treasury Bills','Asset Class','Circle Reserve Fund');return name,{a:t[max(0,t.lower().find(a.lower())-50):t.lower().find(a.lower())+400] if a.lower() in t.lower() else None for a in labels}
+        except HTTPError as e:return name,{'http':e.code}
+        except Exception as e:return name,{'error':type(e).__name__}
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for name,x in pool.map(lambda z:one(*z),tasks.items()):print('USD_SOURCE_PROBE',name,json.dumps(x,default=str)[:8000])
+if __name__=='__main__':probe()
