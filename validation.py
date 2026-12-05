@@ -13,7 +13,12 @@ def flow_quality(checks, continuity):
         error=row["source_error"]
         http=re.search(r"\bHTTP (?:Error\s+)?([1-5]\d\d)\b",str(error or ""))
         causes=[]
-        if error:
+        poll = row.get("primary_poll") or {}
+        if poll.get("status") == "DEFERRED_ACCESS_DENIED":
+            causes.append(f"PRIMARY_POLL_DEFERRED_HTTP_{poll['http_status']}")
+        elif poll.get("status") == "ACCESS_DENIED":
+            causes.append(f"PRIMARY_HTTP_{poll['http_status']}")
+        elif error:
             causes.append("PRIMARY_HTTP_"+http[1] if http else "PRIMARY_SOURCE_ERROR")
         if row["cached"]:
             causes.append("PRIMARY_CACHED")
@@ -36,6 +41,7 @@ def main():
     for row in report["assets"]:
         checks.append({"asset":row["symbol"],"flow_date":row.get("flow_asof"),
                        "source_error":row.get("error"),"cached":row.get("cached_source",False),
+                       "primary_poll":row.get("primary_poll"),
                        "stale":row.get("stale",False),
                        "missing_horizons":[k for k in ("1H","1A","3A","1Y") if row.get("horizons",{}).get(k,{}).get("reference_count",0)<5],
                        "cot_date":row.get("cot_asof")})
@@ -55,7 +61,7 @@ def main():
         "scope":"RESEARCH_ONLY_NOT_PRODUCTION_CONFIRMATION",
     }
     continuity=report.get("continuity",{})
-    payload={"continuity_status":continuity.get("status","UNAVAILABLE"),"alternative_count":continuity.get("alternative_count",0),"alternative_unavailable":continuity.get("unavailable_count"),"checked_at":datetime.now(timezone.utc).isoformat(),"assets":checks,"open_integrations":gaps,"native_context":native_context,
+    payload={"continuity_status":continuity.get("status","UNAVAILABLE"),"alternative_count":continuity.get("alternative_count",0),"alternative_unavailable":continuity.get("unavailable_count"),"checked_at":datetime.now(timezone.utc).isoformat(),"assets":checks,"open_integrations":gaps,"native_context":native_context,"primary_source_poll":report.get("primary_source_poll"),
              "telegram":"Teslimat yalnız API yanıtı başarılıysa kaydedilir",
              "selection":"30 bağımsız örnek öncesi yöntem seçilmez"}
     payload["flow_quality"]=flow_quality(checks,continuity)

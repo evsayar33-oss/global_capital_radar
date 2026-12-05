@@ -9,12 +9,15 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from radar import read, month
 from horizons import analyze, interpret
 
 ROOT = Path(__file__).resolve().parent
+PRIMARY_ACCESS_CODES = {401, 403}
+PRIMARY_RECHECK_INTERVAL = timedelta(hours=2)
 # Fon, ekonomik maruziyet, CFTC standart vadeli kontrat kodu.
 ASSETS = [
     ("SPY", "S&P 500", "13874A"), ("QQQ", "Nasdaq-100", "209742"),
@@ -169,16 +172,17 @@ def fund_history(symbol, url, today):
     try:
         html = read(url)
         parsed = flows(html, today, detailed=True)
-    except Exception:
+    except Exception as exc:
         if not cache.is_file():
             raise
-        return flows(cache.read_text(), today, detailed=True), True
+        denied = exc.code if isinstance(exc, HTTPError) and exc.code in PRIMARY_ACCESS_CODES else None
+        return flows(cache.read_text(), today, detailed=True), True, denied
     cache.parent.mkdir(exist_ok=True)
     cache.write_text(html)
-    return parsed, False
+    return parsed, False, None
 
 
-def snapshot(asset, today, positions):
+def snapshot(asset, today, positions, *, deferred_http=None):
     symbol, name, code = asset
     row = dict(symbol=symbol, asset=name, cash_source=f"https://etfdb.com/etf/{symbol}/", cot_code=code)
     history = positions.get(code,{})
@@ -189,8 +193,14 @@ def snapshot(asset, today, positions):
         if (today-latest).days <= 13 and previous in history:
             delta = round(history[latest]-history[previous],3)
         row.update(cot_asof=str(latest), cot_change_pp=delta)
+    if deferred_http is not None:
+        row.update(error=f"Primary poll deferred after HTTP {deferred_http}", status="VERİ EKSİK",
+                   primary_poll={"status": "DEFERRED_ACCESS_DENIED", "http_status": deferred_http})
+        return row
     try:
-        (end, values, percentile, horizons), cached = fund_history(symbol, row["cash_source"], today)
+        (end, values, percentile, horizons), cached, denied = fund_history(symbol, row["cash_source"], today)
+        if denied is not None:
+            row["primary_poll"] = {"status": "ACCESS_DENIED", "http_status": denied}
         row["cached_source"] = cached
         stale = (today-end).days > 7
         for key, horizon in horizons.items():
@@ -207,7 +217,36 @@ def snapshot(asset, today, positions):
                    status="VERİ ESKİ" if stale else classify(values, delta))
     except Exception as exc:
         row.update(error=str(exc), status="VERİ EKSİK")
+        if isinstance(exc, HTTPError) and exc.code in PRIMARY_ACCESS_CODES:
+            row["primary_poll"] = {"status": "ACCESS_DENIED", "http_status": exc.code}
     return row
+
+
+def primary_snapshots(assets, today, positions, now, previous):
+    """Reduce load after repeated access denials and periodically recheck the same source."""
+    code = previous.get("http_status")
+    if previous.get("status") == "ACCESS_DENIED" and type(code) is int and code in PRIMARY_ACCESS_CODES:
+        try:
+            retry_at = datetime.fromisoformat(previous["retry_at"])
+            if now < retry_at <= now + PRIMARY_RECHECK_INTERVAL:
+                return [snapshot(a, today, positions, deferred_http=code) for a in assets], previous
+        except (KeyError, TypeError, ValueError):
+            pass
+
+    probes = [snapshot(a, today, positions) for a in assets[:2]]
+    codes = [row.get("primary_poll", {}).get("http_status") for row in probes]
+    if len(codes) == 2 and codes[0] == codes[1] and codes[0] in PRIMARY_ACCESS_CODES:
+        code = codes[0]
+        deferred = [snapshot(a, today, positions, deferred_http=code) for a in assets[2:]]
+        status = {"status": "ACCESS_DENIED", "http_status": code,
+                  "probe_symbols": [row["symbol"] for row in probes],
+                  "observed_at": now.isoformat(),
+                  "retry_at": (now + PRIMARY_RECHECK_INTERVAL).isoformat()}
+        return probes + deferred, status
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        remaining = list(pool.map(lambda asset: snapshot(asset, today, positions), assets[2:]))
+    return probes + remaining, {"status": "POLL_COMPLETED", "observed_at": now.isoformat()}
 
 
 def main():
@@ -218,9 +257,12 @@ def main():
         error = None
     except Exception as exc:
         positions, error, cot_source = {}, str(exc), {"transport":"unavailable"}
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        rows = list(pool.map(lambda a: snapshot(a, today, positions), ASSETS))
     archive_folder = ROOT/"history"/"rotation"
+    try:
+        prior = json.loads((archive_folder/"latest.json").read_text()).get("primary_source_poll", {})
+    except (OSError, ValueError, AttributeError):
+        prior = {}
+    rows, primary_poll = primary_snapshots(ASSETS, today, positions, now, prior if isinstance(prior, dict) else {})
     missing = {r["symbol"]:r for r in rows if r.get("error")}
     for path in sorted(archive_folder.glob("2*.json"), reverse=True):
         if not missing:
@@ -265,7 +307,7 @@ def main():
         old_replay = json.loads(replay_path.read_text()) if replay_path.exists() else []
         updated = {r["symbol"] for r in replay}
         atomic(replay_path,[r for r in old_replay if r["symbol"] not in updated]+replay)
-    payload = dict(price_errors=price_errors, schema_version=5, seen_at=now.isoformat(), cot_error=error, cot_source=cot_source, secondary_flow=secondary_flow, continuity=continuity, assets=rows)
+    payload = dict(price_errors=price_errors, schema_version=5, seen_at=now.isoformat(), cot_error=error, cot_source=cot_source, secondary_flow=secondary_flow, continuity=continuity, assets=rows, primary_source_poll=primary_poll)
     folder = ROOT/"history"/"rotation"
     folder.mkdir(exist_ok=True,parents=True)
     # Her çalıştırmanın bilgi kümesi korunur. Tüketiciler latest.json okur.
@@ -295,6 +337,9 @@ def main():
                       h.get("strength","Veri eksik"),h.get("confirmation","TEYİTSİZ"),h.get("action","BEKLE")]
             lines.append("|"+"|".join(str(v) if v is not None else "—" for v in fields)+"|")
         lines.append("")
+    if primary_poll["status"] == "ACCESS_DENIED":
+        lines += ["", "## Birincil kaynak erişimi", "",
+                  f"HTTP {primary_poll['http_status']} · sonraki yoklama en erken {primary_poll['retry_at']}."]
     lines += ["", "## Alternatif kaynak sürekliliği", "", "Birincil kaynak veya strateji kararı yerine geçmez. ETFIQ ve USCF geçmişleri birleştirilmez.", "",
               "Durum: "+continuity["status"], "",
               "|Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|", "|---|---|---|---:|---:|---|"]
