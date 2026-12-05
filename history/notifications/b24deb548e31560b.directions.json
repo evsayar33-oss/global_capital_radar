@@ -2,19 +2,19 @@
   "SPY/1G": {
     "asof": "2026-12-03",
     "direction": "Giriş",
-    "source": "PWD_DAILY_ROUNDED",
+    "source": "ETFIQ_HISTORY",
     "telegram_message_id": 36
   },
   "QQQ/1G": {
     "asof": "2026-12-03",
     "direction": "Giriş",
-    "source": "PWD_DAILY_ROUNDED",
+    "source": "ETFIQ_DAILY",
     "telegram_message_id": 40
   },
   "DIA/1G": {
     "asof": "2026-12-03",
     "direction": "Giriş",
-    "source": "PWD_DAILY_ROUNDED",
+    "source": "ETFIQ_HISTORY",
     "telegram_message_id": 34
   },
   "IWM/1G": {
@@ -56,7 +56,7 @@
   "USO/1G": {
     "asof": "2026-12-03",
     "direction": "Çıkış",
-    "source": "USCF_CREATION",
+    "source": "ETFIQ_HISTORY",
     "telegram_message_id": 28
   },
   "IBIT/1G": {
@@ -74,7 +74,7 @@
   "SPY/1H": {
     "asof": "2026-12-03",
     "direction": "Giriş",
-    "source": "PWD_DAILY_ROUNDED",
+    "source": "ETFIQ_HISTORY",
     "telegram_message_id": 36
   },
   "QQQ/1H": {
@@ -86,7 +86,7 @@
   "DIA/1H": {
     "asof": "2026-12-03",
     "direction": "Giriş",
-    "source": "PWD_DAILY_ROUNDED",
+    "source": "ETFIQ_HISTORY",
     "telegram_message_id": 34
   },
   "IWM/1H": {
@@ -132,12 +132,12 @@
   "SPY/1A": {
     "asof": "2026-12-03",
     "direction": "Giriş",
-    "source": "PWD_DAILY_ROUNDED"
+    "source": "ETFIQ_HISTORY"
   },
   "DIA/1A": {
     "asof": "2026-12-03",
     "direction": "Giriş",
-    "source": "PWD_DAILY_ROUNDED",
+    "source": "ETFIQ_HISTORY",
     "telegram_message_id": 30
   },
   "IWM/1A": {
@@ -178,12 +178,12 @@
     "source": "ISHARES_HISTORY"
   },
   "SPY/3A": {
-    "asof": "2026-11-30",
+    "asof": "2026-12-03",
     "direction": "Giriş",
     "source": "ETFIQ_HISTORY"
   },
   "DIA/3A": {
-    "asof": "2026-11-30",
+    "asof": "2026-12-03",
     "direction": "Giriş",
     "source": "ETFIQ_HISTORY"
   },
@@ -224,15 +224,15 @@
     "source": "ISHARES_HISTORY"
   },
   "SPY/1Y": {
-    "asof": "2026-11-30",
+    "asof": "2026-12-03",
     "direction": "Giriş",
     "source": "ETFIQ_HISTORY"
   },
   "DIA/1Y": {
-    "asof": "2026-11-30",
-    "direction": "Çıkış",
+    "asof": "2026-12-03",
+    "direction": "Giriş",
     "source": "ETFIQ_HISTORY",
-    "telegram_message_id": 32
+    "telegram_message_id": 42
   },
   "IWM/1Y": {
     "asof": "2026-12-04",
@@ -275,7 +275,7 @@
     "source": "PWD_DAILY_ROUNDED"
   },
   "USO/1H": {
-    "asof": "2026-12-02",
+    "asof": "2026-12-03",
     "direction": "Çıkış",
     "source": "ETFIQ_HISTORY",
     "telegram_message_id": 38
