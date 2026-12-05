@@ -1,8 +1,8 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-05T14:41:46.929284+00:00",
+  "observed_at": "2026-12-05T15:50:12.383189+00:00",
   "metrics": {
-    "repository_bytes": 1957888,
+    "repository_bytes": 2254848,
     "cache_bytes": 0,
     "artifact_bytes": 364719,
     "artifact_count": 28,
@@ -51,7 +51,7 @@
     "status": "MATCHED",
     "families": {}
   },
-  "archive_candidates": 7,
+  "archive_candidates": 0,
   "archive_pending": 0,
   "workflow_states": {
     ".github/workflows/critical_incidents.yml": "active",
