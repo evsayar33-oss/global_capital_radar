@@ -4,6 +4,10 @@ on:
   push:
     branches: ['main','fix/usd-fiscal-*']
     paths:
+      - 'usd_regime_sources.py'
+      - 'usd_regime_research.py'
+      - 'test_usd_regime_research.py'
+      - 'USD_REGIME_V2.md'
       - 'usd_fiscal_research.py'
       - 'test_usd_fiscal_research.py'
       - 'adaptive_flow.py'
@@ -69,10 +73,24 @@ jobs:
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 usd_fiscal_research.py --require-core --out "$RUNNER_TEMP/usd-fiscal-smoke"
+      - name: Live official USD regime read-only check
+        if: github.event_name == 'push'
+        timeout-minutes: 5
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 usd_regime_research.py --require-core --v1 "$RUNNER_TEMP/usd-fiscal-smoke/latest.json" --out "$RUNNER_TEMP/usd-regime-smoke"
+      - name: Archive compact regime source diagnostics
+        if: always() && github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: usd-regime-smoke
+          path: ${{ runner.temp }}/usd-regime-smoke/latest.json
+          retention-days: 3
+          if-no-files-found: warn
   research:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       # Queued runs must start from the latest persisted main snapshot, not a stale event SHA.
       - uses: actions/checkout@v4
@@ -121,6 +139,14 @@ jobs:
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 usd_fiscal_research.py
+      - id: usd_regime
+        name: First-observed official USD fiscal regime V2
+        if: github.event_name != 'schedule' || github.event.schedule == '27 23 * * *'
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 usd_regime_research.py
       - id: rotation
         continue-on-error: true
         run: python3 rotation.py
@@ -164,7 +190,12 @@ jobs:
           path: ${{ runner.temp }}/observation-recovery.patch
           if-no-files-found: warn
           retention-days: 30
-      - if: steps.collect.outcome == 'failure' || steps.rotation.outcome == 'failure' || steps.evaluation.outcome == 'failure' || steps.alternative_evaluation.outcome == 'failure' || steps.telegram.outcome == 'failure' || steps.validation.outcome == 'failure'
+      - name: Preserve separate native and fiscal source status
+        if: always()
+        run: |
+          echo 'Native primary source failures remain failures; research alternatives cannot clear primary acceptance.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Native collect: ${{ steps.collect.outcome }}; rotation: ${{ steps.rotation.outcome }}; validation: ${{ steps.validation.outcome }}; USD V1: ${{ steps.usd_fiscal.outcome }}; USD V2: ${{ steps.usd_regime.outcome }}' >> "$GITHUB_STEP_SUMMARY"
+      - if: steps.usd_fiscal.outcome == 'failure' || steps.usd_regime.outcome == 'failure' || steps.collect.outcome == 'failure' || steps.rotation.outcome == 'failure' || steps.evaluation.outcome == 'failure' || steps.alternative_evaluation.outcome == 'failure' || steps.telegram.outcome == 'failure' || steps.validation.outcome == 'failure'
         run: exit 1
       - name: Report runner capacity
         if: always()
