@@ -1,18 +1,47 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-04T20:14:16.893188+00:00",
+  "observed_at": "2026-12-05T14:41:46.929284+00:00",
   "metrics": {
-    "repository_bytes": 1346560,
+    "repository_bytes": 1957888,
     "cache_bytes": 0,
-    "artifact_bytes": 202705,
-    "artifact_count": 21,
-    "release_count": 3,
-    "release_asset_bytes": 705456
+    "artifact_bytes": 364719,
+    "artifact_count": 28,
+    "release_count": 10,
+    "release_asset_bytes": 878204
   },
   "alerts": [],
   "errors": [],
   "repaired": [],
-  "archives": [],
+  "archives": [
+    {
+      "id": 15934323406,
+      "tag": "evidence-archive-31868646"
+    },
+    {
+      "id": 15935051871,
+      "tag": "evidence-archive-31870103"
+    },
+    {
+      "id": 15934293867,
+      "tag": "evidence-archive-31868587"
+    },
+    {
+      "id": 15934952462,
+      "tag": "evidence-archive-31869904"
+    },
+    {
+      "id": 15935164072,
+      "tag": "evidence-archive-31870328"
+    },
+    {
+      "id": 15935920175,
+      "tag": "evidence-archive-31871840"
+    },
+    {
+      "id": 15935417728,
+      "tag": "evidence-archive-31870835"
+    }
+  ],
   "billing_quota": "unknown: account billing permission required",
   "cache_inventory": {
     "listed_bytes": 0,
@@ -22,7 +51,7 @@
     "status": "MATCHED",
     "families": {}
   },
-  "archive_candidates": 0,
+  "archive_candidates": 7,
   "archive_pending": 0,
   "workflow_states": {
     ".github/workflows/critical_incidents.yml": "active",
@@ -53,7 +82,7 @@
     "verified_at": "2026-12-04T16:38:58.338863+00:00",
     "bytes": 109195,
     "sha256": "a015c7c9feb368a2c738f4167fc9d71dd901c9f166355c33612319f7e39b357a",
-    "eligible_count": 3
+    "eligible_count": 10
   },
   "operational_warning_budgets": {
     "repository_bytes": 734003200,
