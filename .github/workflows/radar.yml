@@ -194,11 +194,22 @@ jobs:
           path: ${{ runner.temp }}/observation-recovery.patch
           if-no-files-found: warn
           retention-days: 30
-      - name: Preserve separate native and fiscal source status
+      - name: Report each research and publication outcome
         if: always()
         run: |
-          echo 'Native primary source failures remain failures; research alternatives cannot clear primary acceptance.' >> "$GITHUB_STEP_SUMMARY"
-          echo 'Native collect: ${{ steps.collect.outcome }}; rotation: ${{ steps.rotation.outcome }}; validation: ${{ steps.validation.outcome }}; USD V1: ${{ steps.usd_fiscal.outcome }}; USD V2: ${{ steps.usd_regime.outcome }}' >> "$GITHUB_STEP_SUMMARY"
+          {
+            printf '### Radar step outcomes\n\n| Step | Outcome |\n|---|---|\n'
+            printf '| %s | %s |\n' \
+              'Native collection' '${{ steps.collect.outcome }}' \
+              'USD fiscal V1' '${{ steps.usd_fiscal.outcome }}' \
+              'USD regime V2' '${{ steps.usd_regime.outcome }}' \
+              'Rotation' '${{ steps.rotation.outcome }}' \
+              'Full evaluation' '${{ steps.evaluation.outcome }}' \
+              'Alternative evaluation' '${{ steps.alternative_evaluation.outcome }}' \
+              'Validation' '${{ steps.validation.outcome }}' \
+              'Telegram' '${{ steps.telegram.outcome }}' \
+              'Publication' '${{ steps.persist.outcome }}'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
       - if: steps.usd_fiscal.outcome == 'failure' || steps.usd_regime.outcome == 'failure' || steps.collect.outcome == 'failure' || steps.rotation.outcome == 'failure' || steps.evaluation.outcome == 'failure' || steps.alternative_evaluation.outcome == 'failure' || steps.telegram.outcome == 'failure' || steps.validation.outcome == 'failure'
         run: exit 1
       - name: Report runner capacity
