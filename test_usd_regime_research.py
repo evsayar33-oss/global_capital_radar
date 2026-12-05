@@ -88,7 +88,6 @@ class Tests(unittest.TestCase):
   self.assertTrue(abs(v)<10)
  def test_missing_no_synthetic(self):
   a=u.assemble(T,{}, {},{'tether':'HTTPError'});self.assertFalse(a['features']);self.assertEqual(a['status'],'PARTIAL');self.assertIsNone(a['unresolved']['cross_currency_basis']);self.assertEqual(u.evaluate([a])['pending_tracks'],0)
-if __name__=='__main__':unittest.main()
 
 class FundFilingTests(unittest.TestCase):
  def test_nmfp_exact_positions_exclude_collateral_and_reconcile_amortized_nav(self):
@@ -107,3 +106,26 @@ class FundFilingTests(unittest.TestCase):
   self.assertEqual(row['published_at'],'2026-10-07T18:13:37+00:00')
   with self.assertRaisesRegex(ValueError,'not reconciled'):s.fund_parse(xml('105.21'),T,s.FUND_SEEDS[1])
   with self.assertRaisesRegex(ValueError,'wrong SEC'):s.fund_parse(xml('104.21').replace(b'S000077205',b'S000000000'),T,s.FUND_SEEDS[1])
+
+ def test_verified_fund_excerpt_on_sec_http_403_not_backfilled_or_extended(self):
+  from unittest.mock import patch
+  from urllib.error import HTTPError
+  def denied(url):raise HTTPError(url,403,'access denied',None,None)
+  with patch.object(s,'FRED',{}),patch.object(s,'ECB_FX',{}),patch.object(s,'ADAPTERS',{'circle':s.circle,'circle_mmf':s.fund}):
+   src,_,errors=s.collect(T,reader=denied)
+   self.assertEqual(set(errors),{'circle','circle_mmf'})
+   other,_,_=s.collect(T+timedelta(days=1),{'sources':src},reader=denied)
+   self.assertEqual(other['circle_mmf']['first_seen_at'],T.isoformat())
+  evidence=src['circle_mmf']
+  self.assertEqual(evidence['published_at'],'2026-10-07T18:13:37+00:00')
+  self.assertEqual(evidence['source_type'],'PUBLIC_PRIMARY_EXCERPT_REVIEWED')
+  self.assertNotEqual(evidence['source_sha256'],evidence['reviewed_evidence']['raw_document_sha256'])
+  self.assertEqual(evidence['values']['treasury_usd']+evidence['values']['treasury_repo_usd'],evidence['values']['portfolio_usd'])
+  report=u.assemble(T,src,{},errors)
+  self.assertAlmostEqual(report['features']['circle_lookthrough_ust_usd'],27119405553.041634,places=2)
+  self.assertAlmostEqual(report['features']['circle_lookthrough_repo_usd'],36653750169.905945,places=2)
+  self.assertFalse(report['trade_authorized'])
+  self.assertIsNone(s.reviewed_excerpt('circle_mmf',T-timedelta(days=1)))
+  self.assertEqual(s.reviewed_excerpt('circle_mmf',T+timedelta(days=11))['status'],'STALE')
+
+if __name__=='__main__':unittest.main()

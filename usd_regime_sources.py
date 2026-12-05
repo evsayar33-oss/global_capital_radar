@@ -452,9 +452,24 @@ def stable_tokens(now,r):
     return receipt('stable_tokens',LLAMA,now.date(),{'tokens':vals},raw,now,2,kind='provider_snapshot_token_not_issuer')
 
 def reviewed_excerpt(name,now):
-    if name not in ('tether','circle'):return None
+    if name not in ('tether','circle','circle_mmf'):return None
     reviewed='2026-12-05'
     if now.date()<day(reviewed):return None
+    if name=='circle_mmf':
+        # The SEC archive can return 403 in GitHub Actions. This tiny reviewed
+        # exact-period source is not live HTTP recovery, nor a historical observation.
+        u=FUND_SEEDS[1]; pub='2026-10-07T18:13:37+00:00'
+        raw_sha='73834e627364e8bfd770fc2060d56ccf657d3b18b2309887c7c25b50b9c54c0a'
+        v=dict(nav_usd=62467425771.89,portfolio_usd=62015578415.09,
+               amortized_cost_usd=62017092901.84,nav_basis='amortized_cost',
+               cash_usd=1003847741.05,other_assets_usd=4089315.00,liabilities_usd=557604186.00,
+               holdings_count=31,treasury_usd=25361578415.09,treasury_repo_usd=36654000000.00)
+        evidence=dict(source_url=u,period_end='2026-09-30',published_at=pub,values=v,
+                      reviewed_date=reviewed,raw_document_sha256=raw_sha,series='S000077205',
+                      locator='N-MFP3 schedule of portfolio securities and series-level NAV, 16 Treasury and 15 Treasury repo positions')
+        result=receipt(name,u,evidence['period_end'],v,canonical(evidence),now,75,pub,'PUBLIC_PRIMARY_EXCERPT_REVIEWED')
+        result['source_hash_basis']='NORMALIZED_PUBLIC_EXCERPT_NOT_RAW_DOCUMENT';result['reviewed_evidence']=evidence
+        return result
     if name=='tether':
         u=TETHER_PDF;pub='2026-10-30';v=tether_exact(191451091374,183496460904,139578392166,122839738995,9518706336,7177537907);loc='BDO Financial Figures and Reserves Report page 4; liability page 3'
     else:
