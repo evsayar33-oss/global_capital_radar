@@ -1,0 +1,59 @@
+import json
+import tempfile
+import unittest
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+import usd_fiscal_research as u
+
+T=datetime(2026,12,5,tzinfo=timezone.utc)
+
+def supply():
+    d=T.date()-timedelta(days=1)
+    return {d-timedelta(days=i): 300e9-i*1e8+i*i*1000 for i in range(220)}
+
+def row(t, val, flow=10., baseline=100.):
+    r=u.assemble(t,{}, {}, {})
+    r.pop("sha256")
+    r["features"]={"flow_7d":flow};r["market_values"]={"DTWEXBGS":{"date":str(t.date()-timedelta(days=1)),"value":val,"baseline_7d":{"date":str(t.date()-timedelta(days=8)),"value":baseline}}}
+    return {**r,"sha256":u.digest(r)}
+
+class Tests(unittest.TestCase):
+    def test_supply_no_current_or_duplicate_no_fill(self):
+        def raw(ds):return json.dumps([{"date":str(int(datetime.combine(d,datetime.min.time(),timezone.utc).timestamp())),"totalCirculating":{"peggedUSD":v}} for d,v in ds])
+        d=T.date()-timedelta(days=1)
+        self.assertEqual(u.stable_rows(raw([(d,20),(T.date(),99)]),d),{d:20.})
+        with self.assertRaises(ValueError):u.stable_rows(raw([(d,20),(d,20)]),d)
+        s=supply();s.pop(d-timedelta(days=7))
+        f,_=u.stable_features(s,d);self.assertNotIn("flow_7d",f);self.assertIn("flow_30d",f)
+    def test_fiscal_and_matched_date_and_scenarios(self):
+        d=T.date()-timedelta(days=1)
+        data={"stable":supply(),"DGS3MO":{d:4,d-timedelta(days=1):4.2},"DFF":{d-timedelta(days=1):4.5},"DGS10":{d:4.7},"public_debt":{d:30e12,d-timedelta(days=365):29e12},"gross_debt":{d:40e12},"CPIAUCSL":{date(2026,11,1):310,date(2025,11,1):300}}
+        x=u.assemble(T,data,{},{});u.validate(x)
+        self.assertEqual(x["market_values"]["bill_policy_spread_bp"]["date"],str(d-timedelta(days=1)))
+        self.assertAlmostEqual(x["market_values"]["bill_policy_spread_bp"]["value"],-30)
+        self.assertAlmostEqual(x["fiscal_context"]["usd_domestic_purchasing_power_yoy_pct"],100*(300/310-1))
+        self.assertEqual(len(x["scenario_not_forecast"]),9)
+        self.assertEqual(x["scenario_not_forecast"][0]["hypothetical_net_bill_demand_usd"],0)
+        self.assertEqual(x["scenario_not_forecast"][-1]["hypothetical_net_bill_demand_usd"],0)
+        self.assertFalse(x["trade_authorized"]);self.assertEqual(x["status"],"PARTIAL")
+    def test_forward_first_observed_nonoverlap_and_reverse(self):
+        rows=[row(T,101),row(T+timedelta(days=1),101.5),row(T+timedelta(days=8),105),row(T+timedelta(days=9),104)]
+        s=u.evaluate(rows);track=next(x for x in s["tracks"] if x["feature"]=="flow_7d" and x["target"]=="DTWEXBGS" and x["horizon_days"]==7 and x["polarity"]==1)
+        self.assertEqual(track["nonoverlap_matched_n"],1);self.assertEqual(track["directional_hits"],1);self.assertEqual(track["status"],"INSUFFICIENT_SAMPLE")
+        inv=next(x for x in s["tracks"] if x["feature"]=="flow_7d" and x["target"]=="DTWEXBGS" and x["horizon_days"]==7 and x["polarity"]==-1)
+        self.assertEqual(inv["directional_hits"],0)
+        self.assertFalse(s["trade_authorized"])
+    def test_immutable_duplicate_and_corruption(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);r=row(T,101);u.persist(root,r)
+            later=row(T+timedelta(hours=1),101);u.persist(root,later)
+            self.assertEqual(len(list((root/"events").glob("*.json"))),1)
+            self.assertEqual(json.loads((root/"latest.json").read_bytes())["sha256"],r["sha256"])
+            r["features"]["flow_7d"]=0
+            with self.assertRaises(ValueError):u.persist(root,r)
+    def test_unavailable_never_fake_positive(self):
+        def fail(*a):raise RuntimeError("PRIVATE API KEY")
+        x=u.collect(T,fail,fail);self.assertFalse(x["features"])
+        self.assertEqual(x["status"],"PARTIAL");self.assertNotIn("PRIVATE",json.dumps(x))
+        self.assertEqual(u.evaluate([x])["tracks"],[])
+if __name__=="__main__":unittest.main()
