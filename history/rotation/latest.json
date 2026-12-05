@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-05T04:36:16.882297+00:00",
+  "seen_at": "2026-12-05T07:53:54.379318+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -167,7 +167,7 @@
             "source_date": "2026-12-03",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "1d61016563e099db688a577b7a7ce0c15ffc1ff44930f480f397477042abce30",
+            "source_sha256": "acc1e5642c5deee14cad2b8c34b35dec9bf58fe09ea15e99de504926285e667a",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -466,7 +466,7 @@
               "source_date": "2026-12-03",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "1d61016563e099db688a577b7a7ce0c15ffc1ff44930f480f397477042abce30",
+              "source_sha256": "acc1e5642c5deee14cad2b8c34b35dec9bf58fe09ea15e99de504926285e667a",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -739,7 +739,7 @@
             "source_date": "2026-12-03",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "9bf6ac78237c0034172d3f4164863fea641f51fcc4c17455d8b3594b368dcd55",
+            "source_sha256": "a3eae6eb7681337758d36b923eb9aace4a433d11355c531c7bb6393e68336ee8",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -894,7 +894,7 @@
               "source_date": "2026-12-03",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "9bf6ac78237c0034172d3f4164863fea641f51fcc4c17455d8b3594b368dcd55",
+              "source_sha256": "a3eae6eb7681337758d36b923eb9aace4a433d11355c531c7bb6393e68336ee8",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1059,7 +1059,7 @@
             "source_date": "2026-12-03",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "cae9e3b0cc6a55619ff2196ea4a82c54e880dc2f9a80702480887fad712dde37",
+            "source_sha256": "fb3a916abfed60be4760f83a3857882c4cdef18a779b3a9d1859d5b5b279d633",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1358,7 +1358,7 @@
               "source_date": "2026-12-03",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "cae9e3b0cc6a55619ff2196ea4a82c54e880dc2f9a80702480887fad712dde37",
+              "source_sha256": "fb3a916abfed60be4760f83a3857882c4cdef18a779b3a9d1859d5b5b279d633",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1505,8 +1505,8 @@
           "lag_sessions": 0,
           "flow_asof": "2026-12-04",
           "daily_flow_usd": -69010518.0,
-          "daily_count": 6302,
-          "coverage_start": "2001-11-16",
+          "daily_count": 6301,
+          "coverage_start": "2001-11-19",
           "coverage_end": "2026-12-04",
           "horizons": {
             "1H": {
@@ -1555,7 +1555,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "ec83ccd0586db1218c71b8534d135bd1200482879f178d5a13ec2c5d7f1a59ca",
+              "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -2.4113239223780636,
               "aum_asof": "2026-11-27",
@@ -1607,7 +1607,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "ec83ccd0586db1218c71b8534d135bd1200482879f178d5a13ec2c5d7f1a59ca",
+              "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -0.6137969349135798,
               "aum_asof": "2026-11-04",
@@ -1659,7 +1659,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "ec83ccd0586db1218c71b8534d135bd1200482879f178d5a13ec2c5d7f1a59ca",
+              "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -0.19520865972320253,
               "aum_asof": "2026-09-04",
@@ -1711,7 +1711,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "ec83ccd0586db1218c71b8534d135bd1200482879f178d5a13ec2c5d7f1a59ca",
+              "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -6.53270335970778,
               "aum_asof": "2025-12-04",
@@ -1901,8 +1901,8 @@
             "lag_sessions": 0,
             "flow_asof": "2026-12-04",
             "daily_flow_usd": -69010518.0,
-            "daily_count": 6302,
-            "coverage_start": "2001-11-16",
+            "daily_count": 6301,
+            "coverage_start": "2001-11-19",
             "coverage_end": "2026-12-04",
             "horizons": {
               "1H": {
@@ -1951,7 +1951,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "ec83ccd0586db1218c71b8534d135bd1200482879f178d5a13ec2c5d7f1a59ca",
+                "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -2.4113239223780636,
                 "aum_asof": "2026-11-27",
@@ -2003,7 +2003,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "ec83ccd0586db1218c71b8534d135bd1200482879f178d5a13ec2c5d7f1a59ca",
+                "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -0.6137969349135798,
                 "aum_asof": "2026-11-04",
@@ -2055,7 +2055,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "ec83ccd0586db1218c71b8534d135bd1200482879f178d5a13ec2c5d7f1a59ca",
+                "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -0.19520865972320253,
                 "aum_asof": "2026-09-04",
@@ -2107,7 +2107,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "ec83ccd0586db1218c71b8534d135bd1200482879f178d5a13ec2c5d7f1a59ca",
+                "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -6.53270335970778,
                 "aum_asof": "2025-12-04",
@@ -7337,7 +7337,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040175327641364,
+          "breadth_rsp_spy_pp": 9.04018476212569,
           "relative_rank": 3,
           "rank_count": 12
         }
@@ -7480,14 +7480,14 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 5.545434329551391,
-          "excess_sgov_pp": 2.1307352139490865,
+          "total_return_pct": 5.545423939707761,
+          "excess_sgov_pp": 2.1307248241054566,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040175327641364,
+          "breadth_rsp_spy_pp": 9.04018476212569,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -7613,14 +7613,14 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 7.481840329838718,
-          "excess_sgov_pp": 4.067141214236414,
+          "total_return_pct": 7.481854221779338,
+          "excess_sgov_pp": 4.067155106177034,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040175327641364,
+          "breadth_rsp_spy_pp": 9.04018476212569,
           "relative_rank": 4,
           "rank_count": 12
         }
@@ -7746,14 +7746,14 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 10.635411380957315,
-          "excess_sgov_pp": 7.220712265355011,
+          "total_return_pct": 10.635404609001586,
+          "excess_sgov_pp": 7.220705493399282,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040175327641364,
+          "breadth_rsp_spy_pp": 9.04018476212569,
           "relative_rank": 2,
           "rank_count": 12
         }
@@ -8003,8 +8003,8 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 1.3793520390044778,
-          "excess_sgov_pp": -2.0353470765978265,
+          "total_return_pct": 1.3793327349246098,
+          "excess_sgov_pp": -2.0353663806776945,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
