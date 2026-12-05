@@ -31,7 +31,8 @@ def flow_quality(checks, continuity):
         stale=alternate.get("stale_reference") or {}
         blocked[row["asset"]]={"causes":causes,
             "research_only_provider":research.get("provider"),"research_only_date":research.get("flow_asof"),
-            "last_stale_provider":stale.get("provider"),"last_stale_date":stale.get("flow_asof")}
+            "last_stale_provider":stale.get("provider"),"last_stale_date":stale.get("flow_asof"),
+            "issuer_share_context":alternate.get("issuer_share_context")}
     return {"primary_blocked_count":len(blocked),"primary_blocked_assets":blocked}
 
 

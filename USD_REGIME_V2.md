@@ -20,3 +20,11 @@ The existing V1 evidence lane and 12/12 primary source / 400 consecutive real-da
 **Independent alternative observation and reconciliation:** ECB USD/EUR and matched JPY/EUR divided by USD/EUR may supply a distinct, clearly labeled research observation if FRED H10 is stale. No replacement of original 12-source acceptance. For newly published Treasury Auctions V2 schema, require inside par recognized/awarded to reconcile to officially reported bid-to-cover and sum actual competitive awards by bidder class. MSPD table 1 totals remain usable if CUSIP maturity constituents cannot reconcile; the maturity feature stays missing in this case. Effective interest uses only the latest exactly matched complete fiscal year within age policy.
 
 **Long-horizon conditional metrics:** automatically calculate issuer bill absorption only when exact consecutive quarterly issuer cohorts and matching positive MSPD bill-stock changes exist. Quarterly dollarization divergence uses exact quarter-end first-observed USD-token snapshots and COFER share changes, standardized independently over at least eight earlier paired quarters. Data gaps remain missing; historical daily observations are not replicated as independent quarterly releases.
+
+## Treasury maturity and Circle fund continuity
+
+MSPD counts one outstanding balance per CUSIP. A blank reopening is accepted only when its class, coupon and maturity match the earlier funded issue in the same statement. An unmatched blank or conflicting funded row blocks the maturity ratio. Exact quarter-end bill balances are retained separately from the monthly change.
+
+The official SEC N-MFP bulk dataset provides a second publication route for Circle Reserve Fund. The collector uses the fund series and accession number, reconciles holdings to the published total and reconciles NAV to market value or amortized cost. It keeps matching report months separately. The Circle corporate filing still supplies the company's own reserve allocation.
+
+The verified June 2026 comparison inputs retain their original publication dates and their December review date. The quarter-on-quarter estimate joins only adjacent periods. Historical inputs collected now enter the comparison as of their actual observation time.

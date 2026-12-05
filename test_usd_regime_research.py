@@ -1,6 +1,7 @@
-import json,unittest,tempfile
+import csv,io,json,unittest,tempfile,zipfile
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
+from unittest.mock import patch
 import usd_regime_sources as s
 import usd_regime_research as u
 T=datetime(2026,12,5,tzinfo=timezone.utc)
@@ -58,6 +59,23 @@ class Tests(unittest.TestCase):
    bill=20 if '2026-11-30' in u else 10
    return s.canonical({'data':[{'security_type_desc':'Marketable','security_class_desc':'Bills','total_mil_amt':bill},{'security_type_desc':'Total Marketable','security_class_desc':'_','total_mil_amt':100}],'meta':{'total-pages':1}})
   m=s.mspd(T,read);self.assertFalse(m['values']['constituent_reconciled']);r=u.assemble(T,{'mspd':m},{},{});self.assertEqual(r['features']['net_bill_stock_change_usd'],1e7)
+ def test_mspd_reopening_requires_matching_funded_issue(self):
+  funded=[dict(cusip=f'912{i:06d}',maturity_date='2027-01-10',outstanding_amt='1',
+               issue_date='2025-01-01',interest_rate_pct='1',security_class1_desc='Notes') for i in range(100)]
+  reopening={**funded[0],'issue_date':'2025-02-01','outstanding_amt':'null'}
+  def read(url):
+   data=[reopening,*funded] if 'mspd_table_3' in url else [
+       {'security_type_desc':'Marketable','security_class_desc':'Bills','total_mil_amt':20},
+       {'security_type_desc':'Total Marketable','security_class_desc':'_','total_mil_amt':100}]
+   return s.canonical({'data':data,'meta':{'total-pages':1}})
+  good=s.mspd(T,read)['values']
+  self.assertTrue(good['constituent_reconciled'])
+  self.assertEqual(good['matched_blank_reopenings'],1)
+  self.assertEqual(good['maturity_buckets_usd']['365'],100e6)
+  reopening['maturity_date']='2027-02-10'
+  broken=s.mspd(T,read)['values']
+  self.assertFalse(broken['constituent_reconciled'])
+  self.assertEqual(broken['malformed_security_rows'],1)
  def test_exact_fy_prior_when_latest_not_matched(self):
   h={'FYOINT':{date(2026,9,30):12,date(2025,9,30):10},'FYGFDPUN':{date(2026,4,1):130,date(2025,7,1):110,date(2024,7,1):90}}
   src={'FYOINT':rec('FYOINT',{'value':12},'2026-09-30',520),'FYGFDPUN':rec('FYGFDPUN',{'value':130},'2026-06-30',210)}
@@ -74,7 +92,14 @@ class Tests(unittest.TestCase):
   r=u.assemble(T,{'tether':t,'circle':c,'circle_mmf':m,'mspd':a},{},{},prior_events=[prev])
   self.assertAlmostEqual(r['features']['bill_absorption_pct'],100*r['features']['issuer_direct_ust_delta_usd']/100e9)
   prev['issuer_cohort']['period']='2026-03-31'
-  r=u.assemble(T,{'tether':t,'circle':c,'circle_mmf':m,'mspd':a},{},{},prior_events=[prev]);self.assertNotIn('bill_absorption_pct',r['features'])
+  with patch.object(s,'reviewed_june_cohort',return_value={}):
+   r=u.assemble(T,{'tether':t,'circle':c,'circle_mmf':m,'mspd':a},{},{},prior_events=[prev])
+  self.assertNotIn('issuer_direct_ust_delta_usd',r['features'])
+  self.assertNotIn('bill_absorption_pct',r['features'])
+  r=u.assemble(T,{'tether':t,'circle':c,'circle_mmf':m,'mspd':a},{},{})
+  proof=r['formula_inputs']['issuer_direct_ust_delta_usd']['prior_source_receipts']
+  self.assertEqual({x['period_end'] for x in proof.values()},{'2026-06-30'})
+  self.assertEqual({x['first_seen_at'] for x in proof.values()},{T.isoformat()})
  def test_quarterly_divergence_requires_prior_eight_exact_pairs(self):
   dates=[s.month_end(date(2024+n//4,3*(n%4+1),1)) for n in range(10)]
   events=[];supply=100.
@@ -90,6 +115,29 @@ class Tests(unittest.TestCase):
   a=u.assemble(T,{}, {},{'tether':'HTTPError'});self.assertFalse(a['features']);self.assertEqual(a['status'],'PARTIAL');self.assertIsNone(a['unresolved']['cross_currency_basis']);self.assertEqual(u.evaluate([a])['pending_tracks'],0)
 
 class FundFilingTests(unittest.TestCase):
+ def test_bulk_requires_reconciled_series_and_unique_holdings(self):
+  acc='0001193125-26-298262'
+  submission=['ACCESSION_NUMBER','SERIESID','NAMEOFSERIES','CIK','SUBMISSIONTYPE','REPORTDATE','FILING_DATE']
+  amounts=['NETASSETOFSERIES','TOTALVALUEPORTFOLIOSECURITIES','AMORTIZEDCOSTPORTFOLIOSECURITI','CASH','TOTALVALUEOTHERASSETS','TOTALVALUELIABILITIES']
+  fields=['ACCESSION_NUMBER','SECURITY_ID','INVESTMENTCATEGORY','INCLUDINGVALUEOFANYSPONSORSUPP']
+  def archive(duplicate=False):
+   raw=io.BytesIO()
+   with zipfile.ZipFile(raw,'w') as z:
+    for name,table in {
+      'SUBMISSION':[submission,[acc,'S000077205','Circle Reserve Fund','0000844779','N-MFP3','30-JUN-2026','08-JUL-2026']],
+      'SERIESLEVELINFO':[['ACCESSION_NUMBER',*amounts],[acc,104,100,100,3,2,1]],
+      'SCHPORTFOLIOSECURITIES':[fields,*[[acc,0 if duplicate else i,'U.S. Treasury Debt',20] for i in range(5)]],
+    }.items():
+     stream=io.StringIO();csv.writer(stream,delimiter='\t').writerows(table)
+     z.writestr('NMFP_'+name+'.tsv',stream.getvalue())
+   return raw.getvalue()
+  raw=archive()
+  [row]=s.fund_bulk_parse(raw,T,s.SEC_NMFP_INDEX)
+  self.assertEqual(row['source_sha256'],s.sha(raw))
+  self.assertEqual(row['values']['treasury_usd'],100)
+  self.assertEqual(row['period_end'],'2026-06-30')
+  with self.assertRaisesRegex(ValueError,'duplicate N-MFP security ID'):
+   s.fund_bulk_parse(archive(True),T,s.SEC_NMFP_INDEX)
  def test_nmfp_exact_positions_exclude_collateral_and_reconcile_amortized_nav(self):
   def holding(category,value):
    return f'<scheduleOfPortfolioSecuritiesInfo><investmentCategory>{category}</investmentCategory><includingValueOfAnySponsorSupport>{value}</includingValueOfAnySponsorSupport><collateralIssuers><valueOfCollateralToTheNearestCent>9000</valueOfCollateralToTheNearestCent></collateralIssuers></scheduleOfPortfolioSecuritiesInfo>'

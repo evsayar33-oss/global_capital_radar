@@ -2,7 +2,7 @@ import unittest,json,tempfile
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
 from unittest.mock import patch
-from flow_continuity import observed,choose,issuer_history,etfiq_daily,collect
+from flow_continuity import observed,choose,issuer_history,issuer_share_context,etfiq_daily,collect
 from experiments import record,compare
 
 class ContinuityTests(unittest.TestCase):
@@ -170,6 +170,24 @@ class HorizonRecoveryTests(unittest.TestCase):
 
 
 class BlockedPrimaryTests(unittest.TestCase):
+    def test_share_estimate_is_separate_and_requires_adjacent_sessions(self):
+        days=[date(2026,12,d) for d in (1,2,3)]
+        today=date(2026,12,4);now=datetime(2026,12,4,22,tzinfo=timezone.utc)
+        row=dict(status="OBSERVED",symbol="CPER",upstream_id="USCF",shares_precision="exact_integer",
+                 shares=14_800_000,nav_usd=33.80,first_seen_at=now.isoformat(),source_sha256="a"*64)
+        with tempfile.TemporaryDirectory() as td:
+            p=Path(td)/"history/native_research/issuer_snapshots"
+            p.mkdir(parents=True)
+            for previous,expected in ((days[1],0),(days[0],None)):
+                a,b=str(previous),str(days[2])
+                (p/"CPER.json").write_text(json.dumps({a:{**row,"source_date":a},b:{**row,"source_date":b}}))
+                result=issuer_share_context(Path(td),"CPER",today,days,now)
+                if expected is None:self.assertIsNone(result)
+                else:
+                    self.assertEqual(result["estimated_usd"],expected)
+                    self.assertEqual(result["role"],"SHARES_NAV_ESTIMATE_ONLY")
+                    self.assertNotIn("daily_flow_usd",result)
+
     def test_exact_issuer_reference_is_kept_but_never_selected_when_stale(self):
         calendar=[date(2026,11,30),date(2026,12,1),date(2026,12,2),date(2026,12,3)]
         today=date(2026,12,4)

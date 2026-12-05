@@ -5,10 +5,12 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from html.parser import HTMLParser
+from threading import Lock
+from time import monotonic, sleep
 from urllib.parse import urlencode, urljoin, urlparse
 from urllib.request import urlopen, Request
 from urllib.error import HTTPError
-import hashlib, json, math, os, re, statistics, shutil, subprocess, xml.etree.ElementTree as ET
+import csv, hashlib, io, json, math, os, re, statistics, shutil, subprocess, zipfile, xml.etree.ElementTree as ET
 
 BASE='https://api.fiscaldata.treasury.gov/services/api/fiscal_service/'
 TIC_INDEX='https://home.treasury.gov/data/treasury-international-capital-tic-system/tic-press-releases-by-topic'
@@ -22,6 +24,7 @@ LLAMA='https://stablecoins.llama.fi/stablecoins?includePrices=true'
 SEC='https://www.sec.gov/Archives/edgar/data/'
 SEC_CIRCLE='https://data.sec.gov/submissions/CIK0001876042.json'
 SEC_FUND='https://data.sec.gov/submissions/CIK0000844779.json'
+SEC_NMFP_INDEX='https://www.sec.gov/data-research/sec-markets-data/dera-form-n-mfp-data-sets'
 CIRCLE_SEED='https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm'
 FUND_SEEDS=[SEC+'844779/000119312526451092/primary_doc.xml',SEC+'844779/000119312526416631/primary_doc.xml']
 # series -> period cadence, as-of max age (days), source unit
@@ -40,6 +43,8 @@ FRED={
  'DGS3MO':('daily',8,'%'), 'DFII10':('daily',8,'%'), 'T10YIE':('daily',8,'%'),
 }
 LIMIT=12*1024*1024
+SEC_LOCK=Lock()
+SEC_LAST_START=0.0
 
 def canonical(x):return json.dumps(x,sort_keys=True,separators=(',',':'),allow_nan=False).encode()
 def sha(x):return hashlib.sha256(x if isinstance(x,bytes) else canonical(x)).hexdigest()
@@ -58,12 +63,18 @@ def period_end(d,freq):
     return d
 
 def read(url):
+    global SEC_LAST_START
     # SEC identifies the public project; optional real contact provided via repository secret.
     agent='GlobalCapitalRadar research https://github.com/evsayar33-oss/global_capital_radar'
-    if os.getenv('SEC_CONTACT') and urlparse(url).hostname in ('data.sec.gov','www.sec.gov'):agent+=' '+os.environ['SEC_CONTACT']
-    with urlopen(Request(url,headers={'User-Agent':agent,'Accept-Encoding':'identity'}),timeout=14) as r:
-        raw=r.read(LIMIT+1)
-    if len(raw)>LIMIT:raise ValueError('bounded response exceeded')
+    if urlparse(url).hostname in ('data.sec.gov','www.sec.gov'):
+        if contact:=os.getenv('SEC_CONTACT'):agent+=' '+contact
+        with SEC_LOCK:
+            sleep(max(0,SEC_LAST_START+.5-monotonic()))
+            SEC_LAST_START=monotonic()
+    limit=20*1024*1024 if nmfp_archive_url(url) else LIMIT
+    with urlopen(Request(url,headers={'User-Agent':agent,'Accept-Encoding':'identity'}),timeout=18) as r:
+        raw=r.read(limit+1)
+    if len(raw)>limit:raise ValueError('bounded response exceeded')
     return raw
 
 def data_json(raw):return json.loads(raw)
@@ -170,26 +181,51 @@ def auction_rows(rows,now,col):
         except (KeyError,TypeError,ValueError,ZeroDivisionError):continue
     return data
 
+def mspd_summary(d,r):
+    u,b,rows=fiscal('v1/debt/mspd/mspd_table_1',{'filter':'record_date:eq:'+str(d),'page[size]':200},r)
+    if any(x.get('record_date',str(d))!=str(d) for x in rows):raise ValueError('MSPD period mismatch')
+    total=next(x for x in rows if x['security_type_desc'].strip().lower()=='total marketable')
+    bill=next(x for x in rows if x['security_type_desc'].strip().lower()=='marketable' and x['security_class_desc'].strip().lower()=='bills')
+    def amount(x):return number(x['total_mil_amt'] if 'total_mil_amt' in x else x['total_debt_amt'] if 'total_debt_amt' in x else number(x['debt_held_public_mil_amt'])+number(x['intragov_hold_mil_amt']))*1e6
+    principal,bills=amount(total),amount(bill)
+    if not 0<bills<=principal:raise ValueError('invalid MSPD totals')
+    return {'date':str(d),'marketable_usd':principal,'bills_usd':bills},u,b
+
 def mspd(now,r):
     end=month_end(now.date().replace(day=1)-timedelta(days=1)); prior=month_end(end.replace(day=1)-timedelta(days=1)); summaries=[]; raws=[];summary_url=None
     for d in (end,prior):
         try:
-            u,b,rows=fiscal('v1/debt/mspd/mspd_table_1',{'filter':'record_date:eq:'+str(d),'page[size]':200},r)
-            total=next(x for x in rows if x['security_type_desc'].strip().lower()=='total marketable'); bill=next(x for x in rows if x['security_type_desc'].strip().lower()=='marketable' and x['security_class_desc'].strip().lower()=='bills')
-            def amount(x):return number(x['total_mil_amt'] if 'total_mil_amt' in x else x['total_debt_amt'] if 'total_debt_amt' in x else number(x['debt_held_public_mil_amt'])+number(x['intragov_hold_mil_amt']))*1e6
-            summaries.append({'date':str(d),'marketable_usd':amount(total),'bills_usd':amount(bill)});raws.append(b);summary_url=u if summary_url is None else summary_url
-        except (KeyError,StopIteration,ValueError,HTTPError):continue
+            row,u,b=mspd_summary(d,r)
+            summaries.append(row);raws.append(b);summary_url=u if summary_url is None else summary_url
+        except (KeyError,StopIteration,ValueError,OSError):continue
     if not summaries:raise ValueError('no exact monthly MSPD totals')
-    d=day(summaries[0]['date']);default={'monthly_totals':summaries,'constituent_count':0,'coverage_ratio':None,'constituent_reconciled':False,'constituent_principal_usd':None,'maturity_buckets_usd':None,'fixed_coupon_principal_usd':None,'fixed_coupon_sum_usd_pct':None,'fixed_coupon_due':None,'constituents_sha256':None}
+    d=day(summaries[0]['date'])
+    quarter_start=date(d.year,(d.month-1)//3*3+1,1)
+    quarter=month_end(quarter_start-timedelta(days=1)) if d.month%3 else d
+    previous=month_end(date(quarter.year,(quarter.month-1)//3*3+1,1)-timedelta(days=1))
+    quarterly=[]
+    for q in (quarter,previous):
+        try:
+            row,u,b=mspd_summary(q,r)
+            quarterly.append({**row,'source_url':u,'source_sha256':sha(b)})
+            raws.append(b)
+        except (KeyError,StopIteration,ValueError,OSError):continue
+    default={'monthly_totals':summaries,'quarterly_bill_totals':quarterly,'constituent_count':0,'coverage_ratio':None,'constituent_reconciled':False,'constituent_principal_usd':None,'maturity_buckets_usd':None,'fixed_coupon_principal_usd':None,'fixed_coupon_sum_usd_pct':None,'fixed_coupon_due':None,'constituents_sha256':None}
     try:
         url,raw,rows=fiscal('v1/debt/mspd/mspd_table_3_market',{'filter':'record_date:eq:'+str(d),'page[size]':10000},r)
-        seen={}; buckets={str(n):0.0 for n in (30,90,365,1095,1825)}; principal=0.; fixed=0.; coupon_sum=0.; fixed_due={str(n):{'principal_usd':0.,'coupon_weighted_usd_pct':0.} for n in (365,1095)};count=0;bad=0;ambiguous=0
+        seen={}; funded_issues={}; blank=[]
+        buckets={str(n):0.0 for n in (30,90,365,1095,1825)}; principal=0.; fixed=0.; coupon_sum=0.; fixed_due={str(n):{'principal_usd':0.,'coupon_weighted_usd_pct':0.} for n in (365,1095)};count=0;bad=0;ambiguous=0
         for x in rows:
             cusip=x.get('cusip',x.get('security_class2_desc'))
             if not re.fullmatch(r'[A-Z0-9]{9}',str(cusip)):continue
             try:
+                if x.get('record_date',str(d))!=str(d):raise ValueError('wrong period')
                 m=day(x['maturity_date'])
                 if m<=d:continue
+                signature=(m,x.get('interest_rate_pct'),x.get('security_class1_desc'),x.get('security_type_desc'))
+                if x['outstanding_amt'] in (None,'null',''):
+                    blank.append((cusip,signature,day(x['issue_date'])))
+                    continue
                 a=number(x['outstanding_amt'])*1e6
                 if a<=0:continue
             except (ValueError,KeyError,TypeError):bad+=1;continue
@@ -198,6 +234,8 @@ def mspd(now,r):
                 if seen[cusip]!=ident:ambiguous+=1
                 continue
             seen[cusip]=ident;count+=1;principal+=a
+            if x.get('issue_date') not in (None,'null',''):
+                funded_issues[cusip]=(signature,day(x['issue_date']))
             for n in buckets:
                 if (m-d).days<=int(n):buckets[n]+=a
             kind=str(x.get('security_class1_desc',x.get('security_class_desc',x.get('security_type_desc','')))).lower()
@@ -205,8 +243,11 @@ def mspd(now,r):
                 rate=number(x['interest_rate_pct']);fixed+=a;coupon_sum+=a*rate
                 for n,v in fixed_due.items():
                     if (m-d).days<=int(n):v['principal_usd']+=a;v['coupon_weighted_usd_pct']+=a*rate
+        matched=sum(cusip in funded_issues and signature==funded_issues[cusip][0] and funded_issues[cusip][1]<issued<=d
+                    for cusip,signature,issued in blank)
+        bad+=len(blank)-matched
         total=summaries[0]['marketable_usd'];reconciled=count>=100 and .98<=principal/total<=1.02 and not ambiguous and not bad
-        vals={**default,'constituent_count':count,'coverage_ratio':principal/total,'constituent_reconciled':reconciled,'constituent_principal_usd':principal if reconciled else None,'maturity_buckets_usd':buckets if reconciled else None,'fixed_coupon_principal_usd':fixed if reconciled else None,'fixed_coupon_sum_usd_pct':coupon_sum if reconciled else None,'fixed_coupon_due':fixed_due if reconciled else None,'constituents_sha256':sha(raw),'malformed_security_rows':bad,'ambiguous_duplicate_cusips':ambiguous,'monthly_totals_source_url':summary_url}
+        vals={**default,'constituent_count':count,'coverage_ratio':principal/total,'constituent_reconciled':reconciled,'constituent_principal_usd':principal if reconciled else None,'maturity_buckets_usd':buckets if reconciled else None,'fixed_coupon_principal_usd':fixed if reconciled else None,'fixed_coupon_sum_usd_pct':coupon_sum if reconciled else None,'fixed_coupon_due':fixed_due if reconciled else None,'constituents_sha256':sha(raw),'matched_blank_reopenings':matched,'malformed_security_rows':bad,'ambiguous_duplicate_cusips':ambiguous,'monthly_totals_source_url':summary_url}
         return receipt('mspd',url,str(d),vals,b''.join(raws)+raw,now,75)
     except Exception as e:
         # Keep valid official monthly totals even if the more granular maturity universe fails.
@@ -298,11 +339,11 @@ def tether_pdf(raw,now,u):
     m=re.search(r'Reserves report as of\s+(\d{1,2} [A-Za-z]+ 20\d\d)',t,re.I);p=re.search(r'Authorized & approved on\s+(\d{1,2} [A-Za-z]+ 20\d\d)',t,re.I)
     if not m or not p:raise ValueError('issuer report date')
     def n(label):
-        x=re.search(r'^\s*'+label+r'(?:\d{1,2})?\s+([\d,]+)\s*$',t,re.I|re.M)
+        x=re.search(r'^\s*'+label+r'(?:[ \t]*\d{1,2})?[ \t]+([\d,]+)[ \t]*$',t,re.I|re.M)
         if not x:raise ValueError('issuer table row')
         return number(x.group(1))
     a=n(r'Total Assets \(1\+2\+3\+4\+5\+6\+7\)');l=re.search(r'liabilities of the Company amount to US\$\s*([\d,]+)',t,re.I)
-    v=tether_exact(a,number(l.group(1)),n(r'Subtotal: Cash & Cash Equivalent & Other Short-Term Deposits'),n(r'U\.S\. Treasury Bills'),n(r'Overnight Reverse Repurchase Agreements'),n(r'Term Reverse Repurchase Agreements'))
+    v=tether_exact(a,number(l.group(1)),n(r'Subtotal: (?:Cash & )?Cash Equivalent & Other Short-Term Deposits'),n(r'U\.S\. Treasury Bills'),n(r'Overnight Reverse Repurchase Agreements'),n(r'Term Reverse Repurchase Agreements'))
     return receipt('tether',u,datetime.strptime(m.group(1),'%d %B %Y').date(),v,raw,now,160,str(datetime.strptime(p.group(1),'%d %B %Y').date()),'issuer_BDO_attestation')
 
 def tether(now,r):
@@ -373,11 +414,6 @@ def fund_parse(raw,now,u,published=None):
     d=day(root.findtext('.//reportDate'))
     if d!=month_end(d):
         raise ValueError('invalid N-MFP reporting month')
-    def usd(value):
-        try: v=Decimal(value or '')
-        except InvalidOperation as exc: raise ValueError('invalid N-MFP USD amount') from exc
-        if not v.is_finite() or v<0: raise ValueError('invalid N-MFP USD amount')
-        return v
     def exact(elem,path):
         fields=elem.findall(path)
         if len(fields)!=1 or fields[0].text is None: raise ValueError('missing or duplicate N-MFP field')
@@ -387,29 +423,118 @@ def fund_parse(raw,now,u,published=None):
     # inside a position describes security, not another asset held by the fund.
     for el in rows:
         cat=' '.join(exact(el,'investmentCategory').lower().split())
-        value=usd(exact(el,'includingValueOfAnySponsorSupport'))
+        value=fund_usd(exact(el,'includingValueOfAnySponsorSupport'))
         amounts[cat]=amounts.get(cat,Decimal(0))+value
-    nav=usd(exact(root,'.//netAssetOfSeries')); reported=usd(exact(root,'.//totalValuePortfolioSecurities'))
-    cash=usd(exact(root,'.//cash')); other=usd(exact(root,'.//totalValueOtherAssets'))
-    liabilities=usd(exact(root,'.//totalValueLiabilities'))
+    nav=fund_usd(exact(root,'.//netAssetOfSeries')); reported=fund_usd(exact(root,'.//totalValuePortfolioSecurities'))
+    cash=fund_usd(exact(root,'.//cash')); other=fund_usd(exact(root,'.//totalValueOtherAssets'))
+    liabilities=fund_usd(exact(root,'.//totalValueLiabilities'))
+    cost=fund_usd(exact(root,'.//amortizedCostPortfolioSecurities'))
+    values=reconciled_fund(amounts,len(rows),nav,reported,cost,cash,other,liabilities)
+    return receipt('circle_mmf',u,d,values,raw,now,75,published,'SEC_N-MFP')
+
+
+def fund_usd(value):
+    try: v=Decimal(value or '')
+    except InvalidOperation as exc: raise ValueError('invalid N-MFP USD amount') from exc
+    if not v.is_finite() or v<0: raise ValueError('invalid N-MFP USD amount')
+    return v
+
+
+def reconciled_fund(amounts,count,nav,reported,cost,cash,other,liabilities):
     total=sum(amounts.values(),Decimal(0))
-    cost=usd(exact(root,'.//amortizedCostPortfolioSecurities'))
     adjust=cash+other-liabilities
     nav_basis=next((k for k,v in (('market_value',reported),('amortized_cost',cost))
                     if abs(v+adjust-nav)<=Decimal('.01')),None)
-    if len(rows)<5 or nav<=0 or abs(total-reported)>Decimal('.01') or nav_basis is None:
+    if count<5 or nav<=0 or abs(total-reported)>Decimal('.01') or nav_basis is None:
         raise ValueError('N-MFP holdings or NAV not reconciled')
     ust=amounts.get('u.s. treasury debt',Decimal(0))
     repo=amounts.get('u.s. treasury repurchase agreement, if collateralized only by u.s. treasuries (including strips) and cash',Decimal(0))
     if ust<=0 or ust+repo>nav*Decimal('1.005'):
         raise ValueError('N-MFP classification missing')
-    return receipt('circle_mmf',u,d,dict(nav_usd=float(nav),category_usd={k:float(v) for k,v in amounts.items()},
-        holdings_count=len(rows),treasury_usd=float(ust),treasury_repo_usd=float(repo),
+    return dict(nav_usd=float(nav),category_usd={k:float(v) for k,v in amounts.items()},
+        holdings_count=count,treasury_usd=float(ust),treasury_repo_usd=float(repo),
         portfolio_usd=float(total),amortized_cost_usd=float(cost),nav_basis=nav_basis,
-        cash_usd=float(cash),other_assets_usd=float(other),liabilities_usd=float(liabilities)),
-        raw,now,75,published,'SEC_N-MFP')
+        cash_usd=float(cash),other_assets_usd=float(other),liabilities_usd=float(liabilities))
+
+def nmfp_archive_url(url):
+    return re.fullmatch(r'https://www\.sec\.gov/files/dera/data/form-n-mfp-data-sets/(\d{8})-(\d{8})_nmfp\.zip',url)
+
+def fund_bulk_parse(raw,now,url):
+    """Read only the three published N-MFP tables used for fund reconciliation."""
+    def rows(archive,name):
+        member=archive.getinfo(f'NMFP_{name}.tsv')
+        if member.file_size>24*1024*1024 or archive.namelist().count(member.filename)!=1:
+            raise ValueError('N-MFP table outside size or identity bounds')
+        with archive.open(member) as stream:
+            yield from csv.DictReader(io.TextIOWrapper(stream,encoding='utf-8-sig',newline=''),delimiter='\t')
+
+    def sec_day(value):return datetime.strptime(value,'%d-%b-%Y').date()
+    with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+        submissions={}
+        for row in rows(archive,'SUBMISSION'):
+            if (row['SERIESID']!='S000077205' or row['NAMEOFSERIES']!='Circle Reserve Fund'
+                    or row['CIK']!='0000844779' or row['SUBMISSIONTYPE'] not in ('N-MFP3','N-MFP3/A')):
+                continue
+            accession=row['ACCESSION_NUMBER']
+            period,published=sec_day(row['REPORTDATE']),sec_day(row['FILING_DATE'])
+            if (not re.fullmatch(r'\d{10}-\d{2}-\d{6}',accession) or accession in submissions
+                    or period!=month_end(period) or not period<published<=now.date()):
+                raise ValueError('invalid N-MFP bulk filing identity or date')
+            submissions[accession]=(period,published)
+        if not submissions:return []
+        totals={}
+        for row in rows(archive,'SERIESLEVELINFO'):
+            accession=row['ACCESSION_NUMBER']
+            if accession not in submissions:continue
+            if accession in totals:raise ValueError('duplicate N-MFP series totals')
+            totals[accession]=[fund_usd(row[k]) for k in ('NETASSETOFSERIES','TOTALVALUEPORTFOLIOSECURITIES',
+                'AMORTIZEDCOSTPORTFOLIOSECURITI','CASH','TOTALVALUEOTHERASSETS','TOTALVALUELIABILITIES')]
+        amounts={key:{} for key in submissions}; ids={key:set() for key in submissions}
+        for row in rows(archive,'SCHPORTFOLIOSECURITIES'):
+            accession=row['ACCESSION_NUMBER']
+            if accession not in submissions:continue
+            ident=row['SECURITY_ID']
+            if not ident or ident in ids[accession]:raise ValueError('missing or duplicate N-MFP security ID')
+            ids[accession].add(ident)
+            category=' '.join(row['INVESTMENTCATEGORY'].lower().split())
+            book=amounts[accession]
+            book[category]=book.get(category,Decimal(0))+fund_usd(row['INCLUDINGVALUEOFANYSPONSORSUPP'])
+    results=[]
+    for accession,(period,published) in submissions.items():
+        values=reconciled_fund(amounts[accession],len(ids[accession]),*totals[accession])
+        results.append(receipt('circle_mmf',url,period,{**values,'accession_number':accession},
+                               raw,now,75,str(published),'SEC_N-MFP_BULK'))
+    return results
+
+def fund_bulk(now,r):
+    index=html(r(SEC_NMFP_INDEX))
+    archives={}
+    for link in index.links:
+        url=urljoin(SEC_NMFP_INDEX,link); match=nmfp_archive_url(url)
+        if match:
+            cutoff=datetime.strptime(match[2],'%Y%m%d').date()
+            if cutoff<=now.date():archives[cutoff]=url
+    recent=sorted(archives,reverse=True)
+    selected=list(dict.fromkeys(recent[:2]+[d for d in recent if d.month in (1,4,7,10)][:2]))
+    out={}
+    for cutoff in selected:
+        url=archives[cutoff]
+        try:
+            for row in fund_bulk_parse(r(url),now,url):
+                old=out.get(row['period_end'])
+                if old is None or row['published_at']>old['published_at']:out[row['period_end']]=row
+        except HTTPError as exc:
+            if exc.code in (401,403,429):break
+        except (ValueError,TypeError,KeyError,OSError,zipfile.BadZipFile):
+            continue
+    return out
 
 def fund(now,r):
+    try:out=fund_bulk(now,r)
+    except (ValueError,TypeError,KeyError,OSError):out={}
+    if out:
+        latest=max(out)
+        return {**out[latest],'matched_period_receipts':[x for d,x in sorted(out.items()) if d!=latest]}
     # Retrieve only known series filings; use SEC acceptance times when provided.
     candidates=[]; published={}
     try:
@@ -479,6 +604,35 @@ def reviewed_excerpt(name,now):
     result['source_hash_basis']='NORMALIZED_PUBLIC_EXCERPT_NOT_RAW_DOCUMENT';result['reviewed_evidence']=evidence
     return result
 
+def reviewed_june_cohort(now):
+    """Source receipts reviewed in December, for an as-of-today historical comparison."""
+    reviewed='2026-12-05'
+    if now.date()<day(reviewed):return {}
+    period='2026-06-30'
+    documents={
+        'tether':(
+            'https://assets.ctfassets.net/vyse88cgwfbl/2kYf7r64h3tzwiu6F0CbUB/2997abd2f11ecea74a21528048b50707/Opinion___Report_-_Tether_International_Financial_Figure_30-06-2026.pdf',
+            'aa7322474c671beb4d02e2052dce36f4c0dc4482851021f782bf44ab7aba5ea1','2026-07-31',
+            'BDO Reserves Report page 9',tether_exact(187751426411,183641897215,140642627095,114960963604,18625552412,6993428950)),
+        'circle':(
+            SEC+'1876042/000187604226000248/crcl-20260630.htm',
+            '48b165dcb692c5acf2a3e68f8dc6abfdb1c16567fb5944669b957e6070f165da','2026-08-05',
+            '10-Q Composition of USDC Reserves, June 30 2026 fair-value column has Cash and Circle Reserve Fund only',
+            {'cash_usd':11_428_000_000,'direct_treasury_usd':0,'mmf_usd':61_917_000_000}),
+        'circle_mmf':(
+            'https://www.sec.gov/files/dera/data/form-n-mfp-data-sets/20260608-20260708_nmfp.zip',
+            '0a4082c48eb5d1023bdf954e3500beb7c485f122d2303135b7d32b7b9fafd97e','2026-07-08',
+            'SEC bulk N-MFP, series S000077205, accession 0001193125-26-298262, 21 reconciled positions',
+            {'treasury_usd':8_524_064_231.51,'treasury_repo_usd':52_527_000_000,'nav_usd':61_917_347_897.01}),
+    }
+    out={}
+    for name,(url,raw_hash,published,locator,values) in documents.items():
+        evidence=dict(source_url=url,raw_document_sha256=raw_hash,period_end=period,
+                      published_at=published,reviewed_date=reviewed,locator=locator,values=values)
+        row=receipt(name,url,period,values,canonical(evidence),now,160,published,'PUBLIC_PRIMARY_EXCERPT_REVIEWED')
+        out[name]={**row,'source_hash_basis':'NORMALIZED_PUBLIC_EXCERPT_NOT_RAW_DOCUMENT','reviewed_evidence':evidence}
+    return out
+
 SLOW={'mspd':7,'mts':7,'tic':7,'cofer':7,'tether':7,'circle':7,'circle_mmf':7}
 ADAPTERS={'auctions':auctions,'mspd':mspd,'mts':mts,'tic':tic,'cofer':cofer,'tether':tether,'circle':circle,'circle_mmf':fund,'stable_tokens':stable_tokens}
 
@@ -491,7 +645,8 @@ def collect(now,previous=None,reader=read):
             if name in ECB_FX:
                 x,h=ecb_fx(name,now,reader);return name,x,h,None
             old=prev.get(name)
-            if name in SLOW and old and old.get('source_type')!='PUBLIC_PRIMARY_EXCERPT_REVIEWED' and old.get('status')=='OBSERVED' and (now.date()-day(old['first_seen_at'])).days<SLOW[name] and (now.date()-day(old['period_end'])).days<=old['max_age_days']:
+            compatible=old and (name!='mspd' or 'quarterly_bill_totals' in old.get('values',{}))
+            if name in SLOW and compatible and old.get('source_type')!='PUBLIC_PRIMARY_EXCERPT_REVIEWED' and old.get('status')=='OBSERVED' and (now.date()-day(old['first_seen_at'])).days<SLOW[name] and (now.date()-day(old['period_end'])).days<=old['max_age_days']:
                 return name,old,None,None
             x=ADAPTERS[name](now,reader);return name,x,None,None
         except Exception as e:

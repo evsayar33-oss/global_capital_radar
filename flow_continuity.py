@@ -139,6 +139,34 @@ def issuer_history(root,symbol,today,calendar,now):
                          estimate_basis="published net created shares times same-date rounded NAV",
                          publication_intraday_verified=False),retain_stale=True)
 
+def issuer_share_context(root,symbol,today,calendar,now):
+    """Keep a dated shares/NAV estimate outside the ETF cash-flow inputs."""
+    from source_recovery import estimate_adjacent
+    path=root/"history/native_research/issuer_snapshots"/(symbol+".json")
+    try:
+        history=json.loads(path.read_text())
+        valid={}
+        for ds,row in history.items():
+            day=date.fromisoformat(ds)
+            if (day not in calendar or day>today or row.get("source_date")!=ds or row.get("symbol")!=symbol
+                    or row.get("upstream_id")!="USCF" or not row.get("source_sha256")
+                    or not number(row.get("shares")) or row["shares"]<=0
+                    or not number(row.get("nav_usd")) or row["nav_usd"]<=0):
+                continue
+            seen=datetime.fromisoformat(row["first_seen_at"])
+            if seen.tzinfo is not None and seen<=now and seen.astimezone(NY).date()>=day:
+                valid[day]=row
+        if len(valid)<2:return None
+        previous,current=sorted(valid)[-2:]
+        a,b=valid[previous],valid[current]
+        value=estimate_adjacent(a,b,calendar)
+        if value is None:return None
+        return dict(role="SHARES_NAV_ESTIMATE_ONLY",asof=str(current),previous_date=str(previous),
+                    fresh=recent(current,today,calendar),share_change=b["shares"]-a["shares"],
+                    estimated_usd=value,source_sha256s=[a["source_sha256"],b["source_sha256"]])
+    except (OSError,ValueError,TypeError,KeyError,AttributeError):
+        return None
+
 def enrich_matching_daily(candidates):
     """Same ETFIQ publisher, exact day and flow; no cross-provider stitching."""
     daily=next((x for x in candidates if x.get("provider")=="ETFIQ_DAILY"),None)
@@ -199,10 +227,13 @@ def collect(root,assets,today,calendar,reader,now):
             attempt("FARSIDE_DAILY",lambda:farside(sym,today,calendar,reader))
         selected=choose(candidates)
         primary_ok=not any(row.get(k) for k in ("error","stale","cached_source")) and bool(row.get("flow_asof"))
-        return sym,dict(status="PRIMARY_OBSERVED" if primary_ok else "ALTERNATIVE_OBSERVED" if selected else "UNAVAILABLE",
+        result=dict(status="PRIMARY_OBSERVED" if primary_ok else "ALTERNATIVE_OBSERVED" if selected else "UNAVAILABLE",
                         selected=selected,candidates=candidates,errors=errors,
                         stale_reference=max((c for c in candidates if c.get("stale")),key=lambda c:(c["flow_asof"],c["daily_count"]),default=None),
                         primary_usable=primary_ok,production_eligible=False)
+        if not primary_ok and not selected and sym in ("USO","CPER"):
+            result["issuer_share_context"]=issuer_share_context(root,sym,today,calendar,now)
+        return sym,result
     with ThreadPoolExecutor(max_workers=4) as pool:
         result=dict(pool.map(one,assets))
     count=sum(x["status"]=="ALTERNATIVE_OBSERVED" for x in result.values())
