@@ -2,7 +2,7 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 11,
   "alternative_unavailable": 1,
-  "checked_at": "2026-12-05T18:07:53.702681+00:00",
+  "checked_at": "2026-12-05T19:14:45.440003+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -251,7 +251,8 @@
         "research_only_provider": "ETFIQ_HISTORY",
         "research_only_date": "2026-12-03",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "QQQ": {
         "causes": [
@@ -260,7 +261,8 @@
         "research_only_provider": "PWD_DAILY_ROUNDED",
         "research_only_date": "2026-12-03",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "DIA": {
         "causes": [
@@ -269,7 +271,8 @@
         "research_only_provider": "ETFIQ_HISTORY",
         "research_only_date": "2026-12-03",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "IWM": {
         "causes": [
@@ -278,7 +281,8 @@
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-04",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "SGOV": {
         "causes": [
@@ -287,7 +291,8 @@
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-04",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "SHY": {
         "causes": [
@@ -296,7 +301,8 @@
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-04",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "GLD": {
         "causes": [
@@ -305,7 +311,8 @@
         "research_only_provider": "SPDR_GOLD_HISTORY",
         "research_only_date": "2026-12-03",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "SLV": {
         "causes": [
@@ -314,7 +321,8 @@
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-04",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "CPER": {
         "causes": [
@@ -323,7 +331,19 @@
         "research_only_provider": null,
         "research_only_date": null,
         "last_stale_provider": "USCF_CREATION",
-        "last_stale_date": "2026-11-30"
+        "last_stale_date": "2026-11-30",
+        "issuer_share_context": {
+          "role": "SHARES_NAV_ESTIMATE_ONLY",
+          "asof": "2026-12-03",
+          "previous_date": "2026-12-02",
+          "fresh": true,
+          "share_change": 0.0,
+          "estimated_usd": 0.0,
+          "source_sha256s": [
+            "b67beadf45d2592430ef7a2a014b55ed66f310df855f40dec93078c6e0b70a6a",
+            "0571863ce4e199ae92e44e609d9bada0d43d80a0811c1631554e4eb5b2d84683"
+          ]
+        }
       },
       "USO": {
         "causes": [
@@ -332,7 +352,8 @@
         "research_only_provider": "ETFIQ_HISTORY",
         "research_only_date": "2026-12-03",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "IBIT": {
         "causes": [
@@ -341,7 +362,8 @@
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-04",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "ETHA": {
         "causes": [
@@ -350,7 +372,8 @@
         "research_only_provider": "ISHARES_HISTORY",
         "research_only_date": "2026-12-04",
         "last_stale_provider": null,
-        "last_stale_date": null
+        "last_stale_date": null,
+        "issuer_share_context": null
       }
     }
   }
