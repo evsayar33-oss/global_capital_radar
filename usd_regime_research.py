@@ -61,6 +61,42 @@ def source_event(*records):
     # Period identity, not sample days or revised repeated copies of the same release.
     return sha(sorted((r['name'],r['period_end']) for r in records))
 
+def previous_quarter(d):
+    return s.month_end(date(d.year-(d.month==3),d.month-3 if d.month>3 else 12,1))
+def quarter_end(d):return d.month in (3,6,9,12) and d==s.month_end(d)
+
+def fiscal_bill_stock(events,sources,period):
+    # First-observed exact monthly totals, never use today's stock for a past quarter.
+    for e in [*events,{'sources':sources,'sha256':None}]:
+        r=e.get('sources',{}).get('mspd')
+        if not r:continue
+        for x in r['values']['monthly_totals']:
+            if x['date']==period:return {'value':x['bills_usd'],'period':period,'source_sha256':r['source_sha256'],'event_sha256':e.get('sha256')}
+    return None
+
+def quarterly_divergence(events,sources):
+    stable={};cofer={}
+    for e in [*events,{'sources':sources,'sha256':None}]:
+        for name,store in [('stable_tokens',stable),('cofer',cofer)]:
+            r=e.get('sources',{}).get(name)
+            if not r or r['status']!='OBSERVED':continue
+            d=s.day(r['period_end'])
+            if not quarter_end(d) or (name=='stable_tokens' and s.day(r['first_seen_at'])!=d):continue
+            v=r['values']
+            value=sum(x['units'] for x in v['tokens']) if name=='stable_tokens' else v['usd_share_pct']-v['previous_share_pct']
+            if name=='stable_tokens' and value<=0:continue
+            store.setdefault(d,{'value':value,'source_sha256':r['source_sha256'],'event_sha256':e.get('sha256')})
+    pairs=[]
+    for d,c in sorted(cofer.items()):
+        p=previous_quarter(d)
+        if d in stable and p in stable:
+            a,b=stable[d],stable[p];pairs.append({'period':str(d),'prior_period':str(p),'current_supply':a['value'],'prior_supply':b['value'],'stable_growth_pct':pct(a['value'],b['value']),'cofer_share_change_pp':c['value'],'source_sha256s':[a['source_sha256'],b['source_sha256'],c['source_sha256']],'event_sha256s':[a['event_sha256'],b['event_sha256'],c['event_sha256']]})
+    if len(pairs)<9:return None
+    cur=pairs[-1];past=pairs[:-1];a=[x['stable_growth_pct'] for x in past];b=[x['cofer_share_change_pp'] for x in past]
+    if min(stdev(a),stdev(b))<=0:return None
+    v=(cur['stable_growth_pct']-mean(a))/stdev(a)-(cur['cofer_share_change_pp']-mean(b))/stdev(b)
+    return v,{'current':cur,'prior_pairs':past,'basis':'exact quarterly first-observed token snapshots vs COFER USD share changes, prior 8+ paired quarters; descriptive z spread'}
+
 def assemble(now,sources,histories,errors,v1=None,prior_events=()):
     # Preserve only valid source receipts, explicit stale and absence.
     features={};inputs={}; event_keys={}; missing=[]
@@ -189,6 +225,10 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
         cohort={'period':period,'total':cur,'issuers':['tether','circle'],'basis':'Tether disclosed direct bills (exact when BDO table available) + Circle same-period look-through'}
         if prior:
             p=prior['issuer_cohort'];add('issuer_direct_ust_delta_usd',cur-p['total'],inp={'current':cur,'prior':p['total'],'current_period':period,'prior_period':p['period']},event=sha(['issuer',period]))
+            if quarter_end(s.day(period)) and str(previous_quarter(s.day(period)))==p['period']:
+                a,b=fiscal_bill_stock(prior_events,sources,period),fiscal_bill_stock(prior_events,sources,p['period'])
+                if a and b and a['value']>b['value']:
+                    add('bill_absorption_pct',100*(cur-p['total'])/(a['value']-b['value']),inp={'issuer_delta_usd':cur-p['total'],'bill_current':a,'bill_prior':b,'basis':'matched-quarter issuer reserve balance change / positive bill stock change; not proven net new demand'},event=sha(['absorption',period]))
     else:cohort={}
     if get('stable_tokens'):
         tok=raw('stable_tokens')['tokens'];total=sum(x['units'] for x in tok);shares=[x['units']/total for x in tok];add('token_hhi',sum(y*y for y in shares),[get('stable_tokens')],{'units':[x['units'] for x in tok],'basis':'token concentration, not independently grouped issuer HHI'})
@@ -202,15 +242,17 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
             event=sha(['v1',v1['stablecoin_inputs']['current']['date']]);add('stablecoin_supply_change_7d_pct',x,inp={'value':x,'v1_sha256':v1sha},event=event);add('redemption_proxy_7d_pct',max(0,-x),inp={'supply_change_pct':x,'not_actual_redemptions':True},event=event)
     # Divergence is quarterly same-period and uses one release per quarter. No daily replication.
     # Require >= 8 unique quarter-aligned paired observations before calculating; first-observed only.
-    if 'cofer_usd_share_change_pp' in features and 'stablecoin_supply_change_7d_pct' in features:
-        pass # stablecoin 7-day change is not comparable to quarterly COFER; missing until quarterly cohort available.
+    if get('cofer'):
+        q=quarterly_divergence(prior_events,sources)
+        if q and q[1]['current']['period']==get('cofer')['period_end']:
+            add('dollarization_divergence_z',q[0],inp=q[1],event=sha(['divergence',q[1]['current']['period']]))
     sensitivity=[]
     if 'public_debt_gdp_pct' in features:
         d=features['public_debt_gdp_pct'];
         for i,g,pb in itertools.product((2.,4.,6.,8.),(2.,4.,6.),(-4.,-2.,0.,2.)):
             sensitivity.append({'i_pct':i,'g_pct':g,'primary_balance_gdp_pct':pb,'stock_flow_gdp_pct':0.,'debt_gdp_pct':debt_path(d,i,g,pb,0.)})
     regimes={k:{'available':{f:features[f] for f in fs if f in features},'missing':[f for f in fs if f not in features],'classification':'MULTI_AXIS_ASSOCIATION_ONLY'} for k,fs in REGIMES.items()}
-    missing=sorted(set(FACTORS)-features.keys()); unresolved={'cross_currency_basis':None,'auction_tail':None,'treasury_only_official_private_tic':None,'issuer_actual_redemptions':None,'issuer_grouped_hhi':None,'cofer_quarterly_divergence':None,'bill_absorption_same_period':None,'regulatory_effective_date_verified':None,'acm_specific_model':None,'msp_actual_refi_yield':None}
+    missing=sorted(set(FACTORS)-features.keys()); unresolved={'cross_currency_basis':None,'auction_tail':None,'treasury_only_official_private_tic':None,'issuer_actual_redemptions':None,'issuer_grouped_hhi':None,'cofer_quarterly_divergence':features.get('dollarization_divergence_z'),'bill_absorption_same_period':features.get('bill_absorption_pct'),'regulatory_effective_date_verified':None,'acm_specific_model':None,'msp_actual_refi_yield':None}
     return sealed(base()|{'observed_at':now.isoformat(),'status':'PARTIAL' if missing or errors else 'OBSERVED','sources':sources,'source_errors':errors,'features':features,'formula_inputs':inputs,'event_keys':event_keys,'missing_features':missing,'unresolved':unresolved,'regimes':regimes,'scenario_not_forecast':sensitivity,'issuer_cohort':cohort,'substitution_bounds_usd':sorted([0,features['issuer_direct_ust_delta_usd']]) if 'issuer_direct_ust_delta_usd' in features else None,'v1_event_sha256':v1sha,'market_values':marks,'regulatory_context':{'law':'https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm','enacted':'2025-07-18','statutory_18_month_date':'2027-01-18','actual_effective_date':None,'rule':'earlier of 18 months after enactment and 120 days after final implementing regulations; no assumed post regime','did_status':'NOT_IDENTIFIED_NO_CAUSAL_CLAIM'}})
 
 def sign(x):return (x>0)-(x<0)

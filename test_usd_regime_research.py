@@ -66,6 +66,26 @@ class Tests(unittest.TestCase):
   d=date(2026,12,4);p=date(2026,11,27);e=rec('ECB_USD_EUR',{'value':1.2},str(d),10);j=rec('ECB_JPY_EUR',{'value':180},str(d),10)
   r=u.assemble(T,{'ECB_USD_EUR':e,'ECB_JPY_EUR':j},{'ECB_USD_EUR':{d:1.2,p:1.1},'ECB_JPY_EUR':{d:180,p:165}},{})
   self.assertAlmostEqual(r['features']['fx_jpy_7d_pct'],0);self.assertIn('ECB',r['formula_inputs']['fx_jpy_7d_pct']['basis'])
+ def test_consecutive_quarter_bill_absorption(self):
+  t=s.reviewed_excerpt('tether',T);c=s.reviewed_excerpt('circle',T);m=rec('circle_mmf',{'nav_usd':100e9,'treasury_usd':30e9,'treasury_repo_usd':60e9},'2026-09-30')
+  a=rec('mspd',{'monthly_totals':[{'date':'2026-09-30','bills_usd':800e9},{'date':'2026-06-30','bills_usd':700e9}],'constituent_reconciled':False},'2026-11-30')
+  # Different month-end totals are kept separately; no maturity denominator needed.
+  prev={'issuer_cohort':{'period':'2026-06-30','total':130e9},'sources':{}}
+  r=u.assemble(T,{'tether':t,'circle':c,'circle_mmf':m,'mspd':a},{},{},prior_events=[prev])
+  self.assertAlmostEqual(r['features']['bill_absorption_pct'],100*r['features']['issuer_direct_ust_delta_usd']/100e9)
+  prev['issuer_cohort']['period']='2026-03-31'
+  r=u.assemble(T,{'tether':t,'circle':c,'circle_mmf':m,'mspd':a},{},{},prior_events=[prev]);self.assertNotIn('bill_absorption_pct',r['features'])
+ def test_quarterly_divergence_requires_prior_eight_exact_pairs(self):
+  dates=[s.month_end(date(2024+n//4,3*(n%4+1),1)) for n in range(10)]
+  events=[];supply=100.
+  for i,d in enumerate(dates):
+   t=datetime(d.year,d.month,d.day,tzinfo=timezone.utc);supply*=1.02+i*.003
+   st=s.receipt('stable_tokens','https://example.test/official',d,{'tokens':[{'units':supply}]},b'fixture',t,2)
+   c=s.receipt('cofer','https://example.test/official',d,{'usd_share_pct':56+i*.13,'previous_share_pct':56},b'fixture',t,210)
+   events.append({'sources':{'stable_tokens':st,'cofer':c},'sha256':str(i)})
+  self.assertIsNone(u.quarterly_divergence(events[:-2],{}))
+  v,x=u.quarterly_divergence(events,{});self.assertEqual(len(x['prior_pairs']),8);self.assertEqual(x['current']['period'],str(dates[-1]))
+  self.assertTrue(abs(v)<10)
  def test_missing_no_synthetic(self):
   a=u.assemble(T,{}, {},{'tether':'HTTPError'});self.assertFalse(a['features']);self.assertEqual(a['status'],'PARTIAL');self.assertIsNone(a['unresolved']['cross_currency_basis']);self.assertEqual(u.evaluate([a])['pending_tracks'],0)
 if __name__=='__main__':unittest.main()
