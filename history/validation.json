@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 7,
-  "alternative_unavailable": 5,
-  "checked_at": "2026-12-04T21:29:15.644675+00:00",
+  "alternative_count": 11,
+  "alternative_unavailable": 1,
+  "checked_at": "2026-12-05T03:38:48.249972+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -158,7 +158,7 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-03T15:52:10.141372+00:00",
+    "evaluated_at": "2026-12-04T21:29:17.894066+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
@@ -171,14 +171,13 @@
       "ALFRED": "OBSERVED_DATE_VINTAGE",
       "WTI_CLOSE_PAIR": "OBSERVED_DELAYED_CLOSE_PAIR",
       "TBILL_AUCTION": "OBSERVED_AUCTION_CONTEXT",
-      "TREASURY_REAL_YIELD": "UNAVAILABLE",
+      "TREASURY_REAL_YIELD": "OBSERVED_CURRENT_PUBLICATION",
       "WTI_USL_PAIR": "OBSERVED_ISSUER_VALUATION_PAIR",
       "TBF3": "NO_CURRENT_COT_SERIES",
       "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
     },
     "errors": {
-      "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
-      "TREASURY_REAL_YIELD": "HTTPError: HTTP Error 404: Not Found"
+      "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden"
     },
     "scope": "RESEARCH_ONLY_NOT_PRODUCTION_CONFIRMATION"
   },
@@ -191,8 +190,8 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-03",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       },
@@ -200,8 +199,8 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-03",
         "last_stale_provider": null,
         "last_stale_date": null
       },
@@ -209,8 +208,8 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-03",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       },
@@ -219,7 +218,7 @@
           "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-03",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       },
@@ -228,7 +227,7 @@
           "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-03",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       },
@@ -237,7 +236,7 @@
           "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-03",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       },
@@ -255,7 +254,7 @@
           "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-03",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       },
@@ -272,8 +271,8 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
+        "research_only_provider": "USCF_CREATION",
+        "research_only_date": "2026-12-03",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       },
@@ -282,7 +281,7 @@
           "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-03",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       },
@@ -291,7 +290,7 @@
           "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-03",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-02"
       }

@@ -1,6 +1,6 @@
 # Varlıklar arası sermaye takibi
 
-2026-12-04 · Araştırma
+2026-12-05 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 
@@ -100,15 +100,15 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
-|SPY|—|—|—|—|—|
-|QQQ|—|—|—|—|—|
-|DIA|—|—|—|—|—|
-|IWM|ISHARES_HISTORY|2026-12-03|221269082.39999998|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|SGOV|ISHARES_HISTORY|2026-12-03|-165709166.70000002|1640|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|SHY|ISHARES_HISTORY|2026-12-03|40548231.5|6132|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SPY|PWD_DAILY_ROUNDED|2026-12-03|773300000.0|22|BEKLE · yuvarlanmış alternatif gözlem|
+|QQQ|PWD_DAILY_ROUNDED|2026-12-03|2900000000.0|22|BEKLE · yuvarlanmış alternatif gözlem|
+|DIA|PWD_DAILY_ROUNDED|2026-12-03|152900000.0|22|BEKLE · yuvarlanmış alternatif gözlem|
+|IWM|ISHARES_HISTORY|2026-12-04|-69010518.0|6302|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SGOV|ISHARES_HISTORY|2026-12-04|452078757.0|1641|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SHY|ISHARES_HISTORY|2026-12-04|-8121398.600000001|6133|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |GLD|SPDR_GOLD_HISTORY|2026-12-03|344922544.03634644|4793|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
-|SLV|ISHARES_HISTORY|2026-12-03|-62368369.5|3318|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SLV|ISHARES_HISTORY|2026-12-04|-78807800.0|3319|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |CPER|—|—|—|—|—|
-|USO|—|—|—|—|—|
-|IBIT|ISHARES_HISTORY|2026-12-03|193663559.04|730|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|ETHA|ISHARES_HISTORY|2026-12-03|13017121.200000001|614|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|USO|USCF_CREATION|2026-12-03|-14044999.999999998|2|BEKLE · alternatif kaynak araştırma aşamasında|
+|IBIT|ISHARES_HISTORY|2026-12-04|-388630846.08000004|731|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|ETHA|ISHARES_HISTORY|2026-12-04|-96859221.2|615|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
