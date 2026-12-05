@@ -28,6 +28,24 @@ class Tests(unittest.TestCase):
   def r(t,p,event):
    return u.sealed(u.base()|{'observed_at':t.isoformat(),'features':{'cofer_usd_share_change_pp':1},'event_keys':{'cofer_usd_share_change_pp':event},'market_values':{'DTWEXBGS':{'date':str(t.date()-timedelta(days=1)),'value':p,'baseline_7d':{'value':100}}}})
   rows=[r(T,101,'one'),r(T+timedelta(days=8),105,'one'),r(T+timedelta(days=16),110,'one')];q=u.evaluate(rows);tr=[x for x in q['tracks'] if x['id']=='cofer_usd_share_change_pp|DTWEXBGS|7|1'][0];self.assertEqual(tr['independent_event_n'],1);self.assertFalse(tr['accept'])
+ def test_reviewed_exact_reserves_and_provenance(self):
+  x=s.reviewed_excerpt('tether',T);y=s.reviewed_excerpt('circle',T)
+  self.assertEqual(x['source_sha256'],s.sha(x['reviewed_evidence']))
+  self.assertEqual(x['source_hash_basis'],'NORMALIZED_PUBLIC_EXCERPT_NOT_RAW_DOCUMENT')
+  r=u.assemble(T,{'tether':x,'circle':y},{},{'circle':'HTTPError'})
+  self.assertAlmostEqual(r['features']['tether_bill_est_usd'],122839738995,places=3)
+  self.assertAlmostEqual(r['features']['tether_repo_est_usd'],9518706336+7177537907,places=3)
+  self.assertEqual(r['features']['circle_direct_treasury_usd'],1758000000)
+  self.assertNotIn('circle_lookthrough_ust_usd',r['features'])
+ def test_mts_missing_net_interest_does_not_infer(self):
+  x=rec('mts',{'months':[{'receipts_usd':10,'outlays_usd':12,'net_interest_usd':None,'gross_treasury_interest_usd':3,'interest_offset_row_usd':-1}]})
+  r=u.assemble(T,{'mts':x},{},{})
+  self.assertNotIn('interest_receipts_pct',r['features'])
+ def test_mspd_no_partial_denominator(self):
+  x=rec('mspd',{'monthly_totals':[{'bills_usd':100},{'bills_usd':90}],'constituent_reconciled':False,'maturity_buckets_usd':None,'constituent_principal_usd':None})
+  r=u.assemble(T,{'mspd':x},{},{})
+  self.assertEqual(r['features']['net_bill_stock_change_usd'],10)
+  self.assertNotIn('marketable_refi_365d_pct',r['features'])
  def test_missing_no_synthetic(self):
   a=u.assemble(T,{}, {},{'tether':'HTTPError'});self.assertFalse(a['features']);self.assertEqual(a['status'],'PARTIAL');self.assertIsNone(a['unresolved']['cross_currency_basis']);self.assertEqual(u.evaluate([a])['pending_tracks'],0)
 if __name__=='__main__':unittest.main()

@@ -110,17 +110,17 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
         if a['period_end']==b['period_end']:add('primary_balance_gdp_pct',series('FYFSGDA188S')+series('FYOIGDA188S'),[a,b],{'balance_gdp_pct':series('FYFSGDA188S'),'interest_gdp_pct':series('FYOIGDA188S')})
     # Fiscal-year end debt, same vintage period, net-interest effective cost proxy.
     if fi:
-        year=s.day(fi['period_end']).year; q=date(year,7,1);prior=date(year-1,7,1);h=histories.get('FYGFDPUN',{})
+        year=s.day(fi['period_end']).year;h={s.period_end(k,'quarterly'):v for k,v in histories.get('FYGFDPUN',{}).items()};q=date(year,9,30);prior=date(year-1,9,30)
         if get('FYGFDPUN') and q in h and prior in h and h[q]+h[prior]>0:
             a=series('FYOINT');b=(h[q]+h[prior])/2;add('effective_interest_pct',100*a/b,[fi,get('FYGFDPUN')],{'interest_musd':a,'mean_fy_boundary_debt_musd':b,'basis':'annual net interest / avg public debt'})
     if 'effective_interest_pct' in features and 'nominal_gdp_yoy_pct' in features:
         add('r_minus_g_pp',features['effective_interest_pct']-features['nominal_gdp_yoy_pct'],inp={'effective_interest_pct':features['effective_interest_pct'],'nominal_gdp_yoy_pct':features['nominal_gdp_yoy_pct']},event=sha([event_keys['effective_interest_pct'],event_keys['nominal_gdp_yoy_pct']]))
     if get('mts'):
-        rows=raw('mts')['months'];rev=sum(x['receipts_usd'] for x in rows);interest=sum(x['net_interest_usd'] for x in rows);outlays=sum(x['outlays_usd'] for x in rows)
-        if rev>0:
+        rows=raw('mts')['months'];rev=sum(x['receipts_usd'] for x in rows);interest=sum(x['net_interest_usd'] for x in rows) if all(x['net_interest_usd'] is not None for x in rows) else None;outlays=sum(x['outlays_usd'] for x in rows)
+        if rev>0 and interest is not None:
             add('interest_receipts_pct',100*interest/rev,[get('mts')],{'interest':interest,'receipts':rev,'basis':'MTS trailing 12 complete months'})
         # Fiscal budget and quarterly annualized GDP are distinct periods; require matching quarter-end.
-        if get('GDP') and get('GDP')['period_end']==get('mts')['period_end'] and series('GDP')>0:
+        if interest is not None and get('GDP') and get('GDP')['period_end']==get('mts')['period_end'] and series('GDP')>0:
             add('primary_balance_gdp_pct',100*(rev-outlays+interest)/(series('GDP')*1e9),[get('mts'),get('GDP')],{'receipts_usd':rev,'outlays_usd':outlays,'interest_usd':interest,'gdp_usd_saar':series('GDP')*1e9,'basis':'trailing 12m balance / same-end GDP SAAR proxy'})
     # Same-date funding spreads. Normalize with prior 252 observations only.
     spread_rows={}
@@ -153,7 +153,9 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
     if get('cofer'):
         c=raw('cofer');add('cofer_usd_share_change_pp',c['usd_share_pct']-c['previous_share_pct'],[get('cofer')],{'current':c['usd_share_pct'],'prior':c['previous_share_pct']})
     if get('mspd'):
-        m=raw('mspd');a=m['constituent_principal_usd'];b=m['maturity_buckets_usd']['365'];add('marketable_refi_365d_pct',100*b/a,[get('mspd')],{'maturing':b,'total':a})
+        m=raw('mspd');
+        if m.get('constituent_reconciled') is True:
+            a=m['constituent_principal_usd'];b=m['maturity_buckets_usd']['365'];add('marketable_refi_365d_pct',100*b/a,[get('mspd')],{'maturing':b,'total':a})
         if len(m['monthly_totals'])==2:
             a,b=[x['bills_usd'] for x in m['monthly_totals']];add('net_bill_stock_change_usd',a-b,[get('mspd')],{'current':a,'prior':b})
     if get('auctions'):
@@ -174,7 +176,7 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
     # Only same-period matched issuer cohorts; same quarter and same set of issuers.
     if 'tether_bill_est_usd' in features and 'circle_lookthrough_ust_usd' in features and get('tether')['period_end']==get('circle')['period_end']:
         cur=features['tether_bill_est_usd']+features['circle_lookthrough_ust_usd'];period=get('tether')['period_end'];prior=next((x for x in reversed(prior_events) if x.get('issuer_cohort',{}).get('period','')<period and 'total' in x.get('issuer_cohort',{})),None)
-        cohort={'period':period,'total':cur,'issuers':['tether','circle'],'basis':'tether rounded disclosed direct bills + Circle same-period look-through'}
+        cohort={'period':period,'total':cur,'issuers':['tether','circle'],'basis':'Tether disclosed direct bills (exact when BDO table available) + Circle same-period look-through'}
         if prior:
             p=prior['issuer_cohort'];add('issuer_direct_ust_delta_usd',cur-p['total'],inp={'current':cur,'prior':p['total'],'current_period':period,'prior_period':p['period']},event=sha(['issuer',period]))
     else:cohort={}

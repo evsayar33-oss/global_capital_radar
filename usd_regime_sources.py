@@ -7,13 +7,16 @@ from html.parser import HTMLParser
 from urllib.parse import urlencode, urljoin, urlparse
 from urllib.request import urlopen, Request
 from urllib.error import HTTPError
-import hashlib, json, math, os, re, statistics, xml.etree.ElementTree as ET
+import hashlib, json, math, os, re, statistics, shutil, subprocess, xml.etree.ElementTree as ET
 
 BASE='https://api.fiscaldata.treasury.gov/services/api/fiscal_service/'
 TIC_INDEX='https://home.treasury.gov/data/treasury-international-capital-tic-system/tic-press-releases-by-topic'
 TIC_SEED='https://home.treasury.gov/news/press-releases/sb0693'
 COFER_SEED='https://data.imf.org/en/news/imf%20data%20brief%20september%2030'
 TETHER='https://tether.to/en/transparency/?tab=reports'
+TETHER_NEWS='https://tether.io/news/'
+TETHER_Q3='https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/'
+TETHER_PDF='https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf'
 LLAMA='https://stablecoins.llama.fi/stablecoins?includePrices=true'
 SEC='https://www.sec.gov/Archives/edgar/data/'
 SEC_CIRCLE='https://data.sec.gov/submissions/CIK0001876042.json'
@@ -117,18 +120,32 @@ def fiscal(path,params,r):
     return url,raw,rows
 
 def auctions(now,r):
-    url,raw,rows=fiscal('v1/accounting/od/auctions_query',{'filter':'auction_date:gte:'+str(now.date()-timedelta(days=35))+',auction_date:lt:'+str(now.date()),'page[size]':500,'sort':'-auction_date'},r)
+    # The legacy endpoint can stop updating; prefer the published successor.
+    start=str(now.date()-timedelta(days=35)); stop=str(now.date())
+    errors=[]
+    for path,col in [('v1/accounting/od/treasury_securities_auctions_v2','comp_auction_close_date'),('v1/accounting/od/auctions_query','auction_date')]:
+        try:
+            url,raw,rows=fiscal(path,{'filter':col+':gte:'+start+','+col+':lt:'+stop,'page[size]':500,'sort':'-'+col},r)
+            out=auction_rows(rows,now,col)
+            if out:return receipt('auctions',url,max(x['date'] for x in out),{'rows':out,'wi_yield':None,'auction_tail':None},raw,now,12)
+        except Exception as e:errors.append(type(e).__name__)
+    raise ValueError('no completed auction with required fields: '+','.join(errors))
+
+def auction_rows(rows,now,col):
+    def field(x,*keys):
+        for k in keys:
+            if x.get(k) not in (None,'null',''):return x[k]
+        raise KeyError(keys[0])
     data=[]; keys=set()
     for x in rows:
         try:
-            d=day(x['auction_date']); t=number(x['total_tendered']); a=number(x['total_accepted']); c=number(x['comp_accepted']); i=number(x['indirect_bidder_accepted']); direct=number(x['direct_bidder_accepted'])
+            d=day(x[col]); t=number(field(x,'total_tendered','total_tendered_amt','total_tendered_amount')); a=number(field(x,'total_accepted','total_accepted_amt','total_accepted_amount')); c=number(field(x,'comp_accepted','comp_accepted_amt','competitive_accepted_amt','competitive_accepted_amount')); i=number(field(x,'indirect_bidder_accepted','indirect_bidder_accepted_amt','indirect_bidder_accepted_amount')); direct=number(field(x,'direct_bidder_accepted','direct_bidder_accepted_amt','direct_bidder_accepted_amount'))
             if not (d<now.date() and t>=a>0 and c>0 and 0<=i<=c and 0<=direct<=c and i+direct<=c*1.00001):continue
             k=(str(d),x['cusip']);
             if k in keys:raise ValueError('duplicate auction')
-            keys.add(k);data.append(dict(date=str(d),cusip=x['cusip'],security_type=x['security_type'],security_term=x['security_term'],tendered=t,accepted=a,competitive=c,indirect=i,direct=direct))
+            keys.add(k);data.append(dict(date=str(d),cusip=x['cusip'],security_type=field(x,'security_type','security_desc','security_type_desc'),security_term=field(x,'security_term','security_term_desc','security_term_cd'),tendered=t,accepted=a,competitive=c,indirect=i,direct=direct))
         except (KeyError,TypeError,ValueError):continue
-    if not data:raise ValueError('no completed auction with required fields')
-    return receipt('auctions',url,max(x['date'] for x in data),{'rows':data,'wi_yield':None,'auction_tail':None},raw,now,12)
+    return data
 
 def mspd(now,r):
     end=month_end(now.date().replace(day=1)-timedelta(days=1)); prior=month_end(end.replace(day=1)-timedelta(days=1)); summaries=[]; raws=[]
@@ -144,22 +161,24 @@ def mspd(now,r):
     seen=set(); buckets={str(n):0.0 for n in (30,90,365,1095,1825)}; principal=0.; fixed=0.; coupon_sum=0.; fixed_due={str(n):{'principal_usd':0.,'coupon_weighted_usd_pct':0.} for n in (365,1095)}; count=0
     for x in rows:
         try:
-            cusip=x['cusip']; m=day(x['maturity_date']); a=number(x['outstanding_amt'])*1e6
-            if not re.fullmatch(r'[A-Z0-9]{9}',str(cusip)) or m<=d or a<=0:continue
+            cusip=x.get('cusip',x.get('security_class2_desc'))
+            if not re.fullmatch(r'[A-Z0-9]{9}',str(cusip)):continue
+            m=day(x['maturity_date']); a=number(x['outstanding_amt'])*1e6
+            if m<=d or a<=0:continue
             if cusip in seen:raise ValueError('duplicate MSPD CUSIP')
             seen.add(cusip);count+=1;principal+=a
             for n in buckets:
                 if (m-d).days<=int(n):buckets[n]+=a
             kind=str(x.get('security_class1_desc',x.get('security_class_desc',x.get('security_type_desc','')))).lower()
-            if kind in ('notes','bonds','treasury notes','treasury bonds'):
+            if kind in ('notes','bonds','treasury notes','treasury bonds') and x.get('interest_rate_pct') not in (None,'null',''):
                 rate=number(x['interest_rate_pct']);fixed+=a;coupon_sum+=a*rate
                 for n,v in fixed_due.items():
                     if (m-d).days<=int(n):v['principal_usd']+=a;v['coupon_weighted_usd_pct']+=a*rate
         except (KeyError,TypeError):continue
     # No partial or nonreconciled maturity denominator is treated as full coverage.
     total=summaries[0]['marketable_usd']
-    if count<100 or not (.98<=principal/total<=1.02):raise ValueError('MSPD constituent total does not reconcile')
-    vals={'monthly_totals':summaries,'constituent_count':count,'constituent_principal_usd':principal,'maturity_buckets_usd':buckets,'fixed_coupon_principal_usd':fixed,'fixed_coupon_sum_usd_pct':coupon_sum,'fixed_coupon_due':fixed_due,'constituents_sha256':sha(raw)}
+    reconciled=count>=100 and .98<=principal/total<=1.02
+    vals={'monthly_totals':summaries,'constituent_count':count,'coverage_ratio':principal/total,'constituent_reconciled':reconciled,'constituent_principal_usd':principal if reconciled else None,'maturity_buckets_usd':buckets if reconciled else None,'fixed_coupon_principal_usd':fixed if reconciled else None,'fixed_coupon_sum_usd_pct':coupon_sum if reconciled else None,'fixed_coupon_due':fixed_due if reconciled else None,'constituents_sha256':sha(raw)}
     return receipt('mspd',url,str(d),vals,b''.join(raws)+raw,now,75)
 
 def mts(now,r):
@@ -167,17 +186,17 @@ def mts(now,r):
     groups={}
     for x in rows:
         d=day(x['record_date']); label=' '.join(str(x.get('classification_desc','')).lower().split());
-        if label not in ('total receipts','total outlays','net interest'):continue
+        if label not in ('total receipts','total outlays','net interest','interest on treasury debt securities (gross)','interest'):continue
         val=x.get('current_month_rcpt_outly_amt')
         if val in (None,'null',''):continue
         g=groups.setdefault(d,{})
         if label in g:raise ValueError('duplicate monthly total')
-        g[label]=number(val)*1e6  # MTS table reports USD millions
-    complete=sorted((d,g) for d,g in groups.items() if d<now.date() and len(g)==3 and g['total receipts']>0)
+        g[label]=number(val)  # MTS current_month_rcpt_outly_amt is USD, not millions
+    complete=sorted((d,g) for d,g in groups.items() if d<now.date() and {'total receipts','total outlays'}<=g.keys() and g['total receipts']>0)
     if len(complete)<12:raise ValueError('MTS twelve complete monthly periods unavailable')
     recent=complete[-12:]; months=[d.year*12+d.month for d,_ in recent]
     if any(b-a!=1 for a,b in zip(months,months[1:])):raise ValueError('MTS month gap')
-    return receipt('mts',url,recent[-1][0],{'months':[{'date':str(d),'receipts_usd':g['total receipts'],'outlays_usd':g['total outlays'],'net_interest_usd':g['net interest']} for d,g in recent]},raw,now,75)
+    return receipt('mts',url,recent[-1][0],{'months':[{'date':str(d),'receipts_usd':g['total receipts'],'outlays_usd':g['total outlays'],'net_interest_usd':g.get('net interest'),'gross_treasury_interest_usd':g.get('interest on treasury debt securities (gross)'),'interest_offset_row_usd':g.get('interest')} for d,g in recent]},raw,now,75)
 
 class HTML(HTMLParser):
     def __init__(self):super().__init__(convert_charrefs=True);self.words=[];self.links=[];self.skip=0
@@ -238,7 +257,38 @@ def cofer(now,r):
     if not out:raise ValueError('COFER release not parsed')
     return max(out,key=lambda x:x['period_end'])
 
+def tether_exact(assets,liabilities,cash,bill,overnight,term):
+    if not 0<liabilities<=assets or not 0<bill<=cash<=assets or min(overnight,term)<0 or bill+overnight+term>cash:raise ValueError('reserve weights invalid')
+    return dict(assets_usd=assets,liabilities_usd=liabilities,cash_bucket_pct=100*cash/assets,bill_of_cash_pct=100*bill/cash,overnight_repo_of_cash_pct=100*overnight/cash,term_repo_of_cash_pct=100*term/cash,basis='exact USD from BDO reserve table; ratios derived; repo collateral not ownership',direct_bill_usd=bill,overnight_repo_usd=overnight,term_repo_usd=term,cash_bucket_usd=cash)
+
+def tether_pdf(raw,now,u):
+    if not shutil.which('pdftotext'):raise ValueError('pdftotext missing')
+    t=subprocess.run(['pdftotext','-layout','-','-'],input=raw,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=12,check=True).stdout.decode()
+    m=re.search(r'Reserves report as of\s+(\d{1,2} [A-Za-z]+ 20\d\d)',t,re.I);p=re.search(r'Authorized & approved on\s+(\d{1,2} [A-Za-z]+ 20\d\d)',t,re.I)
+    if not m or not p:raise ValueError('issuer report date')
+    def n(label):
+        x=re.search(r'^\s*'+label+r'(?:\d{1,2})?\s+([\d,]+)\s*$',t,re.I|re.M)
+        if not x:raise ValueError('issuer table row')
+        return number(x.group(1))
+    a=n(r'Total Assets \(1\+2\+3\+4\+5\+6\+7\)');l=re.search(r'liabilities of the Company amount to US\$\s*([\d,]+)',t,re.I)
+    v=tether_exact(a,number(l.group(1)),n(r'Subtotal: Cash & Cash Equivalent & Other Short-Term Deposits'),n(r'U\.S\. Treasury Bills'),n(r'Overnight Reverse Repurchase Agreements'),n(r'Term Reverse Repurchase Agreements'))
+    return receipt('tether',u,datetime.strptime(m.group(1),'%d %B %Y').date(),v,raw,now,160,str(datetime.strptime(p.group(1),'%d %B %Y').date()),'issuer_BDO_attestation')
+
 def tether(now,r):
+    # First try official public attestations, never evade an access restriction.
+    urls=[TETHER_PDF]
+    try:
+        index=html(r(TETHER_NEWS)); links=[urljoin(TETHER_NEWS,a) for a in index.links if any(k in a.lower() for k in ('reserve-buffer','attestation','operating-profit','reserves-report'))][:8]
+        for u in dict.fromkeys(links):
+            if urlparse(u).hostname!='tether.io':continue
+            try:
+                for a in html(r(u)).links:
+                    if urlparse(a).hostname=='assets.ctfassets.net' and a.lower().endswith('.pdf') and ('opinion' in a.lower() or 'isae' in a.lower()):urls.insert(0,a)
+            except Exception:continue
+    except Exception:pass
+    for u in dict.fromkeys(urls):
+        try:return tether_pdf(r(u),now,u)
+        except Exception:continue
     raw=r(TETHER); t=' '.join(html(raw).words)
     p=re.search(r'(?:Most recent Reserves report as of|Reserves as of) ([A-Za-z]+ \d{1,2}, 20\d\d)',t,re.I)
     a=re.search(r'Total Assets\s*\d*\s*\$([\d,.]+)',t,re.I);l=re.search(r'Total Liabilities\s*\d*\s*\$([\d,.]+)',t,re.I)
@@ -273,6 +323,8 @@ def circle(now,r):
             v=dict(cash_usd=number(s.group(1))*1e6,direct_treasury_usd=number(s.group(2))*1e6,mmf_usd=number(s.group(3))*1e6,basis='SEC 10-Q reserve asset class fair value, USD millions')
             if min(v[k] for k in ('cash_usd','direct_treasury_usd','mmf_usd'))<0:continue
             out.append(receipt('circle',u,d,v,raw,now,160,p,'SEC_10Q'))
+        except HTTPError as e:
+            if e.code in (403,429):break
         except Exception:continue
     if not out:raise ValueError('Circle SEC reserve table not parsed')
     return max(out,key=lambda x:x['period_end'])
@@ -329,6 +381,19 @@ def stable_tokens(now,r):
     # Provider supplies a current snapshot, not a historically dated close or issuer classification.
     return receipt('stable_tokens',LLAMA,now.date(),{'tokens':vals},raw,now,2,kind='provider_snapshot_token_not_issuer')
 
+def reviewed_excerpt(name,now):
+    if name not in ('tether','circle'):return None
+    reviewed='2026-12-05'
+    if now.date()<day(reviewed):return None
+    if name=='tether':
+        u=TETHER_PDF;pub='2026-10-30';v=tether_exact(191451091374,183496460904,139578392166,122839738995,9518706336,7177537907);loc='BDO Financial Figures and Reserves Report page 4; liability page 3'
+    else:
+        u=CIRCLE_SEED;pub=None;v=dict(cash_usd=9732000000,direct_treasury_usd=1758000000,mmf_usd=62467000000,basis='SEC 10-Q reserve asset class fair value, USD millions');loc='Form 10-Q Composition of USDC Reserves, page 59, September 30 2026 column'
+    evidence={'source_url':u,'period_end':'2026-09-30','published_at':pub,'values':v,'locator':loc,'reviewed_date':reviewed}
+    result=receipt(name,u,evidence['period_end'],v,canonical(evidence),now,160,pub,'PUBLIC_PRIMARY_EXCERPT_REVIEWED')
+    result['source_hash_basis']='NORMALIZED_PUBLIC_EXCERPT_NOT_RAW_DOCUMENT';result['reviewed_evidence']=evidence
+    return result
+
 SLOW={'mspd':7,'mts':7,'tic':7,'cofer':7,'tether':7,'circle':7,'circle_mmf':7}
 ADAPTERS={'auctions':auctions,'mspd':mspd,'mts':mts,'tic':tic,'cofer':cofer,'tether':tether,'circle':circle,'circle_mmf':fund,'stable_tokens':stable_tokens}
 
@@ -339,10 +404,14 @@ def collect(now,previous=None,reader=read):
             if name in FRED:
                 x,h=fred_series(name,now,reader);return name,x,h,None
             old=prev.get(name)
-            if name in SLOW and old and old.get('status')=='OBSERVED' and (now.date()-day(old['first_seen_at'])).days<SLOW[name] and (now.date()-day(old['period_end'])).days<=old['max_age_days']:
+            if name in SLOW and old and old.get('source_type')!='PUBLIC_PRIMARY_EXCERPT_REVIEWED' and old.get('status')=='OBSERVED' and (now.date()-day(old['first_seen_at'])).days<SLOW[name] and (now.date()-day(old['period_end'])).days<=old['max_age_days']:
                 return name,old,None,None
             x=ADAPTERS[name](now,reader);return name,x,None,None
-        except Exception as e:return name,None,None,type(e).__name__
+        except Exception as e:
+            x=reviewed_excerpt(name,now)
+            if x and old and old.get('source_sha256')==x['source_sha256']:
+                x={**old,'status':x['status']}
+            return name,x,None,type(e).__name__
     with ThreadPoolExecutor(max_workers=8) as pool:
         for name,x,h,err in pool.map(one,[*FRED,*ADAPTERS]):
             if err:errors[name]=err
@@ -355,7 +424,7 @@ def collect(now,previous=None,reader=read):
 def probe():
     now=datetime.now(timezone.utc);end=month_end(now.date().replace(day=1)-timedelta(days=1))
     tasks={
-      'auctions':BASE+'v1/accounting/od/auctions_query?'+urlencode({'sort':'-auction_date','page[size]':5}),
+      'auctions':BASE+'v1/accounting/od/treasury_securities_auctions_v2?'+urlencode({'sort':'-comp_auction_close_date','page[size]':5}),
       'mspd1':BASE+'v1/debt/mspd/mspd_table_1?'+urlencode({'filter':'record_date:eq:'+str(end),'page[size]':100}),
       'mspd3':BASE+'v1/debt/mspd/mspd_table_3_market?'+urlencode({'filter':'record_date:eq:'+str(end),'page[size]':5}),
       'mts':BASE+'v1/accounting/mts/mts_table_3?'+urlencode({'sort':'-record_date','page[size]':200}),
@@ -369,7 +438,7 @@ def probe():
                 if name=='mts':result=[{k:v for k,v in row.items() if k in ('classification_desc','current_month_rcpt_outly_amt','record_date')} for row in rs if any(t in str(row.get('classification_desc','')).lower() for t in ('interest','total','receipt','outlay'))][:30]
                 elif name=='mspd1':result=rs[:10]
                 else:result=rs[:1]
-                return name,{'keys':list(rs[0]) if rs else [],'sample':result,'meta':x.get('meta',{})}
+                return name,{'keys':list(rs[0]) if rs else [],'sample':result,'labels':x.get('meta',{}).get('labels',{})}
             if name=='mmf':
                 root=strip_namespace(ET.fromstring(raw));return name,{'tags':sorted({e.tag for e in root.iter() if any(t in e.tag.lower() for t in ('asset','category','value','security','portfolio'))})[:100]}
             t=' '.join(html(raw).words);labels=('Total Assets','Cash & Cash Equivalents','U.S. Treasury Bills','Asset Class','Circle Reserve Fund');return name,{a:t[max(0,t.lower().find(a.lower())-50):t.lower().find(a.lower())+400] if a.lower() in t.lower() else None for a in labels}
