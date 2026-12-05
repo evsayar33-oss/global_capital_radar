@@ -89,3 +89,21 @@ class Tests(unittest.TestCase):
  def test_missing_no_synthetic(self):
   a=u.assemble(T,{}, {},{'tether':'HTTPError'});self.assertFalse(a['features']);self.assertEqual(a['status'],'PARTIAL');self.assertIsNone(a['unresolved']['cross_currency_basis']);self.assertEqual(u.evaluate([a])['pending_tracks'],0)
 if __name__=='__main__':unittest.main()
+
+class FundFilingTests(unittest.TestCase):
+ def test_nmfp_exact_positions_exclude_collateral_and_reconcile_amortized_nav(self):
+  def holding(category,value):
+   return f'<scheduleOfPortfolioSecuritiesInfo><investmentCategory>{category}</investmentCategory><includingValueOfAnySponsorSupport>{value}</includingValueOfAnySponsorSupport><collateralIssuers><valueOfCollateralToTheNearestCent>9000</valueOfCollateralToTheNearestCent></collateralIssuers></scheduleOfPortfolioSecuritiesInfo>'
+  def xml(nav):
+   t='U.S. Treasury Debt'
+   r='U.S. Treasury Repurchase Agreement, if collateralized only by U.S. Treasuries (including Strips) and cash'
+   return (f'<edgarSubmission xmlns="http://www.sec.gov/edgar/nmfp3"><submissionType>N-MFP3</submissionType><reportDate>2026-09-30</reportDate><seriesId>S000077205</seriesId><nameOfSeries>Circle Reserve Fund</nameOfSeries><seriesLevelInfo><cash>3.01</cash><totalValueOtherAssets>2.00</totalValueOtherAssets><totalValueLiabilities>1.00</totalValueLiabilities><netAssetOfSeries>{nav}</netAssetOfSeries><totalValuePortfolioSecurities>100.00</totalValuePortfolioSecurities><amortizedCostPortfolioSecurities>100.20</amortizedCostPortfolioSecurities></seriesLevelInfo>'
+           +''.join(holding(x,20) for x in [t,t,r,r,r])+'</edgarSubmission>').encode()
+  row=s.fund_parse(xml('104.21'),T,s.FUND_SEEDS[1],'2026-10-07T18:13:37+00:00')
+  self.assertEqual(row['values']['treasury_usd'],40)
+  self.assertEqual(row['values']['treasury_repo_usd'],60)
+  self.assertEqual(row['values']['nav_basis'],'amortized_cost')
+  self.assertEqual(row['first_seen_at'],T.isoformat())
+  self.assertEqual(row['published_at'],'2026-10-07T18:13:37+00:00')
+  with self.assertRaisesRegex(ValueError,'not reconciled'):s.fund_parse(xml('105.21'),T,s.FUND_SEEDS[1])
+  with self.assertRaisesRegex(ValueError,'wrong SEC'):s.fund_parse(xml('104.21').replace(b'S000077205',b'S000000000'),T,s.FUND_SEEDS[1])
