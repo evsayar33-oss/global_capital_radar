@@ -73,6 +73,10 @@ jobs:
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 usd_fiscal_research.py --require-core --out "$RUNNER_TEMP/usd-fiscal-smoke"
+      - name: Public adapter diagnostics (branch only)
+        if: github.event_name == 'push'
+        timeout-minutes: 2
+        run: python3 usd_regime_sources.py
       - name: Live official USD regime read-only check
         if: github.event_name == 'push'
         timeout-minutes: 5
