@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T12:47:59.260383+00:00",
+  "as_of": "2026-12-05T13:36:26.709049+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -743,28 +743,8 @@
       "stale": false
     },
     "Census · ABD ham petrol ithalatı (USD)": {
-      "freq": "M",
-      "change": "pct",
-      "max_age": 120,
-      "source": "US Census API",
-      "source_series": "HS 2709 / GEN_VAL_MO / all countries",
-      "source_urls": [
-        "https://api.census.gov/data/timeseries/intltrade/imports/hs"
-      ],
-      "source_sha256": [
-        "b5a0904573fdc83c40659ff8a14c970c134b723c49ff45e1692fd9c6861444e3",
-        "66d91da9ad80d9b3a858edb0117e32fd5bcf2a077d4d5ecf0fbbdde93352fa00"
-      ],
-      "observation_basis": "CUSTOMS_BASIS_CURRENT_MONTHLY_USD_NOT_BOP",
-      "authenticated_request": true,
-      "historical_vintage_verified": false,
-      "publication_intraday_verified": false,
-      "period": "2026-09-01",
-      "value": 14467342501.0,
-      "changes": {
-        "1Y": 28.8544
-      },
-      "stale": false
+      "error": "ValueError",
+      "scope": "CUSTOMS_BASIS_NOT_BOP"
     }
   }
 }

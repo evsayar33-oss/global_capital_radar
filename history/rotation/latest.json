@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-05T12:48:10.517275+00:00",
+  "seen_at": "2026-12-05T13:37:03.977654+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -700,7 +700,7 @@
             "source_date": "2026-12-03",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "adc7ee9124ab73492e1cc47e9b003bead8f743855a08c51f1c96e5c907e1b4f8",
+            "source_sha256": "3bbe78056d6a2a55078bdc76edfe78bd0a16a98eabb345821d1c80a8f8ab0acb",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -887,7 +887,7 @@
               "source_date": "2026-12-03",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "adc7ee9124ab73492e1cc47e9b003bead8f743855a08c51f1c96e5c907e1b4f8",
+              "source_sha256": "3bbe78056d6a2a55078bdc76edfe78bd0a16a98eabb345821d1c80a8f8ab0acb",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -7737,8 +7737,8 @@
               "change": 53.0
             }
           },
-          "total_return_pct": -4.61955870335059,
-          "excess_sgov_pp": -5.249089115065153,
+          "total_return_pct": -4.619547763500298,
+          "excess_sgov_pp": -5.249078175214861,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -7896,8 +7896,8 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 10.635418152913868,
-          "excess_sgov_pp": 7.2207190373115635,
+          "total_return_pct": 10.635411380957315,
+          "excess_sgov_pp": 7.220712265355011,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -8153,8 +8153,8 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 1.3793423869636223,
-          "excess_sgov_pp": -2.035356728638682,
+          "total_return_pct": 1.3793230828874403,
+          "excess_sgov_pp": -2.035376032714864,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
