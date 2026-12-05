@@ -2,8 +2,10 @@ name: Küresel sermaye radarı
 on:
   workflow_dispatch:
   push:
-    branches: ['main']
+    branches: ['main','fix/usd-fiscal-*']
     paths:
+      - 'usd_fiscal_research.py'
+      - 'test_usd_fiscal_research.py'
       - 'adaptive_flow.py'
       - 'ici.py'
       - 'requirements-research.txt'
@@ -50,7 +52,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   unit-tests:
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' || startsWith(github.ref, 'refs/heads/fix/usd-fiscal-')
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -61,10 +63,16 @@ jobs:
           python-version: '3.11'
       - run: python3 -m pip install -r requirements.txt -r requirements-research.txt
       - run: python3 -m unittest -v
+      - name: Live read-only USD fiscal core-source check
+        if: github.event_name == 'push'
+        timeout-minutes: 5
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 usd_fiscal_research.py --require-core --out "$RUNNER_TEMP/usd-fiscal-smoke"
   research:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       # Queued runs must start from the latest persisted main snapshot, not a stale event SHA.
       - uses: actions/checkout@v4
@@ -105,6 +113,14 @@ jobs:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
         run: python3 radar.py
+      - id: usd_fiscal
+        name: First-observed USD fiscal and stablecoin research lane
+        if: github.event_name != 'schedule' || github.event.schedule == '27 23 * * *'
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 usd_fiscal_research.py
       - id: rotation
         continue-on-error: true
         run: python3 rotation.py
