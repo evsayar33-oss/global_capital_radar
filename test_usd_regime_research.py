@@ -36,6 +36,8 @@ class Tests(unittest.TestCase):
   self.assertAlmostEqual(r['features']['tether_bill_est_usd'],122839738995,places=3)
   self.assertAlmostEqual(r['features']['tether_repo_est_usd'],9518706336+7177537907,places=3)
   self.assertEqual(r['features']['circle_direct_treasury_usd'],1758000000)
+  self.assertIn('tether_bill_est_usd',r['regimes']['USD_STABLECOIN_DEMAND']['available'])
+  self.assertIn('circle_direct_treasury_usd',r['regimes']['USD_STABLECOIN_DEMAND']['available'])
   self.assertNotIn('circle_lookthrough_ust_usd',r['features'])
  def test_mts_missing_net_interest_does_not_infer(self):
   x=rec('mts',{'months':[{'receipts_usd':10,'outlays_usd':12,'net_interest_usd':None,'gross_treasury_interest_usd':3,'interest_offset_row_usd':-1}]})

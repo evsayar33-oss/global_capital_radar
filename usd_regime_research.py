@@ -28,7 +28,7 @@ REGIMES={
  'USD_DOMESTIC_REAL_VALUE':['cpi_yoy_pct','usd_purchasing_power_yoy_pct'],
  'USD_OFFICIAL_RESERVE_DEMAND':['foreign_official_tic_usd','cofer_usd_share_change_pp'],
  'USD_PRIVATE_GLOBAL_DEMAND':['foreign_private_tic_usd','dollarization_divergence_z'],
- 'USD_STABLECOIN_DEMAND':['stablecoin_supply_change_7d_pct','redemption_proxy_7d_pct','token_hhi','usdt_depeg_bp','usdc_depeg_bp','issuer_direct_ust_delta_usd'],
+ 'USD_STABLECOIN_DEMAND':['stablecoin_supply_change_7d_pct','redemption_proxy_7d_pct','token_hhi','usdt_depeg_bp','usdc_depeg_bp','tether_bill_est_usd','tether_repo_est_usd','circle_direct_treasury_usd','circle_lookthrough_ust_usd','circle_lookthrough_repo_usd','issuer_direct_ust_delta_usd'],
  'UST_SHORT_END_DEMAND':['auction_bid_to_cover','auction_indirect_share_pct','auction_direct_share_pct','net_bill_stock_change_usd','bill_absorption_pct'],
  'UST_DURATION_RISK':['term_premium_pct','real_yield_pct','term_curve_bp','inflation_expectation_pct','marketable_refi_365d_pct'],
  'USD_FUNDING_STRESS':['repo_policy_bp','tgcr_policy_bp','bgcr_policy_bp','sofr_volume_z','funding_stress_z','swap_lines_usd_m'],
