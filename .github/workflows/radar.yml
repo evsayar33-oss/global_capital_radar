@@ -82,6 +82,7 @@ jobs:
         timeout-minutes: 5
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python3 usd_regime_research.py --require-core --v1 "$RUNNER_TEMP/usd-fiscal-smoke/latest.json" --out "$RUNNER_TEMP/usd-regime-smoke"
       - name: Archive compact regime source diagnostics
         if: always() && github.event_name == 'push'
@@ -150,6 +151,7 @@ jobs:
         timeout-minutes: 5
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python3 usd_regime_research.py
       - id: rotation
         continue-on-error: true

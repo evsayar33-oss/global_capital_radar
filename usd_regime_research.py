@@ -70,8 +70,9 @@ def fiscal_bill_stock(events,sources,period):
     for e in [*events,{'sources':sources,'sha256':None}]:
         r=e.get('sources',{}).get('mspd')
         if not r:continue
-        for x in r['values']['monthly_totals']:
-            if x['date']==period:return {'value':x['bills_usd'],'period':period,'source_sha256':r['source_sha256'],'event_sha256':e.get('sha256')}
+        for x in [*r['values'].get('quarterly_bill_totals',[]),*r['values']['monthly_totals']]:
+            if x['date']==period:return {'value':x['bills_usd'],'period':period,'source_sha256':x.get('source_sha256',r['source_sha256']),
+                 'source_url':x.get('source_url',r.get('source_url')),'event_sha256':e.get('sha256')}
     return None
 
 def quarterly_divergence(events,sources):
@@ -221,14 +222,26 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
                 add('circle_lookthrough_ust_usd',c['direct_treasury_usd']+mass*f['treasury_usd']/nav,[get('circle'),m],{'direct':c['direct_treasury_usd'],'mmf':mass,'ust':f['treasury_usd'],'nav':nav});add('circle_lookthrough_repo_usd',mass*f['treasury_repo_usd']/nav,[get('circle'),m],{'mmf':mass,'repo':f['treasury_repo_usd'],'nav':nav})
     # Only same-period matched issuer cohorts; same quarter and same set of issuers.
     if 'tether_bill_est_usd' in features and 'circle_lookthrough_ust_usd' in features and get('tether')['period_end']==get('circle')['period_end']:
-        cur=features['tether_bill_est_usd']+features['circle_lookthrough_ust_usd'];period=get('tether')['period_end'];prior=next((x for x in reversed(prior_events) if x.get('issuer_cohort',{}).get('period','')<period and 'total' in x.get('issuer_cohort',{})),None)
+        cur=features['tether_bill_est_usd']+features['circle_lookthrough_ust_usd'];period=get('tether')['period_end']
         cohort={'period':period,'total':cur,'issuers':['tether','circle'],'basis':'Tether disclosed direct bills (exact when BDO table available) + Circle same-period look-through'}
-        if prior:
-            p=prior['issuer_cohort'];add('issuer_direct_ust_delta_usd',cur-p['total'],inp={'current':cur,'prior':p['total'],'current_period':period,'prior_period':p['period']},event=sha(['issuer',period]))
-            if quarter_end(s.day(period)) and str(previous_quarter(s.day(period)))==p['period']:
-                a,b=fiscal_bill_stock(prior_events,sources,period),fiscal_bill_stock(prior_events,sources,p['period'])
+        if quarter_end(s.day(period)):
+            prior_period=str(previous_quarter(s.day(period)))
+            prior=next((x for x in prior_events if x.get('issuer_cohort',{}).get('period')==prior_period
+                        and 'total' in x['issuer_cohort'] and x['issuer_cohort'].get('issuers',cohort['issuers'])==cohort['issuers']),None)
+            proof={}
+            if prior:
+                total=prior['issuer_cohort']['total'];proof={'prior_event_sha256':prior.get('sha256')}
+            elif prior_period=='2026-06-30' and (reviewed:=s.reviewed_june_cohort(now)):
+                t,c,f=(reviewed[k]['values'] for k in ('tether','circle','circle_mmf'))
+                total=t['direct_bill_usd']+c['direct_treasury_usd']+c['mmf_usd']*f['treasury_usd']/f['nav_usd']
+                proof={'prior_source_receipts':reviewed}
+            else:
+                total=None
+            if total is not None:
+                add('issuer_direct_ust_delta_usd',cur-total,inp={'current':cur,'prior':total,'current_period':period,'prior_period':prior_period,**proof},event=sha(['issuer',period]))
+                a,b=fiscal_bill_stock(prior_events,sources,period),fiscal_bill_stock(prior_events,sources,prior_period)
                 if a and b and a['value']>b['value']:
-                    add('bill_absorption_pct',100*(cur-p['total'])/(a['value']-b['value']),inp={'issuer_delta_usd':cur-p['total'],'bill_current':a,'bill_prior':b,'basis':'matched-quarter issuer reserve balance change / positive bill stock change; not proven net new demand'},event=sha(['absorption',period]))
+                    add('bill_absorption_pct',100*(cur-total)/(a['value']-b['value']),inp={'issuer_delta_usd':cur-total,'bill_current':a,'bill_prior':b,'basis':'matched-quarter issuer reserve balance change / positive bill stock change; not proven net new demand'},event=sha(['absorption',period]))
     else:cohort={}
     if get('stable_tokens'):
         tok=raw('stable_tokens')['tokens'];total=sum(x['units'] for x in tok);shares=[x['units']/total for x in tok];add('token_hhi',sum(y*y for y in shares),[get('stable_tokens')],{'units':[x['units'] for x in tok],'basis':'token concentration, not independently grouped issuer HHI'})
@@ -341,5 +354,14 @@ def run(root,now,reader=s.read,v1_path=None):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--out',type=Path,default=ROOT);p.add_argument('--require-core',action='store_true');p.add_argument('--v1',type=Path);a=p.parse_args();row,summary=run(a.out,datetime.now(timezone.utc),v1_path=a.v1)
     print('USD_REGIME_V2',row['status'],'sources',len(row['sources']),'features',len(row['features']),'missing',row['missing_features'],'source_errors',row['source_errors'],'registered',summary['registered_tracks'],'pending',summary['pending_tracks'])
+    mspd=row['sources'].get('mspd',{});fund=row['sources'].get('circle_mmf',{})
+    print('USD_REGIME_SOURCE_CHECK',json.dumps({
+        'treasury_period':mspd.get('period_end'),
+        'matched_blank_reopenings':mspd.get('values',{}).get('matched_blank_reopenings'),
+        'fund_period':fund.get('period_end'),'fund_source':fund.get('source_type'),
+        'fund_periods_matched':[r['period_end'] for r in fund.get('matched_period_receipts',[])],
+        'features':{k:row['features'].get(k) for k in ('marketable_refi_365d_pct','issuer_direct_ust_delta_usd',
+                   'bill_absorption_pct','dollarization_divergence_z')},
+    },sort_keys=True))
     if a.require_core and not {'real_usd_3m_pct','repo_policy_bp','term_premium_pct'}<=row['features'].keys():raise SystemExit('USD_REGIME_CORE_UNVERIFIED')
 if __name__=='__main__':main()
