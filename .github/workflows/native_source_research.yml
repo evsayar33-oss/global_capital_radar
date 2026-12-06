@@ -5,6 +5,9 @@ on:
     branches: [main, 'fix/native-source-deps-*']
     paths:
       - 'requirements-research.txt'
+      - 'relative_path_research.py'
+      - 'test_relative_path_research.py'
+      - 'adaptive_evaluation.py'
       - 'native_research.py'
       - 'macro_recovery.py'
       - 'test_macro_recovery.py'
@@ -21,6 +24,9 @@ on:
   pull_request:
     paths:
       - 'requirements-research.txt'
+      - 'relative_path_research.py'
+      - 'test_relative_path_research.py'
+      - 'adaptive_evaluation.py'
       - 'native_research.py'
       - 'macro_recovery.py'
       - 'test_macro_recovery.py'
