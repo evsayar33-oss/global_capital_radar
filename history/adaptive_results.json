@@ -1,6 +1,22 @@
 {
+  "relative_path_risk": {
+    "forward": {
+      "schema": "sgov_relative_path_v1",
+      "research_only": true,
+      "production_unchanged": true,
+      "tracks": {},
+      "limitations": "Gross relative close marks in percentage points, not executable drawdown or portfolio PnL. Current price vintage; observed source sessions, not proof of complete exchange calendar. Missing and revised paths excluded; frozen outcomes unchanged."
+    },
+    "current_vintage_replay": {
+      "schema": "sgov_relative_path_v1",
+      "research_only": true,
+      "production_unchanged": true,
+      "tracks": {},
+      "limitations": "Gross relative close marks in percentage points, not executable drawdown or portfolio PnL. Current price vintage; observed source sessions, not proof of complete exchange calendar. Missing and revised paths excluded; frozen outcomes unchanged."
+    }
+  },
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-06T16:02:43.824762+00:00",
+  "evaluated_at": "2026-12-06T16:36:57.466977+00:00",
   "cost_assumptions_pp": [
     0.1,
     0.3,
@@ -50273,7 +50289,7 @@
       }
     }
   },
-  "alternative_evaluated_at": "2026-12-06T16:02:43.824780+00:00",
+  "alternative_evaluated_at": "2026-12-06T16:36:57.466995+00:00",
   "exploratory_current_vintage": {},
   "promotion": "SHADOW_ONLY_NO_PRODUCTION_CHANGE",
   "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method."
