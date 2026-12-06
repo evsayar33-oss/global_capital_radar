@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-06T04:09:08.046881+00:00",
+  "seen_at": "2026-12-06T16:02:28.012991+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -700,7 +700,7 @@
             "source_date": "2026-12-03",
             "units": "USD",
             "precision": "PUBLISHER_ROUNDED",
-            "source_sha256": "07ed5df38cbc615fe39fef0ba2568f81b36c483cac8ce8f99ce3dad90960ed50",
+            "source_sha256": "6f2cacf74608a9703c42ec865cf53a0d4c58885431d96ecad37f5172d4fc0730",
             "historical_publication_time_verified": false,
             "independent_corroboration": false,
             "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -887,7 +887,7 @@
               "source_date": "2026-12-03",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "07ed5df38cbc615fe39fef0ba2568f81b36c483cac8ce8f99ce3dad90960ed50",
+              "source_sha256": "6f2cacf74608a9703c42ec865cf53a0d4c58885431d96ecad37f5172d4fc0730",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1458,8 +1458,8 @@
           "lag_sessions": 0,
           "flow_asof": "2026-12-04",
           "daily_flow_usd": -69010518.0,
-          "daily_count": 6301,
-          "coverage_start": "2001-11-19",
+          "daily_count": 6300,
+          "coverage_start": "2001-11-20",
           "coverage_end": "2026-12-04",
           "horizons": {
             "1H": {
@@ -1508,7 +1508,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
+              "adaptive_source_digest": "fc7b6fe2b8e660e6e28d849dd43b121db428ff6931592168567fb261ca07fe53",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -2.4113239223780636,
               "aum_asof": "2026-11-27",
@@ -1560,7 +1560,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
+              "adaptive_source_digest": "fc7b6fe2b8e660e6e28d849dd43b121db428ff6931592168567fb261ca07fe53",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -0.6137969349135798,
               "aum_asof": "2026-11-04",
@@ -1612,7 +1612,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
+              "adaptive_source_digest": "fc7b6fe2b8e660e6e28d849dd43b121db428ff6931592168567fb261ca07fe53",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -0.19520865972320253,
               "aum_asof": "2026-09-04",
@@ -1664,7 +1664,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
+              "adaptive_source_digest": "fc7b6fe2b8e660e6e28d849dd43b121db428ff6931592168567fb261ca07fe53",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -6.53270335970778,
               "aum_asof": "2025-12-04",
@@ -1675,7 +1675,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239710&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "643709647c202e1ae25e443e2147c87476a11eb6ac65f1e8df80092b9aa55b34",
+            "source_sha256": "7be827a0a3da4ecb48dbbad1a46a3bd77cb7bfec334ecc2ebc7c18023f721bd8",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -1988,8 +1988,8 @@
             "lag_sessions": 0,
             "flow_asof": "2026-12-04",
             "daily_flow_usd": -69010518.0,
-            "daily_count": 6301,
-            "coverage_start": "2001-11-19",
+            "daily_count": 6300,
+            "coverage_start": "2001-11-20",
             "coverage_end": "2026-12-04",
             "horizons": {
               "1H": {
@@ -2038,7 +2038,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
+                "adaptive_source_digest": "fc7b6fe2b8e660e6e28d849dd43b121db428ff6931592168567fb261ca07fe53",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -2.4113239223780636,
                 "aum_asof": "2026-11-27",
@@ -2090,7 +2090,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
+                "adaptive_source_digest": "fc7b6fe2b8e660e6e28d849dd43b121db428ff6931592168567fb261ca07fe53",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -0.6137969349135798,
                 "aum_asof": "2026-11-04",
@@ -2142,7 +2142,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
+                "adaptive_source_digest": "fc7b6fe2b8e660e6e28d849dd43b121db428ff6931592168567fb261ca07fe53",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -0.19520865972320253,
                 "aum_asof": "2026-09-04",
@@ -2194,7 +2194,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "d0280a68cad15acded469dd333de597fe5d87f63ff7ba5faa914c33203ff960a",
+                "adaptive_source_digest": "fc7b6fe2b8e660e6e28d849dd43b121db428ff6931592168567fb261ca07fe53",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -6.53270335970778,
                 "aum_asof": "2025-12-04",
@@ -2205,7 +2205,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239710&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "643709647c202e1ae25e443e2147c87476a11eb6ac65f1e8df80092b9aa55b34",
+              "source_sha256": "7be827a0a3da4ecb48dbbad1a46a3bd77cb7bfec334ecc2ebc7c18023f721bd8",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2464,7 +2464,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "99e64b2622947b7392e3ee1d3171e138eaa69a0a37811682b75be2e158c9248b",
+            "source_sha256": "395468cf13506e9d2e1a698d2c73ae3e826b59d9d492cf7749a8424eebd63492",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2994,7 +2994,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "99e64b2622947b7392e3ee1d3171e138eaa69a0a37811682b75be2e158c9248b",
+              "source_sha256": "395468cf13506e9d2e1a698d2c73ae3e826b59d9d492cf7749a8424eebd63492",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3253,7 +3253,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "befff277347bea0307c7c73be3f27bc76b6cc314dd79c441d8419ba600fcbdb0",
+            "source_sha256": "89b49d6fceeee02441ab4809a40ffb02c4cc5d552e08dbbc17f01af679f96164",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3783,7 +3783,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "befff277347bea0307c7c73be3f27bc76b6cc314dd79c441d8419ba600fcbdb0",
+              "source_sha256": "89b49d6fceeee02441ab4809a40ffb02c4cc5d552e08dbbc17f01af679f96164",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -6035,7 +6035,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=333011&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "37b11198ae667c088f77615805025563bf9db403b366f2938b60406864149eea",
+            "source_sha256": "e67f67f8761f6554bb897c327d4b230924c0ff40d12619394ecc78aaaddd2656",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -6565,7 +6565,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=333011&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "37b11198ae667c088f77615805025563bf9db403b366f2938b60406864149eea",
+              "source_sha256": "e67f67f8761f6554bb897c327d4b230924c0ff40d12619394ecc78aaaddd2656",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -6824,7 +6824,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=337614&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "59349b28086f9cf2177402ff7af29f22b4a25f80ea8005f75624690ff6c53d82",
+            "source_sha256": "84439515b615dbe0bae1df8ba50e0cacd0c252a16fc36719f61604d268adc816",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -7354,7 +7354,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=337614&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "59349b28086f9cf2177402ff7af29f22b4a25f80ea8005f75624690ff6c53d82",
+              "source_sha256": "84439515b615dbe0bae1df8ba50e0cacd0c252a16fc36719f61604d268adc816",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -7496,14 +7496,14 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 7.531520646036682,
-          "excess_sgov_pp": 4.116821530434378,
+          "total_return_pct": 7.531530339356962,
+          "excess_sgov_pp": 4.116831223754658,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040175327641364,
+          "breadth_rsp_spy_pp": 9.040165634321085,
           "relative_rank": 3,
           "rank_count": 12
         }
@@ -7657,7 +7657,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040175327641364,
+          "breadth_rsp_spy_pp": 9.040165634321085,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -7761,8 +7761,8 @@
               "change": 53.0
             }
           },
-          "total_return_pct": -4.619547763500298,
-          "excess_sgov_pp": -5.249078175214861,
+          "total_return_pct": -4.61955870335059,
+          "excess_sgov_pp": -5.249089115065153,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -7787,14 +7787,14 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 7.481840329838718,
-          "excess_sgov_pp": 4.067141214236414,
+          "total_return_pct": 7.481847275808584,
+          "excess_sgov_pp": 4.06714816020628,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040175327641364,
+          "breadth_rsp_spy_pp": 9.040165634321085,
           "relative_rank": 4,
           "rank_count": 12
         }
@@ -7924,14 +7924,14 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 10.635411380957315,
-          "excess_sgov_pp": 7.220712265355011,
+          "total_return_pct": 10.635418152913868,
+          "excess_sgov_pp": 7.2207190373115635,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.040175327641364,
+          "breadth_rsp_spy_pp": 9.040165634321085,
           "relative_rank": 2,
           "rank_count": 12
         }
@@ -8189,8 +8189,8 @@
               "change": 113.0
             }
           },
-          "total_return_pct": 1.3793423869636223,
-          "excess_sgov_pp": -2.035356728638682,
+          "total_return_pct": 1.3793230828874403,
+          "excess_sgov_pp": -2.035376032714864,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9087,7 +9087,7 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-06T04:09:08.046881+00:00",
-    "retry_at": "2026-12-06T06:09:08.046881+00:00"
+    "observed_at": "2026-12-06T16:02:28.012991+00:00",
+    "retry_at": "2026-12-06T18:02:28.012991+00:00"
   }
 }
