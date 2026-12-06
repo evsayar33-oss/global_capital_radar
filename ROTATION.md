@@ -1,6 +1,6 @@
 # Varlıklar arası sermaye takibi
 
-2026-12-05 · Araştırma
+2026-12-06 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 
@@ -94,7 +94,7 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 
 ## Birincil kaynak erişimi
 
-HTTP 403 · sonraki yoklama en erken 2026-12-05T20:03:27.422493+00:00.
+HTTP 403 · sonraki yoklama en erken 2026-12-06T06:09:08.046881+00:00.
 
 ## Alternatif kaynak sürekliliği
 

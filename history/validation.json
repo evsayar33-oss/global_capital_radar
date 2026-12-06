@@ -2,15 +2,15 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 11,
   "alternative_unavailable": 1,
-  "checked_at": "2026-12-05T19:14:45.440003+00:00",
+  "checked_at": "2026-12-06T04:09:23.794623+00:00",
   "assets": [
     {
       "asset": "SPY",
       "flow_date": "2026-11-19",
-      "source_error": "Primary poll deferred after HTTP 403",
+      "source_error": "HTTP Error 403: Forbidden",
       "cached": false,
       "primary_poll": {
-        "status": "DEFERRED_ACCESS_DENIED",
+        "status": "ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -25,10 +25,10 @@
     {
       "asset": "QQQ",
       "flow_date": "2026-11-19",
-      "source_error": "Primary poll deferred after HTTP 403",
+      "source_error": "HTTP Error 403: Forbidden",
       "cached": false,
       "primary_poll": {
-        "status": "DEFERRED_ACCESS_DENIED",
+        "status": "ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -236,8 +236,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-05T18:03:27.422493+00:00",
-    "retry_at": "2026-12-05T20:03:27.422493+00:00"
+    "observed_at": "2026-12-06T04:09:08.046881+00:00",
+    "retry_at": "2026-12-06T06:09:08.046881+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -246,7 +246,7 @@
     "primary_blocked_assets": {
       "SPY": {
         "causes": [
-          "PRIMARY_POLL_DEFERRED_HTTP_403"
+          "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ETFIQ_HISTORY",
         "research_only_date": "2026-12-03",
@@ -256,7 +256,7 @@
       },
       "QQQ": {
         "causes": [
-          "PRIMARY_POLL_DEFERRED_HTTP_403"
+          "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "PWD_DAILY_ROUNDED",
         "research_only_date": "2026-12-03",
