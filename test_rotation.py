@@ -31,3 +31,30 @@ class RotationTests(unittest.TestCase):
         self.assertEqual(outcome["excess_pp"],7)
         self.assertEqual(outcome["entry"],"2026-11-16")
         self.assertIsNone(measure({},cash,friday))
+
+
+class ExactSessionFlowTests(unittest.TestCase):
+    def page(self,days,amount="500 M"):
+        values=[[datetime(d.year,d.month,d.day,tzinfo=timezone.utc).timestamp()*1000,.1] for d in days]
+        return "<div id='fund-flow-chart-container' data-series='"+json.dumps(values)+"'></div><b>5 Day Net Flows:</b>"+amount+"<"
+
+    def test_primary_missing_recent_session_cannot_set_units(self):
+        dates=[date(2026,11,d) for d in (5,6,9,10,11,12,13)]
+        with self.assertRaisesRegex(ValueError,"INCOMPLETE_FIVE_SESSION"):
+            flows(self.page([d for d in dates if d.day!=11]),dates[-1],sessions=dates)
+
+    def test_primary_missing_older_session_does_not_create_long_horizon(self):
+        end=date(2026,11,13)
+        sessions=[end-timedelta(days=i) for i in reversed(range(70)) if (end-timedelta(days=i)).weekday()<5]
+        missing=end-timedelta(days=14)
+        old=[d for d in sessions if d!=missing]
+        _,value,_,h=flows(self.page(old),end,detailed=True,sessions=sessions)
+        self.assertEqual(value["1H"],500)
+        self.assertNotIn("1A",value)
+        self.assertIsNone(h["1A"]["net_usd_m"])
+        self.assertNotIn("1A",flows(self.page(old),end,sessions=sessions)[1])
+
+    def test_primary_off_session_rejected(self):
+        dates=[date(2026,11,d) for d in (5,6,9,10,11,12,13)]
+        with self.assertRaisesRegex(ValueError,"OFF_SESSION"):
+            flows(self.page([*dates,date(2026,11,14)]),date(2026,11,14),sessions=dates)

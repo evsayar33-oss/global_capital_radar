@@ -42,7 +42,7 @@ class FlowChart(HTMLParser):
             self.aum = json.loads(attrs["data-series"])[2]
 
 
-def flows(html, today, *, detailed=False):
+def flows(html, today, *, detailed=False, sessions=None):
     chart = FlowChart()
     chart.feed(html)
     if not chart.points:
@@ -55,6 +55,21 @@ def flows(html, today, *, detailed=False):
         dates[day] = val
     days = sorted(dates)
     end = days[-1]
+    if sessions is not None:
+        # Real closed XNYS sessions, not a calendar-day-gap heuristic.
+        # The published 5-day total can only establish units for its exact
+        # five sessions. Reject a missing recent bar, including 0 flow.
+        sessions=sorted(set(sessions))
+        if not sessions or end not in sessions or any(d not in sessions for d in days):
+            raise ValueError("ETF_FLOW_OFF_SESSION_OR_OPEN_SESSION")
+        expected=[d for d in sessions if d<=end]
+        if len(expected)<5 or days[-5:]!=expected[-5:]:
+            raise ValueError("ETF_FLOW_INCOMPLETE_FIVE_SESSION_UNIT_CHECK")
+        # Never stretch a horizon across missing native data. Preserve the
+        # raw provider page; calculate only the contiguous observed suffix.
+        from flow_continuity import suffix
+        dates=suffix(dates,sessions)
+        days=sorted(dates)
     if len(days) < 5:
         raise ValueError("ETF geçmişi eksik")
     match = re.search(r'5 Day Net Flows:</b>\s*([+−\-\d.,]+)\s*([KMB]?)\s*<', html)
@@ -169,14 +184,20 @@ def classify(values, position):
 def fund_history(symbol, url, today):
     # Yerel kaynak önbelleği sadece grafiği ve birimi doğrulanmış sayfalar içerir.
     cache = ROOT/".cache"/(symbol+".html")
+    def parse(html):
+        from flow_continuity import session_calendar
+        from zoneinfo import ZoneInfo
+        clock=datetime.now(timezone.utc)
+        day=clock.astimezone(ZoneInfo("America/New_York")).date()
+        return flows(html,today,detailed=True,sessions=session_calendar(day,clock))
     try:
         html = read(url)
-        parsed = flows(html, today, detailed=True)
+        parsed = parse(html)
     except Exception as exc:
         if not cache.is_file():
             raise
         denied = exc.code if isinstance(exc, HTTPError) and exc.code in PRIMARY_ACCESS_CODES else None
-        return flows(cache.read_text(), today, detailed=True), True, denied
+        return parse(cache.read_text()), True, denied
     cache.parent.mkdir(exist_ok=True)
     cache.write_text(html)
     return parsed, False, None
