@@ -1,6 +1,3449 @@
 {
+  "relative_path_risk": {
+    "forward": {
+      "schema": "sgov_relative_path_v1",
+      "research_only": true,
+      "production_unchanged": true,
+      "tracks": {
+        "DIA/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "ETHA/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 1,
+              "active_total": 1,
+              "mean_adverse_pp": 3.4931281042310802,
+              "worst_adverse_pp": 3.4931281042310802,
+              "median_drawdown_pp": 3.7767656404933847,
+              "worst_drawdown_pp": 3.7767656404933847,
+              "mean_favourable_pp": 0.2836375362623045
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "GLD/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "IBIT/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 1,
+              "active_total": 1,
+              "mean_adverse_pp": 4.284018808545076,
+              "worst_adverse_pp": 4.284018808545076,
+              "median_drawdown_pp": 4.284018808545076,
+              "worst_drawdown_pp": 4.284018808545076,
+              "mean_favourable_pp": 0.0
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 1,
+              "active_with_path": 1,
+              "active_total": 1,
+              "mean_adverse_pp": 4.284018808545076,
+              "worst_adverse_pp": 4.284018808545076,
+              "median_drawdown_pp": 4.284018808545076,
+              "worst_drawdown_pp": 4.284018808545076,
+              "mean_favourable_pp": 0.0
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 1,
+              "active_total": 1,
+              "mean_adverse_pp": 4.284018808545076,
+              "worst_adverse_pp": 4.284018808545076,
+              "median_drawdown_pp": 4.284018808545076,
+              "worst_drawdown_pp": 4.284018808545076,
+              "mean_favourable_pp": 0.0
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "IWM/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 1,
+              "active_total": 1,
+              "mean_adverse_pp": 0.0,
+              "worst_adverse_pp": -0.0,
+              "median_drawdown_pp": 0.07218114708664736,
+              "worst_drawdown_pp": 0.07218114708664736,
+              "mean_favourable_pp": 5.468102007629705
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "QQQ/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SHY/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SLV/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SPY/1H": {
+          "frozen_periods": 1,
+          "paths": 1,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 1,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        }
+      },
+      "limitations": "Gross relative close marks in percentage points, not executable drawdown or portfolio PnL. Current price vintage; observed source sessions, not proof of complete exchange calendar. Missing and revised paths excluded; frozen outcomes unchanged."
+    },
+    "current_vintage_replay": {
+      "schema": "sgov_relative_path_v1",
+      "research_only": true,
+      "production_unchanged": true,
+      "tracks": {
+        "DIA/1A": {
+          "frozen_periods": 6,
+          "paths": 6,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 6,
+              "active_with_path": 2,
+              "active_total": 2,
+              "mean_adverse_pp": 2.8010068927644403,
+              "worst_adverse_pp": 4.044847363498372,
+              "median_drawdown_pp": 3.354478124872073,
+              "worst_drawdown_pp": 4.436611689470126,
+              "mean_favourable_pp": 1.0422834930388147
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "DIA/1H": {
+          "frozen_periods": 38,
+          "paths": 38,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 38,
+              "active_with_path": 13,
+              "active_total": 13,
+              "mean_adverse_pp": 0.8526002933736911,
+              "worst_adverse_pp": 1.9056490020325612,
+              "median_drawdown_pp": 1.0083944064395611,
+              "worst_drawdown_pp": 1.9056490020325612,
+              "mean_favourable_pp": 0.8773545718086246
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "ETHA/1A": {
+          "frozen_periods": 6,
+          "paths": 6,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 6,
+              "active_with_path": 1,
+              "active_total": 1,
+              "mean_adverse_pp": 3.8504089123830854,
+              "worst_adverse_pp": 3.8504089123830854,
+              "median_drawdown_pp": 12.2707309173276,
+              "worst_drawdown_pp": 12.2707309173276,
+              "mean_favourable_pp": 10.408275079586016
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "ETHA/1H": {
+          "frozen_periods": 38,
+          "paths": 38,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 38,
+              "active_with_path": 12,
+              "active_total": 12,
+              "mean_adverse_pp": 2.7784002239022083,
+              "worst_adverse_pp": 10.53039594829459,
+              "median_drawdown_pp": 6.754340122737945,
+              "worst_drawdown_pp": 12.770683660851866,
+              "mean_favourable_pp": 7.596659770073955
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "GLD/1A": {
+          "frozen_periods": 6,
+          "paths": 6,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 6,
+              "active_with_path": 3,
+              "active_total": 3,
+              "mean_adverse_pp": 5.388588269145426,
+              "worst_adverse_pp": 7.038229300497867,
+              "median_drawdown_pp": 6.875589335343535,
+              "worst_drawdown_pp": 9.76532421319668,
+              "mean_favourable_pp": 1.964960892784325
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "GLD/1H": {
+          "frozen_periods": 38,
+          "paths": 38,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 38,
+              "active_with_path": 7,
+              "active_total": 7,
+              "mean_adverse_pp": 1.2293396565751726,
+              "worst_adverse_pp": 2.2228463623078842,
+              "median_drawdown_pp": 1.9336828295926978,
+              "worst_drawdown_pp": 3.6884275338072148,
+              "mean_favourable_pp": 1.3087329516810067
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "IBIT/1A": {
+          "frozen_periods": 6,
+          "paths": 6,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 6,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "IBIT/1H": {
+          "frozen_periods": 38,
+          "paths": 38,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 38,
+              "active_with_path": 11,
+              "active_total": 11,
+              "mean_adverse_pp": 2.432900587371544,
+              "worst_adverse_pp": 5.689100215670506,
+              "median_drawdown_pp": 4.419387909634464,
+              "worst_drawdown_pp": 8.000411755478243,
+              "mean_favourable_pp": 3.8236833913774597
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "IWM/1A": {
+          "frozen_periods": 6,
+          "paths": 6,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 6,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "IWM/1H": {
+          "frozen_periods": 38,
+          "paths": 38,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 38,
+              "active_with_path": 8,
+              "active_total": 8,
+              "mean_adverse_pp": 3.109685565580575,
+              "worst_adverse_pp": 8.088169286915626,
+              "median_drawdown_pp": 3.247492125726148,
+              "worst_drawdown_pp": 8.088169286915626,
+              "mean_favourable_pp": 1.0573791413614892
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SHY/1A": {
+          "frozen_periods": 6,
+          "paths": 6,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 6,
+              "active_with_path": 2,
+              "active_total": 2,
+              "mean_adverse_pp": 0.6264262380264729,
+              "worst_adverse_pp": 0.7056670958355826,
+              "median_drawdown_pp": 0.6264262380264729,
+              "worst_drawdown_pp": 0.7056670958355826,
+              "mean_favourable_pp": 0.0
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SHY/1H": {
+          "frozen_periods": 38,
+          "paths": 38,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 38,
+              "active_with_path": 9,
+              "active_total": 9,
+              "mean_adverse_pp": 0.1418099422057099,
+              "worst_adverse_pp": 0.43924669304860053,
+              "median_drawdown_pp": 0.1725929604492915,
+              "worst_drawdown_pp": 0.4415358703161454,
+              "mean_favourable_pp": 0.11175975679575709
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SLV/1A": {
+          "frozen_periods": 6,
+          "paths": 6,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 6,
+              "active_with_path": 2,
+              "active_total": 2,
+              "mean_adverse_pp": 6.302425151481028,
+              "worst_adverse_pp": 12.604850302962056,
+              "median_drawdown_pp": 30.83466701072307,
+              "worst_drawdown_pp": 51.19216387983547,
+              "mean_favourable_pp": 30.428156123656557
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SLV/1H": {
+          "frozen_periods": 38,
+          "paths": 38,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 38,
+              "active_with_path": 8,
+              "active_total": 8,
+              "mean_adverse_pp": 5.954628276281975,
+              "worst_adverse_pp": 17.05632140499487,
+              "median_drawdown_pp": 7.50247640389855,
+              "worst_drawdown_pp": 17.05632140499487,
+              "mean_favourable_pp": 5.444072469329979
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SPY/1A": {
+          "frozen_periods": 6,
+          "paths": 6,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 6,
+              "active_with_path": 5,
+              "active_total": 5,
+              "mean_adverse_pp": 2.4840685124691153,
+              "worst_adverse_pp": 4.132171817330777,
+              "median_drawdown_pp": 4.626680572750986,
+              "worst_drawdown_pp": 7.867786498929208,
+              "mean_favourable_pp": 2.7608622588687126
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        },
+        "SPY/1H": {
+          "frozen_periods": 38,
+          "paths": 38,
+          "missing_or_revised_paths": {},
+          "methods": {
+            "M00_flow_position": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M01_raw_percentile": {
+              "available_with_path": 38,
+              "active_with_path": 14,
+              "active_total": 14,
+              "mean_adverse_pp": 0.8484284148008566,
+              "worst_adverse_pp": 2.9776779254509833,
+              "median_drawdown_pp": 1.0653737314905487,
+              "worst_drawdown_pp": 3.0582823867736253,
+              "mean_favourable_pp": 1.3267690748242587
+            },
+            "M02_aum_percentile": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M03_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M04_robust_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M05_ewma_zscore": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M06_acceleration": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M07_persistence": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M08_cot_anomaly": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M09_cross_asset": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M10_regime": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M12_ensemble": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            },
+            "M11_cost_proxy": {
+              "available_with_path": 0,
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
+            }
+          }
+        }
+      },
+      "limitations": "Gross relative close marks in percentage points, not executable drawdown or portfolio PnL. Current price vintage; observed source sessions, not proof of complete exchange calendar. Missing and revised paths excluded; frozen outcomes unchanged."
+    }
+  },
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-04T21:29:17.894066+00:00",
+  "evaluated_at": "2026-12-06T16:37:23.655857+00:00",
   "source": "ETFIQ (etfiq.com)",
   "price_errors": {},
   "coverage": [
@@ -10,14 +3453,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/spy.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "42139ac44f5f832843aab4f78fe5694aef4323d3d0692b08333202c1ba846902",
+        "source_digest": "67a9c8284585d9d1d6b6ca03d8727484fdb3a97ee3121b4a2b616ca3366c4311",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -34,7 +3477,7 @@
       "symbol": "QQQ",
       "status": "UNAVAILABLE",
       "provenance": null,
-      "error": "ValueError: insufficient/stale validated daily observations",
+      "error": "ValueError: insufficient contiguous daily observations",
       "model_coverage": {}
     },
     {
@@ -43,14 +3486,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/dia.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "e2d9bf16e0bf03999a11cfdeabe2f29767c99571254f39e3539856ab6bcbc8b8",
+        "source_digest": "b85c6b775cdf27eed2138978187a25618e396d6f00e34338a50b44739aec8550",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -69,14 +3512,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/iwm.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "d9f77480f3755048361843567d3842c60aaea9c0da60817e1bcd1863d485a4f7",
+        "source_digest": "f4ad75b2b496f7a06180194440dfe2319e1a4c762b7879670e83952d8f359dd9",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -95,14 +3538,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/sgov.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "0d70f8f96ddd089e117f68802002c811f92646360761a49480df4af1170ffc88",
+        "source_digest": "dd6132ea0fd7b75d8fd625b65fecc8ee37f447cc27b9b2649db330e7bd28a311",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -121,14 +3564,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/shy.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "2c7a0d3dc488547f47b46b14294eeea1ed25fb398c159fcf2e1817bbf21a5b10",
+        "source_digest": "7b77966492ebff38abd9e54dfcc80d47463b7729c9ddbede17ca008f64359f92",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -147,14 +3590,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/gld.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "24e4617bf7ff4001e73495c6fea0e833c802dd097b94e6b3a8fb23cf8500bd5a",
+        "source_digest": "b5f0d044873bd411f9c9f22c072bf2fa7a1ec3b01269fce3e82802dfcdf43838",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -173,14 +3616,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/slv.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "bb5008e31193eea22226f1e618ee4f8c8adb8502b4b297aa751e2d75743a7a3c",
+        "source_digest": "7e2fed70aaf3066798ea88c6bf4fa946fe558d9ff9521e8df2f978c2e3710371",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -206,14 +3649,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/uso.json",
-        "source_date": "2026-12-02",
+        "source_date": "2026-12-03",
         "coverage_start": "2026-11-19",
-        "coverage_end": "2026-12-02",
-        "daily_count": 9,
+        "coverage_end": "2026-12-03",
+        "daily_count": 10,
         "skipped_count": 2,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "2b4adf5752dcce35cd64aeb8739a4fceec1d5193a3b0db65c3bc506d363a80ae",
+        "source_digest": "656d7357a72653832f3a9959aea61ddb6e41fa245e549995c83c0ccd5256a025",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -232,14 +3675,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/ibit.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "4698d0f07f4b102506824fb769ace2f7943356f53ff40426e76a879d677ea476",
+        "source_digest": "9fb1baabf0bc857e88bc8271dca7a9868cebaf1e07587a1750c9fd0f1b249932",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -258,14 +3701,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/etha.json",
-        "source_date": "2026-12-02",
-        "coverage_start": "2025-05-01",
-        "coverage_end": "2026-12-02",
+        "source_date": "2026-12-03",
+        "coverage_start": "2025-05-02",
+        "coverage_end": "2026-12-03",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "33c2be147089c8117e31b0c8ac07de5fcfeac69ad8128c9942fb055e591ce0bd",
+        "source_digest": "367d7e6f62c1bf1ba637ae6877ed96e2eb4102d7cf9b1596471b6cf01d603d36",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -2443,7 +5886,7 @@
   },
   "exploratory": {
     "SPY/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -2462,27 +5905,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
-          "active": 11,
-          "hit_rate": 0.45454545454545453,
+          "available": 38,
+          "active": 14,
+          "hit_rate": 0.7142857142857143,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": -0.11582120199320203,
-              "positive": 5,
-              "lower95_pp": -0.6168711871056435
+              "n": 38,
+              "mean_pp": 0.09275073252679415,
+              "positive": 10,
+              "lower95_pp": -0.2924476277753522
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": -0.1752806614526615,
-              "positive": 5,
-              "lower95_pp": -0.6806684445336113
+              "n": 38,
+              "mean_pp": 0.01906652200047837,
+              "positive": 10,
+              "lower95_pp": -0.36422356955110785
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": -0.234740120912121,
-              "positive": 4,
-              "lower95_pp": -0.7461753467548464
+              "n": 38,
+              "mean_pp": -0.05461768852583743,
+              "positive": 9,
+              "lower95_pp": -0.43851552334357924
             }
           }
         },
@@ -2666,7 +6109,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "DIA/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -2685,27 +6128,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
-          "active": 12,
-          "hit_rate": 0.6666666666666666,
+          "available": 38,
+          "active": 13,
+          "hit_rate": 0.38461538461538464,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": 0.23239785207497798,
-              "positive": 8,
-              "lower95_pp": -0.07385190667404412
+              "n": 38,
+              "mean_pp": 0.02961606268998962,
+              "positive": 5,
+              "lower95_pp": -0.23800507512159147
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": 0.16753298721011312,
-              "positive": 7,
-              "lower95_pp": -0.1291515993329893
+              "n": 38,
+              "mean_pp": -0.03880498994158932,
+              "positive": 5,
+              "lower95_pp": -0.3066605619991122
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": 0.10266812234524825,
-              "positive": 7,
-              "lower95_pp": -0.1873755472881351
+              "n": 38,
+              "mean_pp": -0.10722604257316826,
+              "positive": 5,
+              "lower95_pp": -0.37878009477352326
             }
           }
         },
@@ -2889,7 +6332,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "IWM/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -2908,27 +6351,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
-          "active": 10,
-          "hit_rate": 0.4,
+          "available": 38,
+          "active": 8,
+          "hit_rate": 0.25,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": 0.11271430789749248,
-              "positive": 4,
-              "lower95_pp": -0.37406289719428093
+              "n": 38,
+              "mean_pp": -0.38388279632709027,
+              "positive": 2,
+              "lower95_pp": -0.9574187041267612
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": 0.05866025384343842,
-              "positive": 4,
-              "lower95_pp": -0.42536769029709914
+              "n": 38,
+              "mean_pp": -0.42598805948498497,
+              "positive": 2,
+              "lower95_pp": -1.0109840002212689
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": 0.004606199789384348,
-              "positive": 4,
-              "lower95_pp": -0.478402843128271
+              "n": 38,
+              "mean_pp": -0.46809332264287973,
+              "positive": 2,
+              "lower95_pp": -1.065485647156164
             }
           }
         },
@@ -3112,7 +6555,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "SHY/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -3131,27 +6574,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
+          "available": 38,
           "active": 9,
-          "hit_rate": 0.4444444444444444,
+          "hit_rate": 0.3333333333333333,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": -0.020178950127961098,
-              "positive": 4,
-              "lower95_pp": -0.05804095204479817
+              "n": 38,
+              "mean_pp": -0.03654587179116537,
+              "positive": 3,
+              "lower95_pp": -0.0757989481208765
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": -0.06882759877660974,
-              "positive": 1,
-              "lower95_pp": -0.12240991364980416
+              "n": 38,
+              "mean_pp": -0.08391429284379695,
+              "positive": 0,
+              "lower95_pp": -0.14264903834662432
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": -0.11747624742525839,
+              "n": 38,
+              "mean_pp": -0.13128271389642854,
               "positive": 0,
-              "lower95_pp": -0.19415762606390252
+              "lower95_pp": -0.21410818227095021
             }
           }
         },
@@ -3335,7 +6778,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "GLD/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -3354,27 +6797,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
-          "active": 8,
-          "hit_rate": 0.75,
+          "available": 38,
+          "active": 7,
+          "hit_rate": 0.42857142857142855,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": 0.10663415641442171,
-              "positive": 6,
-              "lower95_pp": -0.2021273161343008
+              "n": 38,
+              "mean_pp": 0.017659924506157002,
+              "positive": 3,
+              "lower95_pp": -0.21238206659142747
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": 0.06339091317117848,
-              "positive": 5,
-              "lower95_pp": -0.24072998493901424
+              "n": 38,
+              "mean_pp": -0.019182180757000875,
+              "positive": 3,
+              "lower95_pp": -0.24928021419532131
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": 0.020147669927935232,
-              "positive": 4,
-              "lower95_pp": -0.2816670304088713
+              "n": 38,
+              "mean_pp": -0.05602428602015878,
+              "positive": 2,
+              "lower95_pp": -0.28887427531904897
             }
           }
         },
@@ -3558,7 +7001,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "SLV/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -3577,27 +7020,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
-          "active": 10,
-          "hit_rate": 0.7,
+          "available": 38,
+          "active": 8,
+          "hit_rate": 0.625,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": 0.10788745849508241,
-              "positive": 7,
-              "lower95_pp": -0.9881760888282991
+              "n": 38,
+              "mean_pp": 0.41520768574644284,
+              "positive": 5,
+              "lower95_pp": -0.6713086139238122
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": 0.05383340444102829,
-              "positive": 7,
-              "lower95_pp": -1.0410805877565688
+              "n": 38,
+              "mean_pp": 0.3731024225885481,
+              "positive": 5,
+              "lower95_pp": -0.7074503607677644
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": -0.00022064961302573896,
-              "positive": 7,
-              "lower95_pp": -1.0947532815470404
+              "n": 38,
+              "mean_pp": 0.3309971594306534,
+              "positive": 5,
+              "lower95_pp": -0.7442011903430625
             }
           }
         },
@@ -3781,7 +7224,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "IBIT/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -3800,27 +7243,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
+          "available": 38,
           "active": 11,
           "hit_rate": 0.36363636363636365,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": 0.2966520774385057,
+              "n": 38,
+              "mean_pp": 0.15838349615320768,
               "positive": 4,
-              "lower95_pp": -0.5295215853186706
+              "lower95_pp": -0.8334591079091117
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": 0.23719261797904626,
+              "n": 38,
+              "mean_pp": 0.10048875931110242,
               "positive": 4,
-              "lower95_pp": -0.5841214056980066
+              "lower95_pp": -0.8894265173516293
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": 0.1777331585195868,
+              "n": 38,
+              "mean_pp": 0.04259402246899714,
               "positive": 4,
-              "lower95_pp": -0.6397838047188501
+              "lower95_pp": -0.9462543779932234
             }
           }
         },
@@ -4004,7 +7447,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "ETHA/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -4023,27 +7466,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
-          "active": 10,
-          "hit_rate": 0.8,
+          "available": 38,
+          "active": 12,
+          "hit_rate": 0.75,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": 1.123799436518697,
-              "positive": 8,
-              "lower95_pp": -0.09361255363893028
+              "n": 38,
+              "mean_pp": 0.998493509413313,
+              "positive": 9,
+              "lower95_pp": -0.35525911309463754
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": 1.069745382464643,
-              "positive": 8,
-              "lower95_pp": -0.13355406829510774
+              "n": 38,
+              "mean_pp": 0.935335614676471,
+              "positive": 9,
+              "lower95_pp": -0.4082307196758038
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": 1.0156913284105888,
-              "positive": 8,
-              "lower95_pp": -0.1740358941649216
+              "n": 38,
+              "mean_pp": 0.8721777199396289,
+              "positive": 9,
+              "lower95_pp": -0.4617973585006384
             }
           }
         },
@@ -4247,26 +7690,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 3,
-          "hit_rate": 0.6666666666666666,
+          "active": 5,
+          "hit_rate": 0.4,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.3538614771559682,
+              "mean_pp": 0.004275600784779246,
               "positive": 2,
-              "lower95_pp": -1.032586519390538
+              "lower95_pp": -1.2057199987362883
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.2538614771559683,
+              "mean_pp": -0.16239106588188737,
               "positive": 2,
-              "lower95_pp": -1.1156440821982554
+              "lower95_pp": -1.3740588393791426
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.15386147715596823,
+              "mean_pp": -0.329057732548554,
               "positive": 2,
-              "lower95_pp": -1.2041588861215604
+              "lower95_pp": -1.5459082265255797
             }
           }
         },
@@ -4470,26 +7913,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 1,
-          "hit_rate": 1.0,
+          "active": 2,
+          "hit_rate": 0.5,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.8263311081017911,
+              "mean_pp": -0.41498883095755223,
               "positive": 1,
-              "lower95_pp": -0.7932778637777197
+              "lower95_pp": -1.2697004851952265
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.7929977747684577,
-              "positive": 1,
-              "lower95_pp": -0.7612778637777194
+              "mean_pp": -0.48165549762421883,
+              "positive": 0,
+              "lower95_pp": -1.3885108598298799
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.7596644414351243,
-              "positive": 1,
-              "lower95_pp": -0.7292778637777195
+              "mean_pp": -0.5483221642908855,
+              "positive": 0,
+              "lower95_pp": -1.511597984736329
             }
           }
         },
@@ -4693,26 +8136,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 3,
-          "hit_rate": 0.6666666666666666,
+          "active": 0,
+          "hit_rate": null,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 1.509821218856596,
-              "positive": 2,
-              "lower95_pp": -0.527714556060046
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 1.409821218856596,
-              "positive": 2,
-              "lower95_pp": -0.5719027947968649
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 1.3098212188565959,
-              "positive": 2,
-              "lower95_pp": -0.6184615660368444
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             }
           }
         },
@@ -4921,21 +8364,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -0.08789039316178246,
+              "mean_pp": -0.1356659518624588,
               "positive": 0,
-              "lower95_pp": -0.20645677267174212
+              "lower95_pp": -0.30415619249507886
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.15455705982844914,
+              "mean_pp": -0.2023326185291255,
               "positive": 0,
-              "lower95_pp": -0.3517750862889135
+              "lower95_pp": -0.45335938217968363
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.2212237264951158,
+              "mean_pp": -0.26899928519579214,
               "positive": 0,
-              "lower95_pp": -0.49941599057527186
+              "lower95_pp": -0.6026142326599763
             }
           }
         },
@@ -5139,26 +8582,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 2,
-          "hit_rate": 1.0,
+          "active": 3,
+          "hit_rate": 0.3333333333333333,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.5463493899208564,
-              "positive": 2,
-              "lower95_pp": -0.1846939803951032
+              "mean_pp": -1.5897116787926304,
+              "positive": 1,
+              "lower95_pp": -4.690802696065052
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.47968272325418976,
-              "positive": 2,
-              "lower95_pp": -0.17553857029756165
+              "mean_pp": -1.6897116787926305,
+              "positive": 1,
+              "lower95_pp": -4.831165188367091
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.4130160565875231,
-              "positive": 2,
-              "lower95_pp": -0.1682450723266386
+              "mean_pp": -1.7897116787926306,
+              "positive": 1,
+              "lower95_pp": -4.9734298208755146
             }
           }
         },
@@ -5367,21 +8810,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 4.495308503810484,
+              "mean_pp": 0.21813268639288216,
               "positive": 1,
-              "lower95_pp": -9.872610447852818
+              "lower95_pp": -5.897458164511921
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 4.428641837143817,
+              "mean_pp": 0.15146601972621512,
               "positive": 1,
-              "lower95_pp": -9.90742811704646
+              "lower95_pp": -5.961028461139934
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 4.361975170477151,
+              "mean_pp": 0.08479935305954871,
               "positive": 1,
-              "lower95_pp": -9.942652314484878
+              "lower95_pp": -6.025714956210168
             }
           }
         },
@@ -5808,26 +9251,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 0,
-          "hit_rate": null,
+          "active": 1,
+          "hit_rate": 1.0,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": 0.03262503778100705,
+              "positive": 1,
+              "lower95_pp": -0.03132003626976677
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.0,
+              "mean_pp": -0.000708295552326275,
               "positive": 0,
-              "lower95_pp": 0.0
+              "lower95_pp": -0.002096554834885774
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.0,
+              "mean_pp": -0.03404162888565961,
               "positive": 0,
-              "lower95_pp": 0.0
+              "lower95_pp": -0.10076322150155245
             }
           }
         },
