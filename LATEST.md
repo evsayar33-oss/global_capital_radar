@@ -1,4 +1,4 @@
-# Sermaye radarı · 2026-12-06
+# Sermaye radarı · 2026-12-07
 
 ## Gözlenen yabancı net alımları
 
@@ -64,6 +64,6 @@ Henüz sonuçlanmış ileri test yok.
 
 - IMF · {"error": "HTTP Error 403: Forbidden", "alternative_error": "HTTPError: HTTP Error 403: Forbidden", "archive": "WEO 2026-10-13", "archived_forecast": {"2026": 4.7, "2027": 4.1}, "source": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026", "alternate_source_urls": ["https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf"], "observed_at": "2026-12-02T10:04:36.077797+00:00", "receipt_sha256": "968b8050be33df0081c5aa4b9f157ce62f039157c5a0c7272e20100edbc65418", "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL", "stale": false}
 - Fed SEP · {"2026": 4.1, "2027": 4.1, "2028": 3.9, "2029": 3.6}
-- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-04", "value": 4.165000915527344, "changes": {"1G": -1.0002, "1H": 2.0004, "1A": 7.0, "3A": 18.0, "1Y": 112.5}, "stale": false}
+- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-07", "value": 4.165000915527344, "changes": {"1G": 0.0, "1H": 0.0, "1A": 9.0004, "3A": 18.0, "1Y": 109.0004}, "stale": false}
 - Dünya geniş para / GSYH (%) · {"freq": "Y", "change": "pp", "max_age": 1100, "period": "2024-01-01", "value": 135.663792466297, "changes": {"1Y": 0.2012}, "stale": false}
 - Census · ABD ham petrol ithalatı (USD) · {"freq": "M", "change": "pct", "max_age": 120, "source": "US Census API", "source_series": "HS 2709 / GEN_VAL_MO / all countries", "source_urls": ["https://api.census.gov/data/timeseries/intltrade/imports/hs"], "source_sha256": ["b5a0904573fdc83c40659ff8a14c970c134b723c49ff45e1692fd9c6861444e3", "66d91da9ad80d9b3a858edb0117e32fd5bcf2a077d4d5ecf0fbbdde93352fa00"], "observation_basis": "CUSTOMS_BASIS_CURRENT_MONTHLY_USD_NOT_BOP", "authenticated_request": true, "historical_vintage_verified": false, "publication_intraday_verified": false, "period": "2026-09-01", "value": 14467342501.0, "changes": {"1Y": 28.8544}, "stale": false}

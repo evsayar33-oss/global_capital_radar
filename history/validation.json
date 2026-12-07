@@ -2,15 +2,15 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 11,
   "alternative_unavailable": 1,
-  "checked_at": "2026-12-06T16:36:57.556415+00:00",
+  "checked_at": "2026-12-07T04:25:29.374338+00:00",
   "assets": [
     {
       "asset": "SPY",
       "flow_date": "2026-11-19",
-      "source_error": "Primary poll deferred after HTTP 403",
+      "source_error": "HTTP Error 403: Forbidden",
       "cached": false,
       "primary_poll": {
-        "status": "DEFERRED_ACCESS_DENIED",
+        "status": "ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -25,10 +25,10 @@
     {
       "asset": "QQQ",
       "flow_date": "2026-11-19",
-      "source_error": "Primary poll deferred after HTTP 403",
+      "source_error": "HTTP Error 403: Forbidden",
       "cached": false,
       "primary_poll": {
-        "status": "DEFERRED_ACCESS_DENIED",
+        "status": "ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -206,7 +206,7 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-04T21:29:17.894066+00:00",
+    "evaluated_at": "2026-12-06T16:37:23.655857+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
@@ -236,8 +236,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-06T16:02:28.012991+00:00",
-    "retry_at": "2026-12-06T18:02:28.012991+00:00"
+    "observed_at": "2026-12-07T04:25:11.826900+00:00",
+    "retry_at": "2026-12-07T06:25:11.826900+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -246,7 +246,7 @@
     "primary_blocked_assets": {
       "SPY": {
         "causes": [
-          "PRIMARY_POLL_DEFERRED_HTTP_403"
+          "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ETFIQ_HISTORY",
         "research_only_date": "2026-12-03",
@@ -256,7 +256,7 @@
       },
       "QQQ": {
         "causes": [
-          "PRIMARY_POLL_DEFERRED_HTTP_403"
+          "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "PWD_DAILY_ROUNDED",
         "research_only_date": "2026-12-03",
@@ -309,7 +309,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "SPDR_GOLD_HISTORY",
-        "research_only_date": "2026-12-03",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": null,
         "last_stale_date": null,
         "issuer_share_context": null
@@ -334,14 +334,14 @@
         "last_stale_date": "2026-11-30",
         "issuer_share_context": {
           "role": "SHARES_NAV_ESTIMATE_ONLY",
-          "asof": "2026-12-03",
-          "previous_date": "2026-12-02",
+          "asof": "2026-12-04",
+          "previous_date": "2026-12-03",
           "fresh": true,
           "share_change": 0.0,
           "estimated_usd": 0.0,
           "source_sha256s": [
-            "b67beadf45d2592430ef7a2a014b55ed66f310df855f40dec93078c6e0b70a6a",
-            "0571863ce4e199ae92e44e609d9bada0d43d80a0811c1631554e4eb5b2d84683"
+            "0571863ce4e199ae92e44e609d9bada0d43d80a0811c1631554e4eb5b2d84683",
+            "47223a67592420f5b85dc8069a26c476a8fe20aa9144aabb657e3284aab9ad35"
           ]
         }
       },
@@ -349,8 +349,8 @@
         "causes": [
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_HISTORY",
-        "research_only_date": "2026-12-03",
+        "research_only_provider": "USCF_CREATION",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": null,
         "last_stale_date": null,
         "issuer_share_context": null
