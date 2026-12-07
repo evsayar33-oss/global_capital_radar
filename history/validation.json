@@ -2,15 +2,15 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 9,
   "alternative_unavailable": 3,
-  "checked_at": "2026-12-07T21:28:20.713527+00:00",
+  "checked_at": "2026-12-07T21:36:20.722163+00:00",
   "assets": [
     {
       "asset": "SPY",
       "flow_date": "2026-11-19",
-      "source_error": "HTTP Error 403: Forbidden",
+      "source_error": "Primary poll deferred after HTTP 403",
       "cached": false,
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -25,10 +25,10 @@
     {
       "asset": "QQQ",
       "flow_date": "2026-11-19",
-      "source_error": "HTTP Error 403: Forbidden",
+      "source_error": "Primary poll deferred after HTTP 403",
       "cached": false,
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -246,7 +246,7 @@
     "primary_blocked_assets": {
       "SPY": {
         "causes": [
-          "PRIMARY_HTTP_403"
+          "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": null,
         "research_only_date": null,
@@ -256,7 +256,7 @@
       },
       "QQQ": {
         "causes": [
-          "PRIMARY_HTTP_403"
+          "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ETFIQ_DAILY",
         "research_only_date": "2026-12-04",

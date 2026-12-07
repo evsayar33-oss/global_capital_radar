@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T21:27:40.384661+00:00",
+  "as_of": "2026-12-07T21:35:57.025387+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -85,20 +85,29 @@
       "freq": "D",
       "change": "inverse",
       "max_age": "10",
-      "source": "FRED API",
-      "source_series": "DEXJPUS",
-      "observation_basis": "CURRENT_VINTAGE",
+      "source": "Federal Reserve Board H.10",
+      "source_series": "DEXJPUS/Rates in Japanese yen per U.S. dollar",
+      "source_urls": [
+        "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm"
+      ],
+      "source_sha256": [
+        "ac7f89c1dae79b9f293f3d8fdd072888a75351fe833eec05524f1ef1f75b3bc8"
+      ],
+      "observation_basis": "SOURCE_NATIVE_CURRENT_NO_WEEKEND_FILL",
       "historical_vintage_verified": false,
-      "period": "2026-11-23",
-      "value": 0.006278252134605726,
+      "publication_intraday_verified": false,
+      "period": "2026-12-04",
+      "value": 0.006228589224540641,
       "changes": {
-        "1G": -0.3265,
-        "1H": 0.2323,
-        "1A": -1.5131,
-        "3A": -0.2323,
-        "1Y": -1.6951
+        "1G": 0.1993,
+        "1H": -0.6415,
+        "1A": -1.3142,
+        "3A": -2.7655,
+        "1Y": -3.5192
       },
-      "stale": true
+      "stale": false,
+      "primary_error": "FRED series stale",
+      "source_status": "DIRECT_SOURCE_OBSERVED"
     },
     {
       "id": "DEXUSEU",
@@ -106,20 +115,29 @@
       "freq": "D",
       "change": "pct",
       "max_age": "10",
-      "source": "FRED API",
-      "source_series": "DEXUSEU",
-      "observation_basis": "CURRENT_VINTAGE",
+      "source": "Federal Reserve Board H.10",
+      "source_series": "DEXUSEU/Rates in U.S. dollars per EU euro",
+      "source_urls": [
+        "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+      ],
+      "source_sha256": [
+        "f28b1ccaa2f1243aa256e602ab388a36df4b72c324a2376b4b4f59c9920fd59d"
+      ],
+      "observation_basis": "SOURCE_NATIVE_CURRENT_NO_WEEKEND_FILL",
       "historical_vintage_verified": false,
-      "period": "2026-11-23",
-      "value": 1.0894,
+      "publication_intraday_verified": false,
+      "period": "2026-12-04",
+      "value": 1.0841,
       "changes": {
-        "1G": -0.7923,
-        "1H": -0.9996,
-        "1A": -2.7235,
-        "3A": -6.7614,
-        "1Y": -5.319
+        "1G": 0.2033,
+        "1H": -0.8959,
+        "1A": -3.3521,
+        "3A": -6.6879,
+        "1Y": -7.016
       },
-      "stale": true
+      "stale": false,
+      "primary_error": "FRED series stale",
+      "source_status": "DIRECT_SOURCE_OBSERVED"
     },
     {
       "id": "M2SL",
@@ -721,13 +739,13 @@
       "contract": "ZQF27.CBT",
       "target": "2027-01-01",
       "period": "2026-12-07",
-      "value": 4.1699981689453125,
+      "value": 4.165000915527344,
       "changes": {
-        "1G": 0.4997,
-        "1H": 0.4997,
-        "1A": 9.5001,
-        "3A": 18.4998,
-        "1Y": 109.5001
+        "1G": 0.0,
+        "1H": 0.0,
+        "1A": 9.0004,
+        "3A": 18.0,
+        "1Y": 109.0004
       },
       "stale": false
     },
