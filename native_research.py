@@ -374,7 +374,10 @@ def main():
         archive(folder,"native/"+provider+"/"+key,now,dict(data,first_seen_at=now.isoformat(),source_digest=digest(data)))
     compact={k:{a:b for a,b in v.items() if a not in ("history","observations")} for k,v in native.items()}
     archive(folder,"native_inputs",now,compact)
-    result=dict(version=VERSION,evaluated_at=now.isoformat(),source="ETFIQ (etfiq.com)",
+    from relative_path_research import study as study_paths
+    result=dict(relative_path_risk={"forward":study_paths(prospective,series),
+                  "current_vintage_replay":study_paths(historical,series)},
+                version=VERSION,evaluated_at=now.isoformat(),source="ETFIQ (etfiq.com)",
                 daily_snapshot_evidence=daily_evidence,alfred_vintage_archive=vintage_archive,
                 price_errors=errors,coverage=[dict(symbol=r["symbol"],status=r["source_status"],
                 provenance=r.get("provenance"),error=r.get("error"),

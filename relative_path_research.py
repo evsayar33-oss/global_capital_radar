@@ -1,0 +1,78 @@
+"""Research diagnostics for the path of a frozen directional SGOV comparison.
+
+Never updates decisions, frozen endpoints, qualification, or order permissions.
+Current-price paths are diagnostic, not new point-in-time evidence.
+"""
+from datetime import date, timedelta
+from math import isfinite, isclose
+from statistics import mean, median
+from adaptive_flow import BUY, REDUCE, WAIT, METHODS
+
+VERSION = "sgov_relative_path_v1"
+
+
+def _valid(bar):
+    return bool(bar) and len(bar) == 2 and all(isfinite(x) and x > 0 for x in bar)
+
+
+def relative_path(row, bars, cash):
+    day, end = date.fromisoformat(row["day"]), date.fromisoformat(row["end"])
+    entries = sorted(d for d in cash if day < d <= day+timedelta(days=5))
+    if not entries or end < entries[0] or end not in cash:
+        return None, "MISSING_BOUNDARIES"
+    entry = entries[0]
+    # Union of actual asset and benchmark dates: no fills or intersection
+    # masking. A joint source-calendar outage cannot be excluded here.
+    visible = sorted(d for d in set(bars)|set(cash) if entry <= d <= end)
+    if not visible or any(not (_valid(bars.get(d)) and _valid(cash.get(d))) for d in visible):
+        return None, "MISSING_PRICE_PATH"
+    if any((b-a).days > 5 for a,b in zip(visible,visible[1:])):
+        return None, "UNVERIFIED_SESSION_GAP"
+    a, b = bars[entry][0], cash[entry][0]
+    path = [0.] + [100*(bars[d][1]/a-cash[d][1]/b) for d in visible]
+    if not all(isfinite(x) for x in path):
+        return None, "INVALID_PATH"
+    # Never overwrite or silently reinterpret a matured frozen observation.
+    if not isclose(path[-1],float(row["excess_pp"]),rel_tol=1e-8,abs_tol=1e-7):
+        return None, "ENDPOINT_MISMATCH"
+    return path, None
+
+
+def excursions(path, action):
+    direction = 1 if action == BUY else -1
+    signed = [direction*x for x in path]
+    peak, drawdown = 0., 0.
+    for value in signed:
+        peak=max(peak,value)
+        drawdown=max(drawdown,peak-value)
+    return dict(adverse_pp=-min(signed),favourable_pp=max(signed),drawdown_pp=drawdown)
+
+
+def study(tracks, series):
+    result={}
+    cash=series.get("SGOV",{})
+    for identity, rows in sorted(tracks.items()):
+        symbol=identity.split("/",1)[0]
+        paths,errors=[],{}
+        for row in rows:
+            path,reason=relative_path(row,series.get(symbol,{}),cash)
+            if path is None:
+                errors[reason]=errors.get(reason,0)+1
+            else:
+                paths.append((row,path))
+        methods={}
+        for method in METHODS:
+            marks=[excursions(path,row["methods"][method]) for row,path in paths
+                   if row["methods"].get(method) in (BUY,REDUCE)]
+            available=sum(row["methods"].get(method) in (BUY,REDUCE,WAIT) for row,_ in paths)
+            methods[method]={"available_with_path":available,"active_with_path":len(marks),
+                             "active_total":sum(r["methods"].get(method) in (BUY,REDUCE) for r in rows),
+                             "mean_adverse_pp":mean(r["adverse_pp"] for r in marks) if marks else None,
+                             "worst_adverse_pp":max(r["adverse_pp"] for r in marks) if marks else None,
+                             "median_drawdown_pp":median(r["drawdown_pp"] for r in marks) if marks else None,
+                             "worst_drawdown_pp":max(r["drawdown_pp"] for r in marks) if marks else None,
+                             "mean_favourable_pp":mean(r["favourable_pp"] for r in marks) if marks else None}
+        result[identity]={"frozen_periods":len(rows),"paths":len(paths),
+                          "missing_or_revised_paths":errors,"methods":methods}
+    return {"schema":VERSION,"research_only":True,"production_unchanged":True,
+            "tracks":result,"limitations":"Gross relative close marks in percentage points, not executable drawdown or portfolio PnL. Current price vintage; observed source sessions, not proof of complete exchange calendar. Missing and revised paths excluded; frozen outcomes unchanged."}

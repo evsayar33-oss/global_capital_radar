@@ -181,7 +181,10 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=
     except Exception as exc:
         synthesis_results={"status":"WAITING_NATIVE_RESEARCH","reason":type(exc).__name__,"paper_approved":False}
     historical=collect(replay_data,series,today,replay=True)
-    report=dict(version=VERSION,evaluated_at=datetime.now(timezone.utc).isoformat(),
+    from relative_path_research import study as study_paths
+    report=dict(relative_path_risk={"forward":study_paths(prospective,series),
+                "current_vintage_replay":study_paths(historical,series)},
+                version=VERSION,evaluated_at=datetime.now(timezone.utc).isoformat(),
                 cost_assumptions_pp=list(COSTS),price_errors=errors,
                 prospective=evaluate_tracks(prospective),
                 independent_prospective=independent_results,

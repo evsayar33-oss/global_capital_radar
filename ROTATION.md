@@ -1,23 +1,23 @@
 # Varlıklar arası sermaye takibi
 
-2026-12-04 · Araştırma
+2026-12-07 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 
 |Varlık · fon|Akış son tarihi|1G|1H|1A|3A|1Y|Haftalık yüzdelik|COT tarihi|COT farkı|
 |---|---|---:|---:|---:|---:|---:|---:|---|---:|
-|S&P 500 · SPY|2026-11-19|-11652.04|-7096.55|-6484.783|-7287.221|20120.424|17|2026-11-24|2.082|
-|Nasdaq-100 · QQQ|2026-11-19|-1286.458|1309.247|9808.897|6520.256|27438.693|56|2026-11-24|3.101|
-|Dow Jones · DIA|2026-11-19|551.9|363.998|1297.357|1781.384|440.903|73|2026-11-24|3.721|
-|Russell 2000 · IWM|2026-11-19|-202.49|480.385|312.143|1148.206|-2585.529|67|2026-11-24|4.069|
+|S&P 500 · SPY|2026-11-19|-11652.04|-7096.55|-6484.783|-7287.221|20120.424|17|2026-12-01|0.421|
+|Nasdaq-100 · QQQ|2026-11-19|-1286.458|1309.247|9808.897|6520.256|27438.693|56|2026-12-01|0.509|
+|Dow Jones · DIA|2026-11-19|551.9|363.998|1297.357|1781.384|440.903|73|2026-12-01|-4.372|
+|Russell 2000 · IWM|2026-11-19|-202.49|480.385|312.143|1148.206|-2585.529|67|2026-12-01|-4.564|
 |ABD Hazine bonosu · 0–3 ay · SGOV|2026-11-19|829.863|1830.514|2736.323|14979.54|56704.596|85|—|—|
-|ABD Hazine tahvili · 1–3 yıl · SHY|2026-11-19|0.0|-1217.053|-483.942|1634.341|3360.793|0|2026-11-24|-0.635|
-|Altın · GLD|2026-11-19|-723.356|-294.202|-2583.698|873.532|-427.148|37|2026-11-24|1.386|
-|Gümüş · SLV|2026-11-19|51.575|-147.201|207.846|661.891|11.618|25|2026-11-24|-1.291|
-|Bakır vadeli · CPER|2026-11-19|-11.938|-35.527|-80.268|-135.962|171.099|4|2026-11-24|-2.367|
-|WTI petrol vadeli · USO|2026-11-19|-54.725|269.404|670.564|214.858|238.796|92|2026-11-24|-0.501|
-|Bitcoin · IBIT|2026-11-19|-148.663|-629.028|-1657.197|2511.122|790.471|17|2026-11-24|7.168|
-|Ether · ETHA|2026-11-19|-17.423|-107.037|-1326.381|-7159.366|-8526.556|42|2026-11-24|-2.063|
+|ABD Hazine tahvili · 1–3 yıl · SHY|2026-11-19|0.0|-1217.053|-483.942|1634.341|3360.793|0|2026-12-01|-3.336|
+|Altın · GLD|2026-11-19|-723.356|-294.202|-2583.698|873.532|-427.148|37|2026-12-01|1.123|
+|Gümüş · SLV|2026-11-19|51.575|-147.201|207.846|661.891|11.618|25|2026-12-01|-0.11|
+|Bakır vadeli · CPER|2026-11-19|-11.938|-35.527|-80.268|-135.962|171.099|4|2026-12-01|-0.425|
+|WTI petrol vadeli · USO|2026-11-19|-54.725|269.404|670.564|214.858|238.796|92|2026-12-01|-0.627|
+|Bitcoin · IBIT|2026-11-19|-148.663|-629.028|-1657.197|2511.122|790.471|17|2026-12-01|2.895|
+|Ether · ETHA|2026-11-19|-17.423|-107.037|-1326.381|-7159.366|-8526.556|42|2026-12-01|3.766|
 
 ## Vadeye göre sonuç
 
@@ -92,6 +92,10 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 |Ether|-8526.556|—|—|Güç ölçülemedi|TEYİTSİZ · kaynak okunamadı|BEKLE · kaynak kullanılamıyor|
 
 
+## Birincil kaynak erişimi
+
+HTTP 403 · sonraki yoklama en erken 2026-12-07T23:28:03.677424+00:00.
+
 ## Alternatif kaynak sürekliliği
 
 Birincil kaynak veya strateji kararı yerine geçmez. ETFIQ ve USCF geçmişleri birleştirilmez.
@@ -100,15 +104,15 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
-|SPY|PWD_DAILY_ROUNDED|2026-12-02|5300000000.0|22|BEKLE · yuvarlanmış alternatif gözlem|
-|QQQ|PWD_DAILY_ROUNDED|2026-12-02|-3200000000.0|22|BEKLE · yuvarlanmış alternatif gözlem|
-|DIA|PWD_DAILY_ROUNDED|2026-12-02|179100000.0|22|BEKLE · yuvarlanmış alternatif gözlem|
-|IWM|ISHARES_HISTORY|2026-12-03|221269082.39999998|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|SGOV|ISHARES_HISTORY|2026-12-03|-165709166.70000002|1640|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|SHY|ISHARES_HISTORY|2026-12-03|40548231.5|6132|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|GLD|SPDR_GOLD_HISTORY|2026-12-03|344922544.03634644|4793|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
-|SLV|ISHARES_HISTORY|2026-12-03|-62368369.5|3318|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SPY|—|—|—|—|—|
+|QQQ|ETFIQ_DAILY|2026-12-04|-100815215|1|BEKLE · alternatif kaynak araştırma aşamasında|
+|DIA|—|—|—|—|—|
+|IWM|ISHARES_HISTORY|2026-12-04|-69010518.0|6300|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SGOV|ISHARES_HISTORY|2026-12-04|452078757.0|1641|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SHY|ISHARES_HISTORY|2026-12-04|-8121398.600000001|6133|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|GLD|SPDR_GOLD_HISTORY|2026-12-04|204781817.79241943|4794|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
+|SLV|ISHARES_HISTORY|2026-12-04|-78807800.0|3319|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |CPER|—|—|—|—|—|
-|USO|ETFIQ_HISTORY|2026-12-02|-115032000|9|BEKLE · alternatif kaynak araştırma aşamasında|
-|IBIT|ISHARES_HISTORY|2026-12-03|193663559.04|730|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|ETHA|ISHARES_HISTORY|2026-12-03|13017121.200000001|614|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|USO|ETFIQ_HISTORY|2026-12-04|-14045000|11|BEKLE · alternatif kaynak araştırma aşamasında|
+|IBIT|ISHARES_HISTORY|2026-12-04|-388630846.08000004|731|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|ETHA|ISHARES_HISTORY|2026-12-04|-96859221.2|615|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
