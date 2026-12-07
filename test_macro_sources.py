@@ -70,3 +70,49 @@ class DirectMacroTests(unittest.TestCase):
             rows, meta=radar.fred_with_source("DGS2")
             self.assertEqual(rows[date(2026,11,19)],4.2)
             self.assertNotIn("private-test-key",str(meta))
+
+
+def h10_fixture(key, records):
+    _,label,unit=m.H10[key]
+    title="Historical Rates for the "+label
+    return (f'<h5 class="tablehead">{title}</h5><span class="tableunit">({unit})</span>'
+            f'<table title="{title}"><thead><th>Date</th><th>Rate</th></thead>'
+            +''.join(f'<tr><th>{d}</th><td>{v}</td></tr>' for d,v in records)+'</table>')
+
+
+class H10Tests(unittest.TestCase):
+    def test_native_units_dates_and_no_fill(self):
+        today=date(2026,12,7)
+        for key,value in [("DEXJPUS","160.55"),("DEXUSEU","1.0841")]:
+            with self.subTest(key=key):
+                raw=h10_fixture(key,[("3-DEC-25",value),("4-DEC-26",value),
+                                     ("5-DEC-26","ND"),("7-DEC-26",value)])
+                rows, receipt=m.fresh_series(key,today,lambda _:raw,10)
+                self.assertEqual(rows,{date(2025,12,3):float(value),date(2026,12,4):float(value)})
+                self.assertIn(key,receipt["source_series"])
+                self.assertFalse(receipt["historical_vintage_verified"])
+                self.assertIn("federalreserve.gov",receipt["source_urls"][0])
+
+    def test_wrong_currency_unit_duplicate_future_stale_and_nonpositive(self):
+        today=date(2026,12,7); key="DEXJPUS"
+        base=[("3-DEC-25","155"),("4-DEC-26","160")]
+        good=h10_fixture(key,base)
+        bad=[h10_fixture("DEXUSEU",base),
+             good.replace("Japanese yen per U.S. dollar","U.S. dollar per Japanese yen"),
+             h10_fixture(key,base+[("4-DEC-26","ND")]),
+             h10_fixture(key,base+[("8-DEC-26","160")]),
+             h10_fixture(key,base+[("3-DEC-26","0")]),
+             h10_fixture(key,[("3-DEC-25","155"),("20-NOV-26","160")])]
+        for raw in bad:
+            with self.assertRaises(ValueError):
+                m.fresh_series(key,today,lambda _:raw,10)
+
+    def test_radar_recovery_preserves_inverse_quote(self):
+        today=date(2026,12,7)
+        raw=h10_fixture("DEXJPUS",[("3-DEC-25","150"),("3-DEC-26","155"),("4-DEC-26","160")])
+        with patch.object(radar,"fred_with_source",return_value=({date(2026,11,23):159},{})),patch.object(radar,"read",return_value=raw):
+            row, data=radar.retrieve(dict(id="DEXJPUS",freq="D",change="inverse",max_age=10),today)
+        self.assertEqual(row["source_status"],"DIRECT_SOURCE_OBSERVED")
+        self.assertEqual(data[date(2026,12,4)],160)
+        self.assertAlmostEqual(row["value"],1/160)
+        self.assertLess(row["changes"]["1G"],0)

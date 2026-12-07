@@ -56,4 +56,27 @@ class Tests(unittest.TestCase):
         x=u.collect(T,fail,fail);self.assertFalse(x["features"])
         self.assertEqual(x["status"],"PARTIAL");self.assertNotIn("PRIVATE",json.dumps(x))
         self.assertEqual(u.evaluate([x])["tracks"],[])
+
+class H10FiscalTests(unittest.TestCase):
+    def test_stale_fx_recovers_with_native_provenance(self):
+        from test_macro_sources import h10_fixture
+        now=datetime(2026,12,7,tzinfo=timezone.utc)
+        def fred(key):
+            if key in ("DEXJPUS","DEXUSEU"):
+                return {date(2026,11,20):150.0},{"source":"FRED"}
+            raise RuntimeError("PRIVATE SECRET")
+        def reader(url):
+            if "dat00_ja.htm" in url:return h10_fixture("DEXJPUS",[("3-DEC-25","150"),("4-DEC-26","160")])
+            if "dat00_eu.htm" in url:return h10_fixture("DEXUSEU",[("3-DEC-25","1.1"),("4-DEC-26","1.08")])
+            raise RuntimeError("PRIVATE SECRET")
+        x=u.collect(now,reader,fred)
+        for key,value in [("DEXJPUS",160),("DEXUSEU",1.08)]:
+            self.assertEqual(x["market_values"][key]["value"],value)
+            source=x["source_receipts"][key]["source"]
+            self.assertEqual(source["source"],"Federal Reserve Board H.10")
+            self.assertIn("federalreserve.gov",source["url"])
+            self.assertFalse(source["historical_vintage_verified"])
+            self.assertNotIn(key,x["missing"])
+        self.assertNotIn("PRIVATE",json.dumps(x))
+
 if __name__=="__main__":unittest.main()
