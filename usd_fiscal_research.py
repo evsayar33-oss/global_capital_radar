@@ -223,13 +223,33 @@ def collect(now, reader, fred_reader, price_reader=None):
                 if bar:insert(rows,d,bar[1],cutoff,True)
             if not rows:raise ValueError("no ETF marks")
             return {name:rows},{name:series_receipt(rows,{"source":"Yahoo Finance via existing GCR adjusted-close reader","symbol":name,"basis":"ETF proxy, not underlying spot index; current adjustment vintage"})}
-        rows,meta=fred_reader(name)
-        valid={}
-        for d,v in rows.items(): insert(valid,d,v,cutoff)
-        if not valid: raise ValueError("no finite completed observations")
-        # No authenticated URL or provider exception is persisted.
-        return {name:valid},{name:series_receipt(valid,{"source":meta.get("source","FRED"),
-                    "series":name,"url":"https://fred.stlouisfed.org/series/"+name,"basis":"current vintage"})}
+        from macro_sources import H10, fresh_series
+        primary_error = None
+        try:
+            rows,meta=fred_reader(name)
+            valid={}
+            for d,v in rows.items(): insert(valid,d,v,cutoff)
+            if not valid: raise ValueError("no finite completed observations")
+            if name in H10 and fresh(valid,cutoff,FRED[name]) is None:
+                raise ValueError("FRED exchange rate stale")
+        except Exception as exc:
+            if name not in H10:
+                raise
+            primary_error = type(exc).__name__
+            rows,meta=fresh_series(name,now.date(),reader,FRED[name])
+            valid={}
+            for d,v in rows.items(): insert(valid,d,v,cutoff,True)
+            if not valid or fresh(valid,cutoff,FRED[name]) is None:
+                raise ValueError("H10 completed exchange rate unavailable")
+        # Allowlist source metadata; never persist authenticated URLs or exceptions.
+        provenance={"source":meta.get("source","FRED"),"series":name,
+                    "url":"https://fred.stlouisfed.org/series/"+name,"basis":"current vintage"}
+        if primary_error is not None:
+            provenance.update(url=meta["source_urls"][0], source_urls=meta["source_urls"],
+                              source_sha256=meta["source_sha256"],
+                              source_series=meta["source_series"], basis=meta["observation_basis"],
+                              historical_vintage_verified=False,primary_error=primary_error)
+        return {name:valid},{name:series_receipt(valid,provenance)}
     def safe(name):
         try:return name,one(name),None
         except Exception as exc:return name,None,type(exc).__name__

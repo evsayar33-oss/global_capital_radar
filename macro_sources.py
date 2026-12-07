@@ -9,6 +9,7 @@ from keyed_sources import EIA, BEA, eia_series, bea_series, bls_authenticated
 import re
 from datetime import date, datetime, timedelta
 from urllib.parse import urlencode
+from html import unescape
 
 BLS = {
     "CPIAUCSL": "CUSR0000SA0",
@@ -20,7 +21,12 @@ TREASURY = {"DGS2": ("daily_treasury_yield_curve", "2 YR"),
 NYFED = "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json"
 BLS_URL = "https://api.bls.gov/publicAPI/v2/timeseries/data/"
 TREASURY_URL = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
-SUPPORTED = tuple(BLS) + tuple(TREASURY) + ("DFF",) + tuple(EIA) + tuple(BEA)
+H10 = {
+    "DEXJPUS": ("ja", "Japanese Yen", "Rates in Japanese yen per U.S. dollar"),
+    "DEXUSEU": ("eu", "EU Euro", "Rates in U.S. dollars per EU euro"),
+}
+H10_BASE = "https://www.federalreserve.gov/releases/h10/hist/dat00_"
+SUPPORTED = tuple(BLS) + tuple(TREASURY) + ("DFF",) + tuple(EIA) + tuple(BEA) + tuple(H10)
 
 
 def finite(value):
@@ -118,6 +124,50 @@ def effr_series(today, reader):
                       "SOURCE_NATIVE_BUSINESS_DAYS_NO_WEEKEND_FILL")
 
 
+def h10_series(key, today, reader):
+    """Exact FRB H.10 country series; native quote units, no currency inversion."""
+    code, label, unit = H10[key]
+    url = H10_BASE + code + ".htm"
+    raw = reader(url)
+    if len(raw) > 2_500_000:
+        raise ValueError("H10 response exceeds bound")
+    title = "Historical Rates for the " + label
+    def text(value):
+        return " ".join(unescape(re.sub(r"<[^>]*>", " ", value)).split())
+    headings = re.findall(r'<h5\b[^>]*class="tablehead"[^>]*>(.*?)</h5>', raw, re.S | re.I)
+    units = re.findall(r'<span\b[^>]*class="tableunit"[^>]*>(.*?)</span>', raw, re.S | re.I)
+    if [text(h) for h in headings] != [title] or [text(u) for u in units] != ["(" + unit + ")"]:
+        raise ValueError("H10 currency or quote unit mismatch")
+    tables = [body for name, body in re.findall(
+        r'<table\b[^>]*title="([^"]*)"[^>]*>(.*?)</table>', raw, re.S | re.I)
+        if text(name) == title]
+    if len(tables) != 1:
+        raise ValueError("H10 table identity mismatch")
+    rows = {}; seen = set()
+    for block in re.findall(r"<tr\b[^>]*>(.*?)</tr>", tables[0], re.S | re.I):
+        cells = [text(x) for x in re.findall(r"<t[hd]\b[^>]*>(.*?)</t[hd]>", block, re.S | re.I)]
+        if cells == ["Date", "Rate"]:
+            continue
+        if len(cells) != 2 or not re.fullmatch(r"\d{1,2}-[A-Z]{3}-\d{2}", cells[0]):
+            raise ValueError("H10 unexpected observation row")
+        # dat00 country tables explicitly start in 2000.
+        d = datetime.strptime(cells[0][:-2] + "20" + cells[0][-2:], "%d-%b-%Y").date()
+        if d > today or d in seen:
+            raise ValueError("H10 future or duplicate observation")
+        seen.add(d)
+        if cells[1] == "ND" or d == today:
+            continue
+        value = finite(cells[1])
+        if value <= 0:
+            raise ValueError("H10 nonpositive exchange rate")
+        if d >= today - timedelta(days=800):
+            rows[d] = value
+    if not rows:
+        raise ValueError("H10 empty observations")
+    return rows, meta("Federal Reserve Board H.10", key + "/" + unit, [url], [raw],
+                      "SOURCE_NATIVE_CURRENT_NO_WEEKEND_FILL")
+
+
 def direct_series(key, today, reader):
     if key in BLS:
         return bls_series(key, today, reader)
@@ -125,6 +175,8 @@ def direct_series(key, today, reader):
         return treasury_series(key, today, reader)
     if key == "DFF":
         return effr_series(today, reader)
+    if key in H10:
+        return h10_series(key, today, reader)
     if key in EIA:
         return eia_series(key,today)
     if key in BEA:
@@ -146,7 +198,7 @@ def main():
     from radar import read
     from datetime import timezone
     today = datetime.now(timezone.utc).date()
-    ages = {**{k: 75 for k in BLS}, **{k: 10 for k in TREASURY}, "DFF": 10, **{k:15 for k in EIA}, **{k:90 for k in BEA}}
+    ages = {**{k: 75 for k in BLS}, **{k: 10 for k in TREASURY}, "DFF": 10, **{k:15 for k in EIA}, **{k:90 for k in BEA}, **{k:10 for k in H10}}
     def probe(key):
         try:
             rows, evidence = fresh_series(key, today, read, ages[key])
