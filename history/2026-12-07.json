@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T04:24:56.151970+00:00",
+  "as_of": "2026-12-07T21:27:40.384661+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -68,14 +68,14 @@
       "source_series": "DTWEXBGS",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-11-27",
-      "value": 123.9881,
+      "period": "2026-12-04",
+      "value": 124.5892,
       "changes": {
-        "1G": -0.0929,
-        "1H": 0.3158,
-        "1A": 1.9118,
-        "3A": 4.7566,
-        "1Y": 2.2635
+        "1G": -0.021,
+        "1H": 0.4848,
+        "1A": 2.6285,
+        "3A": 5.5186,
+        "1Y": 3.2422
       },
       "stale": false
     },
@@ -188,14 +188,14 @@
       "source_series": "BAMLH0A0HYM2",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-03",
-      "value": 3.48,
+      "period": "2026-12-04",
+      "value": 3.55,
       "changes": {
-        "1G": 0.0,
-        "1H": -29.0,
-        "1A": 8.0,
-        "3A": 83.0,
-        "1Y": 59.0
+        "1G": 7.0,
+        "1H": -13.0,
+        "1A": 23.0,
+        "3A": 87.0,
+        "1Y": 67.0
       },
       "stale": false
     },
@@ -209,14 +209,14 @@
       "source_series": "VIXCLS",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-03",
-      "value": 18.46,
+      "period": "2026-12-04",
+      "value": 21.67,
       "changes": {
-        "1G": 0.08,
-        "1H": -8.34,
-        "1A": -2.37,
-        "3A": 4.14,
-        "1Y": 2.38
+        "1G": 3.21,
+        "1H": -2.14,
+        "1A": 5.06,
+        "3A": 7.14,
+        "1Y": 5.89
       },
       "stale": false
     },
@@ -443,14 +443,14 @@
       "source_series": "DGS2",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-03",
-      "value": 4.86,
+      "period": "2026-12-04",
+      "value": 4.79,
       "changes": {
-        "1G": 0.0,
-        "1H": 25.0,
-        "1A": 25.0,
-        "3A": 52.0,
-        "1Y": 137.0
+        "1G": -7.0,
+        "1H": 10.0,
+        "1A": 21.0,
+        "3A": 42.0,
+        "1Y": 127.0
       },
       "stale": false
     },
@@ -464,14 +464,14 @@
       "source_series": "DFII10",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-03",
-      "value": 2.95,
+      "period": "2026-12-04",
+      "value": 2.9,
       "changes": {
-        "1G": 4.0,
-        "1H": 22.0,
-        "1A": 30.0,
-        "3A": 53.0,
-        "1Y": 113.0
+        "1G": -5.0,
+        "1H": 11.0,
+        "1A": 26.0,
+        "3A": 47.0,
+        "1Y": 105.0
       },
       "stale": false
     },
@@ -485,7 +485,7 @@
       "source_series": "DFF",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-03",
+      "period": "2026-12-04",
       "value": 3.89,
       "changes": {
         "1G": 0.0,
@@ -552,17 +552,17 @@
         "source_url": "https://www.ici.org/research/stats/combined_flows",
         "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
         "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
-        "publication_date": "2026-11-25",
-        "observed_at": "2026-12-02T09:56:42.229725+00:00",
-        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "publication_date": "2026-12-02",
+        "observed_at": "2026-12-07T21:26:24+00:00",
+        "receipt_sha256": "19516583013edbaa34db77ef155fc1722f2a2b74bf22c82586452d03e0600b33",
         "upstream_id": "ICI",
         "research_only": true,
-        "period": "2026-11-18",
-        "value": 38230,
+        "period": "2026-11-24",
+        "value": -775,
         "changes": {
-          "1H": 6724
+          "1H": -32281
         },
-        "stale": true
+        "stale": false
       }
     },
     {
@@ -583,17 +583,17 @@
         "source_url": "https://www.ici.org/research/stats/combined_flows",
         "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
         "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
-        "publication_date": "2026-11-25",
-        "observed_at": "2026-12-02T09:56:42.229725+00:00",
-        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "publication_date": "2026-12-02",
+        "observed_at": "2026-12-07T21:26:24+00:00",
+        "receipt_sha256": "19516583013edbaa34db77ef155fc1722f2a2b74bf22c82586452d03e0600b33",
         "upstream_id": "ICI",
         "research_only": true,
-        "period": "2026-11-18",
-        "value": 17614,
+        "period": "2026-11-24",
+        "value": -7858,
         "changes": {
-          "1H": 12099
+          "1H": -13373
         },
-        "stale": true
+        "stale": false
       }
     },
     {
@@ -614,17 +614,17 @@
         "source_url": "https://www.ici.org/research/stats/combined_flows",
         "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
         "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
-        "publication_date": "2026-11-25",
-        "observed_at": "2026-12-02T09:56:42.229725+00:00",
-        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "publication_date": "2026-12-02",
+        "observed_at": "2026-12-07T21:26:24+00:00",
+        "receipt_sha256": "19516583013edbaa34db77ef155fc1722f2a2b74bf22c82586452d03e0600b33",
         "upstream_id": "ICI",
         "research_only": true,
-        "period": "2026-11-18",
-        "value": -3294,
+        "period": "2026-11-24",
+        "value": -4714,
         "changes": {
-          "1H": 853
+          "1H": -567
         },
-        "stale": true
+        "stale": false
       }
     },
     {
@@ -645,17 +645,17 @@
         "source_url": "https://www.ici.org/research/stats/combined_flows",
         "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
         "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
-        "publication_date": "2026-11-25",
-        "observed_at": "2026-12-02T09:56:42.229725+00:00",
-        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "publication_date": "2026-12-02",
+        "observed_at": "2026-12-07T21:26:24+00:00",
+        "receipt_sha256": "19516583013edbaa34db77ef155fc1722f2a2b74bf22c82586452d03e0600b33",
         "upstream_id": "ICI",
         "research_only": true,
-        "period": "2026-11-18",
-        "value": -5115,
+        "period": "2026-11-24",
+        "value": -4219,
         "changes": {
-          "1H": -6823
+          "1H": -5927
         },
-        "stale": true
+        "stale": false
       }
     },
     {
@@ -676,17 +676,17 @@
         "source_url": "https://www.ici.org/research/stats/combined_flows",
         "alternate_source_url": "https://www.iciglobal.org/research/stats/combined_flows",
         "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL",
-        "publication_date": "2026-11-25",
-        "observed_at": "2026-12-02T09:56:42.229725+00:00",
-        "receipt_sha256": "4abdad8e4121068d6eae2536fcbfa4ea9828fb9ccf7d1b3d5c47614e6c10d7be",
+        "publication_date": "2026-12-02",
+        "observed_at": "2026-12-07T21:26:24+00:00",
+        "receipt_sha256": "19516583013edbaa34db77ef155fc1722f2a2b74bf22c82586452d03e0600b33",
         "upstream_id": "ICI",
         "research_only": true,
-        "period": "2026-11-18",
-        "value": 289,
+        "period": "2026-11-24",
+        "value": -3080,
         "changes": {
-          "1H": 517
+          "1H": -2852
         },
-        "stale": true
+        "stale": false
       }
     }
   ],
@@ -721,13 +721,13 @@
       "contract": "ZQF27.CBT",
       "target": "2027-01-01",
       "period": "2026-12-07",
-      "value": 4.165000915527344,
+      "value": 4.1699981689453125,
       "changes": {
-        "1G": 0.0,
-        "1H": 0.0,
-        "1A": 9.0004,
-        "3A": 18.0,
-        "1Y": 109.0004
+        "1G": 0.4997,
+        "1H": 0.4997,
+        "1A": 9.5001,
+        "3A": 18.4998,
+        "1Y": 109.5001
       },
       "stale": false
     },

@@ -6,10 +6,10 @@
     "telegram_message_id": 36
   },
   "QQQ/1G": {
-    "asof": "2026-12-03",
-    "direction": "Giriş",
+    "asof": "2026-12-04",
+    "direction": "Çıkış",
     "source": "ETFIQ_DAILY",
-    "telegram_message_id": 40
+    "telegram_message_id": 45
   },
   "DIA/1G": {
     "asof": "2026-12-03",
@@ -56,7 +56,7 @@
   "USO/1G": {
     "asof": "2026-12-04",
     "direction": "Çıkış",
-    "source": "USCF_CREATION",
+    "source": "ETFIQ_HISTORY",
     "telegram_message_id": 28
   },
   "IBIT/1G": {
@@ -275,7 +275,7 @@
     "source": "PWD_DAILY_ROUNDED"
   },
   "USO/1H": {
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "direction": "Çıkış",
     "source": "ETFIQ_HISTORY",
     "telegram_message_id": 38

@@ -1221,14 +1221,25 @@
     "telegram_message_id": 25
   },
   "USO/1H/ETFIQ_HISTORY": {
-    "asof": "2026-12-03",
-    "start": "2026-11-26",
+    "asof": "2026-12-04",
+    "start": "2026-11-27",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Geçmiş yetersiz",
-    "net_usd_m": -256.187,
+    "net_usd_m": -270.232,
     "percentile": null,
     "references": 1,
     "confirmation": null,
-    "telegram_message_id": 41
+    "telegram_message_id": 44
+  },
+  "QQQ/1G/ETFIQ_DAILY": {
+    "asof": "2026-12-04",
+    "start": "2026-12-04",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Geçmiş yetersiz",
+    "net_usd_m": -100.815215,
+    "percentile": null,
+    "references": 0,
+    "confirmation": null,
+    "telegram_message_id": 44
   }
 }

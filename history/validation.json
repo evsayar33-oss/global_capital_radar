@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 11,
-  "alternative_unavailable": 1,
-  "checked_at": "2026-12-07T04:25:29.374338+00:00",
+  "alternative_count": 9,
+  "alternative_unavailable": 3,
+  "checked_at": "2026-12-07T21:28:20.713527+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -236,8 +236,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-07T04:25:11.826900+00:00",
-    "retry_at": "2026-12-07T06:25:11.826900+00:00"
+    "observed_at": "2026-12-07T21:28:03.677424+00:00",
+    "retry_at": "2026-12-07T23:28:03.677424+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -248,18 +248,18 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_HISTORY",
-        "research_only_date": "2026-12-03",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_provider": null,
+        "research_only_date": null,
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-03",
         "issuer_share_context": null
       },
       "QQQ": {
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": "PWD_DAILY_ROUNDED",
-        "research_only_date": "2026-12-03",
+        "research_only_provider": "ETFIQ_DAILY",
+        "research_only_date": "2026-12-04",
         "last_stale_provider": null,
         "last_stale_date": null,
         "issuer_share_context": null
@@ -268,10 +268,10 @@
         "causes": [
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_HISTORY",
-        "research_only_date": "2026-12-03",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_provider": null,
+        "research_only_date": null,
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-03",
         "issuer_share_context": null
       },
       "IWM": {
@@ -349,7 +349,7 @@
         "causes": [
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": "USCF_CREATION",
+        "research_only_provider": "ETFIQ_HISTORY",
         "research_only_date": "2026-12-04",
         "last_stale_provider": null,
         "last_stale_date": null,
