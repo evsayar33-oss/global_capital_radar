@@ -89,3 +89,33 @@ class MacroRecoveryTests(unittest.TestCase):
         for bad in (html.replace("CLG7","CLH7"),html.replace("3,716,290","3,716,291"),
                     html.replace("11/23/2026","11/24/2026"),html.replace("Feb27","Mar27")):
             with self.assertRaises(ValueError):parse_usl_pair(bad,d)
+
+class CashAndStocksTests(unittest.TestCase):
+    def test_spot_identity_and_five_observations(self):
+        from macro_recovery import wti_spot
+        from datetime import timedelta
+        today=date(2026,12,8)
+        raw="observation_date,DCOILWTICO\n"+"".join(f"{today-timedelta(days=7-i)},{60+i}\n" for i in range(6))
+        r=wti_spot(today,lambda _:raw)
+        self.assertEqual(r["change_5_observations_usd"],5)
+        self.assertFalse(r["official_futures_settlement_verified"])
+        with self.assertRaises(ValueError):wti_spot(today,lambda _:raw.replace("DCOILWTICO","CL"))
+        with self.assertRaises(ValueError):wti_spot(today,lambda _:raw+"2026-12-08,80\n")
+    def test_crude_stock_exact_weekly_changes(self):
+        from macro_recovery import crude_stocks
+        raw="<h1>Weekly U.S. Ending Stocks excluding SPR of Crude Oil (Thousand Barrels)</h1><table>"
+        raw+="<tr><td>2026-Nov</td><td>11/06</td><td>410,000</td><td>11/13</td><td>411,000</td><td>11/20</td><td>413,000</td><td>11/27</td><td>414,000</td></tr>"
+        raw+="<tr><td>2026-Dec</td><td>12/04</td><td>415,000</td></tr></table>"
+        r=crude_stocks(date(2026,12,8),lambda _:raw)
+        self.assertEqual(r["change_4_weeks_thousand_barrels"],5000)
+        self.assertEqual(r["change_1_week_thousand_barrels"],1000)
+        self.assertFalse(r["production_proxy_allowed"])
+        with self.assertRaises(ValueError):crude_stocks(date(2026,12,8),lambda _:raw.replace("11/20","11/19"))
+    def test_secondary_curve_not_tbf3_future(self):
+        from macro_recovery import tbill_cash_curve
+        raw="Date,4 WEEKS BANK DISCOUNT,13 WEEKS BANK DISCOUNT,26 WEEKS BANK DISCOUNT\n12/07/2026,3.6,3.7,3.9\n12/08/2026,4,4,4\n"
+        r=tbill_cash_curve(date(2026,12,8),lambda _:raw)
+        self.assertAlmostEqual(r["spread_13w_minus_4w_bps"],10)
+        self.assertEqual(r["source_date"],"2026-12-07")
+        self.assertFalse(r["actual_tbf3_settlement_verified"])
+        with self.assertRaises(ValueError):tbill_cash_curve(date(2026,12,8),lambda _:raw.replace("13 WEEKS BANK DISCOUNT","13 WEEKS COUPON EQUIVALENT"))
