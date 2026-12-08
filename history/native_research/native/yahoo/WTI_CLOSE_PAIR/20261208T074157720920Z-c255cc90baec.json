@@ -1,0 +1,26 @@
+{
+  "status": "OBSERVED_DELAYED_CLOSE_PAIR",
+  "source": "Yahoo Finance NYMEX contract charts",
+  "source_date": "2026-12-07",
+  "front_contract": {
+    "contract": "CLF27.NYM",
+    "delivery_month": "2027-01",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
+    "source_sha256": "3d9e3cf63e45aeb2a02558a4077477c2a97790d0fe446caa03a9ae4b7f1c79fe"
+  },
+  "next_contract": {
+    "contract": "CLG27.NYM",
+    "delivery_month": "2027-02",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
+    "source_sha256": "7f3cda1ab50c0b02dd732ae8081555760f05194555b8c2f11555f4ea6a4c96d3"
+  },
+  "front_close_usd_per_barrel": 81.58999633789062,
+  "next_close_usd_per_barrel": 80.6500015258789,
+  "front_minus_next_usd_per_barrel": 0.9399948120117188,
+  "official_settlement_verified": false,
+  "roll_calendar_verified": false,
+  "role": "PRICE_DERIVED_CONTEXT_ONLY",
+  "production_proxy_allowed": false,
+  "first_seen_at": "2026-12-08T07:41:57.720920+00:00",
+  "source_digest": "a013c5d3168127a66e0ad8632881b871d3bb13b28e8e38f15a7e2e3ebeb45c27"
+}

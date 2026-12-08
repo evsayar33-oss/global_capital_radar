@@ -18,7 +18,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 1,
@@ -28,7 +32,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -38,7 +46,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -48,7 +60,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -58,7 +74,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -68,7 +88,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -78,7 +102,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -88,7 +116,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -98,7 +130,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -108,7 +144,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -118,7 +158,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -128,7 +172,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -138,7 +186,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -155,7 +207,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 1,
@@ -165,7 +221,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -175,7 +235,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -185,7 +249,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -195,7 +263,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -205,7 +277,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -215,7 +291,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -225,7 +305,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -235,7 +319,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -245,7 +333,11 @@
               "worst_adverse_pp": 3.4931281042310802,
               "median_drawdown_pp": 3.7767656404933847,
               "worst_drawdown_pp": 3.7767656404933847,
-              "mean_favourable_pp": 0.2836375362623045
+              "mean_favourable_pp": 0.2836375362623045,
+              "mean_underwater_fraction": 0.8,
+              "longest_underwater_observed_sessions": 2,
+              "ever_adverse_marks": 1,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -255,7 +347,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -265,7 +361,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -275,7 +375,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -292,7 +396,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 1,
@@ -302,7 +410,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -312,7 +424,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -322,7 +438,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -332,7 +452,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -342,7 +466,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -352,7 +480,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -362,7 +494,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -372,7 +508,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -382,7 +522,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -392,7 +536,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -402,7 +550,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -412,7 +564,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -429,7 +585,11 @@
               "worst_adverse_pp": 4.284018808545076,
               "median_drawdown_pp": 4.284018808545076,
               "worst_drawdown_pp": 4.284018808545076,
-              "mean_favourable_pp": 0.0
+              "mean_favourable_pp": 0.0,
+              "mean_underwater_fraction": 1.0,
+              "longest_underwater_observed_sessions": 5,
+              "ever_adverse_marks": 1,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 1,
@@ -439,7 +599,11 @@
               "worst_adverse_pp": 4.284018808545076,
               "median_drawdown_pp": 4.284018808545076,
               "worst_drawdown_pp": 4.284018808545076,
-              "mean_favourable_pp": 0.0
+              "mean_favourable_pp": 0.0,
+              "mean_underwater_fraction": 1.0,
+              "longest_underwater_observed_sessions": 5,
+              "ever_adverse_marks": 1,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -449,7 +613,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -459,7 +627,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -469,7 +641,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -479,7 +655,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -489,7 +669,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -499,7 +683,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -509,7 +697,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -519,7 +711,11 @@
               "worst_adverse_pp": 4.284018808545076,
               "median_drawdown_pp": 4.284018808545076,
               "worst_drawdown_pp": 4.284018808545076,
-              "mean_favourable_pp": 0.0
+              "mean_favourable_pp": 0.0,
+              "mean_underwater_fraction": 1.0,
+              "longest_underwater_observed_sessions": 5,
+              "ever_adverse_marks": 1,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -529,7 +725,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -539,7 +739,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -549,7 +753,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -566,7 +774,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 1,
@@ -576,7 +788,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -586,7 +802,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -596,7 +816,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -606,7 +830,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -616,7 +844,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -626,7 +858,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -636,7 +872,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -646,7 +886,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -656,7 +900,11 @@
               "worst_adverse_pp": -0.0,
               "median_drawdown_pp": 0.07218114708664736,
               "worst_drawdown_pp": 0.07218114708664736,
-              "mean_favourable_pp": 5.468102007629705
+              "mean_favourable_pp": 5.468102007629705,
+              "mean_underwater_fraction": 0.0,
+              "longest_underwater_observed_sessions": 0,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -666,7 +914,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -676,7 +928,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -686,7 +942,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -703,7 +963,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 0,
@@ -713,7 +977,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -723,7 +991,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -733,7 +1005,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -743,7 +1019,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -753,7 +1033,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -763,7 +1047,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -773,7 +1061,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -783,7 +1075,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -793,7 +1089,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -803,7 +1103,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -813,7 +1117,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -823,7 +1131,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -840,7 +1152,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 1,
@@ -850,7 +1166,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -860,7 +1180,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -870,7 +1194,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -880,7 +1208,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -890,7 +1222,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -900,7 +1236,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -910,7 +1250,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -920,7 +1264,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -930,7 +1278,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -940,7 +1292,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -950,7 +1306,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -960,7 +1320,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -977,7 +1341,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 1,
@@ -987,7 +1355,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -997,7 +1369,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -1007,7 +1383,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -1017,7 +1397,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -1027,7 +1411,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -1037,7 +1425,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -1047,7 +1439,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -1057,7 +1453,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -1067,7 +1467,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -1077,7 +1481,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -1087,7 +1495,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -1097,7 +1509,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -1114,7 +1530,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 1,
@@ -1124,7 +1544,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1134,7 +1558,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -1144,7 +1572,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -1154,7 +1586,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -1164,7 +1600,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -1174,7 +1614,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -1184,7 +1628,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -1194,7 +1642,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 1,
@@ -1204,7 +1656,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -1214,7 +1670,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -1224,7 +1684,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -1234,7 +1698,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         }
@@ -1259,17 +1727,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
-              "active_with_path": 2,
-              "active_total": 2,
-              "mean_adverse_pp": 2.80102335819038,
-              "worst_adverse_pp": 4.044868019302061,
-              "median_drawdown_pp": 3.35447758326452,
-              "worst_drawdown_pp": 4.436598331206831,
-              "mean_favourable_pp": 1.0422601330452863
+              "active_with_path": 3,
+              "active_total": 3,
+              "mean_adverse_pp": 1.8214663146552512,
+              "worst_adverse_pp": 3.60343601608355,
+              "median_drawdown_pp": 1.8609629278822037,
+              "worst_drawdown_pp": 3.60343601608355,
+              "mean_favourable_pp": 2.8877495579884505,
+              "mean_underwater_fraction": 0.5666666666666667,
+              "longest_underwater_observed_sessions": 23,
+              "ever_adverse_marks": 2,
+              "recovered_positive_marks": 1
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1279,7 +1755,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -1289,7 +1769,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -1299,7 +1783,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -1309,7 +1797,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -1319,7 +1811,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -1329,7 +1825,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -1339,7 +1839,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -1349,7 +1853,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -1359,7 +1867,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -1369,7 +1881,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -1379,7 +1895,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -1396,17 +1916,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 38,
-              "active_with_path": 13,
-              "active_total": 13,
-              "mean_adverse_pp": 0.8525971426721513,
-              "worst_adverse_pp": 1.905650525268432,
-              "median_drawdown_pp": 1.008429485897544,
-              "worst_drawdown_pp": 1.905650525268432,
-              "mean_favourable_pp": 0.8773526856753119
+              "active_with_path": 11,
+              "active_total": 11,
+              "mean_adverse_pp": 0.790583520554525,
+              "worst_adverse_pp": 1.657862683485778,
+              "median_drawdown_pp": 1.3174030195596154,
+              "worst_drawdown_pp": 2.4955917777915615,
+              "mean_favourable_pp": 0.8848717320569557,
+              "mean_underwater_fraction": 0.5454545454545454,
+              "longest_underwater_observed_sessions": 6,
+              "ever_adverse_marks": 10,
+              "recovered_positive_marks": 2
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1416,7 +1944,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -1426,7 +1958,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -1436,7 +1972,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -1446,7 +1986,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -1456,7 +2000,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -1466,7 +2014,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -1476,7 +2028,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -1486,7 +2042,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -1496,7 +2056,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -1506,7 +2070,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -1516,7 +2084,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -1533,7 +2105,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
@@ -1543,7 +2119,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1553,7 +2133,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -1563,7 +2147,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -1573,7 +2161,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -1583,7 +2175,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -1593,7 +2189,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -1603,7 +2203,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -1613,7 +2217,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -1623,7 +2231,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -1633,7 +2245,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -1643,7 +2259,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -1653,13 +2273,17 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
         "ETHA/1H": {
-          "frozen_periods": 37,
-          "paths": 37,
+          "frozen_periods": 38,
+          "paths": 38,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -1670,17 +2294,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
-              "available_with_path": 37,
+              "available_with_path": 38,
               "active_with_path": 11,
               "active_total": 11,
-              "mean_adverse_pp": 5.14824236465332,
-              "worst_adverse_pp": 11.38946778638006,
+              "mean_adverse_pp": 5.148244542789789,
+              "worst_adverse_pp": 11.389459929461477,
               "median_drawdown_pp": 7.732027188135426,
-              "worst_drawdown_pp": 14.014878414773769,
-              "mean_favourable_pp": 4.953400532367768
+              "worst_drawdown_pp": 14.014870557855186,
+              "mean_favourable_pp": 4.9534019689334,
+              "mean_underwater_fraction": 0.5757575757575758,
+              "longest_underwater_observed_sessions": 6,
+              "ever_adverse_marks": 9,
+              "recovered_positive_marks": 4
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1690,7 +2322,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -1700,7 +2336,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -1710,7 +2350,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -1720,7 +2364,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -1730,7 +2378,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -1740,7 +2392,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -1750,7 +2406,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -1760,7 +2420,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -1770,7 +2434,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -1780,7 +2448,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -1790,7 +2462,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -1807,17 +2483,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
               "active_with_path": 1,
               "active_total": 1,
-              "mean_adverse_pp": 1.6038896945901104,
-              "worst_adverse_pp": 1.6038896945901104,
-              "median_drawdown_pp": 4.476511939320416,
-              "worst_drawdown_pp": 4.476511939320416,
-              "mean_favourable_pp": 5.671740337059639
+              "mean_adverse_pp": 1.6038741792064437,
+              "worst_adverse_pp": 1.6038741792064437,
+              "median_drawdown_pp": 4.4765196892788905,
+              "worst_drawdown_pp": 4.4765196892788905,
+              "mean_favourable_pp": 5.6717558646462995,
+              "mean_underwater_fraction": 0.22727272727272727,
+              "longest_underwater_observed_sessions": 5,
+              "ever_adverse_marks": 1,
+              "recovered_positive_marks": 1
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1827,7 +2511,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -1837,7 +2525,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -1847,7 +2539,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -1857,7 +2553,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -1867,7 +2567,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -1877,7 +2581,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -1887,7 +2595,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -1897,7 +2609,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -1907,7 +2623,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -1917,7 +2637,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -1927,13 +2651,17 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
         "GLD/1H": {
-          "frozen_periods": 37,
-          "paths": 37,
+          "frozen_periods": 38,
+          "paths": 38,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -1944,17 +2672,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
-              "available_with_path": 37,
+              "available_with_path": 38,
               "active_with_path": 7,
               "active_total": 7,
-              "mean_adverse_pp": 2.6867648977966927,
-              "worst_adverse_pp": 8.553016563597126,
-              "median_drawdown_pp": 3.7833739939201916,
-              "worst_drawdown_pp": 14.761701689236094,
-              "mean_favourable_pp": 2.5788347037381802
+              "mean_adverse_pp": 2.686770470514348,
+              "worst_adverse_pp": 8.553047824769088,
+              "median_drawdown_pp": 3.7833739985676074,
+              "worst_drawdown_pp": 14.761701693744733,
+              "mean_favourable_pp": 2.578831388739197,
+              "mean_underwater_fraction": 0.3333333333333333,
+              "longest_underwater_observed_sessions": 4,
+              "ever_adverse_marks": 4,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1964,7 +2700,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -1974,7 +2714,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -1984,7 +2728,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -1994,7 +2742,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -2004,7 +2756,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -2014,7 +2770,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -2024,7 +2784,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -2034,7 +2798,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -2044,7 +2812,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -2054,7 +2826,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -2064,7 +2840,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -2081,7 +2861,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
@@ -2091,7 +2875,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2101,7 +2889,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -2111,7 +2903,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -2121,7 +2917,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -2131,7 +2931,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -2141,7 +2945,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -2151,7 +2959,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -2161,7 +2973,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -2171,7 +2987,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -2181,7 +3001,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -2191,7 +3015,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -2201,13 +3029,17 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
         "IBIT/1H": {
-          "frozen_periods": 37,
-          "paths": 37,
+          "frozen_periods": 38,
+          "paths": 38,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -2218,17 +3050,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
-              "available_with_path": 37,
-              "active_with_path": 11,
-              "active_total": 11,
-              "mean_adverse_pp": 2.4679912278590415,
-              "worst_adverse_pp": 7.7347127476038,
-              "median_drawdown_pp": 4.298790919357975,
-              "worst_drawdown_pp": 8.633770040320709,
-              "mean_favourable_pp": 4.034070669369037
+              "available_with_path": 38,
+              "active_with_path": 12,
+              "active_total": 12,
+              "mean_adverse_pp": 2.488463018130275,
+              "worst_adverse_pp": 7.734720604522405,
+              "median_drawdown_pp": 4.205057798129391,
+              "worst_drawdown_pp": 8.633777897239314,
+              "mean_favourable_pp": 5.281988289479127,
+              "mean_underwater_fraction": 0.4722222222222222,
+              "longest_underwater_observed_sessions": 6,
+              "ever_adverse_marks": 9,
+              "recovered_positive_marks": 4
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2238,7 +3078,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -2248,7 +3092,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -2258,7 +3106,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -2268,7 +3120,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -2278,7 +3134,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -2288,7 +3148,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -2298,7 +3162,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -2308,7 +3176,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -2318,7 +3190,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -2328,7 +3204,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -2338,7 +3218,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -2355,17 +3239,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 2.216585833557266,
-              "worst_adverse_pp": 4.433171667114532,
-              "median_drawdown_pp": 3.354684361609533,
-              "worst_drawdown_pp": 4.433171667114532,
-              "mean_favourable_pp": 4.529436158575889
+              "mean_adverse_pp": 2.2165760158575463,
+              "worst_adverse_pp": 4.4331520317150925,
+              "median_drawdown_pp": 3.3546745439098133,
+              "worst_drawdown_pp": 4.4331520317150925,
+              "mean_favourable_pp": 4.529456945830097,
+              "mean_underwater_fraction": 0.425,
+              "longest_underwater_observed_sessions": 17,
+              "ever_adverse_marks": 1,
+              "recovered_positive_marks": 1
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2375,7 +3267,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -2385,7 +3281,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -2395,7 +3295,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -2405,7 +3309,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -2415,7 +3323,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -2425,7 +3337,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -2435,7 +3351,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -2445,7 +3365,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -2455,7 +3379,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -2465,7 +3393,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -2475,13 +3407,17 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
         "IWM/1H": {
-          "frozen_periods": 37,
-          "paths": 37,
+          "frozen_periods": 38,
+          "paths": 38,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -2492,17 +3428,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
-              "available_with_path": 37,
+              "available_with_path": 38,
               "active_with_path": 9,
               "active_total": 9,
-              "mean_adverse_pp": 2.7378899505464114,
+              "mean_adverse_pp": 2.7378878522249996,
               "worst_adverse_pp": 7.128646899175861,
-              "median_drawdown_pp": 3.1806434476982837,
+              "median_drawdown_pp": 3.180643449240028,
               "worst_drawdown_pp": 7.128646899175861,
-              "mean_favourable_pp": 1.3842713314417245
+              "mean_favourable_pp": 1.3842697086611615,
+              "mean_underwater_fraction": 0.6666666666666666,
+              "longest_underwater_observed_sessions": 6,
+              "ever_adverse_marks": 8,
+              "recovered_positive_marks": 1
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2512,7 +3456,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -2522,7 +3470,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -2532,7 +3484,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -2542,7 +3498,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -2552,7 +3512,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -2562,7 +3526,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -2572,7 +3540,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -2582,7 +3554,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -2592,7 +3568,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -2602,7 +3582,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -2612,7 +3596,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -2629,17 +3617,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 0.2765556501362343,
-              "worst_adverse_pp": 0.4818674468970663,
-              "median_drawdown_pp": 0.7046924293938384,
+              "mean_adverse_pp": 0.2765634626525959,
+              "worst_adverse_pp": 0.4818830719297895,
+              "median_drawdown_pp": 0.7047033299319827,
               "worst_drawdown_pp": 0.7347502929398564,
-              "mean_favourable_pp": 0.42813677925760407
+              "mean_favourable_pp": 0.4281398672793868,
+              "mean_underwater_fraction": 0.2625,
+              "longest_underwater_observed_sessions": 8,
+              "ever_adverse_marks": 2,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2649,7 +3645,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -2659,7 +3659,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -2669,7 +3673,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -2679,7 +3687,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -2689,7 +3701,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -2699,7 +3715,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -2709,7 +3729,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -2719,7 +3743,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -2729,7 +3757,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -2739,7 +3771,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -2749,13 +3785,17 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
         "SHY/1H": {
-          "frozen_periods": 37,
-          "paths": 37,
+          "frozen_periods": 38,
+          "paths": 38,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -2766,17 +3806,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
-              "available_with_path": 37,
+              "available_with_path": 38,
               "active_with_path": 8,
               "active_total": 8,
-              "mean_adverse_pp": 0.14120021973259567,
+              "mean_adverse_pp": 0.141205263930691,
               "worst_adverse_pp": 0.5271153790594396,
-              "median_drawdown_pp": 0.16152623732583749,
+              "median_drawdown_pp": 0.16154005145703199,
               "worst_drawdown_pp": 0.5271153790594396,
-              "mean_favourable_pp": 0.0808375422571006
+              "mean_favourable_pp": 0.08083139517942456,
+              "mean_underwater_fraction": 0.4583333333333333,
+              "longest_underwater_observed_sessions": 6,
+              "ever_adverse_marks": 5,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2786,7 +3834,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -2796,7 +3848,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -2806,7 +3862,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -2816,7 +3876,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -2826,7 +3890,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -2836,7 +3904,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -2846,7 +3918,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -2856,7 +3932,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -2866,7 +3946,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -2876,7 +3960,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -2886,7 +3974,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -2903,17 +3995,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 8.372330125404792,
-              "worst_adverse_pp": 12.582992180137431,
-              "median_drawdown_pp": 15.207076227500494,
-              "worst_drawdown_pp": 18.92709509158479,
-              "mean_favourable_pp": 19.000621687348165
+              "mean_adverse_pp": 8.372326236590698,
+              "worst_adverse_pp": 12.582984402509245,
+              "median_drawdown_pp": 15.207072299946335,
+              "worst_drawdown_pp": 18.927095082451963,
+              "mean_favourable_pp": 19.000629494583578,
+              "mean_underwater_fraction": 0.30227272727272725,
+              "longest_underwater_observed_sessions": 5,
+              "ever_adverse_marks": 2,
+              "recovered_positive_marks": 1
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2923,7 +4023,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -2933,7 +4037,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -2943,7 +4051,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -2953,7 +4065,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -2963,7 +4079,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -2973,7 +4093,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -2983,7 +4107,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -2993,7 +4121,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -3003,7 +4135,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -3013,7 +4149,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -3023,13 +4163,17 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
         "SLV/1H": {
-          "frozen_periods": 37,
-          "paths": 37,
+          "frozen_periods": 38,
+          "paths": 38,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -3040,17 +4184,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
-              "available_with_path": 37,
+              "available_with_path": 38,
               "active_with_path": 7,
               "active_total": 7,
-              "mean_adverse_pp": 6.064162049729077,
-              "worst_adverse_pp": 11.302320128072129,
-              "median_drawdown_pp": 7.286169276763388,
-              "worst_drawdown_pp": 11.302320128072129,
-              "mean_favourable_pp": 7.111682040385137
+              "mean_adverse_pp": 6.064163123531005,
+              "worst_adverse_pp": 11.302312228772404,
+              "median_drawdown_pp": 7.286153647656468,
+              "worst_drawdown_pp": 11.302312228772404,
+              "mean_favourable_pp": 7.11168426069605,
+              "mean_underwater_fraction": 0.6190476190476191,
+              "longest_underwater_observed_sessions": 6,
+              "ever_adverse_marks": 7,
+              "recovered_positive_marks": 3
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -3060,7 +4212,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -3070,7 +4226,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -3080,7 +4240,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -3090,7 +4254,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -3100,7 +4268,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -3110,7 +4282,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -3120,7 +4296,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -3130,7 +4310,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -3140,7 +4324,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -3150,7 +4338,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -3160,7 +4352,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -3177,17 +4373,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
-              "active_with_path": 5,
-              "active_total": 5,
-              "mean_adverse_pp": 2.4840655491271635,
-              "worst_adverse_pp": 4.132172612237861,
-              "median_drawdown_pp": 4.626672289347433,
-              "worst_drawdown_pp": 7.8677865100332145,
-              "mean_favourable_pp": 2.7608653122789573
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -3197,7 +4401,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -3207,7 +4415,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -3217,7 +4429,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -3227,7 +4443,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -3237,7 +4457,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -3247,7 +4471,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -3257,7 +4485,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -3267,7 +4499,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -3277,7 +4513,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -3287,7 +4527,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -3297,7 +4541,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         },
@@ -3314,17 +4562,25 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M01_raw_percentile": {
               "available_with_path": 38,
-              "active_with_path": 14,
-              "active_total": 14,
-              "mean_adverse_pp": 0.8484323806475664,
-              "worst_adverse_pp": 2.9776625244630317,
-              "median_drawdown_pp": 1.0653814826244057,
-              "worst_drawdown_pp": 3.0582916043629838,
-              "mean_favourable_pp": 1.3267669170538843
+              "active_with_path": 12,
+              "active_total": 12,
+              "mean_adverse_pp": 1.5560315429773217,
+              "worst_adverse_pp": 4.035742480481597,
+              "median_drawdown_pp": 1.6667948691081957,
+              "worst_drawdown_pp": 4.035742480481597,
+              "mean_favourable_pp": 0.5153235266086695,
+              "mean_underwater_fraction": 0.5583333333333333,
+              "longest_underwater_observed_sessions": 6,
+              "ever_adverse_marks": 10,
+              "recovered_positive_marks": 4
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -3334,7 +4590,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M03_zscore": {
               "available_with_path": 0,
@@ -3344,7 +4604,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M04_robust_zscore": {
               "available_with_path": 0,
@@ -3354,7 +4618,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M05_ewma_zscore": {
               "available_with_path": 0,
@@ -3364,7 +4632,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M06_acceleration": {
               "available_with_path": 0,
@@ -3374,7 +4646,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M07_persistence": {
               "available_with_path": 0,
@@ -3384,7 +4660,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M08_cot_anomaly": {
               "available_with_path": 0,
@@ -3394,7 +4674,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M09_cross_asset": {
               "available_with_path": 0,
@@ -3404,7 +4688,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M10_regime": {
               "available_with_path": 0,
@@ -3414,7 +4702,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M12_ensemble": {
               "available_with_path": 0,
@@ -3424,7 +4716,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             },
             "M11_cost_proxy": {
               "available_with_path": 0,
@@ -3434,7 +4730,11 @@
               "worst_adverse_pp": null,
               "median_drawdown_pp": null,
               "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "mean_favourable_pp": null,
+              "mean_underwater_fraction": null,
+              "longest_underwater_observed_sessions": null,
+              "ever_adverse_marks": 0,
+              "recovered_positive_marks": 0
             }
           }
         }
@@ -3443,7 +4743,7 @@
     }
   },
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-08T02:58:17.639948+00:00",
+  "evaluated_at": "2026-12-08T07:41:57.720920+00:00",
   "source": "ETFIQ (etfiq.com)",
   "price_errors": {},
   "coverage": [
@@ -3453,24 +4753,24 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/spy.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "5855204f40a377f1488fd442109cd7aa7bea8d74dc3fa759034a4136e1adc297",
+        "source_digest": "d359411ddaf19ab2b21849f8a564c74116ef88f1df17c70cf6997623441dab15",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
       },
       "error": null,
       "model_coverage": {
-        "1H": 2,
-        "1A": 2,
-        "3A": 2,
-        "1Y": 1
+        "1H": 3,
+        "1A": 3,
+        "3A": 3,
+        "1Y": 2
       }
     },
     {
@@ -3486,24 +4786,24 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/dia.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "a068460d3be2a49af64a42604329a22e628af56e54a7823f44680a7c89df6a5a",
+        "source_digest": "bd3028df540e0393d4167264713ead8cb5756366302efc3e6cfd740c31a19577",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
       },
       "error": null,
       "model_coverage": {
-        "1H": 2,
-        "1A": 2,
-        "3A": 2,
-        "1Y": 1
+        "1H": 3,
+        "1A": 3,
+        "3A": 3,
+        "1Y": 2
       }
     },
     {
@@ -3519,7 +4819,7 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "8014eab309744d6e0cc61a19c41492dcd15f9e5e08102d595f4361d65d6846e8",
+        "source_digest": "20615f9078c6857132eaacb8204a8f6a71c4ed8400ecdd6802723a103e4d507b",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3545,7 +4845,7 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "5e02ae3c7b83dfadee2c23c9a277e829ce1d0818c78122ee931a240d3c7e5578",
+        "source_digest": "b1f3b3756f1b2502b109e9854a4712f9a765b714499e80f64c1add28be2db86d",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3571,7 +4871,7 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "7b35413c4fbb772832a9da264185c2c6ca00e571d9dfc075349f128ce4dcef38",
+        "source_digest": "4bf2056a8bc7977ee8965e846b6122b7c479c5e8222ecf6207476451bdac41a0",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3597,7 +4897,7 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "ec9a42b7f6cf693bb053855f962a0a9a03f18cf31c336aa676f26fd8e106a6a6",
+        "source_digest": "fd940135dffea40e96cf88c502e31afeef677d858084a63d764a010fca893746",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3623,7 +4923,7 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "d21aa6aa9d321b2eedd8587edecf52a0f1bb32a2a429b4a9c8ad2a16b95470e8",
+        "source_digest": "6f557a45a81412fcc4e732695ca37ac4f3f6927c3241e40cb913cfdb4cbce94b",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3656,7 +4956,7 @@
         "skipped_count": 2,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "05bf67f42cfceb55169ddd16b41e9832930478268b120f1ca4b65bee351ca6b7",
+        "source_digest": "5ac6e1baa3e9e913b90d9dd657e94276aae358c312226a95e064691f273d3cae",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3682,7 +4982,7 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "db6162289b63d32ccb352b4a428f9686926d1f32176821cb35af48d2f95ac451",
+        "source_digest": "e44d8b3eab5710a022df9679957b16a155e5d0c31e0822c47055d3641c01e237",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3708,7 +5008,7 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "ba530bfa13b4155937d30000140beee89e2fdda5b156cd50507254b5195b6254",
+        "source_digest": "17cd8ca0519e139eee1435c8109332a94bff2cb61a20b9f2b897c5bf874cf663",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -5906,26 +7206,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 14,
-          "hit_rate": 0.7142857142857143,
+          "active": 12,
+          "hit_rate": 0.3333333333333333,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": 0.09274943008882235,
-              "positive": 10,
-              "lower95_pp": -0.29244938555854494
+              "mean_pp": -0.22111674035125528,
+              "positive": 4,
+              "lower95_pp": -0.5306469541098267
             },
             "0.3": {
               "n": 38,
-              "mean_pp": 0.01906521956250657,
-              "positive": 10,
-              "lower95_pp": -0.3642253741666182
+              "mean_pp": -0.28427463508809736,
+              "positive": 3,
+              "lower95_pp": -0.6051944192735593
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.05461899096380923,
-              "positive": 9,
-              "lower95_pp": -0.4385173716588589
+              "mean_pp": -0.3474325298249395,
+              "positive": 3,
+              "lower95_pp": -0.6820438652143941
             }
           }
         },
@@ -6129,26 +7429,26 @@
         },
         "M01_raw_percentile": {
           "available": 38,
-          "active": 13,
-          "hit_rate": 0.38461538461538464,
+          "active": 11,
+          "hit_rate": 0.2727272727272727,
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": 0.029615917828719272,
-              "positive": 5,
-              "lower95_pp": -0.2380047095063327
+              "mean_pp": -0.034978710129657524,
+              "positive": 3,
+              "lower95_pp": -0.19593958304357037
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.038805134802859666,
-              "positive": 5,
-              "lower95_pp": -0.30666020421901724
+              "mean_pp": -0.0928734469717628,
+              "positive": 3,
+              "lower95_pp": -0.2595911132721371
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.10722618743443861,
-              "positive": 5,
-              "lower95_pp": -0.3787797511270095
+              "mean_pp": -0.15076818381386806,
+              "positive": 3,
+              "lower95_pp": -0.32793916985104654
             }
           }
         },
@@ -6332,7 +7632,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "IWM/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -6351,27 +7651,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
+          "available": 38,
           "active": 9,
           "hit_rate": 0.2222222222222222,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": -0.27450504056708536,
+              "n": 38,
+              "mean_pp": -0.2672832914227094,
               "positive": 2,
-              "lower95_pp": -0.632978212854682
+              "lower95_pp": -0.6164831397237813
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": -0.323153689215734,
+              "n": 38,
+              "mean_pp": -0.31465171247534096,
               "positive": 2,
-              "lower95_pp": -0.694846740293507
+              "lower95_pp": -0.6768155190464661
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": -0.37180233786438266,
+              "n": 38,
+              "mean_pp": -0.3620201335279725,
               "positive": 2,
-              "lower95_pp": -0.7582992579993411
+              "lower95_pp": -0.7386977584022465
             }
           }
         },
@@ -6555,7 +7855,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "SHY/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -6574,27 +7874,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
+          "available": 38,
           "active": 8,
           "hit_rate": 0.125,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": -0.04313835359009284,
+              "n": 38,
+              "mean_pp": -0.042003125847119654,
               "positive": 1,
-              "lower95_pp": -0.08261070428450798
+              "lower95_pp": -0.08048691910758492
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": -0.08638159683333609,
+              "n": 38,
+              "mean_pp": -0.0841083890050144,
               "positive": 0,
-              "lower95_pp": -0.14741139078146281
+              "lower95_pp": -0.14367718846522542
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": -0.12962484007657932,
+              "n": 38,
+              "mean_pp": -0.12621365216290914,
               "positive": 0,
-              "lower95_pp": -0.21528652325237319
+              "lower95_pp": -0.20985817954913932
             }
           }
         },
@@ -6778,7 +8078,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "GLD/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -6797,27 +8097,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
+          "available": 38,
           "active": 7,
           "hit_rate": 0.42857142857142855,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": -0.3275536890584444,
+              "n": 38,
+              "mean_pp": -0.3189346698030413,
               "positive": 3,
-              "lower95_pp": -0.9517258112576443
+              "lower95_pp": -0.9266952307951166
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": -0.3653915268962823,
+              "n": 38,
+              "mean_pp": -0.3557767750661992,
               "positive": 3,
-              "lower95_pp": -0.9990964359363784
+              "lower95_pp": -0.9728688636072206
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": -0.40322936473412013,
+              "n": 38,
+              "mean_pp": -0.3926188803293571,
               "positive": 3,
-              "lower95_pp": -1.0473431088996914
+              "lower95_pp": -1.019899214137701
             }
           }
         },
@@ -7001,7 +8301,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "SLV/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -7020,27 +8320,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
+          "available": 38,
           "active": 7,
           "hit_rate": 0.42857142857142855,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": 0.5488656213373377,
+              "n": 38,
+              "mean_pp": 0.5344224070842086,
               "positive": 3,
-              "lower95_pp": -1.1837342633437984
+              "lower95_pp": -1.1522047565271896
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": 0.5110277834994998,
+              "n": 38,
+              "mean_pp": 0.49758030182105073,
               "positive": 3,
-              "lower95_pp": -1.2162710992069043
+              "lower95_pp": -1.1838562440001803
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": 0.47318994566166206,
+              "n": 38,
+              "mean_pp": 0.4607381965578929,
               "positive": 3,
-              "lower95_pp": -1.2491718136883043
+              "lower95_pp": -1.2158639480831381
             }
           }
         },
@@ -7224,7 +8524,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "IBIT/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -7243,27 +8543,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
-          "active": 11,
-          "hit_rate": 0.45454545454545453,
+          "available": 38,
+          "active": 12,
+          "hit_rate": 0.5,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": 0.26460886851028365,
-              "positive": 5,
-              "lower95_pp": -0.6089706041249846
+              "n": 38,
+              "mean_pp": 0.7552520847693361,
+              "positive": 6,
+              "lower95_pp": -0.5284019118685622
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": 0.2051494090508242,
-              "positive": 5,
-              "lower95_pp": -0.6643884099524515
+              "n": 38,
+              "mean_pp": 0.6920941900324941,
+              "positive": 6,
+              "lower95_pp": -0.5835248044075244
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": 0.14568994959136472,
-              "positive": 5,
-              "lower95_pp": -0.7208170599493872
+              "n": 38,
+              "mean_pp": 0.628936295295652,
+              "positive": 6,
+              "lower95_pp": -0.6393045091674171
             }
           }
         },
@@ -7447,7 +8747,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "ETHA/1H": {
-      "independent_periods": 37,
+      "independent_periods": 38,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -7466,27 +8766,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 37,
+          "available": 38,
           "active": 11,
           "hit_rate": 0.5454545454545454,
           "cost_stress": {
             "0.1": {
-              "n": 37,
-              "mean_pp": -0.1835681255122458,
+              "n": 38,
+              "mean_pp": -0.17873758898523956,
               "positive": 6,
-              "lower95_pp": -1.2895003578626991
+              "lower95_pp": -1.2552160027195136
             },
             "0.3": {
-              "n": 37,
-              "mean_pp": -0.24302758497170532,
+              "n": 38,
+              "mean_pp": -0.2366323258273449,
               "positive": 6,
-              "lower95_pp": -1.351848517145234
+              "lower95_pp": -1.3159535455757436
             },
             "0.5": {
-              "n": 37,
-              "mean_pp": -0.3024870444311648,
+              "n": 38,
+              "mean_pp": -0.29452706266945017,
               "positive": 6,
-              "lower95_pp": -1.4149910093408233
+              "lower95_pp": -1.3774726827038974
             }
           }
         },
@@ -7690,26 +8990,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 5,
-          "hit_rate": 0.4,
+          "active": 0,
+          "hit_rate": null,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.004275559871299235,
-              "positive": 2,
-              "lower95_pp": -1.2057243374068793
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.1623911067953674,
-              "positive": 2,
-              "lower95_pp": -1.3740631729833657
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.3290577734620341,
-              "positive": 2,
-              "lower95_pp": -1.5459125427078433
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             }
           }
         },
@@ -7913,26 +9213,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 2,
-          "hit_rate": 0.5,
+          "active": 3,
+          "hit_rate": 0.6666666666666666,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -0.4149925326645968,
-              "positive": 1,
-              "lower95_pp": -1.2697032137567001
+              "mean_pp": 0.9040513101449433,
+              "positive": 2,
+              "lower95_pp": -1.804967033522832
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.48165919933126344,
-              "positive": 0,
-              "lower95_pp": -1.3885140625094174
+              "mean_pp": 0.8040513101449434,
+              "positive": 2,
+              "lower95_pp": -1.8806355330094653
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.5483258659979301,
-              "positive": 0,
-              "lower95_pp": -1.5116016103147025
+              "mean_pp": 0.7040513101449433,
+              "positive": 2,
+              "lower95_pp": -1.9589681988493624
             }
           }
         },
@@ -8141,21 +9441,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 1.4764787195252964,
+              "mean_pp": 1.4764856486100322,
               "positive": 2,
-              "lower95_pp": -0.9359613688261854
+              "lower95_pp": -0.9359592465692872
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 1.4098120528586295,
+              "mean_pp": 1.4098189819433653,
               "positive": 2,
-              "lower95_pp": -0.9405470380861787
+              "lower95_pp": -0.9405447407835061
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 1.3431453861919629,
+              "mean_pp": 1.3431523152766986,
               "positive": 2,
-              "lower95_pp": -0.9464326437320498
+              "lower95_pp": -0.9464301593606537
             }
           }
         },
@@ -8364,21 +9664,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -0.12551855004541143,
+              "mean_pp": -0.12552115421753196,
               "positive": 0,
-              "lower95_pp": -0.3126154948829067
+              "lower95_pp": -0.31262297931170563
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.1921852167120781,
+              "mean_pp": -0.19218782088419864,
               "positive": 0,
-              "lower95_pp": -0.45209229211443547
+              "lower95_pp": -0.4520994358361389
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.25885188337874476,
+              "mean_pp": -0.2588544875508653,
               "positive": 0,
-              "lower95_pp": -0.5961308942037749
+              "lower95_pp": -0.5961377875265723
             }
           }
         },
@@ -8587,21 +9887,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.1825380662898705,
+              "mean_pp": 0.18253936256123482,
               "positive": 1,
-              "lower95_pp": -0.1752365436382757
+              "lower95_pp": -0.17523778805878543
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.14920473295653716,
+              "mean_pp": 0.1492060292279015,
               "positive": 1,
-              "lower95_pp": -0.14323654363827568
+              "lower95_pp": -0.14323778805878545
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.11587139962320385,
+              "mean_pp": 0.11587269589456817,
               "positive": 1,
-              "lower95_pp": -0.11123654363827566
+              "lower95_pp": -0.11123778805878551
             }
           }
         },
@@ -8810,21 +10110,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 3.1456913805185893,
+              "mean_pp": 3.1456939844525316,
               "positive": 1,
-              "lower95_pp": -8.708334819227279
+              "lower95_pp": -8.70833329344896
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 3.0790247138519224,
+              "mean_pp": 3.0790273177858647,
               "positive": 1,
-              "lower95_pp": -8.748073858000403
+              "lower95_pp": -8.74807231212233
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 3.012358047185256,
+              "mean_pp": 3.0123606511191983,
               "positive": 1,
-              "lower95_pp": -8.788330201157859
+              "lower95_pp": -8.788328635042804
             }
           }
         },
@@ -9473,7 +10773,7 @@
   },
   "native_errors": {
     "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
-    "WTI_USL_PAIR": "ValueError: USL stale or unfinished session"
+    "WTI_USL_PAIR": "ValueError: USL dated pair unavailable"
   },
   "native_substatus": {
     "BTC": {

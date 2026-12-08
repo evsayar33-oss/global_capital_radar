@@ -1,14 +1,14 @@
 # ETFIQ independent research / native evidence
 
-2026-12-08T02:58:17.639948+00:00
+2026-12-08T07:41:57.720920+00:00
 
 Separate ETFIQ source history; no production override, no mixing with ETFdb. Current vintage replay is exploratory.
 
 |Fund|Status|Daily samples|From|To|
 |---|---|---:|---|---|
-|SPY|OBSERVED|400|2025-05-02|2026-12-03|
+|SPY|OBSERVED|400|2025-05-05|2026-12-04|
 |QQQ|UNAVAILABLE|—|—|—|
-|DIA|OBSERVED|400|2025-05-02|2026-12-03|
+|DIA|OBSERVED|400|2025-05-05|2026-12-04|
 |IWM|OBSERVED|400|2025-05-05|2026-12-04|
 |SGOV|OBSERVED|400|2025-05-05|2026-12-04|
 |SHY|OBSERVED|400|2025-05-05|2026-12-04|
@@ -42,17 +42,17 @@ Separate ETFIQ source history; no production override, no mixing with ETFdb. Cur
 |DIA/1A|6|0|
 |DIA/1H|38|1|
 |ETHA/1A|6|0|
-|ETHA/1H|37|1|
+|ETHA/1H|38|1|
 |GLD/1A|6|0|
-|GLD/1H|37|1|
+|GLD/1H|38|1|
 |IBIT/1A|6|0|
-|IBIT/1H|37|1|
+|IBIT/1H|38|1|
 |IWM/1A|6|0|
-|IWM/1H|37|1|
+|IWM/1H|38|1|
 |QQQ/1H|0|1|
 |SHY/1A|6|0|
-|SHY/1H|37|1|
+|SHY/1H|38|1|
 |SLV/1A|6|0|
-|SLV/1H|37|1|
+|SLV/1H|38|1|
 |SPY/1A|6|0|
 |SPY/1H|38|1|

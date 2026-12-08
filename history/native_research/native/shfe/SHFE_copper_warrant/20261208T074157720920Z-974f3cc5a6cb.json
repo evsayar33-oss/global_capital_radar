@@ -1,0 +1,15 @@
+{
+  "status": "OBSERVED",
+  "source": "SHFE",
+  "source_date": "2026-12-08",
+  "units": "metric tonnes",
+  "on_warrant_tonnes": 1872,
+  "change_tonnes": -248,
+  "regions": 4,
+  "scope": "SHFE copper warrants only; not COMEX inventories",
+  "source_sha256": "6b066525daf4b127e2ff17a77f1345bdcbb3c06864787ad282a5598ac25a173a",
+  "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261208&query_params=dailystock",
+  "transport": "RENDERED_HTTP_200",
+  "first_seen_at": "2026-12-08T07:41:57.720920+00:00",
+  "source_digest": "90e6f9c94d78eb1b94b2455fb36f92cc13513a828c23d1a3bee244e717837772"
+}

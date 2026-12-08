@@ -1,0 +1,20 @@
+{
+  "status": "OBSERVED_AUCTION_CONTEXT",
+  "source": "US TreasuryDirect",
+  "source_url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?type=Bill&term=13-Week&format=json",
+  "source_sha256": "e6dc11f3699ff972202cafbb9377dfa8697fb87eb746e26a0e4e509dd566963d",
+  "source_date": "2026-12-07",
+  "auction_date": "2026-12-07",
+  "cusip": "912797WK9",
+  "issue_date": "2026-12-10",
+  "maturity_date": "2027-03-11",
+  "high_discount_rate_pct": 4.255,
+  "bid_to_cover_ratio": 2.61,
+  "implied_final_settlement_index": 95.745,
+  "actual_tbf3_settlement_verified": false,
+  "cot_verified": false,
+  "role": "CASH_AUCTION_CONTEXT_NOT_FUTURES_POSITION_OR_QUOTE",
+  "production_proxy_allowed": false,
+  "first_seen_at": "2026-12-08T07:41:57.720920+00:00",
+  "source_digest": "736c8d296a195b82648df05f5fba73f1680fdabd800c8158a220a32da52c7d1e"
+}
