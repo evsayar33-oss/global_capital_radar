@@ -23,7 +23,12 @@ class RelativePath(unittest.TestCase):
         r=study(t,{"GLD":self.asset,"SGOV":self.cash})
         self.assertEqual(t,orig)
         self.assertEqual(r["tracks"]["GLD/1H"]["paths"],1)
-        self.assertAlmostEqual(r["tracks"]["GLD/1H"]["methods"][BASE]["worst_drawdown_pp"],20.)
+        m=r["tracks"]["GLD/1H"]["methods"][BASE]
+        self.assertAlmostEqual(m["worst_drawdown_pp"],20.)
+        self.assertEqual(m["mean_underwater_fraction"],.5)
+        self.assertEqual(m["longest_underwater_observed_sessions"],1)
+        self.assertEqual(m["recovered_positive_marks"],1)
+        self.assertEqual(excursions([0,-1,-2,3],BUY)["longest_underwater_sessions"],2)
 
     def test_missing_and_revisions_are_unknown(self):
         b=dict(self.asset);del b[self.dates[1]]
