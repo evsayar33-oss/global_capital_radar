@@ -192,12 +192,12 @@ def choose(candidates):
     # Prefer the most recent observed source; at the same date prefer a
     # complete source-native history, then exact published issuer creation.
     # The non-selected observations are retained for comparison, not merged.
-    order={"ETFIQ_HISTORY":1,"ETFIQ_DAILY":0,"USCF_CREATION":2,"PWD_DAILY_ROUNDED":-1,"FARSIDE_DAILY":0,"ISHARES_HISTORY":3,"SPDR_GOLD_HISTORY":3}
+    order={"ETFIQ_HISTORY":1,"ETFIQ_DAILY":0,"USCF_CREATION":2,"PWD_DAILY_ROUNDED":-1,"FARSIDE_DAILY":0,"ISHARES_HISTORY":3,"SPDR_GOLD_HISTORY":3,"STATE_STREET_HISTORY":3}
     candidates=[c for c in candidates if c.get("status")=="OBSERVED" and not c.get("stale")]
     return max(candidates,key=lambda x:(x["flow_asof"],x["daily_count"]>=5,
                                        order[x["provider"]])) if candidates else None
 
-def collect(root,assets,today,calendar,reader,now):
+def collect(root,assets,today,calendar,reader,now,*,state_street_reader=None):
     symbols={a["symbol"] for a in assets}
     if not calendar or not 0<=(today-max(calendar)).days<=5:
         return dict(status="UNAVAILABLE",reason="US session calendar missing/stale",assets={})
@@ -218,6 +218,9 @@ def collect(root,assets,today,calendar,reader,now):
         if sym=="GLD":
             from gold_flow_history import collect as gold_collect
             attempt("SPDR_GOLD_HISTORY",lambda:gold_collect(today,calendar))
+        from state_street_flow_history import FUNDS as STATE_STREET_FUNDS, collect as state_street_collect
+        if sym in STATE_STREET_FUNDS and state_street_reader is not None:
+            attempt("STATE_STREET_HISTORY",lambda:state_street_collect(sym,today,calendar,state_street_reader))
         enrich_matching_daily(candidates)
         if not choose(candidates) or missing_horizons(candidates):
             from public_flow_source import collect as public_collect
@@ -263,7 +266,8 @@ def session_calendar(today,now):
 def live(root,assets,today,reader,now):
     try:
         calendar=session_calendar(today,now)
-        report=collect(root,assets,today,calendar,reader,now)
+        from state_street_flow_history import download
+        report=collect(root,assets,today,calendar,reader,now,state_street_reader=download)
         report["calendar_source"]="exchange_calendars XNYS"
         return report
     except Exception as exc:
