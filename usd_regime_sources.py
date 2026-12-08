@@ -26,6 +26,11 @@ SEC_CIRCLE='https://data.sec.gov/submissions/CIK0001876042.json'
 SEC_FUND='https://data.sec.gov/submissions/CIK0000844779.json'
 SEC_NMFP_INDEX='https://www.sec.gov/data-research/sec-markets-data/dera-form-n-mfp-data-sets'
 CIRCLE_SEED='https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm'
+# Issuer's Investor Relations filing page (FilingId=19901387) publishes the
+# identical 10-Q as a public PDF, independently of SEC archive transport.
+CIRCLE_IR_DETAIL='https://investor.circle.com/financials/sec-filings/sec-filings-details/default.aspx?FilingId=19901387'
+CIRCLE_IR_PDF='https://d18rn0p25nwr6d.cloudfront.net/CIK-0001876042/b3ce97a8-6be6-4a55-bf46-b670adcb57f1.pdf'
+CIRCLE_IR_PUBLISHED='2026-11-04'
 FUND_SEEDS=[SEC+'844779/000119312526451092/primary_doc.xml',SEC+'844779/000119312526416631/primary_doc.xml']
 # series -> period cadence, as-of max age (days), source unit
 FRED={
@@ -378,6 +383,46 @@ def sec_filings(url,cik,forms,r):
             acc=obj['accessionNumber'][i].replace('-','');doc=obj['primaryDocument'][i].split('/')[-1];out.append((SEC+str(cik)+'/'+acc+'/'+doc,obj['filingDate'][i],obj['reportDate'][i]))
     return out
 
+def circle_ir_table(text,now):
+    """Extract one report-period fair-value column from the issuer's 10-Q."""
+    cover=text.split("\f",1)[0]
+    if not re.search(r'FORM\s+10-Q',cover,re.I) or not re.search(r'CIRCLE INTERNET GROUP, INC\.',cover,re.I):
+        raise ValueError('Circle IR report identity')
+    m=re.search(r'For the quarterly period ended\s+([A-Za-z]+ \d{1,2},\s+20\d\d)',cover,re.I)
+    if not m:raise ValueError('Circle IR report period')
+    d=english_date(m.group(1))
+    if d!=month_end(d) or d.month not in (3,6,9,12) or d>now.date():
+        raise ValueError('Circle IR invalid report period')
+    # Bind the exact heading, units, dates and three fair-value rows to one
+    # section. A prior-period column or a yield must never become USD amounts.
+    matches=[]
+    for section in re.split(r'(?im)^\s*Composition of USDC Reserves\s*$',text)[1:]:
+        block=section[:9000]
+        header=re.search(r'(?im)^\s*\(in millions, except percentages\)\s+([A-Za-z]+ \d{1,2}, \d{4})[^\n]*\n\s*Asset Class\s+Fair Value\s+Average Yield\s+Average Yield\s+Fair Value\s+Average Yield\s+Average Yield\s*$',block)
+        if not header or english_date(header.group(1))!=d:continue
+        rows=block[header.end():].splitlines()
+        values=[]
+        for label in ('Cash',r'U\.S\. Treasury securities','Circle Reserve Fund'):
+            hits=[re.match(r'^\s*'+label+r'\s+\$\s*([\d,]+|—|–)\s+',line) for line in rows[:8]]
+            hits=[h for h in hits if h]
+            if len(hits)!=1:break
+            values.append(0.0 if hits[0].group(1) in ('—','–') else number(hits[0].group(1))*1e6)
+        if len(values)==3 and min(values)>=0 and values[2]>0:matches.append(values)
+    if len(matches)!=1:raise ValueError('Circle IR reserve table missing or ambiguous')
+    cash,treasury,mmf=matches[0]
+    return d,dict(cash_usd=cash,direct_treasury_usd=treasury,mmf_usd=mmf,
+                  basis='issuer-published SEC 10-Q reserve asset class fair value, USD millions')
+
+def circle_ir_pdf(raw,now,url=CIRCLE_IR_PDF,published=CIRCLE_IR_PUBLISHED):
+    if not raw.startswith(b'%PDF-') or not shutil.which('pdftotext'):
+        raise ValueError('Circle IR PDF transport or parser unavailable')
+    text=subprocess.run(['pdftotext','-layout','-','-'],input=raw,stdout=subprocess.PIPE,
+                        stderr=subprocess.PIPE,timeout=12,check=True).stdout.decode()
+    d,values=circle_ir_table(text,now)
+    if published and day(published)<d:raise ValueError('Circle IR publication predates quarter')
+    row=receipt('circle',url,d,values,raw,now,160,published,'ISSUER_PUBLISHED_SEC_10Q')
+    return {**row,'issuer_publication_url':CIRCLE_IR_DETAIL}
+
 def circle(now,r):
     candidates=[]
     try:candidates=sec_filings(SEC_CIRCLE,1876042,('10-Q','10-K'),r)[:2]
@@ -398,7 +443,10 @@ def circle(now,r):
         except HTTPError as e:
             if e.code in (403,429):break
         except Exception:continue
-    if not out:raise ValueError('Circle SEC reserve table not parsed')
+    if not out:
+        # An independently published, public issuer copy is not a bypass of
+        # an SEC restriction. Its own hash and period are retained.
+        return circle_ir_pdf(r(CIRCLE_IR_PDF),now)
     return max(out,key=lambda x:x['period_end'])
 
 def strip_namespace(root):

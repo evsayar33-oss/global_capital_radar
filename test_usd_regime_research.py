@@ -114,6 +114,42 @@ class Tests(unittest.TestCase):
  def test_missing_no_synthetic(self):
   a=u.assemble(T,{}, {},{'tether':'HTTPError'});self.assertFalse(a['features']);self.assertEqual(a['status'],'PARTIAL');self.assertIsNone(a['unresolved']['cross_currency_basis']);self.assertEqual(u.evaluate([a])['pending_tracks'],0)
 
+class CirclePublisherTests(unittest.TestCase):
+ def text(self):
+  return """FORM 10-Q
+For the quarterly period ended September 30, 2026
+CIRCLE INTERNET GROUP, INC.
+\f
+Composition of USDC Reserves
+Report table:
+(in millions, except percentages) September 30, 2026 September 30, 2025
+Asset Class Fair Value Average Yield Average Yield Fair Value Average Yield Average Yield
+Cash $ 9,732 3.05 % 3.05 % $ 9,649 3.54 % 3.49 %
+U.S. Treasury securities $ 1,758 3.76 % 3.76 % $ — — % — %
+Circle Reserve Fund $ 62,467 3.62 % 3.59 % $ 64,165 4.24 % 4.25 %
+"""
+ def test_report_period_and_primary_column(self):
+  d,v=s.circle_ir_table(self.text(),T)
+  self.assertEqual(d,date(2026,9,30))
+  self.assertEqual([v[k] for k in ('cash_usd','direct_treasury_usd','mmf_usd')],[9732e6,1758e6,62467e6])
+  with self.assertRaises(ValueError):s.circle_ir_table(self.text().replace('September 30, 2026','September 30, 2025',1),T)
+  with self.assertRaises(ValueError):s.circle_ir_table(self.text().replace('(in millions, except percentages)','(in thousands, except percentages)'),T)
+  with self.assertRaises(ValueError):s.circle_ir_table(self.text().replace('CIRCLE INTERNET GROUP, INC.','OTHER INC.'),T)
+ def test_actual_403_uses_public_issuer_pdf(self):
+  from urllib.error import HTTPError
+  def read(url):
+   if url==s.CIRCLE_IR_PDF:return b'%PDF-fake-test-content'
+   raise HTTPError(url,403,'blocked',None,None)
+  from types import SimpleNamespace
+  with patch.object(s.shutil,'which',return_value='pdftotext'),patch.object(s.subprocess,'run',return_value=SimpleNamespace(stdout=self.text().encode())):
+   x=s.circle(T,read)
+  self.assertEqual(x['source_type'],'ISSUER_PUBLISHED_SEC_10Q')
+  self.assertEqual(x['published_at'],'2026-11-04')
+  self.assertEqual(x['source_sha256'],s.sha(b'%PDF-fake-test-content'))
+  self.assertEqual(x['values']['direct_treasury_usd'],1758e6)
+ def test_bad_pdf_fails_closed(self):
+  with self.assertRaises(ValueError):s.circle_ir_pdf(b'<html>blocked</html>',T)
+
 class FundFilingTests(unittest.TestCase):
  def test_bulk_requires_reconciled_series_and_unique_holdings(self):
   acc='0001193125-26-298262'

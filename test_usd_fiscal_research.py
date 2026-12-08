@@ -57,6 +57,38 @@ class Tests(unittest.TestCase):
         self.assertEqual(x["status"],"PARTIAL");self.assertNotIn("PRIVATE",json.dumps(x))
         self.assertEqual(u.evaluate([x])["tracks"],[])
 
+class QuarterlyClockTests(unittest.TestCase):
+    def test_completed_quarter_is_not_stale_at_start_label_age(self):
+        now=datetime(2026,12,8,tzinfo=timezone.utc)
+        old=date(2026,4,1)
+        row=u.assemble(now,{"FYGFGDQ188S":{old:97.36667}}, {}, {})
+        p=row["market_values"]["FYGFGDQ188S"]
+        self.assertEqual(p["date"],"2026-04-01")
+        self.assertEqual(p["period_end"],"2026-06-30")
+        self.assertEqual(p["value"],97.36667)
+        self.assertNotIn("FYGFGDQ188S",row["missing"])
+        u.validate(row)
+
+    def test_unfinished_quarter_and_stale_history_never_pass(self):
+        key="FYGFGDQ188S"
+        rows={date(2026,4,1):97.,date(2026,10,1):99.}
+        p=u.market_point(key,rows,date(2026,12,7),200)
+        self.assertEqual(p["value"],97.)
+        self.assertIsNone(u.market_point(key,{date(2025,10,1):100.},date(2026,12,7),200))
+        self.assertEqual(u.market_point(key,rows,date(2026,12,31),200)["value"],99.)
+        with self.assertRaises(ValueError):
+            u.market_point(key,{date(2026,4,2):100.},date(2026,12,7),200)
+
+    def test_collect_rejects_future_quarter_and_preserves_native_source(self):
+        def fred(key):
+            if key == "FYGFGDQ188S":
+                return {date(2026,4,1):97.,date(2026,10,1):99.},{"source":"FRED API"}
+            raise ValueError("missing")
+        def reader(url):raise ValueError("missing")
+        row=u.collect(T,reader,fred)
+        self.assertEqual(row["market_values"]["FYGFGDQ188S"]["value"],97.)
+        self.assertEqual(row["source_receipts"]["FYGFGDQ188S"]["series_samples"],1)
+
 class H10FiscalTests(unittest.TestCase):
     def test_stale_fx_recovers_with_native_provenance(self):
         from test_macro_sources import h10_fixture

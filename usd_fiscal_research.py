@@ -88,6 +88,26 @@ def point(rows, target, tolerance=0):
 def fresh(rows, cutoff, max_age):
     return point(rows, cutoff, max_age)
 
+def quarter_end(start):
+    # FRED labels quarterly observations by the first day of the quarter.
+    # Freshness is the age of the completed quarter, not of that label.
+    if start.day != 1 or start.month not in (1, 4, 7, 10):
+        raise ValueError("invalid quarterly FRED observation label")
+    year, month = divmod(start.year * 12 + start.month - 1 + 3, 12)
+    return date(year, month + 1, 1) - timedelta(days=1)
+
+def market_point(key, rows, cutoff, max_age):
+    if key != "FYGFGDQ188S":
+        return fresh(rows, cutoff, max_age)
+    eligible = [(d, quarter_end(d), v) for d, v in rows.items()]
+    eligible = [(d, end, v) for d, end, v in eligible
+                if 0 <= (cutoff - end).days <= max_age]
+    if not eligible:
+        return None
+    d, end, v = max(eligible, key=lambda x: x[0])
+    return {"date": d.isoformat(), "period_end": end.isoformat(), "value": v,
+            "freshness_basis": "COMPLETED_QUARTER_END"}
+
 def delta(a, b, mode="difference"):
     if a is None or b is None: return None
     if mode == "percent":
@@ -133,7 +153,7 @@ def assemble(now, data, provenance, errors):
     values={}; inputs={}
     for key,age in {**FRED,**ETF,"gross_debt":7,"public_debt":7}.items():
         rows=data.get(key,{})
-        p=fresh(rows,cutoff,age)
+        p=market_point(key,rows,cutoff,age)
         if p:
             old=prior_point(rows,p,7,4) if age<=14 else None
             values[key]={**p,"baseline_7d":old}
@@ -230,6 +250,11 @@ def collect(now, reader, fred_reader, price_reader=None):
             valid={}
             for d,v in rows.items(): insert(valid,d,v,cutoff)
             if not valid: raise ValueError("no finite completed observations")
+            if name == "FYGFGDQ188S":
+                # Reject invalid labels at the source boundary. No partial
+                # quarter may enter a completed-period research snapshot.
+                valid = {d:v for d,v in valid.items() if quarter_end(d)<=cutoff}
+                if not valid: raise ValueError("no completed quarterly observations")
             if name in H10 and fresh(valid,cutoff,FRED[name]) is None:
                 raise ValueError("FRED exchange rate stale")
         except Exception as exc:
@@ -269,6 +294,10 @@ def validate(row):
     if t.utcoffset()!=timedelta(0): raise ValueError("UTC required")
     cutoff=(t.date()-timedelta(days=1)).isoformat()
     if any(v["date"]>cutoff for v in row["market_values"].values()):raise ValueError("future market date")
+    q=row["market_values"].get("FYGFGDQ188S", {})
+    if "period_end" in q and (q["period_end"] != quarter_end(date.fromisoformat(q["date"])).isoformat()
+                              or q["period_end"] > cutoff):
+        raise ValueError("invalid or future quarter end")
     if row["stablecoin_inputs"].get("current",{}).get("date","")>cutoff:raise ValueError("future supply date")
     return t
 
