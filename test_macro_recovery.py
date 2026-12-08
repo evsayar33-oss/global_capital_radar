@@ -92,7 +92,7 @@ class MacroRecoveryTests(unittest.TestCase):
 
 class CashAndStocksTests(unittest.TestCase):
     def test_spot_identity_and_five_observations(self):
-        from macro_recovery import wti_spot
+        from macro_recovery import fred_wti_spot as wti_spot
         from datetime import timedelta
         today=date(2026,12,8)
         raw="observation_date,DCOILWTICO\n"+"".join(f"{today-timedelta(days=7-i)},{60+i}\n" for i in range(6))
@@ -119,3 +119,12 @@ class CashAndStocksTests(unittest.TestCase):
         self.assertEqual(r["source_date"],"2026-12-07")
         self.assertFalse(r["actual_tbf3_settlement_verified"])
         with self.assertRaises(ValueError):tbill_cash_curve(date(2026,12,8),lambda _:raw.replace("13 WEEKS BANK DISCOUNT","13 WEEKS COUPON EQUIVALENT"))
+
+    def test_eia_direct_spot_transport_fallback(self):
+        from macro_recovery import wti_spot
+        raw="<h1>Cushing, OK WTI Spot Price FOB (Dollars per Barrel)</h1><table>"
+        raw+="<tr><td>2026 Nov-30 to Dec- 4</td>"+"".join(f"<td>{v}</td>" for v in (60,61,62,63,64))+"</tr>"
+        raw+="<tr><td>2026 Dec- 7 to Dec-11</td><td>65</td><td></td><td></td><td></td><td></td></tr></table>"
+        r=wti_spot(date(2026,12,8),lambda _:raw)
+        self.assertEqual(r["source"],"US EIA RWTCD")
+        self.assertEqual(r["change_5_observations_usd"],5)

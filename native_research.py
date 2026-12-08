@@ -26,6 +26,9 @@ ALFRED_URL="https://api.stlouisfed.org/fred/series/observations"
 CFTC_TBF3="041741"
 
 
+from daily_flow_context import features as daily_features, relative_ranks
+from usgs_copper_archive import collect as usgs_copper
+
 def digest(obj):
     return hashlib.sha256(json.dumps(obj,sort_keys=True,allow_nan=False,separators=(",",":")).encode()).hexdigest()
 
@@ -307,11 +310,13 @@ def main():
                 v["early_methods"]={"flow_position":b}
             # Primary report and native report are physically isolated.
             return dict(symbol=sym,asset=name,flow_asof=str(end),horizons=h,provenance=meta,
-                        costs=cost_context(),source_status="OBSERVED")
+                        costs=cost_context(),source_status="OBSERVED",
+                        daily_research_context=safe(lambda:daily_features(raw,days,aum,calendar,meta)))
         except Exception as exc:
             return dict(symbol=sym,asset=name,error=type(exc).__name__+": "+str(exc),source_status="UNAVAILABLE")
     with ThreadPoolExecutor(max_workers=4) as pool:
         rows=list(pool.map(fund,ASSETS))
+    relative_ranks(rows)
     replay=record(rows,previous.get("prospective",{}))
     # Separate source, immutable observations; never import primary ledger.
     report=dict(seen_at=now.isoformat(),source="ETFIQ",assets=rows,source_status="SHADOW_ONLY",
@@ -345,7 +350,8 @@ def main():
             ("WTI_USL_PAIR",lambda:usl_pair(datetime.now(timezone.utc))),
             ("WTI_SPOT",lambda:wti_spot(today,read)),
             ("US_CRUDE_STOCKS",lambda:crude_stocks(today,read)),
-            ("TBILL_CASH_CURVE",lambda:tbill_cash_curve(today,read)))}
+            ("TBILL_CASH_CURVE",lambda:tbill_cash_curve(today,read)),
+            ("COMEX_MONTHLY_USGS",lambda:usgs_copper(today,read)))}
         native={k:f.result() for k,f in futures.items()}
     for symbol in ("USO","CPER","QQQ"):
         key="issuer_"+symbol
@@ -368,7 +374,7 @@ def main():
     # Retain current detailed input, and bounded immutable daily summaries.
     atomic(folder/"native_latest.json",native)
     for key,value in native.items():
-        provider={"BTC":"okx","ETH":"okx","SHFE_copper_warrant":"shfe","COMEX_copper":"comex","TBF3":"cftc","ALFRED":"alfred","WTI":"wti","TBF3_TFF":"cftc","issuer_USO":"uscf","issuer_CPER":"uscf","issuer_QQQ":"invesco","WTI_CLOSE_PAIR":"yahoo","TBILL_AUCTION":"treasurydirect","TREASURY_REAL_YIELD":"treasury","WTI_USL_PAIR":"uscf","WTI_SPOT":"fred","US_CRUDE_STOCKS":"eia","TBILL_CASH_CURVE":"treasury"}[key]
+        provider={"BTC":"okx","ETH":"okx","SHFE_copper_warrant":"shfe","COMEX_copper":"comex","TBF3":"cftc","ALFRED":"alfred","WTI":"wti","TBF3_TFF":"cftc","issuer_USO":"uscf","issuer_CPER":"uscf","issuer_QQQ":"invesco","WTI_CLOSE_PAIR":"yahoo","TBILL_AUCTION":"treasurydirect","TREASURY_REAL_YIELD":"treasury","WTI_USL_PAIR":"uscf","WTI_SPOT":"fred","US_CRUDE_STOCKS":"eia","TBILL_CASH_CURVE":"treasury","COMEX_MONTHLY_USGS":"usgs"}[key]
         data={k:v for k,v in value.items() if k not in ("history","observations")}
         archive(folder,"native/"+provider+"/"+key,now,dict(data,first_seen_at=now.isoformat(),source_digest=digest(data)))
     compact={k:{a:b for a,b in v.items() if a not in ("history","observations")} for k,v in native.items()}
