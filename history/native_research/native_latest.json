@@ -510,12 +510,12 @@
         "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.05202935551005261,
-    "quoted_spread_bps": 0.021075015463485912,
+    "basis_pct": -0.04994962885529475,
+    "quoted_spread_bps": 0.02108750365046721,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-08T08:25:51.025000+00:00",
+    "basis_asof": "2026-12-08T08:35:02.362000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-08T08:25:50.665000+00:00",
+    "quote_asof": "2026-12-08T08:35:02.563000+00:00",
     "spread_status": "OBSERVED"
   },
   "ETH": {
@@ -1029,18 +1029,18 @@
         "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.055626247244777716,
-    "quoted_spread_bps": 0.06957368723142578,
+    "basis_pct": -0.05358199088409954,
+    "quoted_spread_bps": 0.069619702377292,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-08T08:25:50.475000+00:00",
+    "basis_asof": "2026-12-08T08:35:02.373000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-08T08:25:51.176000+00:00",
+    "quote_asof": "2026-12-08T08:35:02.274000+00:00",
     "spread_status": "OBSERVED"
   },
   "SHFE_copper_warrant": {
     "status": "UNAVAILABLE",
     "source": "SHFE",
-    "error": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>"
+    "error": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261207/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   "TBF3_TFF": {
     "status": "NO_CURRENT_COT_SERIES",
@@ -1079,7 +1079,7 @@
     "calculated_aum_usd": 1649052480.0600002,
     "source_url": "https://www.uscfinvestments.com/uso",
     "publication_intraday_verified": false,
-    "source_sha256": "5dc77090e683df49d7e4c1288263d7357ad4b6d1c3c933faa0c6229e4847be7d",
+    "source_sha256": "bbfe4bdb849af83f804cb0b89ae4ed2e29d4b4b671d5bf5c69e298336f0baf74",
     "transport": "RENDERED_HTTP_200",
     "creation_status": "UNAVAILABLE",
     "creation_error": "creation dated observation missing",
@@ -1099,7 +1099,7 @@
     "calculated_aum_usd": 487216000.0,
     "source_url": "https://www.uscfinvestments.com/cper",
     "publication_intraday_verified": false,
-    "source_sha256": "dcd64386868125cc24ad89603d8e539d9b81814ee15bdbb18ff7f5dbacd4e2d1",
+    "source_sha256": "c8a263b415cd930907d6731ffc739f5aa637a85cbc3e68c751317d3d94545097",
     "transport": "RENDERED_HTTP_200",
     "creation_status": "UNAVAILABLE",
     "creation_error": "creation dated observation missing",
@@ -1122,7 +1122,7 @@
     "flow_eligible": false,
     "source_url": "https://www.invesco.com/qqq-etf/en/about.html",
     "publication_intraday_verified": false,
-    "source_sha256": "3a824b39c5761cb218ad9172d62fce6f1a4341fdf728939bc35eae357015e4c9",
+    "source_sha256": "a1d55a0cf1b8a548bb597328a80551bde8e89257a52c82e584f76db58bfd0192",
     "transport": "RENDERED_HTTP_200",
     "adjacent_creation_estimate_usd": null
   },
@@ -2783,13 +2783,13 @@
       "contract": "CLF27.NYM",
       "delivery_month": "2027-01",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-      "source_sha256": "03812858ff826cfd0540ad916c5ac96187ce63be81f6949da4ab2c79f026e5ef"
+      "source_sha256": "7434069a82e2d25089335fb937672609e62f527cf06871026d1822fa01756443"
     },
     "next_contract": {
       "contract": "CLG27.NYM",
       "delivery_month": "2027-02",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-      "source_sha256": "a26e4bdd8310d8f46139593590bddea557afccb3c91818df43caf7a92efabed4"
+      "source_sha256": "2d7c4e5c3fe74c5e4830df673f7cee316676c095fa6e8231d6a64078f2177fc7"
     },
     "front_close_usd_per_barrel": 81.58999633789062,
     "next_close_usd_per_barrel": 80.6500015258789,
@@ -2834,8 +2834,18 @@
     "error": "ValueError: USL dated pair unavailable"
   },
   "WTI_SPOT": {
-    "status": "UNAVAILABLE",
-    "error": "TimeoutError: The read operation timed out"
+    "status": "OBSERVED_CASH_SPOT",
+    "source": "US EIA RWTCD",
+    "source_url": "https://www.eia.gov/dnav/pet/hist/rwtcd.htm",
+    "source_sha256": "0de1e0b5c42902a729242ab35c5d98defd733afbe30656f1dab2b874b93ae1b2",
+    "source_date": "2026-12-01",
+    "usd_per_barrel": 86.72,
+    "prior_5_observations_date": "2026-11-23",
+    "change_5_observations_usd": 5.299999999999997,
+    "historical_vintage_verified": false,
+    "official_futures_settlement_verified": false,
+    "role": "CASH_SPOT_CONTEXT_ONLY",
+    "production_proxy_allowed": false
   },
   "US_CRUDE_STOCKS": {
     "status": "OBSERVED_PHYSICAL_STOCKS",
@@ -2866,6 +2876,102 @@
     "cot_verified": false,
     "historical_vintage_verified": false,
     "role": "CASH_BILL_CURVE_CONTEXT_ONLY",
+    "production_proxy_allowed": false
+  },
+  "COMEX_MONTHLY_USGS": {
+    "status": "OBSERVED_DELAYED_MONTHLY_ARCHIVE",
+    "source": "USGS Mineral Industry Surveys Table 10",
+    "source_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/mis-20250709-coppe.pdf",
+    "source_sha256": "7557067fc331a3b01ea8d24935e274edd6d075fb9e9315d2684d78948849f822",
+    "source_date": "2025-09-30",
+    "source_age_days": 434,
+    "monthly_observations": [
+      {
+        "month_end": "2024-09-30",
+        "comex_total_stocks_metric_tonnes": 58500,
+        "lme_us_total_stocks_metric_tonnes": 525,
+        "domestic_refined_stocks_metric_tonnes": 99200
+      },
+      {
+        "month_end": "2024-10-31",
+        "comex_total_stocks_metric_tonnes": 80800,
+        "lme_us_total_stocks_metric_tonnes": 525,
+        "domestic_refined_stocks_metric_tonnes": 120000
+      },
+      {
+        "month_end": "2024-11-30",
+        "comex_total_stocks_metric_tonnes": 82500,
+        "lme_us_total_stocks_metric_tonnes": 525,
+        "domestic_refined_stocks_metric_tonnes": 116000
+      },
+      {
+        "month_end": "2024-12-31",
+        "comex_total_stocks_metric_tonnes": 84700,
+        "lme_us_total_stocks_metric_tonnes": 525,
+        "domestic_refined_stocks_metric_tonnes": 123000
+      },
+      {
+        "month_end": "2025-01-31",
+        "comex_total_stocks_metric_tonnes": 89600,
+        "lme_us_total_stocks_metric_tonnes": 100,
+        "domestic_refined_stocks_metric_tonnes": 128000
+      },
+      {
+        "month_end": "2025-02-28",
+        "comex_total_stocks_metric_tonnes": 84500,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 131000
+      },
+      {
+        "month_end": "2025-03-31",
+        "comex_total_stocks_metric_tonnes": 88500,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 124000
+      },
+      {
+        "month_end": "2025-04-30",
+        "comex_total_stocks_metric_tonnes": 133000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 168000
+      },
+      {
+        "month_end": "2025-05-31",
+        "comex_total_stocks_metric_tonnes": 166000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 209000
+      },
+      {
+        "month_end": "2025-06-30",
+        "comex_total_stocks_metric_tonnes": 192000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 229000
+      },
+      {
+        "month_end": "2025-07-31",
+        "comex_total_stocks_metric_tonnes": 236000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 272000
+      },
+      {
+        "month_end": "2025-08-31",
+        "comex_total_stocks_metric_tonnes": 255000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 288000
+      },
+      {
+        "month_end": "2025-09-30",
+        "comex_total_stocks_metric_tonnes": 294000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 328000
+      }
+    ],
+    "latest_comex_total_metric_tonnes": 294000,
+    "change_1_month_metric_tonnes": 39000,
+    "rounded_to_three_significant_digits": true,
+    "registered_eligible_breakdown_verified": false,
+    "current_daily_stock_verified": false,
+    "historical_vintage_verified": false,
+    "role": "DELAYED_MONTHLY_TOTAL_COMEX_STOCKS_NOT_DAILY_EXCHANGE_REPORT",
     "production_proxy_allowed": false
   },
   "TBF3": {
