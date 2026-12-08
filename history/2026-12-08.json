@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T07:34:31.662913+00:00",
+  "as_of": "2026-12-08T07:44:38.983058+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -91,7 +91,7 @@
         "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm"
       ],
       "source_sha256": [
-        "28def092a42a29ccee61aeb4d57568a9163ec1f3d31c22b136e819c11132b545"
+        "b8015fe660c67ca2b7e3ed468ab16a15ac2084cc133faa852c53c575635d9fbf"
       ],
       "observation_basis": "SOURCE_NATIVE_CURRENT_NO_WEEKEND_FILL",
       "historical_vintage_verified": false,
@@ -121,7 +121,7 @@
         "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
       ],
       "source_sha256": [
-        "0105b488f0e325d0bcb28d36dfd4c30bab7910b9d795dd259c4e83a1897d3b78"
+        "023e5498f26479dc34f98f8829a59369d2c3f21204634db47db229f90b4b2691"
       ],
       "observation_basis": "SOURCE_NATIVE_CURRENT_NO_WEEKEND_FILL",
       "historical_vintage_verified": false,

@@ -2,15 +2,15 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 11,
   "alternative_unavailable": 1,
-  "checked_at": "2026-12-08T07:35:03.689517+00:00",
+  "checked_at": "2026-12-08T07:45:14.772348+00:00",
   "assets": [
     {
       "asset": "SPY",
       "flow_date": "2026-11-19",
-      "source_error": "HTTP Error 403: Forbidden",
+      "source_error": "Primary poll deferred after HTTP 403",
       "cached": false,
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -25,10 +25,10 @@
     {
       "asset": "QQQ",
       "flow_date": "2026-11-19",
-      "source_error": "HTTP Error 403: Forbidden",
+      "source_error": "Primary poll deferred after HTTP 403",
       "cached": false,
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -206,7 +206,7 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-08T02:58:17.639948+00:00",
+    "evaluated_at": "2026-12-08T07:41:57.720920+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
@@ -226,7 +226,7 @@
     },
     "errors": {
       "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
-      "WTI_USL_PAIR": "ValueError: USL stale or unfinished session"
+      "WTI_USL_PAIR": "ValueError: USL dated pair unavailable"
     },
     "scope": "RESEARCH_ONLY_NOT_PRODUCTION_CONFIRMATION"
   },
@@ -247,17 +247,17 @@
     "primary_blocked_assets": {
       "SPY": {
         "causes": [
-          "PRIMARY_HTTP_403"
+          "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_HISTORY",
-        "research_only_date": "2026-12-04",
+        "research_only_provider": "STATE_STREET_HISTORY",
+        "research_only_date": "2026-12-07",
         "last_stale_provider": null,
         "last_stale_date": null,
         "issuer_share_context": null
       },
       "QQQ": {
         "causes": [
-          "PRIMARY_HTTP_403"
+          "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "PWD_DAILY_ROUNDED",
         "research_only_date": "2026-12-04",
@@ -269,8 +269,8 @@
         "causes": [
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_HISTORY",
-        "research_only_date": "2026-12-04",
+        "research_only_provider": "STATE_STREET_HISTORY",
+        "research_only_date": "2026-12-07",
         "last_stale_provider": null,
         "last_stale_date": null,
         "issuer_share_context": null
