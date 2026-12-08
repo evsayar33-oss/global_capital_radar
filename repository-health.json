@@ -1,11 +1,11 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-08T08:34:33.705774+00:00",
+  "observed_at": "2026-12-08T18:53:44.664794+00:00",
   "metrics": {
-    "repository_bytes": 2639872,
+    "repository_bytes": 1908736,
     "cache_bytes": 0,
-    "artifact_bytes": 593001,
-    "artifact_count": 41,
+    "artifact_bytes": 349933,
+    "artifact_count": 31,
     "release_count": 15,
     "release_asset_bytes": 1024308
   },
@@ -13,46 +13,6 @@
   "errors": [],
   "repaired": [],
   "archives": [
-    {
-      "id": 15934323406,
-      "tag": "evidence-archive-31868646"
-    },
-    {
-      "id": 15935051871,
-      "tag": "evidence-archive-31870103"
-    },
-    {
-      "id": 15934293867,
-      "tag": "evidence-archive-31868587"
-    },
-    {
-      "id": 15934952462,
-      "tag": "evidence-archive-31869904"
-    },
-    {
-      "id": 15935164072,
-      "tag": "evidence-archive-31870328"
-    },
-    {
-      "id": 15935920175,
-      "tag": "evidence-archive-31871840"
-    },
-    {
-      "id": 15935417728,
-      "tag": "evidence-archive-31870835"
-    },
-    {
-      "id": 15946011205,
-      "tag": "evidence-archive-31892022"
-    },
-    {
-      "id": 15946105833,
-      "tag": "evidence-archive-31892211"
-    },
-    {
-      "id": 15947158791,
-      "tag": "evidence-archive-31894317"
-    },
     {
       "id": 16106039413,
       "tag": "evidence-archive-32212078"
@@ -71,7 +31,7 @@
     "status": "MATCHED",
     "families": {}
   },
-  "archive_candidates": 2,
+  "archive_candidates": 0,
   "archive_pending": 0,
   "workflow_states": {
     ".github/workflows/critical_incidents.yml": "active",
