@@ -66,6 +66,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: python3 -m pip install -r requirements.txt -r requirements-research.txt
+      - name: Ensure official PDF extraction is available
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
       - run: python3 -m unittest -v
       - name: Live read-only USD fiscal core-source check
         if: github.event_name == 'push'
@@ -108,6 +110,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: python3 -m pip install -r requirements-research.txt
+      - name: Ensure official PDF extraction is available
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
       - run: python3 -m unittest -v
       - name: Load independently verified publication receipts (data only)
         if: github.event_name != 'schedule' || github.event.schedule == '27 23 * * *'
