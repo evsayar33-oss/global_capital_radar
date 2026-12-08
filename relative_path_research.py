@@ -45,7 +45,14 @@ def excursions(path, action):
     for value in signed:
         peak=max(peak,value)
         drawdown=max(drawdown,peak-value)
-    return dict(adverse_pp=-min(signed),favourable_pp=max(signed),drawdown_pp=drawdown)
+    underwater=longest=0
+    for value in signed[1:]:
+        underwater=underwater+1 if value<0 else 0
+        longest=max(longest,underwater)
+    return dict(adverse_pp=-min(signed),favourable_pp=max(signed),drawdown_pp=drawdown,
+                underwater_sessions=sum(v<0 for v in signed[1:]),longest_underwater_sessions=longest,
+                observed_sessions=len(signed)-1,recovered_positive=min(signed)<0 and signed[-1]>0,
+                ever_adverse=min(signed)<0)
 
 
 def study(tracks, series):
@@ -71,7 +78,11 @@ def study(tracks, series):
                              "worst_adverse_pp":max(r["adverse_pp"] for r in marks) if marks else None,
                              "median_drawdown_pp":median(r["drawdown_pp"] for r in marks) if marks else None,
                              "worst_drawdown_pp":max(r["drawdown_pp"] for r in marks) if marks else None,
-                             "mean_favourable_pp":mean(r["favourable_pp"] for r in marks) if marks else None}
+                             "mean_favourable_pp":mean(r["favourable_pp"] for r in marks) if marks else None,
+                             "mean_underwater_fraction":mean(r["underwater_sessions"]/r["observed_sessions"] for r in marks) if marks else None,
+                             "longest_underwater_observed_sessions":max((r["longest_underwater_sessions"] for r in marks),default=None),
+                             "ever_adverse_marks":sum(r["ever_adverse"] for r in marks),
+                             "recovered_positive_marks":sum(r["recovered_positive"] for r in marks)}
         result[identity]={"frozen_periods":len(rows),"paths":len(paths),
                           "missing_or_revised_paths":errors,"methods":methods}
     return {"schema":VERSION,"research_only":True,"production_unchanged":True,
