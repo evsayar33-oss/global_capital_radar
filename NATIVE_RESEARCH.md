@@ -1,6 +1,6 @@
 # ETFIQ independent research / native evidence
 
-2026-12-08T07:41:57.720920+00:00
+2026-12-08T08:25:44.405350+00:00
 
 Separate ETFIQ source history; no production override, no mixing with ETFdb. Current vintage replay is exploratory.
 
@@ -23,7 +23,7 @@ Separate ETFIQ source history; no production override, no mixing with ETFdb. Cur
 |---|---|
 |BTC|OBSERVED|
 |ETH|OBSERVED|
-|SHFE_copper_warrant|OBSERVED|
+|SHFE_copper_warrant|UNAVAILABLE|
 |TBF3_TFF|NO_CURRENT_COT_SERIES|
 |issuer_USO|OBSERVED|
 |issuer_CPER|OBSERVED|
@@ -34,6 +34,9 @@ Separate ETFIQ source history; no production override, no mixing with ETFdb. Cur
 |TBILL_AUCTION|OBSERVED_AUCTION_CONTEXT|
 |TREASURY_REAL_YIELD|OBSERVED_CURRENT_PUBLICATION|
 |WTI_USL_PAIR|UNAVAILABLE|
+|WTI_SPOT|UNAVAILABLE|
+|US_CRUDE_STOCKS|OBSERVED_PHYSICAL_STOCKS|
+|TBILL_CASH_CURVE|OBSERVED_CASH_BILL_CURVE|
 |TBF3|NO_CURRENT_COT_SERIES|
 |WTI|UNAVAILABLE_CURRENT_OFFICIAL|
 
