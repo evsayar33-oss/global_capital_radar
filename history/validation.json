@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 9,
-  "alternative_unavailable": 3,
-  "checked_at": "2026-12-08T02:57:55.072213+00:00",
+  "alternative_count": 11,
+  "alternative_unavailable": 1,
+  "checked_at": "2026-12-08T07:35:03.689517+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -206,7 +206,7 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-06T16:37:23.655857+00:00",
+    "evaluated_at": "2026-12-08T02:58:17.639948+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
@@ -220,12 +220,13 @@
       "WTI_CLOSE_PAIR": "OBSERVED_DELAYED_CLOSE_PAIR",
       "TBILL_AUCTION": "OBSERVED_AUCTION_CONTEXT",
       "TREASURY_REAL_YIELD": "OBSERVED_CURRENT_PUBLICATION",
-      "WTI_USL_PAIR": "OBSERVED_ISSUER_VALUATION_PAIR",
+      "WTI_USL_PAIR": "UNAVAILABLE",
       "TBF3": "NO_CURRENT_COT_SERIES",
       "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
     },
     "errors": {
-      "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden"
+      "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
+      "WTI_USL_PAIR": "ValueError: USL stale or unfinished session"
     },
     "scope": "RESEARCH_ONLY_NOT_PRODUCTION_CONFIRMATION"
   },
@@ -236,8 +237,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-08T02:57:39.278236+00:00",
-    "retry_at": "2026-12-08T04:57:39.278236+00:00"
+    "observed_at": "2026-12-08T07:34:47.067113+00:00",
+    "retry_at": "2026-12-08T09:34:47.067113+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -248,10 +249,10 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
-        "last_stale_provider": "ETFIQ_HISTORY",
-        "last_stale_date": "2026-12-03",
+        "research_only_provider": "ETFIQ_HISTORY",
+        "research_only_date": "2026-12-04",
+        "last_stale_provider": null,
+        "last_stale_date": null,
         "issuer_share_context": null
       },
       "QQQ": {
@@ -268,10 +269,10 @@
         "causes": [
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
-        "last_stale_provider": "ETFIQ_HISTORY",
-        "last_stale_date": "2026-12-03",
+        "research_only_provider": "ETFIQ_HISTORY",
+        "research_only_date": "2026-12-04",
+        "last_stale_provider": null,
+        "last_stale_date": null,
         "issuer_share_context": null
       },
       "IWM": {
@@ -330,18 +331,18 @@
         ],
         "research_only_provider": null,
         "research_only_date": null,
-        "last_stale_provider": "USCF_CREATION",
-        "last_stale_date": "2026-11-30",
+        "last_stale_provider": null,
+        "last_stale_date": null,
         "issuer_share_context": {
           "role": "SHARES_NAV_ESTIMATE_ONLY",
-          "asof": "2026-12-04",
-          "previous_date": "2026-12-03",
+          "asof": "2026-12-07",
+          "previous_date": "2026-12-04",
           "fresh": true,
           "share_change": 0.0,
           "estimated_usd": 0.0,
           "source_sha256s": [
-            "0571863ce4e199ae92e44e609d9bada0d43d80a0811c1631554e4eb5b2d84683",
-            "47223a67592420f5b85dc8069a26c476a8fe20aa9144aabb657e3284aab9ad35"
+            "47223a67592420f5b85dc8069a26c476a8fe20aa9144aabb657e3284aab9ad35",
+            "00acf858d246c6eea67821d3207b3eb807a0d03a7b221aef23354e71f828dd73"
           ]
         }
       },

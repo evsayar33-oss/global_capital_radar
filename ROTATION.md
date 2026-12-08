@@ -94,7 +94,7 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 
 ## Birincil kaynak erişimi
 
-HTTP 403 · sonraki yoklama en erken 2026-12-08T04:57:39.278236+00:00.
+HTTP 403 · sonraki yoklama en erken 2026-12-08T09:34:47.067113+00:00.
 
 ## Alternatif kaynak sürekliliği
 
@@ -104,9 +104,9 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
-|SPY|—|—|—|—|—|
+|SPY|ETFIQ_HISTORY|2026-12-04|-4952561000|400|BEKLE · alternatif kaynak araştırma aşamasında|
 |QQQ|PWD_DAILY_ROUNDED|2026-12-04|-98700000.0|22|BEKLE · yuvarlanmış alternatif gözlem|
-|DIA|—|—|—|—|—|
+|DIA|ETFIQ_HISTORY|2026-12-04|-127906465|400|BEKLE · alternatif kaynak araştırma aşamasında|
 |IWM|ISHARES_HISTORY|2026-12-07|-488340889.20000005|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SGOV|ISHARES_HISTORY|2026-12-07|658098123.8|1642|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SHY|ISHARES_HISTORY|2026-12-07|-40626550.0|6134|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
