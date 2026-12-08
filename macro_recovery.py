@@ -242,7 +242,7 @@ def first_creation(record):
 FRED_CSV="https://fred.stlouisfed.org/graph/fredgraph.csv"
 EIA_STOCKS="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCESTUS1"
 
-def wti_spot(today,reader):
+def fred_wti_spot(today,reader):
     url=FRED_CSV+"?"+urlencode(dict(id="DCOILWTICO",cosd=str(today-timedelta(days=60)),coed=str(today-timedelta(days=1))))
     raw=reader(url)
     rows=csv.DictReader(io.StringIO(raw.lstrip("\ufeff")))
@@ -264,6 +264,50 @@ def wti_spot(today,reader):
                 prior_5_observations_date=str(prior),change_5_observations_usd=values[d]-values[prior],
                 historical_vintage_verified=False,official_futures_settlement_verified=False,
                 role="CASH_SPOT_CONTEXT_ONLY",production_proxy_allowed=False)
+
+EIA_SPOT="https://www.eia.gov/dnav/pet/hist/rwtcd.htm"
+
+def eia_wti_spot(today,reader):
+    from source_recovery import Page
+    raw=reader(EIA_SPOT);p=Page(raw)
+    if "Cushing, OK WTI Spot Price FOB (Dollars per Barrel)" not in p.text:
+        raise ValueError("EIA WTI spot identity")
+    vals={}
+    for table in p.tables:
+        for row in table:
+            if not row:continue
+            m=re.fullmatch(r"(\d{4}) ([A-Za-z]{3})-\s*(\d{1,2}) to ([A-Za-z]{3})-\s*(\d{1,2})",row[0])
+            if not m:continue
+            start=datetime.strptime(f"{m[1]} {m[2]} {m[3]}","%Y %b %d").date()
+            if start<today-timedelta(days=70):continue
+            if start.weekday()!=0 or len(row)!=6:raise ValueError("EIA spot weekly grid")
+            stop=start+timedelta(days=4)
+            if stop.strftime("%b")!=m[4] or stop.day!=int(m[5]):raise ValueError("EIA spot date range")
+            for i,value in enumerate(row[1:]):
+                if value.strip() in ("","-","--","NA","W","."):continue
+                d=start+timedelta(days=i)
+                if d>=today or d in vals:raise ValueError("EIA spot future/duplicate")
+                v=float(value)
+                if not number(v):raise ValueError("EIA spot nonfinite")
+                vals[d]=v
+    dates=sorted(vals)
+    if len(dates)<6 or (today-dates[-1]).days>10:raise ValueError("EIA WTI spot stale")
+    d=dates[-1];prior=dates[-6]
+    return dict(status="OBSERVED_CASH_SPOT",source="US EIA RWTCD",source_url=EIA_SPOT,
+                source_sha256=sha(raw),source_date=str(d),usd_per_barrel=vals[d],
+                prior_5_observations_date=str(prior),change_5_observations_usd=vals[d]-vals[prior],
+                historical_vintage_verified=False,official_futures_settlement_verified=False,
+                role="CASH_SPOT_CONTEXT_ONLY",production_proxy_allowed=False)
+
+def wti_spot(today,reader):
+    # Independent primary publication and its FRED redistribution. No
+    # futures proxy, no synthesized value if both are unavailable.
+    from urllib.error import URLError,HTTPError
+    try:return eia_wti_spot(today,reader)
+    except HTTPError as exc:
+        if exc.code in (401,403):raise
+    except (URLError,TimeoutError,ValueError):pass
+    return fred_wti_spot(today,reader)
 
 def crude_stocks(today,reader):
     from source_recovery import Page
