@@ -1,0 +1,22 @@
+name: Official State Street history validation
+on:
+  push:
+    branches: ['fix/state-street-history-20261208']
+  pull_request:
+    paths: ['state_street_flow_history.py', 'test_state_street_flow_history.py', 'flow_continuity.py', '.github/workflows/state_street_history_ci.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-research.txt
+      - run: python -m unittest -v test_state_street_flow_history test_flow_continuity
+      - run: python state_street_flow_history.py
