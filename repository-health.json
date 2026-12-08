@@ -1,13 +1,13 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-07T19:59:44.929017+00:00",
+  "observed_at": "2026-12-08T08:34:33.705774+00:00",
   "metrics": {
-    "repository_bytes": 2007040,
+    "repository_bytes": 2639872,
     "cache_bytes": 0,
-    "artifact_bytes": 456786,
-    "artifact_count": 33,
-    "release_count": 13,
-    "release_asset_bytes": 963864
+    "artifact_bytes": 593001,
+    "artifact_count": 41,
+    "release_count": 15,
+    "release_asset_bytes": 1024308
   },
   "alerts": [],
   "errors": [],
@@ -52,6 +52,14 @@
     {
       "id": 15947158791,
       "tag": "evidence-archive-31894317"
+    },
+    {
+      "id": 16106039413,
+      "tag": "evidence-archive-32212078"
+    },
+    {
+      "id": 16145478714,
+      "tag": "evidence-archive-32290957"
     }
   ],
   "billing_quota": "unknown: account billing permission required",
@@ -63,7 +71,7 @@
     "status": "MATCHED",
     "families": {}
   },
-  "archive_candidates": 0,
+  "archive_candidates": 2,
   "archive_pending": 0,
   "workflow_states": {
     ".github/workflows/critical_incidents.yml": "active",
@@ -85,7 +93,9 @@
     ".github/workflows/radar.yml": "active",
     ".github/workflows/repository_guardian.yml": "active",
     ".github/workflows/research_coverage_ci.yml": "active",
-    ".github/workflows/runner_source_smoke.yml": "active"
+    ".github/workflows/runner_source_smoke.yml": "active",
+    ".github/workflows/state_street_history_ci.yml": "active",
+    ".github/workflows/temel_islem_evidence.yml": "active"
   },
   "archive_restore": {
     "status": "VERIFIED",
@@ -94,7 +104,7 @@
     "verified_at": "2026-12-04T16:38:58.338863+00:00",
     "bytes": 109195,
     "sha256": "a015c7c9feb368a2c738f4167fc9d71dd901c9f166355c33612319f7e39b357a",
-    "eligible_count": 13
+    "eligible_count": 15
   },
   "operational_warning_budgets": {
     "repository_bytes": 734003200,
