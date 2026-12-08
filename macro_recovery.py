@@ -237,6 +237,97 @@ def first_creation(record):
             return r
     return None
 
+
+# Cash-market and physical-stock context are independent of futures/COT.
+FRED_CSV="https://fred.stlouisfed.org/graph/fredgraph.csv"
+EIA_STOCKS="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCESTUS1"
+
+def wti_spot(today,reader):
+    url=FRED_CSV+"?"+urlencode(dict(id="DCOILWTICO",cosd=str(today-timedelta(days=60)),coed=str(today-timedelta(days=1))))
+    raw=reader(url)
+    rows=csv.DictReader(io.StringIO(raw.lstrip("\ufeff")))
+    if rows.fieldnames!=["observation_date","DCOILWTICO"]:raise ValueError("WTI spot identity")
+    values={};seen=set()
+    for row in rows:
+        d=date.fromisoformat(row["observation_date"])
+        if d>=today or d in seen:raise ValueError("WTI spot future/duplicate")
+        seen.add(d)
+        if row["DCOILWTICO"].strip() in ("","."):continue
+        v=float(row["DCOILWTICO"])
+        if not number(v):raise ValueError("WTI spot nonfinite")
+        values[d]=v
+    dates=sorted(values)
+    if len(dates)<6 or (today-dates[-1]).days>10:raise ValueError("WTI spot coverage/stale")
+    d=dates[-1];prior=dates[-6]
+    return dict(status="OBSERVED_CASH_SPOT",source="EIA via FRED DCOILWTICO",source_url=url,
+                source_sha256=sha(raw),source_date=str(d),usd_per_barrel=values[d],
+                prior_5_observations_date=str(prior),change_5_observations_usd=values[d]-values[prior],
+                historical_vintage_verified=False,official_futures_settlement_verified=False,
+                role="CASH_SPOT_CONTEXT_ONLY",production_proxy_allowed=False)
+
+def crude_stocks(today,reader):
+    from source_recovery import Page
+    raw=reader(EIA_STOCKS);p=Page(raw)
+    if not re.search(r"Weekly U\.S\. Ending Stocks excluding SPR of Crude Oil\s*\(Thousand Barrels\)",p.text,re.I):
+        raise ValueError("EIA stock identity")
+    dates={}
+    for table in p.tables:
+        for row in table:
+            if not row or not re.fullmatch(r"\d{4}-[A-Za-z]{3}",row[0].strip()):continue
+            month=datetime.strptime(row[0].strip(),"%Y-%b")
+            if month.date()<today-timedelta(days=120):continue
+            if len(row)%2!=1:raise ValueError("EIA stock row width")
+            for i in range(1,len(row),2):
+                a,b=row[i].strip(),row[i+1].strip().replace(",","")
+                if not a or b in ("","-","--","NA","W"):continue
+                d=datetime.strptime(f"{month.year}/{a}","%Y/%m/%d").date()
+                if d.month!=month.month or d>=today or d in dates or d.weekday()!=4:
+                    raise ValueError("EIA stock date")
+                v=int(b)
+                if v<0:raise ValueError("EIA stock value")
+                dates[d]=v
+    d=max(dates,default=None)
+    if d is None or (today-d).days>18 or any(d-timedelta(days=7*i) not in dates for i in range(5)):
+        raise ValueError("EIA stock weekly coverage/stale")
+    return dict(status="OBSERVED_PHYSICAL_STOCKS",source="US EIA weekly WCESTUS1",
+                source_url=EIA_STOCKS,source_sha256=sha(raw),source_date=str(d),
+                thousand_barrels=dates[d],change_1_week_thousand_barrels=dates[d]-dates[d-timedelta(days=7)],
+                change_4_weeks_thousand_barrels=dates[d]-dates[d-timedelta(days=28)],
+                historical_vintage_verified=False,role="US_CRUDE_EXCLUDING_SPR_CONTEXT_ONLY",
+                production_proxy_allowed=False)
+
+def tbill_cash_curve(today,reader):
+    fields=[f"{n} WEEKS BANK DISCOUNT" for n in (4,13,26)]
+    cutoff=today-timedelta(days=1)
+    # First days of a month can precede the first business-day publication.
+    for month_date in (cutoff,cutoff.replace(day=1)-timedelta(days=1)):
+        ym=month_date.strftime("%Y%m")
+        url=TREASURY_REAL+ym+"?"+urlencode({"_format":"csv","field_tdr_date_value_month":ym,"page":"","type":"daily_treasury_bill_rates"})
+        raw=reader(url);rows=csv.DictReader(io.StringIO(raw.lstrip("\ufeff")))
+        if not rows.fieldnames or any(rows.fieldnames.count(k)!=1 for k in ["Date",*fields]):
+            raise ValueError("Treasury bill CSV identity")
+        values={};seen=set()
+        for row in rows:
+            d=datetime.strptime(row["Date"],"%m/%d/%Y").date()
+            if d>today or d.strftime("%Y%m")!=ym or d in seen:raise ValueError("Treasury bill date")
+            seen.add(d)
+            if d>cutoff or any(row[k].strip() in ("","N/A",".") for k in fields):continue
+            rates=[float(row[k]) for k in fields]
+            if not all(number(v) for v in rates):raise ValueError("Treasury bill rate")
+            values[d]=rates
+        if not values:continue
+        d=max(values)
+        if (today-d).days>7:raise ValueError("Treasury bill curve stale")
+        a,b,c=values[d]
+        return dict(status="OBSERVED_CASH_BILL_CURVE",source="US Treasury secondary-market bill discount rates",
+                    source_url=url,source_sha256=sha(raw),source_date=str(d),
+                    discount_4w_pct=a,discount_13w_pct=b,discount_26w_pct=c,
+                    spread_13w_minus_4w_bps=(b-a)*100,spread_26w_minus_13w_bps=(c-b)*100,
+                    cash_index_13w=100-b,actual_tbf3_settlement_verified=False,cot_verified=False,
+                    historical_vintage_verified=False,role="CASH_BILL_CURVE_CONTEXT_ONLY",
+                    production_proxy_allowed=False)
+    raise ValueError("Treasury bill curve unavailable")
+
 def main():
     from radar import read
     now=datetime.now(timezone.utc);today=now.astimezone(NY).date()
@@ -244,7 +335,8 @@ def main():
           "WTI_CLOSE_PAIR":lambda:wti_pair(now,read),
           "TBILL_AUCTION":lambda:treasury_auction(today,read),
           "TREASURY_REAL_YIELD":lambda:treasury_real_yield(today,read),
-          "WTI_USL_PAIR":lambda:usl_pair(now)}
+          "WTI_USL_PAIR":lambda:usl_pair(now), "WTI_SPOT":lambda:wti_spot(today,read),
+          "US_CRUDE_STOCKS":lambda:crude_stocks(today,read), "TBILL_CASH_CURVE":lambda:tbill_cash_curve(today,read)}
     results={}
     for k,fn in jobs.items():
         try:results[k]=fn()
