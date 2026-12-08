@@ -1265,11 +1265,11 @@
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 2.8010068927644403,
-              "worst_adverse_pp": 4.044847363498372,
-              "median_drawdown_pp": 3.354478124872073,
-              "worst_drawdown_pp": 4.436611689470126,
-              "mean_favourable_pp": 1.0422834930388147
+              "mean_adverse_pp": 2.80102335819038,
+              "worst_adverse_pp": 4.044868019302061,
+              "median_drawdown_pp": 3.35447758326452,
+              "worst_drawdown_pp": 4.436598331206831,
+              "mean_favourable_pp": 1.0422601330452863
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1402,11 +1402,11 @@
               "available_with_path": 38,
               "active_with_path": 13,
               "active_total": 13,
-              "mean_adverse_pp": 0.8526002933736911,
-              "worst_adverse_pp": 1.9056490020325612,
-              "median_drawdown_pp": 1.0083944064395611,
-              "worst_drawdown_pp": 1.9056490020325612,
-              "mean_favourable_pp": 0.8773545718086246
+              "mean_adverse_pp": 0.8525971426721513,
+              "worst_adverse_pp": 1.905650525268432,
+              "median_drawdown_pp": 1.008429485897544,
+              "worst_drawdown_pp": 1.905650525268432,
+              "mean_favourable_pp": 0.8773526856753119
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1537,13 +1537,13 @@
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
-              "active_with_path": 1,
-              "active_total": 1,
-              "mean_adverse_pp": 3.8504089123830854,
-              "worst_adverse_pp": 3.8504089123830854,
-              "median_drawdown_pp": 12.2707309173276,
-              "worst_drawdown_pp": 12.2707309173276,
-              "mean_favourable_pp": 10.408275079586016
+              "active_with_path": 0,
+              "active_total": 0,
+              "mean_adverse_pp": null,
+              "worst_adverse_pp": null,
+              "median_drawdown_pp": null,
+              "worst_drawdown_pp": null,
+              "mean_favourable_pp": null
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1658,8 +1658,8 @@
           }
         },
         "ETHA/1H": {
-          "frozen_periods": 38,
-          "paths": 38,
+          "frozen_periods": 37,
+          "paths": 37,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -1673,14 +1673,14 @@
               "mean_favourable_pp": null
             },
             "M01_raw_percentile": {
-              "available_with_path": 38,
-              "active_with_path": 12,
-              "active_total": 12,
-              "mean_adverse_pp": 2.7784002239022083,
-              "worst_adverse_pp": 10.53039594829459,
-              "median_drawdown_pp": 6.754340122737945,
-              "worst_drawdown_pp": 12.770683660851866,
-              "mean_favourable_pp": 7.596659770073955
+              "available_with_path": 37,
+              "active_with_path": 11,
+              "active_total": 11,
+              "mean_adverse_pp": 5.14824236465332,
+              "worst_adverse_pp": 11.38946778638006,
+              "median_drawdown_pp": 7.732027188135426,
+              "worst_drawdown_pp": 14.014878414773769,
+              "mean_favourable_pp": 4.953400532367768
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1811,13 +1811,13 @@
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
-              "active_with_path": 3,
-              "active_total": 3,
-              "mean_adverse_pp": 5.388588269145426,
-              "worst_adverse_pp": 7.038229300497867,
-              "median_drawdown_pp": 6.875589335343535,
-              "worst_drawdown_pp": 9.76532421319668,
-              "mean_favourable_pp": 1.964960892784325
+              "active_with_path": 1,
+              "active_total": 1,
+              "mean_adverse_pp": 1.6038896945901104,
+              "worst_adverse_pp": 1.6038896945901104,
+              "median_drawdown_pp": 4.476511939320416,
+              "worst_drawdown_pp": 4.476511939320416,
+              "mean_favourable_pp": 5.671740337059639
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -1932,8 +1932,8 @@
           }
         },
         "GLD/1H": {
-          "frozen_periods": 38,
-          "paths": 38,
+          "frozen_periods": 37,
+          "paths": 37,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -1947,14 +1947,14 @@
               "mean_favourable_pp": null
             },
             "M01_raw_percentile": {
-              "available_with_path": 38,
+              "available_with_path": 37,
               "active_with_path": 7,
               "active_total": 7,
-              "mean_adverse_pp": 1.2293396565751726,
-              "worst_adverse_pp": 2.2228463623078842,
-              "median_drawdown_pp": 1.9336828295926978,
-              "worst_drawdown_pp": 3.6884275338072148,
-              "mean_favourable_pp": 1.3087329516810067
+              "mean_adverse_pp": 2.6867648977966927,
+              "worst_adverse_pp": 8.553016563597126,
+              "median_drawdown_pp": 3.7833739939201916,
+              "worst_drawdown_pp": 14.761701689236094,
+              "mean_favourable_pp": 2.5788347037381802
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2206,8 +2206,8 @@
           }
         },
         "IBIT/1H": {
-          "frozen_periods": 38,
-          "paths": 38,
+          "frozen_periods": 37,
+          "paths": 37,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -2221,14 +2221,14 @@
               "mean_favourable_pp": null
             },
             "M01_raw_percentile": {
-              "available_with_path": 38,
+              "available_with_path": 37,
               "active_with_path": 11,
               "active_total": 11,
-              "mean_adverse_pp": 2.432900587371544,
-              "worst_adverse_pp": 5.689100215670506,
-              "median_drawdown_pp": 4.419387909634464,
-              "worst_drawdown_pp": 8.000411755478243,
-              "mean_favourable_pp": 3.8236833913774597
+              "mean_adverse_pp": 2.4679912278590415,
+              "worst_adverse_pp": 7.7347127476038,
+              "median_drawdown_pp": 4.298790919357975,
+              "worst_drawdown_pp": 8.633770040320709,
+              "mean_favourable_pp": 4.034070669369037
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2359,13 +2359,13 @@
             },
             "M01_raw_percentile": {
               "available_with_path": 6,
-              "active_with_path": 0,
-              "active_total": 0,
-              "mean_adverse_pp": null,
-              "worst_adverse_pp": null,
-              "median_drawdown_pp": null,
-              "worst_drawdown_pp": null,
-              "mean_favourable_pp": null
+              "active_with_path": 2,
+              "active_total": 2,
+              "mean_adverse_pp": 2.216585833557266,
+              "worst_adverse_pp": 4.433171667114532,
+              "median_drawdown_pp": 3.354684361609533,
+              "worst_drawdown_pp": 4.433171667114532,
+              "mean_favourable_pp": 4.529436158575889
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2480,8 +2480,8 @@
           }
         },
         "IWM/1H": {
-          "frozen_periods": 38,
-          "paths": 38,
+          "frozen_periods": 37,
+          "paths": 37,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -2495,14 +2495,14 @@
               "mean_favourable_pp": null
             },
             "M01_raw_percentile": {
-              "available_with_path": 38,
-              "active_with_path": 8,
-              "active_total": 8,
-              "mean_adverse_pp": 3.109685565580575,
-              "worst_adverse_pp": 8.088169286915626,
-              "median_drawdown_pp": 3.247492125726148,
-              "worst_drawdown_pp": 8.088169286915626,
-              "mean_favourable_pp": 1.0573791413614892
+              "available_with_path": 37,
+              "active_with_path": 9,
+              "active_total": 9,
+              "mean_adverse_pp": 2.7378899505464114,
+              "worst_adverse_pp": 7.128646899175861,
+              "median_drawdown_pp": 3.1806434476982837,
+              "worst_drawdown_pp": 7.128646899175861,
+              "mean_favourable_pp": 1.3842713314417245
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2635,11 +2635,11 @@
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 0.6264262380264729,
-              "worst_adverse_pp": 0.7056670958355826,
-              "median_drawdown_pp": 0.6264262380264729,
-              "worst_drawdown_pp": 0.7056670958355826,
-              "mean_favourable_pp": 0.0
+              "mean_adverse_pp": 0.2765556501362343,
+              "worst_adverse_pp": 0.4818674468970663,
+              "median_drawdown_pp": 0.7046924293938384,
+              "worst_drawdown_pp": 0.7347502929398564,
+              "mean_favourable_pp": 0.42813677925760407
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2754,8 +2754,8 @@
           }
         },
         "SHY/1H": {
-          "frozen_periods": 38,
-          "paths": 38,
+          "frozen_periods": 37,
+          "paths": 37,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -2769,14 +2769,14 @@
               "mean_favourable_pp": null
             },
             "M01_raw_percentile": {
-              "available_with_path": 38,
-              "active_with_path": 9,
-              "active_total": 9,
-              "mean_adverse_pp": 0.1418099422057099,
-              "worst_adverse_pp": 0.43924669304860053,
-              "median_drawdown_pp": 0.1725929604492915,
-              "worst_drawdown_pp": 0.4415358703161454,
-              "mean_favourable_pp": 0.11175975679575709
+              "available_with_path": 37,
+              "active_with_path": 8,
+              "active_total": 8,
+              "mean_adverse_pp": 0.14120021973259567,
+              "worst_adverse_pp": 0.5271153790594396,
+              "median_drawdown_pp": 0.16152623732583749,
+              "worst_drawdown_pp": 0.5271153790594396,
+              "mean_favourable_pp": 0.0808375422571006
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -2909,11 +2909,11 @@
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 6.302425151481028,
-              "worst_adverse_pp": 12.604850302962056,
-              "median_drawdown_pp": 30.83466701072307,
-              "worst_drawdown_pp": 51.19216387983547,
-              "mean_favourable_pp": 30.428156123656557
+              "mean_adverse_pp": 8.372330125404792,
+              "worst_adverse_pp": 12.582992180137431,
+              "median_drawdown_pp": 15.207076227500494,
+              "worst_drawdown_pp": 18.92709509158479,
+              "mean_favourable_pp": 19.000621687348165
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -3028,8 +3028,8 @@
           }
         },
         "SLV/1H": {
-          "frozen_periods": 38,
-          "paths": 38,
+          "frozen_periods": 37,
+          "paths": 37,
           "missing_or_revised_paths": {},
           "methods": {
             "M00_flow_position": {
@@ -3043,14 +3043,14 @@
               "mean_favourable_pp": null
             },
             "M01_raw_percentile": {
-              "available_with_path": 38,
-              "active_with_path": 8,
-              "active_total": 8,
-              "mean_adverse_pp": 5.954628276281975,
-              "worst_adverse_pp": 17.05632140499487,
-              "median_drawdown_pp": 7.50247640389855,
-              "worst_drawdown_pp": 17.05632140499487,
-              "mean_favourable_pp": 5.444072469329979
+              "available_with_path": 37,
+              "active_with_path": 7,
+              "active_total": 7,
+              "mean_adverse_pp": 6.064162049729077,
+              "worst_adverse_pp": 11.302320128072129,
+              "median_drawdown_pp": 7.286169276763388,
+              "worst_drawdown_pp": 11.302320128072129,
+              "mean_favourable_pp": 7.111682040385137
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -3183,11 +3183,11 @@
               "available_with_path": 6,
               "active_with_path": 5,
               "active_total": 5,
-              "mean_adverse_pp": 2.4840685124691153,
-              "worst_adverse_pp": 4.132171817330777,
-              "median_drawdown_pp": 4.626680572750986,
-              "worst_drawdown_pp": 7.867786498929208,
-              "mean_favourable_pp": 2.7608622588687126
+              "mean_adverse_pp": 2.4840655491271635,
+              "worst_adverse_pp": 4.132172612237861,
+              "median_drawdown_pp": 4.626672289347433,
+              "worst_drawdown_pp": 7.8677865100332145,
+              "mean_favourable_pp": 2.7608653122789573
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -3320,11 +3320,11 @@
               "available_with_path": 38,
               "active_with_path": 14,
               "active_total": 14,
-              "mean_adverse_pp": 0.8484284148008566,
-              "worst_adverse_pp": 2.9776779254509833,
-              "median_drawdown_pp": 1.0653737314905487,
-              "worst_drawdown_pp": 3.0582823867736253,
-              "mean_favourable_pp": 1.3267690748242587
+              "mean_adverse_pp": 0.8484323806475664,
+              "worst_adverse_pp": 2.9776625244630317,
+              "median_drawdown_pp": 1.0653814826244057,
+              "worst_drawdown_pp": 3.0582916043629838,
+              "mean_favourable_pp": 1.3267669170538843
             },
             "M02_aum_percentile": {
               "available_with_path": 0,
@@ -3443,7 +3443,7 @@
     }
   },
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-06T16:37:23.655857+00:00",
+  "evaluated_at": "2026-12-08T02:58:17.639948+00:00",
   "source": "ETFIQ (etfiq.com)",
   "price_errors": {},
   "coverage": [
@@ -3460,17 +3460,17 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "67a9c8284585d9d1d6b6ca03d8727484fdb3a97ee3121b4a2b616ca3366c4311",
+        "source_digest": "5855204f40a377f1488fd442109cd7aa7bea8d74dc3fa759034a4136e1adc297",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
       },
       "error": null,
       "model_coverage": {
-        "1H": 3,
-        "1A": 3,
-        "3A": 3,
-        "1Y": 2
+        "1H": 2,
+        "1A": 2,
+        "3A": 2,
+        "1Y": 1
       }
     },
     {
@@ -3493,17 +3493,17 @@
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "b85c6b775cdf27eed2138978187a25618e396d6f00e34338a50b44739aec8550",
+        "source_digest": "a068460d3be2a49af64a42604329a22e628af56e54a7823f44680a7c89df6a5a",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
       },
       "error": null,
       "model_coverage": {
-        "1H": 3,
-        "1A": 3,
-        "3A": 3,
-        "1Y": 2
+        "1H": 2,
+        "1A": 2,
+        "3A": 2,
+        "1Y": 1
       }
     },
     {
@@ -3512,14 +3512,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/iwm.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "f4ad75b2b496f7a06180194440dfe2319e1a4c762b7879670e83952d8f359dd9",
+        "source_digest": "8014eab309744d6e0cc61a19c41492dcd15f9e5e08102d595f4361d65d6846e8",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3538,14 +3538,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/sgov.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "dd6132ea0fd7b75d8fd625b65fecc8ee37f447cc27b9b2649db330e7bd28a311",
+        "source_digest": "5e02ae3c7b83dfadee2c23c9a277e829ce1d0818c78122ee931a240d3c7e5578",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3564,14 +3564,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/shy.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "7b77966492ebff38abd9e54dfcc80d47463b7729c9ddbede17ca008f64359f92",
+        "source_digest": "7b35413c4fbb772832a9da264185c2c6ca00e571d9dfc075349f128ce4dcef38",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3590,14 +3590,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/gld.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "b5f0d044873bd411f9c9f22c072bf2fa7a1ec3b01269fce3e82802dfcdf43838",
+        "source_digest": "ec9a42b7f6cf693bb053855f962a0a9a03f18cf31c336aa676f26fd8e106a6a6",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3616,14 +3616,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/slv.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "7e2fed70aaf3066798ea88c6bf4fa946fe558d9ff9521e8df2f978c2e3710371",
+        "source_digest": "d21aa6aa9d321b2eedd8587edecf52a0f1bb32a2a429b4a9c8ad2a16b95470e8",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3649,14 +3649,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/uso.json",
-        "source_date": "2026-12-03",
+        "source_date": "2026-12-04",
         "coverage_start": "2026-11-19",
-        "coverage_end": "2026-12-03",
-        "daily_count": 10,
+        "coverage_end": "2026-12-04",
+        "daily_count": 11,
         "skipped_count": 2,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "656d7357a72653832f3a9959aea61ddb6e41fa245e549995c83c0ccd5256a025",
+        "source_digest": "05bf67f42cfceb55169ddd16b41e9832930478268b120f1ca4b65bee351ca6b7",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3675,14 +3675,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/ibit.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "9fb1baabf0bc857e88bc8271dca7a9868cebaf1e07587a1750c9fd0f1b249932",
+        "source_digest": "db6162289b63d32ccb352b4a428f9686926d1f32176821cb35af48d2f95ac451",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -3701,14 +3701,14 @@
       "provenance": {
         "source": "ETFIQ",
         "source_url": "https://etfiq.com/data/flows/funds/etha.json",
-        "source_date": "2026-12-03",
-        "coverage_start": "2025-05-02",
-        "coverage_end": "2026-12-03",
+        "source_date": "2026-12-04",
+        "coverage_start": "2025-05-05",
+        "coverage_end": "2026-12-04",
         "daily_count": 400,
         "skipped_count": 0,
         "units": "USD",
         "aum_basis": "ETFIQ-derived; not independently verified",
-        "source_digest": "367d7e6f62c1bf1ba637ae6877ed96e2eb4102d7cf9b1596471b6cf01d603d36",
+        "source_digest": "ba530bfa13b4155937d30000140beee89e2fdda5b156cd50507254b5195b6254",
         "historical_publication_time_verified": false,
         "license": "ETFIQ computed, attribution required",
         "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
@@ -5911,21 +5911,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": 0.09275073252679415,
+              "mean_pp": 0.09274943008882235,
               "positive": 10,
-              "lower95_pp": -0.2924476277753522
+              "lower95_pp": -0.29244938555854494
             },
             "0.3": {
               "n": 38,
-              "mean_pp": 0.01906652200047837,
+              "mean_pp": 0.01906521956250657,
               "positive": 10,
-              "lower95_pp": -0.36422356955110785
+              "lower95_pp": -0.3642253741666182
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.05461768852583743,
+              "mean_pp": -0.05461899096380923,
               "positive": 9,
-              "lower95_pp": -0.43851552334357924
+              "lower95_pp": -0.4385173716588589
             }
           }
         },
@@ -6134,21 +6134,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": 0.02961606268998962,
+              "mean_pp": 0.029615917828719272,
               "positive": 5,
-              "lower95_pp": -0.23800507512159147
+              "lower95_pp": -0.2380047095063327
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.03880498994158932,
+              "mean_pp": -0.038805134802859666,
               "positive": 5,
-              "lower95_pp": -0.3066605619991122
+              "lower95_pp": -0.30666020421901724
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.10722604257316826,
+              "mean_pp": -0.10722618743443861,
               "positive": 5,
-              "lower95_pp": -0.37878009477352326
+              "lower95_pp": -0.3787797511270095
             }
           }
         },
@@ -6332,7 +6332,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "IWM/1H": {
-      "independent_periods": 38,
+      "independent_periods": 37,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -6351,27 +6351,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 38,
-          "active": 8,
-          "hit_rate": 0.25,
+          "available": 37,
+          "active": 9,
+          "hit_rate": 0.2222222222222222,
           "cost_stress": {
             "0.1": {
-              "n": 38,
-              "mean_pp": -0.38388279632709027,
+              "n": 37,
+              "mean_pp": -0.27450504056708536,
               "positive": 2,
-              "lower95_pp": -0.9574187041267612
+              "lower95_pp": -0.632978212854682
             },
             "0.3": {
-              "n": 38,
-              "mean_pp": -0.42598805948498497,
+              "n": 37,
+              "mean_pp": -0.323153689215734,
               "positive": 2,
-              "lower95_pp": -1.0109840002212689
+              "lower95_pp": -0.694846740293507
             },
             "0.5": {
-              "n": 38,
-              "mean_pp": -0.46809332264287973,
+              "n": 37,
+              "mean_pp": -0.37180233786438266,
               "positive": 2,
-              "lower95_pp": -1.065485647156164
+              "lower95_pp": -0.7582992579993411
             }
           }
         },
@@ -6555,7 +6555,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "SHY/1H": {
-      "independent_periods": 38,
+      "independent_periods": 37,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -6574,27 +6574,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 38,
-          "active": 9,
-          "hit_rate": 0.3333333333333333,
+          "available": 37,
+          "active": 8,
+          "hit_rate": 0.125,
           "cost_stress": {
             "0.1": {
-              "n": 38,
-              "mean_pp": -0.03654587179116537,
-              "positive": 3,
-              "lower95_pp": -0.0757989481208765
+              "n": 37,
+              "mean_pp": -0.04313835359009284,
+              "positive": 1,
+              "lower95_pp": -0.08261070428450798
             },
             "0.3": {
-              "n": 38,
-              "mean_pp": -0.08391429284379695,
+              "n": 37,
+              "mean_pp": -0.08638159683333609,
               "positive": 0,
-              "lower95_pp": -0.14264903834662432
+              "lower95_pp": -0.14741139078146281
             },
             "0.5": {
-              "n": 38,
-              "mean_pp": -0.13128271389642854,
+              "n": 37,
+              "mean_pp": -0.12962484007657932,
               "positive": 0,
-              "lower95_pp": -0.21410818227095021
+              "lower95_pp": -0.21528652325237319
             }
           }
         },
@@ -6778,7 +6778,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "GLD/1H": {
-      "independent_periods": 38,
+      "independent_periods": 37,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -6797,27 +6797,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 38,
+          "available": 37,
           "active": 7,
           "hit_rate": 0.42857142857142855,
           "cost_stress": {
             "0.1": {
-              "n": 38,
-              "mean_pp": 0.017659924506157002,
+              "n": 37,
+              "mean_pp": -0.3275536890584444,
               "positive": 3,
-              "lower95_pp": -0.21238206659142747
+              "lower95_pp": -0.9517258112576443
             },
             "0.3": {
-              "n": 38,
-              "mean_pp": -0.019182180757000875,
+              "n": 37,
+              "mean_pp": -0.3653915268962823,
               "positive": 3,
-              "lower95_pp": -0.24928021419532131
+              "lower95_pp": -0.9990964359363784
             },
             "0.5": {
-              "n": 38,
-              "mean_pp": -0.05602428602015878,
-              "positive": 2,
-              "lower95_pp": -0.28887427531904897
+              "n": 37,
+              "mean_pp": -0.40322936473412013,
+              "positive": 3,
+              "lower95_pp": -1.0473431088996914
             }
           }
         },
@@ -7001,7 +7001,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "SLV/1H": {
-      "independent_periods": 38,
+      "independent_periods": 37,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -7020,27 +7020,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 38,
-          "active": 8,
-          "hit_rate": 0.625,
+          "available": 37,
+          "active": 7,
+          "hit_rate": 0.42857142857142855,
           "cost_stress": {
             "0.1": {
-              "n": 38,
-              "mean_pp": 0.41520768574644284,
-              "positive": 5,
-              "lower95_pp": -0.6713086139238122
+              "n": 37,
+              "mean_pp": 0.5488656213373377,
+              "positive": 3,
+              "lower95_pp": -1.1837342633437984
             },
             "0.3": {
-              "n": 38,
-              "mean_pp": 0.3731024225885481,
-              "positive": 5,
-              "lower95_pp": -0.7074503607677644
+              "n": 37,
+              "mean_pp": 0.5110277834994998,
+              "positive": 3,
+              "lower95_pp": -1.2162710992069043
             },
             "0.5": {
-              "n": 38,
-              "mean_pp": 0.3309971594306534,
-              "positive": 5,
-              "lower95_pp": -0.7442011903430625
+              "n": 37,
+              "mean_pp": 0.47318994566166206,
+              "positive": 3,
+              "lower95_pp": -1.2491718136883043
             }
           }
         },
@@ -7224,7 +7224,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "IBIT/1H": {
-      "independent_periods": 38,
+      "independent_periods": 37,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -7243,27 +7243,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 38,
+          "available": 37,
           "active": 11,
-          "hit_rate": 0.36363636363636365,
+          "hit_rate": 0.45454545454545453,
           "cost_stress": {
             "0.1": {
-              "n": 38,
-              "mean_pp": 0.15838349615320768,
-              "positive": 4,
-              "lower95_pp": -0.8334591079091117
+              "n": 37,
+              "mean_pp": 0.26460886851028365,
+              "positive": 5,
+              "lower95_pp": -0.6089706041249846
             },
             "0.3": {
-              "n": 38,
-              "mean_pp": 0.10048875931110242,
-              "positive": 4,
-              "lower95_pp": -0.8894265173516293
+              "n": 37,
+              "mean_pp": 0.2051494090508242,
+              "positive": 5,
+              "lower95_pp": -0.6643884099524515
             },
             "0.5": {
-              "n": 38,
-              "mean_pp": 0.04259402246899714,
-              "positive": 4,
-              "lower95_pp": -0.9462543779932234
+              "n": 37,
+              "mean_pp": 0.14568994959136472,
+              "positive": 5,
+              "lower95_pp": -0.7208170599493872
             }
           }
         },
@@ -7447,7 +7447,7 @@
       "status": "EXPLORATORY_ONLY"
     },
     "ETHA/1H": {
-      "independent_periods": 38,
+      "independent_periods": 37,
       "models": {
         "M00_flow_position": {
           "available": 0,
@@ -7466,27 +7466,27 @@
           }
         },
         "M01_raw_percentile": {
-          "available": 38,
-          "active": 12,
-          "hit_rate": 0.75,
+          "available": 37,
+          "active": 11,
+          "hit_rate": 0.5454545454545454,
           "cost_stress": {
             "0.1": {
-              "n": 38,
-              "mean_pp": 0.998493509413313,
-              "positive": 9,
-              "lower95_pp": -0.35525911309463754
+              "n": 37,
+              "mean_pp": -0.1835681255122458,
+              "positive": 6,
+              "lower95_pp": -1.2895003578626991
             },
             "0.3": {
-              "n": 38,
-              "mean_pp": 0.935335614676471,
-              "positive": 9,
-              "lower95_pp": -0.4082307196758038
+              "n": 37,
+              "mean_pp": -0.24302758497170532,
+              "positive": 6,
+              "lower95_pp": -1.351848517145234
             },
             "0.5": {
-              "n": 38,
-              "mean_pp": 0.8721777199396289,
-              "positive": 9,
-              "lower95_pp": -0.4617973585006384
+              "n": 37,
+              "mean_pp": -0.3024870444311648,
+              "positive": 6,
+              "lower95_pp": -1.4149910093408233
             }
           }
         },
@@ -7695,21 +7695,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.004275600784779246,
+              "mean_pp": 0.004275559871299235,
               "positive": 2,
-              "lower95_pp": -1.2057199987362883
+              "lower95_pp": -1.2057243374068793
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.16239106588188737,
+              "mean_pp": -0.1623911067953674,
               "positive": 2,
-              "lower95_pp": -1.3740588393791426
+              "lower95_pp": -1.3740631729833657
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.329057732548554,
+              "mean_pp": -0.3290577734620341,
               "positive": 2,
-              "lower95_pp": -1.5459082265255797
+              "lower95_pp": -1.5459125427078433
             }
           }
         },
@@ -7918,21 +7918,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -0.41498883095755223,
+              "mean_pp": -0.4149925326645968,
               "positive": 1,
-              "lower95_pp": -1.2697004851952265
+              "lower95_pp": -1.2697032137567001
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.48165549762421883,
+              "mean_pp": -0.48165919933126344,
               "positive": 0,
-              "lower95_pp": -1.3885108598298799
+              "lower95_pp": -1.3885140625094174
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.5483221642908855,
+              "mean_pp": -0.5483258659979301,
               "positive": 0,
-              "lower95_pp": -1.511597984736329
+              "lower95_pp": -1.5116016103147025
             }
           }
         },
@@ -8136,26 +8136,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 0,
-          "hit_rate": null,
+          "active": 2,
+          "hit_rate": 1.0,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": 1.4764787195252964,
+              "positive": 2,
+              "lower95_pp": -0.9359613688261854
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": 1.4098120528586295,
+              "positive": 2,
+              "lower95_pp": -0.9405470380861787
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.0,
-              "positive": 0,
-              "lower95_pp": 0.0
+              "mean_pp": 1.3431453861919629,
+              "positive": 2,
+              "lower95_pp": -0.9464326437320498
             }
           }
         },
@@ -8364,21 +8364,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -0.1356659518624588,
+              "mean_pp": -0.12551855004541143,
               "positive": 0,
-              "lower95_pp": -0.30415619249507886
+              "lower95_pp": -0.3126154948829067
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.2023326185291255,
+              "mean_pp": -0.1921852167120781,
               "positive": 0,
-              "lower95_pp": -0.45335938217968363
+              "lower95_pp": -0.45209229211443547
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.26899928519579214,
+              "mean_pp": -0.25885188337874476,
               "positive": 0,
-              "lower95_pp": -0.6026142326599763
+              "lower95_pp": -0.5961308942037749
             }
           }
         },
@@ -8582,26 +8582,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 3,
-          "hit_rate": 0.3333333333333333,
+          "active": 1,
+          "hit_rate": 1.0,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -1.5897116787926304,
+              "mean_pp": 0.1825380662898705,
               "positive": 1,
-              "lower95_pp": -4.690802696065052
+              "lower95_pp": -0.1752365436382757
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -1.6897116787926305,
+              "mean_pp": 0.14920473295653716,
               "positive": 1,
-              "lower95_pp": -4.831165188367091
+              "lower95_pp": -0.14323654363827568
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -1.7897116787926306,
+              "mean_pp": 0.11587139962320385,
               "positive": 1,
-              "lower95_pp": -4.9734298208755146
+              "lower95_pp": -0.11123654363827566
             }
           }
         },
@@ -8810,21 +8810,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.21813268639288216,
+              "mean_pp": 3.1456913805185893,
               "positive": 1,
-              "lower95_pp": -5.897458164511921
+              "lower95_pp": -8.708334819227279
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.15146601972621512,
+              "mean_pp": 3.0790247138519224,
               "positive": 1,
-              "lower95_pp": -5.961028461139934
+              "lower95_pp": -8.748073858000403
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.08479935305954871,
+              "mean_pp": 3.012358047185256,
               "positive": 1,
-              "lower95_pp": -6.025714956210168
+              "lower95_pp": -8.788330201157859
             }
           }
         },
@@ -9251,26 +9251,26 @@
         },
         "M01_raw_percentile": {
           "available": 6,
-          "active": 1,
-          "hit_rate": 1.0,
+          "active": 0,
+          "hit_rate": null,
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.03262503778100705,
-              "positive": 1,
-              "lower95_pp": -0.03132003626976677
+              "mean_pp": 0.0,
+              "positive": 0,
+              "lower95_pp": 0.0
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.000708295552326275,
+              "mean_pp": 0.0,
               "positive": 0,
-              "lower95_pp": -0.002096554834885774
+              "lower95_pp": 0.0
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.03404162888565961,
+              "mean_pp": 0.0,
               "positive": 0,
-              "lower95_pp": -0.10076322150155245
+              "lower95_pp": 0.0
             }
           }
         },
@@ -9467,12 +9467,13 @@
     "WTI_CLOSE_PAIR": "OBSERVED_DELAYED_CLOSE_PAIR",
     "TBILL_AUCTION": "OBSERVED_AUCTION_CONTEXT",
     "TREASURY_REAL_YIELD": "OBSERVED_CURRENT_PUBLICATION",
-    "WTI_USL_PAIR": "OBSERVED_ISSUER_VALUATION_PAIR",
+    "WTI_USL_PAIR": "UNAVAILABLE",
     "TBF3": "NO_CURRENT_COT_SERIES",
     "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
   },
   "native_errors": {
-    "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden"
+    "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
+    "WTI_USL_PAIR": "ValueError: USL stale or unfinished session"
   },
   "native_substatus": {
     "BTC": {
@@ -9486,7 +9487,8 @@
     "SHFE_copper_warrant": {},
     "TBF3_TFF": {},
     "issuer_USO": {
-      "creation_status": "OBSERVED"
+      "creation_status": "UNAVAILABLE",
+      "creation_error": "creation dated observation missing"
     },
     "issuer_CPER": {
       "creation_status": "UNAVAILABLE",
