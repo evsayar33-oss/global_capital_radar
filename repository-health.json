@@ -1,11 +1,11 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-08T18:53:44.664794+00:00",
+  "observed_at": "2026-12-09T21:27:54.907539+00:00",
   "metrics": {
-    "repository_bytes": 1908736,
+    "repository_bytes": 2178048,
     "cache_bytes": 0,
-    "artifact_bytes": 349933,
-    "artifact_count": 31,
+    "artifact_bytes": 372791,
+    "artifact_count": 34,
     "release_count": 15,
     "release_asset_bytes": 1024308
   },
