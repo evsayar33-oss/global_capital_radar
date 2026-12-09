@@ -1,4 +1,4 @@
-# Sermaye radarı · 2026-12-08
+# Sermaye radarı · 2026-12-09
 
 ## Gözlenen yabancı net alımları
 
@@ -19,7 +19,7 @@ Henüz sonuçlanmış ileri test yok.
 
 ## Makro koşullar
 
-- Risk iştahı (1A) · zayıflıyor · {'BAMLH0A0HYM2': 23.0, 'VIXCLS': 5.06, 'NFCI': 0.059}
+- Risk iştahı (1A) · karışık veya yatay · {'BAMLH0A0HYM2': 21.0, 'VIXCLS': -2.38, 'NFCI': 0.059}
 - ABD kredi erişimi (3A) · karışık veya yatay · {'TOTLL': 1.8204, 'DRTSCILM': 1.7}
 - Dolar gücü (1A) · artıyor · {'DTWEXBGS': 2.6285, 'DEXJPUS': -1.3142, 'DEXUSEU': -3.3521}
 
@@ -36,8 +36,8 @@ Henüz sonuçlanmış ileri test yok.
 |ABD M2|2026-10-01|23532.8|%|—|—|0.5061|1.5338|5.8934|
 |Banka kredileri ABD|2026-11-25|14289|%|—|0.1517|0.4949|1.8204|7.8722|
 |Büyük ve orta şirket kredi standartlarını sıkılaştıran net banka yüzdesi|2026-10-01|1.7|yüzde puan|—|—|—|1.7|-4.8|
-|Yüksek getirili ABD tahvili risk primi|2026-12-04|3.55|baz puan|7.0|-13.0|23.0|87.0|67.0|
-|VIX|2026-12-04|21.67|puan|3.21|-2.14|5.06|7.14|5.89|
+|Yüksek getirili ABD tahvili risk primi|2026-12-07|3.63|baz puan|8.0|3.0|21.0|95.0|78.0|
+|VIX|2026-12-07|23.26|puan|1.59|1.41|-2.38|7.96|7.85|
 |Chicago Fed finansal koşullar|2026-11-27|-0.407|puan|—|0.013|0.059|0.138|0.1|
 |Brent petrol|2026-12-01|98.28|%|-0.8575|7.0588|-18.2022|2.3537|53.0364|
 |Henry Hub doğal gaz|2026-12-01|3.14|%|1.2903|-4.8485|29.7521|8.2759|-38.189|
@@ -48,12 +48,12 @@ Henüz sonuçlanmış ileri test yok.
 |ABD PCE|2026-10-01|132.703|%|—|—|0.3175|1.1571|3.8446|
 |ABD emtia üretici fiyat endeksi|2026-10-01|293.921|%|—|—|-0.1875|3.1892|12.7902|
 |Özel sektör saatlik ücret|2026-11-01|38.1|%|—|—|0.2104|0.9004|2.973|
-|ABD 5 yıllık başabaş enflasyon|2026-12-07|2.11|baz puan|-1.0|-6.0|-18.0|-26.0|-23.0|
-|ABD 2 yıllık tahvil faizi|2026-12-04|4.79|baz puan|-7.0|10.0|21.0|42.0|127.0|
-|ABD 10 yıllık reel faiz|2026-12-04|2.9|baz puan|-5.0|11.0|26.0|47.0|105.0|
-|Gerçekleşen efektif Fed faizi|2026-12-04|3.89|baz puan|0.0|1.0|1.0|26.0|0.0|
-|ABD mal ithalatı nominal değer|2026-09-01|346879|%|—|—|1.2853|12.1787|26.4311|
-|ABD mal ihracatı nominal değer|2026-09-01|210968|%|—|—|2.4863|1.795|13.1408|
+|ABD 5 yıllık başabaş enflasyon|2026-12-08|2.13|baz puan|2.0|-7.0|-16.0|-27.0|-19.0|
+|ABD 2 yıllık tahvil faizi|2026-12-07|4.79|baz puan|0.0|5.0|28.0|42.0|123.0|
+|ABD 10 yıllık reel faiz|2026-12-07|2.89|baz puan|-1.0|11.0|26.0|46.0|101.0|
+|Gerçekleşen efektif Fed faizi|2026-12-07|3.89|baz puan|0.0|0.0|1.0|26.0|0.0|
+|ABD mal ithalatı nominal değer|2026-10-01|369573|%|—|—|6.6503|15.0193|41.5023|
+|ABD mal ihracatı nominal değer|2026-10-01|219319|%|—|—|4.0284|8.9621|11.9666|
 |ICI fon akışı · Domestic|Kaynak hatası · son kayıt 2026-11-24: -775|—|—|—|—|—|—|—|
 |ICI fon akışı · World|Kaynak hatası · son kayıt 2026-11-24: -7858|—|—|—|—|—|—|—|
 |ICI fon akışı · Hybrid|Kaynak hatası · son kayıt 2026-11-24: -4714|—|—|—|—|—|—|—|
@@ -64,6 +64,6 @@ Henüz sonuçlanmış ileri test yok.
 
 - IMF · {"error": "HTTP Error 403: Forbidden", "alternative_error": "HTTPError: HTTP Error 403: Forbidden", "archive": "WEO 2026-10-13", "archived_forecast": {"2026": 4.7, "2027": 4.1}, "source": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026", "alternate_source_urls": ["https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf"], "observed_at": "2026-12-02T10:04:36.077797+00:00", "receipt_sha256": "968b8050be33df0081c5aa4b9f157ce62f039157c5a0c7272e20100edbc65418", "observation_basis": "OFFLINE_VERIFIED_PUBLICATION_NOT_LIVE_POLL", "stale": false}
 - Fed SEP · {"2026": 4.1, "2027": 4.1, "2028": 3.9, "2029": 3.6}
-- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-08", "value": 4.165000915527344, "changes": {"1G": -0.4997, "1H": -1.4999, "1A": 9.0004, "3A": 17.5003, "1Y": 105.5}, "stale": false}
+- Vadeli Fed fonları (%) · {"freq": "D", "change": "bp", "max_age": 7, "contract": "ZQF27.CBT", "target": "2027-01-01", "period": "2026-12-09", "value": 4.1699981689453125, "changes": {"1G": 0.0, "1H": -0.5005, "1A": 7.4997, "3A": 16.5001, "1Y": 101.9997}, "stale": false}
 - Dünya geniş para / GSYH (%) · {"freq": "Y", "change": "pp", "max_age": 1100, "period": "2024-01-01", "value": 135.663792466297, "changes": {"1Y": 0.2012}, "stale": false}
 - Census · ABD ham petrol ithalatı (USD) · {"freq": "M", "change": "pct", "max_age": 120, "source": "US Census API", "source_series": "HS 2709 / GEN_VAL_MO / all countries", "source_urls": ["https://api.census.gov/data/timeseries/intltrade/imports/hs"], "source_sha256": ["b5a0904573fdc83c40659ff8a14c970c134b723c49ff45e1692fd9c6861444e3", "66d91da9ad80d9b3a858edb0117e32fd5bcf2a077d4d5ecf0fbbdde93352fa00"], "observation_basis": "CUSTOMS_BASIS_CURRENT_MONTHLY_USD_NOT_BOP", "authenticated_request": true, "historical_vintage_verified": false, "publication_intraday_verified": false, "period": "2026-09-01", "value": 14467342501.0, "changes": {"1Y": 28.8544}, "stale": false}
