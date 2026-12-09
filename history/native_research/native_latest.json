@@ -4,25 +4,15 @@
     "source": "OKX",
     "source_url": "https://www.okx.com/api/v5/",
     "symbol": "BTC-USDT-SWAP",
-    "funding_asof": "2026-12-08T08:00:00+00:00",
-    "funding_rate": -1.35759321178e-05,
+    "funding_asof": "2026-12-09T00:00:00+00:00",
+    "funding_rate": -6.7190965897e-06,
     "interval_hours": 8.0,
-    "annualized_pct": -1.4865645668991,
+    "annualized_pct": -0.7357410765721499,
     "history": [
-      {
-        "time": "2026-11-05T08:00:00+00:00",
-        "rate": 0.0001,
-        "interval_hours": null
-      },
-      {
-        "time": "2026-11-05T16:00:00+00:00",
-        "rate": 0.0001,
-        "interval_hours": 8.0
-      },
       {
         "time": "2026-11-06T00:00:00+00:00",
         "rate": 2.77913953074e-05,
-        "interval_hours": 8.0
+        "interval_hours": null
       },
       {
         "time": "2026-11-06T08:00:00+00:00",
@@ -508,14 +498,24 @@
         "time": "2026-12-08T08:00:00+00:00",
         "rate": -1.35759321178e-05,
         "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-08T16:00:00+00:00",
+        "rate": 5.592521334e-06,
+        "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-09T00:00:00+00:00",
+        "rate": -6.7190965897e-06,
+        "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.04994962885529475,
-    "quoted_spread_bps": 0.02108750365046721,
+    "basis_pct": -0.04284797622465808,
+    "quoted_spread_bps": 0.021116447706393704,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-08T08:35:02.362000+00:00",
+    "basis_asof": "2026-12-09T00:04:59.278000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-08T08:35:02.563000+00:00",
+    "quote_asof": "2026-12-09T00:04:59.461000+00:00",
     "spread_status": "OBSERVED"
   },
   "ETH": {
@@ -523,25 +523,15 @@
     "source": "OKX",
     "source_url": "https://www.okx.com/api/v5/",
     "symbol": "ETH-USDT-SWAP",
-    "funding_asof": "2026-12-08T08:00:00+00:00",
-    "funding_rate": 2.1713781868e-06,
+    "funding_asof": "2026-12-09T00:00:00+00:00",
+    "funding_rate": 3.90838493962e-05,
     "interval_hours": 8.0,
-    "annualized_pct": 0.23776591145460002,
+    "annualized_pct": 4.2796815088839,
     "history": [
-      {
-        "time": "2026-11-05T08:00:00+00:00",
-        "rate": 7.08659867637e-05,
-        "interval_hours": null
-      },
-      {
-        "time": "2026-11-05T16:00:00+00:00",
-        "rate": 0.0001,
-        "interval_hours": 8.0
-      },
       {
         "time": "2026-11-06T00:00:00+00:00",
         "rate": -4.16790114201e-05,
-        "interval_hours": 8.0
+        "interval_hours": null
       },
       {
         "time": "2026-11-06T08:00:00+00:00",
@@ -1027,20 +1017,30 @@
         "time": "2026-12-08T08:00:00+00:00",
         "rate": 2.1713781868e-06,
         "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-08T16:00:00+00:00",
+        "rate": 4.99542481568e-05,
+        "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-09T00:00:00+00:00",
+        "rate": 3.90838493962e-05,
+        "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.05358199088409954,
-    "quoted_spread_bps": 0.069619702377292,
+    "basis_pct": -0.043308489162396935,
+    "quoted_spread_bps": 0.06988291118225047,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-08T08:35:02.373000+00:00",
+    "basis_asof": "2026-12-09T00:04:58.685000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-08T08:35:02.274000+00:00",
+    "quote_asof": "2026-12-09T00:04:59.074000+00:00",
     "spread_status": "OBSERVED"
   },
   "SHFE_copper_warrant": {
     "status": "UNAVAILABLE",
     "source": "SHFE",
-    "error": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261207/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>"
+    "error": "HTTPError: HTTP Error 404: Not Found; ValueError: SHFE report title/date mismatch; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   "TBF3_TFF": {
     "status": "NO_CURRENT_COT_SERIES",
@@ -1079,7 +1079,7 @@
     "calculated_aum_usd": 1649052480.0600002,
     "source_url": "https://www.uscfinvestments.com/uso",
     "publication_intraday_verified": false,
-    "source_sha256": "bbfe4bdb849af83f804cb0b89ae4ed2e29d4b4b671d5bf5c69e298336f0baf74",
+    "source_sha256": "ee3c90c00d1c9fcf22ff8bdf5df54c9099f92681530762980e33713aff15531c",
     "transport": "RENDERED_HTTP_200",
     "creation_status": "UNAVAILABLE",
     "creation_error": "creation dated observation missing",
@@ -1099,7 +1099,7 @@
     "calculated_aum_usd": 487216000.0,
     "source_url": "https://www.uscfinvestments.com/cper",
     "publication_intraday_verified": false,
-    "source_sha256": "c8a263b415cd930907d6731ffc739f5aa637a85cbc3e68c751317d3d94545097",
+    "source_sha256": "bc6445a5a5a63166ed720bc1b49e37077bba579f124008ed33733f68f10d342a",
     "transport": "RENDERED_HTTP_200",
     "creation_status": "UNAVAILABLE",
     "creation_error": "creation dated observation missing",
@@ -1110,19 +1110,19 @@
     "symbol": "QQQ",
     "source": "Invesco",
     "upstream_id": "Invesco",
-    "source_date": "2026-12-06",
+    "source_date": "2026-12-07",
     "nav_usd": null,
-    "shares": 695750000.0,
+    "shares": 691900000.0,
     "shares_unit": "shares",
     "shares_precision": "rounded",
-    "reported_aum_usd": 455550000000.0,
+    "reported_aum_usd": 445620000000.0,
     "calculated_aum_usd": null,
     "aum_precision": "rounded",
     "snapshot_only": true,
     "flow_eligible": false,
     "source_url": "https://www.invesco.com/qqq-etf/en/about.html",
     "publication_intraday_verified": false,
-    "source_sha256": "a1d55a0cf1b8a548bb597328a80551bde8e89257a52c82e584f76db58bfd0192",
+    "source_sha256": "f4ecfcb6ea6e4a18023d3867939dbbc8df1fa0fdd0fd14f0830856eb1617a7a0",
     "transport": "RENDERED_HTTP_200",
     "adjacent_creation_estimate_usd": null
   },
@@ -2783,13 +2783,13 @@
       "contract": "CLF27.NYM",
       "delivery_month": "2027-01",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-      "source_sha256": "7434069a82e2d25089335fb937672609e62f527cf06871026d1822fa01756443"
+      "source_sha256": "07c88cb3c4e4f5b1c6fde550b046b24bc35e1249b49ee2aedd2a0993bf657c59"
     },
     "next_contract": {
       "contract": "CLG27.NYM",
       "delivery_month": "2027-02",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-      "source_sha256": "2d7c4e5c3fe74c5e4830df673f7cee316676c095fa6e8231d6a64078f2177fc7"
+      "source_sha256": "5313bc510251362ceb3ca304085b49128d5acee8388713c60db1f8757468010f"
     },
     "front_close_usd_per_barrel": 81.58999633789062,
     "next_close_usd_per_barrel": 80.6500015258789,
@@ -2803,7 +2803,7 @@
     "status": "OBSERVED_AUCTION_CONTEXT",
     "source": "US TreasuryDirect",
     "source_url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?type=Bill&term=13-Week&format=json",
-    "source_sha256": "e6dc11f3699ff972202cafbb9377dfa8697fb87eb746e26a0e4e509dd566963d",
+    "source_sha256": "50a6a4864cc8252ac1a1451b34bb3c2716aaedd360c75ed060011d0359dc93a3",
     "source_date": "2026-12-07",
     "auction_date": "2026-12-07",
     "cusip": "912797WK9",
@@ -2821,7 +2821,7 @@
     "status": "OBSERVED_CURRENT_PUBLICATION",
     "source": "US Treasury daily par real yield curve",
     "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_real_yield_curve",
-    "source_sha256": "4ded4cd9f973026653bbdeed9301cb304b26d4c466bf39c2083ebc83eedaed12",
+    "source_sha256": "0aa0141091a3444ef0434a312336482085bc8f20801803aaccdcee5483a37384",
     "source_date": "2026-12-07",
     "real_yield_10y_pct": 2.89,
     "historical_vintage_verified": false,
@@ -2851,7 +2851,7 @@
     "status": "OBSERVED_PHYSICAL_STOCKS",
     "source": "US EIA weekly WCESTUS1",
     "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCESTUS1",
-    "source_sha256": "5c50b862640062db34c4e990c7fd142117d8bdaac9559792a92642a7ea646516",
+    "source_sha256": "f1f463ab9d1477cce11bbadc5debf23b865aec8b7aae9b4dfa44c2d7f14e69d9",
     "source_date": "2026-11-27",
     "thousand_barrels": 422194,
     "change_1_week_thousand_barrels": 3288,
@@ -2864,7 +2864,7 @@
     "status": "OBSERVED_CASH_BILL_CURVE",
     "source": "US Treasury secondary-market bill discount rates",
     "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_bill_rates",
-    "source_sha256": "197ce9de0db29da81023cf08e1d6fa492f72722f9941bbcdb3964790133014e6",
+    "source_sha256": "caa55960ef2ec772d417304e17e236a7ff4b83f5d3acd753321b617ecd86b022",
     "source_date": "2026-12-07",
     "discount_4w_pct": 4.1,
     "discount_13w_pct": 4.26,

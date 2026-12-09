@@ -1,0 +1,98 @@
+{
+  "status": "OBSERVED_DELAYED_MONTHLY_ARCHIVE",
+  "source": "USGS Mineral Industry Surveys Table 10",
+  "source_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/mis-20250709-coppe.pdf",
+  "source_sha256": "7557067fc331a3b01ea8d24935e274edd6d075fb9e9315d2684d78948849f822",
+  "source_date": "2025-09-30",
+  "source_age_days": 434,
+  "monthly_observations": [
+    {
+      "month_end": "2024-09-30",
+      "comex_total_stocks_metric_tonnes": 58500,
+      "lme_us_total_stocks_metric_tonnes": 525,
+      "domestic_refined_stocks_metric_tonnes": 99200
+    },
+    {
+      "month_end": "2024-10-31",
+      "comex_total_stocks_metric_tonnes": 80800,
+      "lme_us_total_stocks_metric_tonnes": 525,
+      "domestic_refined_stocks_metric_tonnes": 120000
+    },
+    {
+      "month_end": "2024-11-30",
+      "comex_total_stocks_metric_tonnes": 82500,
+      "lme_us_total_stocks_metric_tonnes": 525,
+      "domestic_refined_stocks_metric_tonnes": 116000
+    },
+    {
+      "month_end": "2024-12-31",
+      "comex_total_stocks_metric_tonnes": 84700,
+      "lme_us_total_stocks_metric_tonnes": 525,
+      "domestic_refined_stocks_metric_tonnes": 123000
+    },
+    {
+      "month_end": "2025-01-31",
+      "comex_total_stocks_metric_tonnes": 89600,
+      "lme_us_total_stocks_metric_tonnes": 100,
+      "domestic_refined_stocks_metric_tonnes": 128000
+    },
+    {
+      "month_end": "2025-02-28",
+      "comex_total_stocks_metric_tonnes": 84500,
+      "lme_us_total_stocks_metric_tonnes": 0,
+      "domestic_refined_stocks_metric_tonnes": 131000
+    },
+    {
+      "month_end": "2025-03-31",
+      "comex_total_stocks_metric_tonnes": 88500,
+      "lme_us_total_stocks_metric_tonnes": 0,
+      "domestic_refined_stocks_metric_tonnes": 124000
+    },
+    {
+      "month_end": "2025-04-30",
+      "comex_total_stocks_metric_tonnes": 133000,
+      "lme_us_total_stocks_metric_tonnes": 0,
+      "domestic_refined_stocks_metric_tonnes": 168000
+    },
+    {
+      "month_end": "2025-05-31",
+      "comex_total_stocks_metric_tonnes": 166000,
+      "lme_us_total_stocks_metric_tonnes": 0,
+      "domestic_refined_stocks_metric_tonnes": 209000
+    },
+    {
+      "month_end": "2025-06-30",
+      "comex_total_stocks_metric_tonnes": 192000,
+      "lme_us_total_stocks_metric_tonnes": 0,
+      "domestic_refined_stocks_metric_tonnes": 229000
+    },
+    {
+      "month_end": "2025-07-31",
+      "comex_total_stocks_metric_tonnes": 236000,
+      "lme_us_total_stocks_metric_tonnes": 0,
+      "domestic_refined_stocks_metric_tonnes": 272000
+    },
+    {
+      "month_end": "2025-08-31",
+      "comex_total_stocks_metric_tonnes": 255000,
+      "lme_us_total_stocks_metric_tonnes": 0,
+      "domestic_refined_stocks_metric_tonnes": 288000
+    },
+    {
+      "month_end": "2025-09-30",
+      "comex_total_stocks_metric_tonnes": 294000,
+      "lme_us_total_stocks_metric_tonnes": 0,
+      "domestic_refined_stocks_metric_tonnes": 328000
+    }
+  ],
+  "latest_comex_total_metric_tonnes": 294000,
+  "change_1_month_metric_tonnes": 39000,
+  "rounded_to_three_significant_digits": true,
+  "registered_eligible_breakdown_verified": false,
+  "current_daily_stock_verified": false,
+  "historical_vintage_verified": false,
+  "role": "DELAYED_MONTHLY_TOTAL_COMEX_STOCKS_NOT_DAILY_EXCHANGE_REPORT",
+  "production_proxy_allowed": false,
+  "first_seen_at": "2026-12-09T00:04:44.072768+00:00",
+  "source_digest": "3fc3fc5d30f43a5d2243f7d4a65018e98871f550147df365df2abedd166903b2"
+}

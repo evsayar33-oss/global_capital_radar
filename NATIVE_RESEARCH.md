@@ -1,6 +1,6 @@
 # ETFIQ independent research / native evidence
 
-2026-12-08T08:34:49.682423+00:00
+2026-12-09T00:04:44.072768+00:00
 
 Separate ETFIQ source history; no production override, no mixing with ETFdb. Current vintage replay is exploratory.
 

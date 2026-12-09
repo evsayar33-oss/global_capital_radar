@@ -1737,11 +1737,11 @@
               "available_with_path": 6,
               "active_with_path": 3,
               "active_total": 3,
-              "mean_adverse_pp": 1.821464178588032,
-              "worst_adverse_pp": 3.60343601608355,
-              "median_drawdown_pp": 1.8609565196805455,
-              "worst_drawdown_pp": 3.60343601608355,
-              "mean_favourable_pp": 2.8877281688219014,
+              "mean_adverse_pp": 1.8214693551571681,
+              "worst_adverse_pp": 3.6034436998154673,
+              "median_drawdown_pp": 1.860964365656037,
+              "worst_drawdown_pp": 3.6034436998154673,
+              "mean_favourable_pp": 2.8877288253485935,
               "mean_underwater_fraction": 0.5666666666666667,
               "longest_underwater_observed_sessions": 23,
               "ever_adverse_marks": 2,
@@ -1926,11 +1926,11 @@
               "available_with_path": 38,
               "active_with_path": 11,
               "active_total": 11,
-              "mean_adverse_pp": 0.7905821834701757,
-              "worst_adverse_pp": 1.6578165635493525,
+              "mean_adverse_pp": 0.7905838743972388,
+              "worst_adverse_pp": 1.6578628150846653,
               "median_drawdown_pp": 1.3174030195596154,
-              "worst_drawdown_pp": 2.4956097210463546,
-              "mean_favourable_pp": 0.8848712456838633,
+              "worst_drawdown_pp": 2.4956045588528597,
+              "mean_favourable_pp": 0.884866309767626,
               "mean_underwater_fraction": 0.5454545454545454,
               "longest_underwater_observed_sessions": 6,
               "ever_adverse_marks": 10,
@@ -2304,11 +2304,11 @@
               "available_with_path": 38,
               "active_with_path": 11,
               "active_total": 11,
-              "mean_adverse_pp": 5.148241648843934,
-              "worst_adverse_pp": 11.389459929461477,
+              "mean_adverse_pp": 5.148244512393521,
+              "worst_adverse_pp": 11.3894756472118,
               "median_drawdown_pp": 7.732027188135426,
-              "worst_drawdown_pp": 14.014870557855186,
-              "mean_favourable_pp": 4.953399087826431,
+              "worst_drawdown_pp": 14.014886275605509,
+              "mean_favourable_pp": 4.953402701715041,
               "mean_underwater_fraction": 0.5757575757575758,
               "longest_underwater_observed_sessions": 6,
               "ever_adverse_marks": 9,
@@ -2493,11 +2493,11 @@
               "available_with_path": 6,
               "active_with_path": 1,
               "active_total": 1,
-              "mean_adverse_pp": 1.6038741792064437,
-              "worst_adverse_pp": 1.6038741792064437,
-              "median_drawdown_pp": 4.476511933901839,
-              "worst_drawdown_pp": 4.476511933901839,
-              "mean_favourable_pp": 5.671748109269248,
+              "mean_adverse_pp": 1.6038819345834954,
+              "worst_adverse_pp": 1.6038819345834954,
+              "median_drawdown_pp": 4.476527444655942,
+              "worst_drawdown_pp": 4.476527444655942,
+              "mean_favourable_pp": 5.6717558646462995,
               "mean_underwater_fraction": 0.22727272727272727,
               "longest_underwater_observed_sessions": 5,
               "ever_adverse_marks": 1,
@@ -2682,11 +2682,11 @@
               "available_with_path": 38,
               "active_with_path": 7,
               "active_total": 7,
-              "mean_adverse_pp": 2.6867660192049607,
+              "mean_adverse_pp": 2.6867693423107704,
               "worst_adverse_pp": 8.553032194181887,
-              "median_drawdown_pp": 3.7833662131933066,
-              "worst_drawdown_pp": 14.761693878489268,
-              "mean_favourable_pp": 2.578829092272675,
+              "median_drawdown_pp": 3.7833739939201916,
+              "worst_drawdown_pp": 14.761701691490403,
+              "mean_favourable_pp": 2.5788347703318344,
               "mean_underwater_fraction": 0.3333333333333333,
               "longest_underwater_observed_sessions": 4,
               "ever_adverse_marks": 4,
@@ -3060,11 +3060,11 @@
               "available_with_path": 38,
               "active_with_path": 12,
               "active_total": 12,
-              "mean_adverse_pp": 2.488462333851175,
-              "worst_adverse_pp": 7.734720604522405,
+              "mean_adverse_pp": 2.488466229668196,
+              "worst_adverse_pp": 7.734728463789264,
               "median_drawdown_pp": 4.205053939947217,
-              "worst_drawdown_pp": 8.633777897239314,
-              "mean_favourable_pp": 5.281985056372256,
+              "worst_drawdown_pp": 8.633785756506175,
+              "mean_favourable_pp": 5.281986991838255,
               "mean_underwater_fraction": 0.4722222222222222,
               "longest_underwater_observed_sessions": 6,
               "ever_adverse_marks": 9,
@@ -3249,11 +3249,11 @@
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 2.216575080622807,
-              "worst_adverse_pp": 4.433150161245614,
-              "median_drawdown_pp": 3.3546736141090605,
-              "worst_drawdown_pp": 4.433150161245614,
-              "mean_favourable_pp": 4.529431435081705,
+              "mean_adverse_pp": 2.2165828458044547,
+              "worst_adverse_pp": 4.4331656916089095,
+              "median_drawdown_pp": 3.354681373856722,
+              "worst_drawdown_pp": 4.4331656916089095,
+              "mean_favourable_pp": 4.529429358968262,
               "mean_underwater_fraction": 0.425,
               "longest_underwater_observed_sessions": 17,
               "ever_adverse_marks": 1,
@@ -3438,11 +3438,11 @@
               "available_with_path": 38,
               "active_with_path": 9,
               "active_total": 9,
-              "mean_adverse_pp": 2.737887994602211,
+              "mean_adverse_pp": 2.737890155093646,
               "worst_adverse_pp": 7.128646899175861,
-              "median_drawdown_pp": 3.1806434476982837,
+              "median_drawdown_pp": 3.1806475669281298,
               "worst_drawdown_pp": 7.128646899175861,
-              "mean_favourable_pp": 1.3842692356431652,
+              "mean_favourable_pp": 1.3842662379612514,
               "mean_underwater_fraction": 0.6666666666666666,
               "longest_underwater_observed_sessions": 6,
               "ever_adverse_marks": 8,
@@ -3627,11 +3627,11 @@
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 0.27656199541636894,
-              "worst_adverse_pp": 0.4818801374573356,
-              "median_drawdown_pp": 0.7047057264821022,
+              "mean_adverse_pp": 0.27656510388697764,
+              "worst_adverse_pp": 0.481886354398553,
+              "median_drawdown_pp": 0.7047105103439588,
               "worst_drawdown_pp": 0.7347502929398564,
-              "mean_favourable_pp": 0.4281437310657332,
+              "mean_favourable_pp": 0.4281454064569812,
               "mean_underwater_fraction": 0.2625,
               "longest_underwater_observed_sessions": 8,
               "ever_adverse_marks": 2,
@@ -3816,11 +3816,11 @@
               "available_with_path": 38,
               "active_with_path": 8,
               "active_total": 8,
-              "mean_adverse_pp": 0.1411961055804392,
+              "mean_adverse_pp": 0.14119751352399124,
               "worst_adverse_pp": 0.5271153790594396,
-              "median_drawdown_pp": 0.16154251964287658,
+              "median_drawdown_pp": 0.16152622848579767,
               "worst_drawdown_pp": 0.5271153790594396,
-              "mean_favourable_pp": 0.08083302027269423,
+              "mean_favourable_pp": 0.08083777042801471,
               "mean_underwater_fraction": 0.4583333333333333,
               "longest_underwater_observed_sessions": 6,
               "ever_adverse_marks": 5,
@@ -4005,11 +4005,11 @@
               "available_with_path": 6,
               "active_with_path": 2,
               "active_total": 2,
-              "mean_adverse_pp": 8.372326236590698,
-              "worst_adverse_pp": 12.582984402509245,
-              "median_drawdown_pp": 15.207056698593803,
-              "worst_drawdown_pp": 18.92707957169786,
-              "mean_favourable_pp": 19.000617816218792,
+              "mean_adverse_pp": 8.372330114279226,
+              "worst_adverse_pp": 12.582992157886297,
+              "median_drawdown_pp": 15.207080100622605,
+              "worst_drawdown_pp": 18.92710283782901,
+              "mean_favourable_pp": 19.000621648608096,
               "mean_underwater_fraction": 0.30227272727272725,
               "longest_underwater_observed_sessions": 5,
               "ever_adverse_marks": 2,
@@ -4194,11 +4194,11 @@
               "available_with_path": 38,
               "active_with_path": 7,
               "active_total": 7,
-              "mean_adverse_pp": 6.064166473115173,
-              "worst_adverse_pp": 11.302320128072129,
-              "median_drawdown_pp": 7.286161462210538,
-              "worst_drawdown_pp": 11.302320128072129,
-              "mean_favourable_pp": 7.1116798072320835,
+              "mean_adverse_pp": 6.064164265072597,
+              "worst_adverse_pp": 11.302320134350708,
+              "median_drawdown_pp": 7.286153649209403,
+              "worst_drawdown_pp": 11.302320134350708,
+              "mean_favourable_pp": 7.111678680900399,
               "mean_underwater_fraction": 0.6190476190476191,
               "longest_underwater_observed_sessions": 6,
               "ever_adverse_marks": 7,
@@ -4572,11 +4572,11 @@
               "available_with_path": 38,
               "active_with_path": 12,
               "active_total": 12,
-              "mean_adverse_pp": 1.556030393221137,
-              "worst_adverse_pp": 4.0357347040162805,
-              "median_drawdown_pp": 1.6667839476398993,
-              "worst_drawdown_pp": 4.0357347040162805,
-              "mean_favourable_pp": 0.51532342160835,
+              "mean_adverse_pp": 1.5560279156801888,
+              "worst_adverse_pp": 4.0357502507666565,
+              "median_drawdown_pp": 1.6668133774243032,
+              "worst_drawdown_pp": 4.0357502507666565,
+              "mean_favourable_pp": 0.5153234896505959,
               "mean_underwater_fraction": 0.5583333333333333,
               "longest_underwater_observed_sessions": 6,
               "ever_adverse_marks": 10,
@@ -4743,7 +4743,7 @@
     }
   },
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-08T08:34:49.682423+00:00",
+  "evaluated_at": "2026-12-09T00:04:44.072768+00:00",
   "source": "ETFIQ (etfiq.com)",
   "price_errors": {},
   "coverage": [
@@ -7211,21 +7211,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.2211163872614131,
+              "mean_pp": -0.22111681557103421,
               "positive": 4,
-              "lower95_pp": -0.5306462584735402
+              "lower95_pp": -0.5306468270282859
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.2842742819982552,
+              "mean_pp": -0.2842747103078763,
               "positive": 3,
-              "lower95_pp": -0.6051937201622217
+              "lower95_pp": -0.6051943027019442
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.34743217673509735,
+              "mean_pp": -0.34743260504471846,
               "positive": 3,
-              "lower95_pp": -0.6820431652689616
+              "lower95_pp": -0.682043759684364
             }
           }
         },
@@ -7434,21 +7434,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.0349792233738161,
+              "mean_pp": -0.034979000612767895,
               "positive": 3,
-              "lower95_pp": -0.1959393170761138
+              "lower95_pp": -0.19593921372801254
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.09287396021592137,
+              "mean_pp": -0.09287373745487316,
               "positive": 3,
-              "lower95_pp": -0.2595909196329884
+              "lower95_pp": -0.25959079244724026
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.15076869705802662,
+              "mean_pp": -0.15076847429697843,
               "positive": 3,
-              "lower95_pp": -0.3279390606609736
+              "lower95_pp": -0.3279389092850427
             }
           }
         },
@@ -7657,21 +7657,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.2672830859018547,
+              "mean_pp": -0.2672846509625643,
               "positive": 2,
-              "lower95_pp": -0.6164819773782357
+              "lower95_pp": -0.616484770549486
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.31465150695448624,
+              "mean_pp": -0.3146530720151959,
               "positive": 2,
-              "lower95_pp": -0.6768143819583093
+              "lower95_pp": -0.6768171996509158
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.3620199280071178,
+              "mean_pp": -0.3620214930678275,
               "positive": 2,
-              "lower95_pp": -0.7386966485619955
+              "lower95_pp": -0.7386994838331559
             }
           }
         },
@@ -7880,21 +7880,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.04200128299565846,
+              "mean_pp": -0.04199996113765032,
               "positive": 1,
-              "lower95_pp": -0.08048439929865679
+              "lower95_pp": -0.08048327660713225
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.08410654615355319,
+              "mean_pp": -0.08410522429554505,
               "positive": 0,
-              "lower95_pp": -0.14367440110357793
+              "lower95_pp": -0.14367284412448247
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.12621180931144793,
+              "mean_pp": -0.1262104874534398,
               "positive": 0,
-              "lower95_pp": -0.20985530286248658
+              "lower95_pp": -0.20985355448092474
             }
           }
         },
@@ -8103,21 +8103,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.31893447852492807,
+              "mean_pp": -0.31893425002944065,
               "positive": 3,
-              "lower95_pp": -0.9266941937370643
+              "lower95_pp": -0.9266945123814615
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.355776583788086,
+              "mean_pp": -0.35577635529259855,
               "positive": 3,
-              "lower95_pp": -0.9728678340879717
+              "lower95_pp": -0.9728681381860498
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.3926186890512439,
+              "mean_pp": -0.39261846055575644,
               "positive": 3,
-              "lower95_pp": -1.0198981930675035
+              "lower95_pp": -1.0198984823445176
             }
           }
         },
@@ -8326,21 +8326,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": 0.5344207626306482,
+              "mean_pp": 0.5344209644429075,
               "positive": 3,
-              "lower95_pp": -1.1522061641295513
+              "lower95_pp": -1.1522057809217428
             },
             "0.3": {
               "n": 38,
-              "mean_pp": 0.4975786573674903,
+              "mean_pp": 0.4975788591797496,
               "positive": 3,
-              "lower95_pp": -1.183857667438983
+              "lower95_pp": -1.183857281637979
             },
             "0.5": {
               "n": 38,
-              "mean_pp": 0.46073655210433245,
+              "mean_pp": 0.46073675391659175,
               "positive": 3,
-              "lower95_pp": -1.2158653875000303
+              "lower95_pp": -1.2158649991294173
             }
           }
         },
@@ -8549,21 +8549,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": 0.7552520920325303,
+              "mean_pp": 0.7552516804950355,
               "positive": 6,
-              "lower95_pp": -0.5284016059488232
+              "lower95_pp": -0.5284024325032051
             },
             "0.3": {
               "n": 38,
-              "mean_pp": 0.6920941972956882,
+              "mean_pp": 0.6920937857581935,
               "positive": 6,
-              "lower95_pp": -0.5835244965256781
+              "lower95_pp": -0.5835253302779373
             },
             "0.5": {
               "n": 38,
-              "mean_pp": 0.6289363025588461,
+              "mean_pp": 0.6289358910213514,
               "positive": 6,
-              "lower95_pp": -0.6393041994553057
+              "lower95_pp": -0.6393050402742573
             }
           }
         },
@@ -8772,21 +8772,21 @@
           "cost_stress": {
             "0.1": {
               "n": 38,
-              "mean_pp": -0.17873758516495333,
+              "mean_pp": -0.17873758048581445,
               "positive": 6,
-              "lower95_pp": -1.2552151716077125
+              "lower95_pp": -1.2552157599473879
             },
             "0.3": {
               "n": 38,
-              "mean_pp": -0.23663232200705867,
+              "mean_pp": -0.23663231732791976,
               "positive": 6,
-              "lower95_pp": -1.3159527165907101
+              "lower95_pp": -1.3159533033044777
             },
             "0.5": {
               "n": 38,
-              "mean_pp": -0.2945270588491639,
+              "mean_pp": -0.29452705417002506,
               "positive": 6,
-              "lower95_pp": -1.377471856428477
+              "lower95_pp": -1.37747244109922
             }
           }
         },
@@ -9218,21 +9218,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.9040425112642174,
+              "mean_pp": 0.9040415585233571,
               "positive": 2,
-              "lower95_pp": -1.8049604574715936
+              "lower95_pp": -1.804965598372834
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.8040425112642174,
+              "mean_pp": 0.8040415585233571,
               "positive": 2,
-              "lower95_pp": -1.8806290694265253
+              "lower95_pp": -1.8806342755515604
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.7040425112642174,
+              "mean_pp": 0.7040415585233571,
               "positive": 2,
-              "lower95_pp": -1.9589618649465366
+              "lower95_pp": -1.9589671331667247
             }
           }
         },
@@ -9441,21 +9441,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 1.476477145027235,
+              "mean_pp": 1.4764764529894208,
               "positive": 2,
-              "lower95_pp": -0.9359578690588506
+              "lower95_pp": -0.9359618487395902
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 1.4098104783605683,
+              "mean_pp": 1.409809786322754,
               "positive": 2,
-              "lower95_pp": -0.9405434729160667
+              "lower95_pp": -0.9405475695979817
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 1.3431438116939016,
+              "mean_pp": 1.3431431196560875,
               "positive": 2,
-              "lower95_pp": -0.9464290125676611
+              "lower95_pp": -0.9464332305961791
             }
           }
         },
@@ -9664,21 +9664,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": -0.12552066513878965,
+              "mean_pp": -0.1255217012956592,
               "positive": 0,
-              "lower95_pp": -0.31262157369132887
+              "lower95_pp": -0.31262455162377123
             },
             "0.3": {
               "n": 6,
-              "mean_pp": -0.19218733180545633,
+              "mean_pp": -0.19218836796232588,
               "positive": 0,
-              "lower95_pp": -0.4520980942018592
+              "lower95_pp": -0.45210093657443295
             },
             "0.5": {
               "n": 6,
-              "mean_pp": -0.258853998472123,
+              "mean_pp": -0.25885503462899256,
               "positive": 0,
-              "lower95_pp": -0.5961364929185371
+              "lower95_pp": -0.5961392356618972
             }
           }
         },
@@ -9887,21 +9887,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 0.18253936256123482,
+              "mean_pp": 0.18253806999839287,
               "positive": 1,
-              "lower95_pp": -0.17523778805878543
+              "lower95_pp": -0.17523654719845724
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 0.1492060292279015,
+              "mean_pp": 0.14920473666505954,
               "positive": 1,
-              "lower95_pp": -0.14323778805878545
+              "lower95_pp": -0.14323654719845721
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 0.11587269589456817,
+              "mean_pp": 0.11587140333172623,
               "positive": 1,
-              "lower95_pp": -0.11123778805878551
+              "lower95_pp": -0.1112365471984572
             }
           }
         },
@@ -10110,21 +10110,21 @@
           "cost_stress": {
             "0.1": {
               "n": 6,
-              "mean_pp": 3.145692676789954,
+              "mean_pp": 3.1456900765645295,
               "positive": 1,
-              "lower95_pp": -8.708332193062256
+              "lower95_pp": -8.708333711327564
             },
             "0.3": {
               "n": 6,
-              "mean_pp": 3.079026010123287,
+              "mean_pp": 3.079023409897863,
               "positive": 1,
-              "lower95_pp": -8.748071217579607
+              "lower95_pp": -8.748072755903886
             },
             "0.5": {
               "n": 6,
-              "mean_pp": 3.0123593434566205,
+              "mean_pp": 3.0123567432311966,
               "positive": 1,
-              "lower95_pp": -8.788327546475784
+              "lower95_pp": -8.788329104996247
             }
           }
         },
@@ -10776,7 +10776,7 @@
     "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
   },
   "native_errors": {
-    "SHFE_copper_warrant": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261207/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "SHFE_copper_warrant": "HTTPError: HTTP Error 404: Not Found; ValueError: SHFE report title/date mismatch; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>",
     "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
     "WTI_USL_PAIR": "ValueError: USL dated pair unavailable"
   },
