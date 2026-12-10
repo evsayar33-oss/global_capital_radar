@@ -1,6 +1,6 @@
 # Varlıklar arası sermaye takibi
 
-2026-12-09 · Araştırma
+2026-12-10 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 
@@ -94,7 +94,7 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 
 ## Birincil kaynak erişimi
 
-HTTP 403 · sonraki yoklama en erken 2026-12-09T13:32:11.119168+00:00.
+HTTP 403 · sonraki yoklama en erken 2026-12-10T06:07:27.659453+00:00.
 
 ## Alternatif kaynak sürekliliği
 
@@ -107,12 +107,12 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 |SPY|STATE_STREET_HISTORY|2026-12-08|-3767600361.2000003|3059|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |QQQ|—|—|—|—|—|
 |DIA|STATE_STREET_HISTORY|2026-12-08|50759222.5|3059|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|IWM|ISHARES_HISTORY|2026-12-08|256913050.50000003|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|SGOV|ISHARES_HISTORY|2026-12-08|823962404.0|1643|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|SHY|ISHARES_HISTORY|2026-12-08|-154317536.4|6135|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|GLD|SPDR_GOLD_HISTORY|2026-12-08|-173473651.71055603|4796|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
-|SLV|ISHARES_HISTORY|2026-12-08|55634505.75000001|3321|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|IWM|ISHARES_HISTORY|2026-12-09|394813698.04999995|6302|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SGOV|ISHARES_HISTORY|2026-12-09|356756589.70000005|1644|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SHY|ISHARES_HISTORY|2026-12-09|-40636899.5|6136|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|GLD|SPDR_GOLD_HISTORY|2026-12-09|173657436.68276978|4797|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
+|SLV|ISHARES_HISTORY|2026-12-09|-101987847.5|3322|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |CPER|—|—|—|—|—|
 |USO|—|—|—|—|—|
-|IBIT|ISHARES_HISTORY|2026-12-08|-119689111.08|733|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|ETHA|ISHARES_HISTORY|2026-12-08|27281226.84|617|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|IBIT|ISHARES_HISTORY|2026-12-09|142131759.84|734|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|ETHA|ISHARES_HISTORY|2026-12-09|53938742.4|618|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
