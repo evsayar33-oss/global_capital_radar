@@ -32,8 +32,8 @@ Alım için fonun SGOV’u geçmesi, azaltma için SGOV’un fonu geçmesi başa
 
 |Vade|Karar|Doğru / tamamlanan|Ortalama yönlü fark (puan)|
 |---|---|---:|---:|
-|1H|ALIM ADAYI|0 / 1|-0.47|
-|1H|AZALTMA ADAYI|0 / 10|-6.10|
+|1H|ALIM ADAYI|0 / 1|-0.49|
+|1H|AZALTMA ADAYI|0 / 10|-5.78|
 |1A|ALIM ADAYI|0 / 0|—|
 |1A|AZALTMA ADAYI|0 / 0|—|
 |3A|ALIM ADAYI|0 / 0|—|
