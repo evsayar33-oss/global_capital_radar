@@ -1,0 +1,20 @@
+{
+  "status": "OBSERVED_CASH_BILL_CURVE",
+  "source": "US Treasury secondary-market bill discount rates",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_bill_rates",
+  "source_sha256": "11b010f11f4a4399b4b2fe9409c3930c9210ab0519d945bf2c5bde7745f88ecf",
+  "source_date": "2026-12-08",
+  "discount_4w_pct": 4.1,
+  "discount_13w_pct": 4.26,
+  "discount_26w_pct": 4.39,
+  "spread_13w_minus_4w_bps": 16.000000000000014,
+  "spread_26w_minus_13w_bps": 12.99999999999999,
+  "cash_index_13w": 95.74,
+  "actual_tbf3_settlement_verified": false,
+  "cot_verified": false,
+  "historical_vintage_verified": false,
+  "role": "CASH_BILL_CURVE_CONTEXT_ONLY",
+  "production_proxy_allowed": false,
+  "first_seen_at": "2026-12-10T04:07:49.863543+00:00",
+  "source_digest": "e6287e1b088c1462dcb7b930d2d9c8dd36feb11c6e9d650bae5621b2bd0462be"
+}

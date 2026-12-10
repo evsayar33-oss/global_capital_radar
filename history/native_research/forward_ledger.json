@@ -205,5 +205,28 @@
         "M12_ensemble": null
       }
     }
+  ],
+  "USO/1H": [
+    {
+      "day": "2026-11-30",
+      "end": "2026-12-08",
+      "source": "2026-11-27",
+      "excess_pp": -3.6508463533421076,
+      "methods": {
+        "M00_flow_position": "BEKLE",
+        "M01_raw_percentile": null,
+        "M02_aum_percentile": null,
+        "M03_zscore": null,
+        "M04_robust_zscore": null,
+        "M05_ewma_zscore": null,
+        "M06_acceleration": null,
+        "M07_persistence": null,
+        "M08_cot_anomaly": null,
+        "M09_cross_asset": "AZALTMA ADAYI",
+        "M10_regime": null,
+        "M11_cost_proxy": null,
+        "M12_ensemble": null
+      }
+    }
   ]
 }

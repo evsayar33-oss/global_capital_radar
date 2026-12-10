@@ -1,6 +1,6 @@
 # ETFIQ independent research / native evidence
 
-2026-12-09T00:04:44.072768+00:00
+2026-12-10T04:07:49.863543+00:00
 
 Separate ETFIQ source history; no production override, no mixing with ETFdb. Current vintage replay is exploratory.
 
@@ -60,3 +60,4 @@ Separate ETFIQ source history; no production override, no mixing with ETFdb. Cur
 |SLV/1H|38|1|
 |SPY/1A|6|0|
 |SPY/1H|38|1|
+|USO/1H|0|1|

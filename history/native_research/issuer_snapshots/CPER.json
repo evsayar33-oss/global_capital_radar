@@ -251,5 +251,26 @@
     "creation_error": "creation dated observation missing",
     "adjacent_creation_estimate_usd": null,
     "first_seen_at": "2026-12-08T02:59:04.170619+00:00"
+  },
+  "2026-12-09": {
+    "status": "OBSERVED",
+    "symbol": "CPER",
+    "source": "USCF",
+    "upstream_id": "USCF",
+    "source_date": "2026-12-09",
+    "nav_usd": 33.59,
+    "shares": 14700000.0,
+    "shares_unit": "shares",
+    "shares_precision": "exact_integer",
+    "reported_aum_usd": 493808018.26,
+    "calculated_aum_usd": 493773000.00000006,
+    "source_url": "https://www.uscfinvestments.com/cper",
+    "publication_intraday_verified": false,
+    "source_sha256": "3bcbf663b7ffd31722793ec67d875d9afd23dea4d9fcc096e24d8b9035425bf1",
+    "transport": "RENDERED_HTTP_200",
+    "creation_status": "UNAVAILABLE",
+    "creation_error": "creation dated observation missing",
+    "adjacent_creation_estimate_usd": null,
+    "first_seen_at": "2026-12-10T04:09:01.088588+00:00"
   }
 }

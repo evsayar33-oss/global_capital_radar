@@ -1,0 +1,14 @@
+{
+  "status": "OBSERVED_CURRENT_PUBLICATION",
+  "source": "US Treasury daily par real yield curve",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_real_yield_curve",
+  "source_sha256": "3ba2d00cbcdcb7f5c80d4fc509bc8f5d9c4ce90ea63aa82a746c7ab33873b8b5",
+  "source_date": "2026-12-08",
+  "real_yield_10y_pct": 2.88,
+  "historical_vintage_verified": false,
+  "publication_intraday_verified": false,
+  "role": "CURRENT_MACRO_CONTEXT_ONLY",
+  "production_proxy_allowed": false,
+  "first_seen_at": "2026-12-10T04:07:49.863543+00:00",
+  "source_digest": "707176fc5d4af78e94c4a0389c9eb1d24685c0196e047e76b8064630016a7884"
+}

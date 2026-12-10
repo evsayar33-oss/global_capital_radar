@@ -1,0 +1,354 @@
+{
+  "BTC": {
+    "status": "OBSERVED",
+    "source": "OKX",
+    "source_url": "https://www.okx.com/api/v5/",
+    "symbol": "BTC-USDT-SWAP",
+    "funding_asof": "2026-12-10T00:00:00+00:00",
+    "funding_rate": -3.64206087707e-05,
+    "interval_hours": 8.0,
+    "annualized_pct": -3.98805666039165,
+    "basis_pct": -0.04807593952660394,
+    "quoted_spread_bps": 0.02046666032170414,
+    "caveat": "settled funding only; quoted spread is not execution cost",
+    "basis_asof": "2026-12-10T04:08:05.300000+00:00",
+    "basis_status": "OBSERVED",
+    "quote_asof": "2026-12-10T04:08:05.128000+00:00",
+    "spread_status": "OBSERVED"
+  },
+  "ETH": {
+    "status": "OBSERVED",
+    "source": "OKX",
+    "source_url": "https://www.okx.com/api/v5/",
+    "symbol": "ETH-USDT-SWAP",
+    "funding_asof": "2026-12-10T00:00:00+00:00",
+    "funding_rate": -4.74356975555e-05,
+    "interval_hours": 8.0,
+    "annualized_pct": -5.194208882327249,
+    "basis_pct": -0.0412064714425564,
+    "quoted_spread_bps": 0.06757784122580057,
+    "caveat": "settled funding only; quoted spread is not execution cost",
+    "basis_asof": "2026-12-10T04:08:04.817000+00:00",
+    "basis_status": "OBSERVED",
+    "quote_asof": "2026-12-10T04:08:05.561000+00:00",
+    "spread_status": "OBSERVED"
+  },
+  "SHFE_copper_warrant": {
+    "status": "UNAVAILABLE",
+    "source": "SHFE",
+    "error": "HTTPError: HTTP Error 404: Not Found; ValueError: SHFE report title/date mismatch; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261209/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  "TBF3_TFF": {
+    "status": "NO_CURRENT_COT_SERIES",
+    "source": "CFTC TFF",
+    "upstream_id": "CFTC",
+    "reports": {
+      "futures_only": {
+        "status": "NO_CURRENT_COT_SERIES",
+        "latest_report_date": null,
+        "count": 0,
+        "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?cftc_contract_market_code=041741&%24limit=5000&%24order=report_date_as_yyyy_mm_dd+DESC",
+        "upstream_id": "CFTC"
+      },
+      "combined": {
+        "status": "NO_CURRENT_COT_SERIES",
+        "latest_report_date": null,
+        "count": 0,
+        "source_url": "https://publicreporting.cftc.gov/resource/yw9f-hn96.json?cftc_contract_market_code=041741&%24limit=5000&%24order=report_date_as_yyyy_mm_dd+DESC",
+        "upstream_id": "CFTC"
+      }
+    },
+    "proxy_used": false,
+    "caveat": "report availability only; TFF categories are not Legacy net noncommercial positions"
+  },
+  "issuer_USO": {
+    "status": "OBSERVED",
+    "symbol": "USO",
+    "source": "USCF",
+    "upstream_id": "USCF",
+    "source_date": "2026-12-09",
+    "nav_usd": 136.94,
+    "shares": 12323603.0,
+    "shares_unit": "shares",
+    "shares_precision": "exact_integer",
+    "reported_aum_usd": 1687559048.66,
+    "calculated_aum_usd": 1687594194.82,
+    "source_url": "https://www.uscfinvestments.com/uso",
+    "publication_intraday_verified": false,
+    "source_sha256": "69297284f9a981cf7b68fd0f9150a35875a53068d4245268d545a8d9c26b712a",
+    "transport": "RENDERED_HTTP_200",
+    "creation_status": "UNAVAILABLE",
+    "creation_error": "creation dated observation missing",
+    "adjacent_creation_estimate_usd": null
+  },
+  "issuer_CPER": {
+    "status": "OBSERVED",
+    "symbol": "CPER",
+    "source": "USCF",
+    "upstream_id": "USCF",
+    "source_date": "2026-12-09",
+    "nav_usd": 33.59,
+    "shares": 14700000.0,
+    "shares_unit": "shares",
+    "shares_precision": "exact_integer",
+    "reported_aum_usd": 493808018.26,
+    "calculated_aum_usd": 493773000.00000006,
+    "source_url": "https://www.uscfinvestments.com/cper",
+    "publication_intraday_verified": false,
+    "source_sha256": "3bcbf663b7ffd31722793ec67d875d9afd23dea4d9fcc096e24d8b9035425bf1",
+    "transport": "RENDERED_HTTP_200",
+    "creation_status": "UNAVAILABLE",
+    "creation_error": "creation dated observation missing",
+    "adjacent_creation_estimate_usd": null
+  },
+  "issuer_QQQ": {
+    "status": "OBSERVED",
+    "symbol": "QQQ",
+    "source": "Invesco",
+    "upstream_id": "Invesco",
+    "source_date": "2026-12-08",
+    "nav_usd": null,
+    "shares": 697650000.0,
+    "shares_unit": "shares",
+    "shares_precision": "rounded",
+    "reported_aum_usd": 453360000000.0,
+    "calculated_aum_usd": null,
+    "aum_precision": "rounded",
+    "snapshot_only": true,
+    "flow_eligible": false,
+    "source_url": "https://www.invesco.com/qqq-etf/en/about.html",
+    "publication_intraday_verified": false,
+    "source_sha256": "eca544067ec1ae26cce75b190038223e95fa50b65d918e18b04104cf3483be99",
+    "transport": "RENDERED_HTTP_200",
+    "adjacent_creation_estimate_usd": null
+  },
+  "COMEX_copper": {
+    "status": "UNAVAILABLE",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "ALFRED": {
+    "status": "OBSERVED_DATE_VINTAGE",
+    "series": "DFII10",
+    "vintage": "2026-12-08",
+    "source": "FRED API / ALFRED",
+    "source_url": "https://api.stlouisfed.org/fred/series/observations",
+    "source_sha256": "94d103c3b4c2ab4500c66a05cbc52e2e67c2ea1b20f4e9cfaced8921bcbb8ab0",
+    "realtime_interval_verified": true,
+    "publication_intraday_verified": false,
+    "role": "DATE_VINTAGE_RESEARCH_ONLY"
+  },
+  "WTI_CLOSE_PAIR": {
+    "status": "OBSERVED_DELAYED_CLOSE_PAIR",
+    "source": "Yahoo Finance NYMEX contract charts",
+    "source_date": "2026-12-08",
+    "front_contract": {
+      "contract": "CLF27.NYM",
+      "delivery_month": "2027-01",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
+      "source_sha256": "3fe5fa3f29c6d9173189f4957d283a43f77987731b35563437d70157f15ecc76"
+    },
+    "next_contract": {
+      "contract": "CLG27.NYM",
+      "delivery_month": "2027-02",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
+      "source_sha256": "37ca52f912463c55b85faafdf862abd97728018709d8675d13c05470e23cd213"
+    },
+    "front_close_usd_per_barrel": 82.29000091552734,
+    "next_close_usd_per_barrel": 81.41999816894531,
+    "front_minus_next_usd_per_barrel": 0.8700027465820312,
+    "official_settlement_verified": false,
+    "roll_calendar_verified": false,
+    "role": "PRICE_DERIVED_CONTEXT_ONLY",
+    "production_proxy_allowed": false
+  },
+  "TBILL_AUCTION": {
+    "status": "OBSERVED_AUCTION_CONTEXT",
+    "source": "US TreasuryDirect",
+    "source_url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?type=Bill&term=13-Week&format=json",
+    "source_sha256": "d7d88fc3628b6332bd858a01a2ba31f99185f8feb6e25ac8d2d0bcc31343003c",
+    "source_date": "2026-12-07",
+    "auction_date": "2026-12-07",
+    "cusip": "912797WK9",
+    "issue_date": "2026-12-10",
+    "maturity_date": "2027-03-11",
+    "high_discount_rate_pct": 4.255,
+    "bid_to_cover_ratio": 2.61,
+    "implied_final_settlement_index": 95.745,
+    "actual_tbf3_settlement_verified": false,
+    "cot_verified": false,
+    "role": "CASH_AUCTION_CONTEXT_NOT_FUTURES_POSITION_OR_QUOTE",
+    "production_proxy_allowed": false
+  },
+  "TREASURY_REAL_YIELD": {
+    "status": "OBSERVED_CURRENT_PUBLICATION",
+    "source": "US Treasury daily par real yield curve",
+    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_real_yield_curve",
+    "source_sha256": "3ba2d00cbcdcb7f5c80d4fc509bc8f5d9c4ce90ea63aa82a746c7ab33873b8b5",
+    "source_date": "2026-12-08",
+    "real_yield_10y_pct": 2.88,
+    "historical_vintage_verified": false,
+    "publication_intraday_verified": false,
+    "role": "CURRENT_MACRO_CONTEXT_ONLY",
+    "production_proxy_allowed": false
+  },
+  "WTI_USL_PAIR": {
+    "status": "UNAVAILABLE",
+    "error": "ValueError: USL stale or unfinished session"
+  },
+  "WTI_SPOT": {
+    "status": "OBSERVED_CASH_SPOT",
+    "source": "US EIA RWTCD",
+    "source_url": "https://www.eia.gov/dnav/pet/hist/rwtcd.htm",
+    "source_sha256": "efacb0b0a5962d531e04cfcc49ae9977c5bd9fc92cfc8dd073a7a11613391f72",
+    "source_date": "2026-12-08",
+    "usd_per_barrel": 84.21,
+    "prior_5_observations_date": "2026-12-01",
+    "change_5_observations_usd": -2.510000000000005,
+    "historical_vintage_verified": false,
+    "official_futures_settlement_verified": false,
+    "role": "CASH_SPOT_CONTEXT_ONLY",
+    "production_proxy_allowed": false
+  },
+  "US_CRUDE_STOCKS": {
+    "status": "OBSERVED_PHYSICAL_STOCKS",
+    "source": "US EIA weekly WCESTUS1",
+    "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCESTUS1",
+    "source_sha256": "9977e0d825a10eca217d543766a70655604f204c04d8bda69d5aa8ca85886586",
+    "source_date": "2026-12-04",
+    "thousand_barrels": 424555,
+    "change_1_week_thousand_barrels": 2361,
+    "change_4_weeks_thousand_barrels": 10138,
+    "historical_vintage_verified": false,
+    "role": "US_CRUDE_EXCLUDING_SPR_CONTEXT_ONLY",
+    "production_proxy_allowed": false
+  },
+  "TBILL_CASH_CURVE": {
+    "status": "OBSERVED_CASH_BILL_CURVE",
+    "source": "US Treasury secondary-market bill discount rates",
+    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_bill_rates",
+    "source_sha256": "11b010f11f4a4399b4b2fe9409c3930c9210ab0519d945bf2c5bde7745f88ecf",
+    "source_date": "2026-12-08",
+    "discount_4w_pct": 4.1,
+    "discount_13w_pct": 4.26,
+    "discount_26w_pct": 4.39,
+    "spread_13w_minus_4w_bps": 16.000000000000014,
+    "spread_26w_minus_13w_bps": 12.99999999999999,
+    "cash_index_13w": 95.74,
+    "actual_tbf3_settlement_verified": false,
+    "cot_verified": false,
+    "historical_vintage_verified": false,
+    "role": "CASH_BILL_CURVE_CONTEXT_ONLY",
+    "production_proxy_allowed": false
+  },
+  "COMEX_MONTHLY_USGS": {
+    "status": "OBSERVED_DELAYED_MONTHLY_ARCHIVE",
+    "source": "USGS Mineral Industry Surveys Table 10",
+    "source_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/mis-20250709-coppe.pdf",
+    "source_sha256": "7557067fc331a3b01ea8d24935e274edd6d075fb9e9315d2684d78948849f822",
+    "source_date": "2025-09-30",
+    "source_age_days": 435,
+    "monthly_observations": [
+      {
+        "month_end": "2024-09-30",
+        "comex_total_stocks_metric_tonnes": 58500,
+        "lme_us_total_stocks_metric_tonnes": 525,
+        "domestic_refined_stocks_metric_tonnes": 99200
+      },
+      {
+        "month_end": "2024-10-31",
+        "comex_total_stocks_metric_tonnes": 80800,
+        "lme_us_total_stocks_metric_tonnes": 525,
+        "domestic_refined_stocks_metric_tonnes": 120000
+      },
+      {
+        "month_end": "2024-11-30",
+        "comex_total_stocks_metric_tonnes": 82500,
+        "lme_us_total_stocks_metric_tonnes": 525,
+        "domestic_refined_stocks_metric_tonnes": 116000
+      },
+      {
+        "month_end": "2024-12-31",
+        "comex_total_stocks_metric_tonnes": 84700,
+        "lme_us_total_stocks_metric_tonnes": 525,
+        "domestic_refined_stocks_metric_tonnes": 123000
+      },
+      {
+        "month_end": "2025-01-31",
+        "comex_total_stocks_metric_tonnes": 89600,
+        "lme_us_total_stocks_metric_tonnes": 100,
+        "domestic_refined_stocks_metric_tonnes": 128000
+      },
+      {
+        "month_end": "2025-02-28",
+        "comex_total_stocks_metric_tonnes": 84500,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 131000
+      },
+      {
+        "month_end": "2025-03-31",
+        "comex_total_stocks_metric_tonnes": 88500,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 124000
+      },
+      {
+        "month_end": "2025-04-30",
+        "comex_total_stocks_metric_tonnes": 133000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 168000
+      },
+      {
+        "month_end": "2025-05-31",
+        "comex_total_stocks_metric_tonnes": 166000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 209000
+      },
+      {
+        "month_end": "2025-06-30",
+        "comex_total_stocks_metric_tonnes": 192000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 229000
+      },
+      {
+        "month_end": "2025-07-31",
+        "comex_total_stocks_metric_tonnes": 236000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 272000
+      },
+      {
+        "month_end": "2025-08-31",
+        "comex_total_stocks_metric_tonnes": 255000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 288000
+      },
+      {
+        "month_end": "2025-09-30",
+        "comex_total_stocks_metric_tonnes": 294000,
+        "lme_us_total_stocks_metric_tonnes": 0,
+        "domestic_refined_stocks_metric_tonnes": 328000
+      }
+    ],
+    "latest_comex_total_metric_tonnes": 294000,
+    "change_1_month_metric_tonnes": 39000,
+    "rounded_to_three_significant_digits": true,
+    "registered_eligible_breakdown_verified": false,
+    "current_daily_stock_verified": false,
+    "historical_vintage_verified": false,
+    "role": "DELAYED_MONTHLY_TOTAL_COMEX_STOCKS_NOT_DAILY_EXCHANGE_REPORT",
+    "production_proxy_allowed": false
+  },
+  "TBF3": {
+    "status": "NO_CURRENT_COT_SERIES",
+    "code": "041741",
+    "contract_name": "13-week U.S. Treasury bills",
+    "source": "CFTC Legacy futures only",
+    "latest_report_date": null,
+    "price_status": "UNAVAILABLE_VERIFIED_TBF3_SETTLEMENT_HISTORY",
+    "production_proxy_allowed": false
+  },
+  "WTI": {
+    "status": "UNAVAILABLE_CURRENT_OFFICIAL",
+    "source_url": "https://www.eia.gov/opendata/browser/petroleum/pri/fut",
+    "historical_end": "2024-04-05",
+    "reason": "no verified current licensed settlement curve"
+  }
+}
