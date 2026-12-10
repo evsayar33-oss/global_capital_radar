@@ -2,7 +2,7 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 11,
   "alternative_unavailable": 1,
-  "checked_at": "2026-12-10T11:26:24.084353+00:00",
+  "checked_at": "2026-12-10T14:32:44.821248+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -242,8 +242,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-10T11:26:05.317122+00:00",
-    "retry_at": "2026-12-10T13:26:05.317122+00:00"
+    "observed_at": "2026-12-10T14:32:20.864276+00:00",
+    "retry_at": "2026-12-10T16:32:20.864276+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",

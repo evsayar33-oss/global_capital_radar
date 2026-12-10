@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-10T11:26:05.317122+00:00",
+  "seen_at": "2026-12-10T14:32:20.864276+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -7687,14 +7687,14 @@
               "change": 97.0
             }
           },
-          "total_return_pct": 7.251270177856051,
-          "excess_sgov_pp": 3.524495531512706,
+          "total_return_pct": 7.251279865022564,
+          "excess_sgov_pp": 3.524505218679219,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.158399062745538,
+          "breadth_rsp_spy_pp": 9.158389375579024,
           "relative_rank": 4,
           "rank_count": 12
         }
@@ -7848,7 +7848,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.158399062745538,
+          "breadth_rsp_spy_pp": 9.158389375579024,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -7952,8 +7952,8 @@
               "change": 45.0
             }
           },
-          "total_return_pct": -2.790081512845499,
-          "excess_sgov_pp": -3.7433930900408363,
+          "total_return_pct": -2.7900701501949343,
+          "excess_sgov_pp": -3.7433817273902714,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -7978,14 +7978,14 @@
               "change": 97.0
             }
           },
-          "total_return_pct": 8.088207006943925,
-          "excess_sgov_pp": 4.36143236060058,
+          "total_return_pct": 8.088199982935196,
+          "excess_sgov_pp": 4.361425336591851,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.158399062745538,
+          "breadth_rsp_spy_pp": 9.158389375579024,
           "relative_rank": 3,
           "rank_count": 12
         }
@@ -8122,7 +8122,7 @@
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 9.158399062745538,
+          "breadth_rsp_spy_pp": 9.158389375579024,
           "relative_rank": 2,
           "rank_count": 12
         }
@@ -9278,7 +9278,7 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-10T11:26:05.317122+00:00",
-    "retry_at": "2026-12-10T13:26:05.317122+00:00"
+    "observed_at": "2026-12-10T14:32:20.864276+00:00",
+    "retry_at": "2026-12-10T16:32:20.864276+00:00"
   }
 }
