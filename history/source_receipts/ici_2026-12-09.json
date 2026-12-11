@@ -1,0 +1,61 @@
+{
+  "observed_at": "2026-12-11T13:01:55.932Z",
+  "publication_date": "2026-12-09",
+  "sources": [
+    "https://www.ici.org/research/stats/combined_flows",
+    "https://www.iciglobal.org/research/stats/combined_flows"
+  ],
+  "units": "USD millions",
+  "capture_method": "Manually verified matching publisher tables on both official public web domains, 2026-12-11; numerical facts only.",
+  "dates": [
+    "2026-12-02",
+    "2026-11-24",
+    "2026-11-18",
+    "2026-11-11",
+    "2026-11-04"
+  ],
+  "series": {
+    "Domestic": [
+      7001,
+      -639,
+      38005,
+      31506,
+      11914
+    ],
+    "World": [
+      2604,
+      -7859,
+      17864,
+      5515,
+      5517
+    ],
+    "Hybrid": [
+      -3465,
+      -4714,
+      -3290,
+      -4147,
+      -2763
+    ],
+    "Bond": [
+      -10230,
+      -4223,
+      -5118,
+      1708,
+      2262
+    ],
+    "Commodity": [
+      75,
+      -3080,
+      289,
+      -228,
+      130
+    ]
+  },
+  "total": [
+    -4015,
+    -20515,
+    47749,
+    34355,
+    17060
+  ]
+}
