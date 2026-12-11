@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 11,
-  "alternative_unavailable": 1,
-  "checked_at": "2026-12-10T14:32:44.821248+00:00",
+  "alternative_count": 10,
+  "alternative_unavailable": 2,
+  "checked_at": "2026-12-11T06:35:32.347780+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -242,8 +242,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-10T14:32:20.864276+00:00",
-    "retry_at": "2026-12-10T16:32:20.864276+00:00"
+    "observed_at": "2026-12-11T06:35:11.518687+00:00",
+    "retry_at": "2026-12-11T08:35:11.518687+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -255,19 +255,19 @@
           "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "STATE_STREET_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "QQQ": {
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_DAILY",
-        "research_only_date": "2026-12-08",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-09",
+        "last_stale_provider": "ETFIQ_DAILY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "DIA": {
@@ -275,9 +275,9 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "STATE_STREET_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "IWM": {
@@ -285,9 +285,9 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "SGOV": {
@@ -295,9 +295,9 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "SHY": {
@@ -305,9 +305,9 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "GLD": {
@@ -315,9 +315,9 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "SPDR_GOLD_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "SLV": {
@@ -325,9 +325,9 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "CPER": {
@@ -344,10 +344,10 @@
         "causes": [
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_HISTORY",
-        "research_only_date": "2026-12-08",
-        "last_stale_provider": "USCF_CREATION",
-        "last_stale_date": "2026-12-04",
+        "research_only_provider": null,
+        "research_only_date": null,
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "IBIT": {
@@ -355,9 +355,9 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       },
       "ETHA": {
@@ -365,9 +365,9 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-09",
-        "last_stale_provider": null,
-        "last_stale_date": null,
+        "research_only_date": "2026-12-10",
+        "last_stale_provider": "ETFIQ_HISTORY",
+        "last_stale_date": "2026-12-08",
         "issuer_share_context": null
       }
     }
