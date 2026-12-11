@@ -1,8 +1,8 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-11T20:57:54.471649+00:00",
+  "observed_at": "2026-12-11T23:48:57.147840+00:00",
   "metrics": {
-    "repository_bytes": 2785280,
+    "repository_bytes": 2822144,
     "cache_bytes": 0,
     "artifact_bytes": 350220,
     "artifact_count": 36,
@@ -82,9 +82,9 @@
     "schema": 1,
     "samples": [
       {
-        "observed_at": "2026-12-11T20:57:54.471649+00:00",
+        "observed_at": "2026-12-11T23:48:57.147840+00:00",
         "metrics": {
-          "repository_bytes": 2785280,
+          "repository_bytes": 2822144,
           "cache_bytes": 0,
           "artifact_bytes": 350220,
           "release_asset_bytes": 1024308
@@ -116,7 +116,7 @@
       "repository_bytes": {
         "samples": 1,
         "intervals": 0,
-        "current_bytes": 2785280,
+        "current_bytes": 2822144,
         "warning_budget_bytes": 734003200,
         "basis": "INSUFFICIENT_HISTORY"
       }
@@ -378,9 +378,9 @@
         "rows": [],
         "sha256": "a4a5b92b6e43725a84caea7d9bc23212170fa83f003e0c5aa2d66342a40341b1"
       },
-      "69367904cf1899de14026ac86f47a93337881421": {
+      "8a3713b2c6e7f6fea3261c034e41911d8a42f25e": {
         "rows": [],
-        "sha256": "32cb1f338747c1e4e4333ce83f1638e0eb1ea4f8f2adc150ed72722b93054946"
+        "sha256": "8cd4e0cb40504b79422bc9e0bbb364aa4eb06ccae4cd497354bb708a0ed04329"
       },
       "dab3b0801d43b793ade9a064e489b0af728e8d46": {
         "rows": [],
@@ -425,8 +425,8 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 3,
-    "reused": 71,
+    "fetched": 1,
+    "reused": 73,
     "incomplete": 0,
     "cached_heads": 74
   },
