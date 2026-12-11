@@ -46,6 +46,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T07:41:57.720920+00:00"
+    },
+    "2026-12-07": {
+      "value": 769062310000,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "QQQ": {
@@ -102,6 +109,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 445623666536,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "IBIT": {
@@ -165,6 +179,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 33782884499,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "GLD": {
@@ -228,6 +249,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 125762220000,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "IWM": {
@@ -291,6 +319,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 73142613172,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "SGOV": {
@@ -354,6 +389,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 122647386506,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "ETHA": {
@@ -417,6 +459,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 3401347473,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "SHY": {
@@ -480,6 +529,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 26911026621,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "SLV": {
@@ -543,6 +599,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 22677588241,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "USO": {
@@ -606,6 +669,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T02:58:17.639948+00:00"
+    },
+    "2026-12-07": {
+      "value": 1649082444,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   },
   "DIA": {
@@ -655,6 +725,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-08T07:41:57.720920+00:00"
+    },
+    "2026-12-07": {
+      "value": 44965280000,
+      "source_date": "2026-12-08",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-11T06:35:22.867850+00:00"
     }
   }
 }
