@@ -1,11 +1,11 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-11T13:53:44.373452+00:00",
+  "observed_at": "2026-12-11T20:57:54.471649+00:00",
   "metrics": {
-    "repository_bytes": 2681856,
+    "repository_bytes": 2785280,
     "cache_bytes": 0,
-    "artifact_bytes": 338756,
-    "artifact_count": 35,
+    "artifact_bytes": 350220,
+    "artifact_count": 36,
     "release_count": 15,
     "release_asset_bytes": 1024308
   },
@@ -65,11 +65,11 @@
   },
   "archive_restore": {
     "status": "VERIFIED",
-    "artifact_id": 15021898945,
-    "tag": "evidence-archive-30043797",
-    "verified_at": "2026-12-04T16:38:58.338863+00:00",
-    "bytes": 109195,
-    "sha256": "a015c7c9feb368a2c738f4167fc9d71dd901c9f166355c33612319f7e39b357a",
+    "artifact_id": 15054903316,
+    "tag": "evidence-archive-30109806",
+    "verified_at": "2026-12-11T20:57:54.471649+00:00",
+    "bytes": 532534,
+    "sha256": "173999c81fd5a1ac33905f389e6b49fffe7e587ef475f78bf059ae9b614429a6",
     "eligible_count": 15
   },
   "operational_warning_budgets": {
@@ -77,6 +77,50 @@
     "artifact_bytes": 419430400,
     "cache_bytes": 8589934592,
     "checkpoint_uncompressed_bytes": 603979776
+  },
+  "capacity_history": {
+    "schema": 1,
+    "samples": [
+      {
+        "observed_at": "2026-12-11T20:57:54.471649+00:00",
+        "metrics": {
+          "repository_bytes": 2785280,
+          "cache_bytes": 0,
+          "artifact_bytes": 350220,
+          "release_asset_bytes": 1024308
+        }
+      }
+    ],
+    "forecasts": {
+      "artifact_bytes": {
+        "samples": 1,
+        "intervals": 0,
+        "current_bytes": 350220,
+        "warning_budget_bytes": 419430400,
+        "basis": "INSUFFICIENT_HISTORY"
+      },
+      "cache_bytes": {
+        "samples": 1,
+        "intervals": 0,
+        "current_bytes": 0,
+        "warning_budget_bytes": 8589934592,
+        "basis": "INSUFFICIENT_HISTORY"
+      },
+      "release_asset_bytes": {
+        "samples": 1,
+        "intervals": 0,
+        "current_bytes": 1024308,
+        "warning_budget_bytes": null,
+        "basis": "INSUFFICIENT_HISTORY"
+      },
+      "repository_bytes": {
+        "samples": 1,
+        "intervals": 0,
+        "current_bytes": 2785280,
+        "warning_budget_bytes": 734003200,
+        "basis": "INSUFFICIENT_HISTORY"
+      }
+    }
   },
   "branch_tree_cache": {
     "schema": 1,
@@ -125,6 +169,10 @@
       "addbc9c2a42c2a7fed152f3dd1749e7472f32db9": {
         "rows": [],
         "sha256": "4b687a8a617943346af216cbf4a61552f0eb1ca65f5ba855bf66c2ae92680eff"
+      },
+      "17c07e8969b662f8a4aa566a8acefda6ae8af881": {
+        "rows": [],
+        "sha256": "09827ea421e8a4114d71c8302196a6197d6ab9e5d60258e72a9d9b4729aff9d8"
       },
       "eecdbe2b3daddb47d7e7c24631bb62ebecbbfbbf": {
         "rows": [],
@@ -314,9 +362,9 @@
         "rows": [],
         "sha256": "044bf2a49065a2fdbcc97e420bd49009eb7d05ae6093058f823116c54d676fea"
       },
-      "b101f7f26b023f8e03af3254fab4b60b7a80199e": {
+      "e562086a6491d416b9304dd5b5249d8fa5b9efa7": {
         "rows": [],
-        "sha256": "aabb3885afd6d89b71e43b20f70ba2e55d227943c09ae444950a52d302e86739"
+        "sha256": "56c87a028aaf9500c805e8152fe6b42db4da521c0e0528f6b3d66b4cdc2dd8b2"
       },
       "2f6c1b6be1e878235e5c8046dd5b49f32a883a98": {
         "rows": [],
@@ -330,9 +378,9 @@
         "rows": [],
         "sha256": "a4a5b92b6e43725a84caea7d9bc23212170fa83f003e0c5aa2d66342a40341b1"
       },
-      "4057dc8fe98f5beaceca13a28e4698cffc2318e5": {
+      "69367904cf1899de14026ac86f47a93337881421": {
         "rows": [],
-        "sha256": "7e629d086a5b483b72dcc2471750bdfc4d82a8abba16b2b29002e7d6d7a73887"
+        "sha256": "32cb1f338747c1e4e4333ce83f1638e0eb1ea4f8f2adc150ed72722b93054946"
       },
       "dab3b0801d43b793ade9a064e489b0af728e8d46": {
         "rows": [],
@@ -377,10 +425,10 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 73,
-    "reused": 0,
+    "fetched": 3,
+    "reused": 71,
     "incomplete": 0,
-    "cached_heads": 73
+    "cached_heads": 74
   },
   "large_files": [],
   "default_branch_commit_age_days": 0,
