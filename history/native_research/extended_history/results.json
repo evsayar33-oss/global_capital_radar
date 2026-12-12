@@ -1,12 +1,12 @@
 {
-  "evaluated_at": "2026-12-11T07:20:46.214541+00:00",
+  "evaluated_at": "2026-12-12T07:16:20.536532+00:00",
   "policy": "MONTHLY_RESEARCH_ONLY_NO_DAILY_INTERPOLATION",
   "symbols": {
     "QQQ": {
-      "sparse_daily_count": 40,
-      "live_daily_count": 40,
+      "sparse_daily_count": 41,
+      "live_daily_count": 41,
       "daily_start": "2026-10-06",
-      "daily_end": "2026-12-08",
+      "daily_end": "2026-12-09",
       "monthly_count": 87,
       "live_monthly_count": 87,
       "monthly_start": "2019-07",
@@ -32,10 +32,10 @@
       "production_eligible": false
     },
     "USO": {
-      "sparse_daily_count": 44,
-      "live_daily_count": 44,
+      "sparse_daily_count": 45,
+      "live_daily_count": 45,
       "daily_start": "2026-10-06",
-      "daily_end": "2026-12-08",
+      "daily_end": "2026-12-09",
       "monthly_count": 24,
       "live_monthly_count": 0,
       "monthly_start": "2024-11",

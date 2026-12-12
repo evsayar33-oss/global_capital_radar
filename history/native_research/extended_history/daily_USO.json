@@ -438,5 +438,15 @@
     "source_url": "https://etfiq.com/data/flows/funds/uso.json",
     "role": "SPARSE_ARCHIVE_NOT_CONTIGUOUS_OR_PIT_VERIFIED",
     "first_seen_at": "2026-12-11T07:20:46.214541+00:00"
+  },
+  "2026-12-09": {
+    "symbol": "USO",
+    "source_date": "2026-12-09",
+    "prior_nav_date": "2026-12-08",
+    "flow_usd": 27466000,
+    "source": "ETFIQ (etfiq.com)",
+    "source_url": "https://etfiq.com/data/flows/funds/uso.json",
+    "role": "SPARSE_ARCHIVE_NOT_CONTIGUOUS_OR_PIT_VERIFIED",
+    "first_seen_at": "2026-12-12T07:16:20.536532+00:00"
   }
 }
