@@ -16,7 +16,7 @@
     }
   },
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-12T12:25:41.070640+00:00",
+  "evaluated_at": "2026-12-12T16:46:06.491767+00:00",
   "cost_assumptions_pp": [
     0.1,
     0.3,
@@ -53512,9 +53512,8 @@
       }
     }
   },
-  "alternative_evaluated_at": "2026-12-12T14:52:14.841396+00:00",
+  "alternative_evaluated_at": "2026-12-12T16:46:06.491780+00:00",
   "exploratory_current_vintage": {},
   "promotion": "SHADOW_ONLY_NO_PRODUCTION_CHANGE",
-  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.",
-  "alternative_price_errors": {}
+  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method."
 }
