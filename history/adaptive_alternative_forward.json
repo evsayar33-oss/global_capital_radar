@@ -5778,8 +5778,16 @@
           "waiting": "WAITING_DATA"
         },
         "QQQ/1H/M09_cross_asset": {
-          "last_source": "2026-11-27",
-          "pending": null,
+          "last_source": "2026-12-10",
+          "pending": {
+            "registered": "2026-12-12",
+            "source": "2026-12-10",
+            "action": "BEKLE",
+            "provider": "ETFIQ_HISTORY",
+            "source_digest": "f21cc9504119c884d2c7271a39825201121ea9f0e33dcb926d8f7708ae631f7d",
+            "acquisition_seen_at": "2026-12-12T12:25:23.538497+00:00",
+            "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
+          },
           "completed": [
             {
               "registered": "2026-12-01",

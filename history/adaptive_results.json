@@ -16,7 +16,7 @@
     }
   },
   "version": "adaptive-flow-v2.0",
-  "evaluated_at": "2026-12-11T12:12:22.616620+00:00",
+  "evaluated_at": "2026-12-12T12:25:41.070640+00:00",
   "cost_assumptions_pp": [
     0.1,
     0.3,
@@ -30322,10 +30322,18 @@
         "promotion_allowed": false
       },
       "QQQ/1H/M09_cross_asset": {
-        "registered": 1,
+        "registered": 2,
         "exact": 1,
         "unresolved": 0,
-        "pending": null,
+        "pending": {
+          "registered": "2026-12-12",
+          "source": "2026-12-10",
+          "action": "BEKLE",
+          "provider": "ETFIQ_HISTORY",
+          "source_digest": "f21cc9504119c884d2c7271a39825201121ea9f0e33dcb926d8f7708ae631f7d",
+          "acquisition_seen_at": "2026-12-12T12:25:23.538497+00:00",
+          "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
+        },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
@@ -53504,9 +53512,8 @@
       }
     }
   },
-  "alternative_evaluated_at": "2026-12-12T06:32:30.529632+00:00",
+  "alternative_evaluated_at": "2026-12-12T12:25:41.070650+00:00",
   "exploratory_current_vintage": {},
   "promotion": "SHADOW_ONLY_NO_PRODUCTION_CHANGE",
-  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.",
-  "alternative_price_errors": {}
+  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method."
 }

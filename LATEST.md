@@ -1,4 +1,4 @@
-# Sermaye radarı · 2026-12-11
+# Sermaye radarı · 2026-12-12
 
 ## Gözlenen yabancı net alımları
 
@@ -16,8 +16,8 @@ Henüz sonuçlanmış ileri test yok.
 
 ## Makro koşullar
 
-- Risk iştahı (1A) · zayıflıyor · {'BAMLH0A0HYM2': 31.0, 'VIXCLS': 0.81, 'NFCI': 0.028}
-- ABD kredi erişimi (3A) · karışık veya yatay · {'TOTLL': 1.8204, 'DRTSCILM': 1.7}
+- Risk iştahı (1A) · zayıflıyor · {'BAMLH0A0HYM2': 46.0, 'VIXCLS': 6.77, 'NFCI': 0.028}
+- ABD kredi erişimi (3A) · karışık veya yatay · {'TOTLL': 1.8768, 'DRTSCILM': 1.7}
 - Dolar gücü (1A) · artıyor · {'DTWEXBGS': 2.6285, 'DEXJPUS': -1.3142, 'DEXUSEU': -3.3521}
 
 ## Gösterge değişimleri
@@ -31,10 +31,10 @@ Henüz sonuçlanmış ileri test yok.
 |JPY/USD (bir yenin dolar değeri)|2026-12-04|0.00622859|%|0.1993|-0.6415|-1.3142|-2.7655|-3.5192|
 |EUR/USD|2026-12-04|1.0841|%|0.2033|-0.8959|-3.3521|-6.6879|-7.016|
 |ABD M2|2026-10-01|23532.8|%|—|—|0.5061|1.5338|5.8934|
-|Banka kredileri ABD|2026-11-25|14289|%|—|0.1517|0.4949|1.8204|7.8722|
+|Banka kredileri ABD|2026-12-02|14311.7|%|—|0.1159|0.6581|1.8768|7.8333|
 |Büyük ve orta şirket kredi standartlarını sıkılaştıran net banka yüzdesi|2026-10-01|1.7|yüzde puan|—|—|—|1.7|-4.8|
-|Yüksek getirili ABD tahvili risk primi|2026-12-09|3.65|baz puan|5.0|17.0|31.0|94.0|76.0|
-|VIX|2026-12-09|20.73|puan|-1.1|2.52|0.81|4.27|3.8|
+|Yüksek getirili ABD tahvili risk primi|2026-12-10|3.76|baz puan|11.0|28.0|46.0|106.0|85.0|
+|VIX|2026-12-10|26.23|puan|5.5|7.77|6.77|8.39|10.46|
 |Chicago Fed finansal koşullar|2026-12-04|-0.422|puan|—|0.001|0.028|0.116|0.087|
 |Brent petrol|2026-12-08|101.36|%|6.4818|3.1339|3.6083|-4.4855|60.1264|
 |Henry Hub doğal gaz|2026-12-08|3.09|%|21.6535|-1.5924|18.8462|6.5517|-40.4624|
@@ -45,17 +45,17 @@ Henüz sonuçlanmış ileri test yok.
 |ABD PCE|2026-10-01|132.703|%|—|—|0.3175|1.1571|3.8446|
 |ABD emtia üretici fiyat endeksi|2026-10-01|293.921|%|—|—|-0.1875|3.1892|12.7902|
 |Özel sektör saatlik ücret|2026-11-01|38.1|%|—|—|0.2104|0.9004|2.973|
-|ABD 5 yıllık başabaş enflasyon|2026-12-10|2.14|baz puan|0.0|-1.0|-11.0|-32.0|-18.0|
-|ABD 2 yıllık tahvil faizi|2026-12-09|4.78|baz puan|-5.0|-8.0|22.0|35.0|117.0|
-|ABD 10 yıllık reel faiz|2026-12-09|2.81|baz puan|-7.0|-10.0|15.0|35.0|89.0|
-|Gerçekleşen efektif Fed faizi|2026-12-09|3.89|baz puan|0.0|0.0|1.0|26.0|0.0|
+|ABD 5 yıllık başabaş enflasyon|2026-12-11|2.09|baz puan|-5.0|-3.0|-16.0|-31.0|-23.0|
+|ABD 2 yıllık tahvil faizi|2026-12-10|4.78|baz puan|0.0|-8.0|5.0|22.0|124.0|
+|ABD 10 yıllık reel faiz|2026-12-10|2.8|baz puan|-1.0|-15.0|2.0|25.0|92.0|
+|Gerçekleşen efektif Fed faizi|2026-12-10|4.14|baz puan|25.0|25.0|26.0|51.0|25.0|
 |ABD mal ithalatı nominal değer|2026-10-01|369573|%|—|—|6.6503|15.0193|41.5023|
 |ABD mal ihracatı nominal değer|2026-10-01|219319|%|—|—|4.0284|8.9621|11.9666|
-|ICI fon akışı · Domestic|Kaynak hatası · son kayıt 2026-11-24: -775|—|—|—|—|—|—|—|
-|ICI fon akışı · World|Kaynak hatası · son kayıt 2026-11-24: -7858|—|—|—|—|—|—|—|
-|ICI fon akışı · Hybrid|Kaynak hatası · son kayıt 2026-11-24: -4714|—|—|—|—|—|—|—|
-|ICI fon akışı · Bond|Kaynak hatası · son kayıt 2026-11-24: -4219|—|—|—|—|—|—|—|
-|ICI fon akışı · Commodity|Kaynak hatası · son kayıt 2026-11-24: -3080|—|—|—|—|—|—|—|
+|ICI fon akışı · Domestic|Kaynak hatası · son kayıt 2026-12-02: 7001|—|—|—|—|—|—|—|
+|ICI fon akışı · World|Kaynak hatası · son kayıt 2026-12-02: 2604|—|—|—|—|—|—|—|
+|ICI fon akışı · Hybrid|Kaynak hatası · son kayıt 2026-12-02: -3465|—|—|—|—|—|—|—|
+|ICI fon akışı · Bond|Kaynak hatası · son kayıt 2026-12-02: -10230|—|—|—|—|—|—|—|
+|ICI fon akışı · Commodity|Kaynak hatası · son kayıt 2026-12-02: 75|—|—|—|—|—|—|—|
 
 ## Projeksiyonlar ve küresel para
 

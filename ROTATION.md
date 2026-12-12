@@ -94,7 +94,7 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 
 ## Birincil kaynak erişimi
 
-HTTP 403 · sonraki yoklama en erken 2026-12-12T08:32:17.065173+00:00.
+HTTP 403 · sonraki yoklama en erken 2026-12-12T14:25:23.538497+00:00.
 
 ## Alternatif kaynak sürekliliği
 
@@ -105,7 +105,7 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
 |SPY|STATE_STREET_HISTORY|2026-12-10|-3342162220.25|3061|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|QQQ|PWD_DAILY_ROUNDED|2026-12-10|-1700000000.0|22|BEKLE · yuvarlanmış alternatif gözlem|
+|QQQ|ETFIQ_HISTORY|2026-12-10|-1699770990|6|BEKLE · alternatif kaynak araştırma aşamasında|
 |DIA|STATE_STREET_HISTORY|2026-12-10|0.0|3061|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |IWM|ISHARES_HISTORY|2026-12-11|-777286638.1999999|6302|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SGOV|ISHARES_HISTORY|2026-12-11|211134470.39999998|1646|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
@@ -113,6 +113,6 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 |GLD|SPDR_GOLD_HISTORY|2026-12-10|-115.10612487792969|4798|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
 |SLV|ISHARES_HISTORY|2026-12-11|0.0|3324|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |CPER|USCF_CREATION|2026-12-10|-1648500.0|1|BEKLE · alternatif kaynak araştırma aşamasında|
-|USO|USCF_CREATION|2026-12-10|-41130000.0|1|BEKLE · alternatif kaynak araştırma aşamasında|
+|USO|USCF_CREATION|2026-12-11|116235000.0|2|BEKLE · alternatif kaynak araştırma aşamasında|
 |IBIT|ISHARES_HISTORY|2026-12-11|40016614.400000006|736|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |ETHA|ISHARES_HISTORY|2026-12-11|84534819.2|620|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
