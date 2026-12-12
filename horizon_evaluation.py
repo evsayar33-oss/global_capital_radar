@@ -1,33 +1,43 @@
 """Dondurulmuş vade kararlarının SGOV'a göre ileri testi."""
 from datetime import date, timedelta
+from bisect import bisect_left,bisect_right
+from functools import lru_cache
 from radar import month
 
 
-def evaluate(reports, prices, today):
+def evaluate(reports, prices, today, *, model=None):
     results = []
     last_exit = {}
+    cash=prices.get("SGOV",{})
+    sessions=sorted(cash)
+    @lru_cache(maxsize=4096)
+    def interval(day,key):
+        i=bisect_right(sessions,day)
+        if i==len(sessions) or sessions[i]>day+timedelta(days=5):
+            return None
+        entry=sessions[i]
+        target=entry+timedelta(weeks=1) if key=="1H" else month(entry,{"1A":1,"3A":3,"1Y":12}[key])
+        j=bisect_left(sessions,target)
+        if j==len(sessions) or sessions[j]>=today or (sessions[j]-target).days>5:
+            return None
+        return entry,sessions[j]
     for day, report in sorted(reports, key=lambda item: item[0]):
         for asset in report["assets"]:
             symbol = asset["symbol"]
             if symbol == "SGOV":
                 continue
             bars = prices.get(symbol, {})
-            cash = prices.get("SGOV", {})
             for key, h in asset.get("horizons", {}).items():
-                action = h.get("action")
-                if action not in ("ALIM ADAYI","AZALTMA ADAYI") or h.get("confirmation") != "YÖN UYUMLU":
+                action = h.get("action") if model is None else h.get("models",{}).get(model,"BEKLE")
+                confirmation=h.get("confirmation") if model is None else "YÖN UYUMLU"
+                if action not in ("ALIM ADAYI","AZALTMA ADAYI") or confirmation != "YÖN UYUMLU":
                     continue
                 if day <= last_exit.get((symbol,key), date.min):
                     continue
-                entries = [d for d in cash if day < d <= day+timedelta(days=5)]
-                if not entries:
+                window=interval(day,key)
+                if window is None:
                     continue
-                entry = min(entries)
-                target = entry+timedelta(weeks=1) if key=="1H" else month(entry,{"1A":1,"3A":3,"1Y":12}[key])
-                exits = [d for d in cash if target <= d < today and (d-target).days<=5]
-                if not exits:
-                    continue
-                end = min(exits)
+                entry,end=window
                 if not all(series.get(d) for series in (bars,cash) for d in (entry,end)):
                     continue
                 excess = 100*(bars[end][1]/bars[entry][0]-cash[end][1]/cash[entry][0])
