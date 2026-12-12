@@ -1,0 +1,6 @@
+{
+  "status": "UNAVAILABLE",
+  "error": "HTTPError: HTTP Error 502: Bad Gateway",
+  "first_seen_at": "2026-12-12T06:32:52.253604+00:00",
+  "source_digest": "7bd8e465f1510cd779b8cf1dbe33db735a7cb2744e494b0a34efe441476016cc"
+}
