@@ -15,6 +15,27 @@ def limit(day,key):
     target=entry+timedelta(days=7) if key=="1H" else month(entry,PERIODS[key])
     return target+timedelta(days=6)
 
+def normal_cost_followthrough(exact, pending, *, score, summary):
+    """Describe the existing forward track; 2× loss never controls capture."""
+    if not exact:
+        return None
+    normal=summary([score(r["action"],r["excess_pp"],.10) for r in exact])
+    if not normal.get("mean_pp") or normal["mean_pp"]<=0:
+        return None
+    out={"normal_cost_pp":.10,"normal_mean_net_excess_pp":normal["mean_pp"],
+         "stress_cost_pp":.20,
+         "stress_mean_net_excess_pp":summary([score(r["action"],r["excess_pp"],.20) for r in exact]).get("mean_pp"),
+         "exact_windows":normal["n"],"research_only":True,"promotion_allowed":False,
+         "independent_review":"NO_SEPARATE_VALIDATION_RECEIPT",
+         "status":"WAITING_NEXT_FIRST_SEEN_OBSERVATION"}
+    # The current mark already exists in this isolated ledger. Reference it;
+    # do not register again under a second normal-cost method identity.
+    if pending and pending.get("registered","")>exact[-1].get("end",""):
+        out.update(status="FIRST_SEEN_OBSERVATION_REUSED",
+                   observation_registered=pending["registered"],observation_source=pending["source"])
+    return out
+
+
 def advance(state,reports,series,today,*,outcome,score,summary,costs):
     if state.get("schema")!=SCHEMA:raise ValueError("independent forward schema")
     tracks=state["tracks"]
@@ -80,4 +101,7 @@ def advance(state,reports,series,today,*,outcome,score,summary,costs):
                      "pending":t["pending"],"status":"OBSERVING" if t["pending"] else t["waiting"],
                      "cost_stress":{str(c):summary([score(r["action"],r["excess_pp"],c) for r in exact]) for c in costs},
                      "research_only":True,"promotion_allowed":False}
+        followthrough=normal_cost_followthrough(exact,t["pending"],score=score,summary=summary)
+        if followthrough is not None:
+            result[key]["normal_cost_followthrough"]=followthrough
     return result
