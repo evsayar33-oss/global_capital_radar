@@ -22,6 +22,10 @@ class RelativePath(unittest.TestCase):
         t={"GLD/1H":[self.row]};orig=deepcopy(t)
         r=study(t,{"GLD":self.asset,"SGOV":self.cash})
         self.assertEqual(t,orig)
+        rec=r["tracks"]["GLD/1H"]["strategy_recovery"]
+        self.assertIn("M01_raw_percentile",rec["original_nonpositive_diagnostic"])
+        self.assertNotIn(BASE,rec["original_nonpositive_diagnostic"])
+        self.assertTrue(rec["outcome_conditioned"])
         self.assertEqual(r["tracks"]["GLD/1H"]["paths"],1)
         m=r["tracks"]["GLD/1H"]["methods"][BASE]
         self.assertAlmostEqual(m["worst_drawdown_pp"],20.)
