@@ -1,6 +1,6 @@
 # Varlıklar arası sermaye takibi
 
-2026-12-12 · Araştırma
+2026-12-13 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 
@@ -94,7 +94,7 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 
 ## Birincil kaynak erişimi
 
-HTTP 403 · sonraki yoklama en erken 2026-12-12T16:52:00.868398+00:00.
+HTTP 403 · sonraki yoklama en erken 2026-12-13T12:09:43.865506+00:00.
 
 ## Alternatif kaynak sürekliliği
 
@@ -107,7 +107,7 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 |SPY|STATE_STREET_HISTORY|2026-12-10|-3342162220.25|3061|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |QQQ|ETFIQ_HISTORY|2026-12-10|-1699770990|6|BEKLE · alternatif kaynak araştırma aşamasında|
 |DIA|STATE_STREET_HISTORY|2026-12-10|0.0|3061|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|IWM|ISHARES_HISTORY|2026-12-11|-777286638.1999999|6302|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|IWM|ISHARES_HISTORY|2026-12-11|-777286638.1999999|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SGOV|ISHARES_HISTORY|2026-12-11|211134470.39999998|1646|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SHY|ISHARES_HISTORY|2026-12-11|-73220607.89999999|6138|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |GLD|SPDR_GOLD_HISTORY|2026-12-10|-115.10612487792969|4798|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|

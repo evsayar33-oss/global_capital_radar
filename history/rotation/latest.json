@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-12T16:45:49.797215+00:00",
+  "seen_at": "2026-12-13T10:09:43.865506+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -1235,7 +1235,7 @@
               "source_date": "2026-12-10",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "50ce1ec89f83bb7488437c80881fc5a7b602fd3b949874bbe2131f83c16f1116",
+              "source_sha256": "2987fb7a9d714cd63860b831ef774543f694268100f1ac187692436a3852f554",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -2060,8 +2060,8 @@
           "lag_sessions": 0,
           "flow_asof": "2026-12-11",
           "daily_flow_usd": -777286638.1999999,
-          "daily_count": 6302,
-          "coverage_start": "2001-11-26",
+          "daily_count": 6301,
+          "coverage_start": "2001-11-27",
           "coverage_end": "2026-12-11",
           "horizons": {
             "1H": {
@@ -2110,7 +2110,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "8cdd1a5f889d2a836ef324efda46bf9bec5aea76b6f407060dc214262fc49a26",
+              "adaptive_source_digest": "179bf1404ffeb3fea59129a0a31acdd75c80bd0d72515945ecc029d09d8045e1",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": 0.5204329338934625,
               "aum_asof": "2026-12-04",
@@ -2162,7 +2162,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "8cdd1a5f889d2a836ef324efda46bf9bec5aea76b6f407060dc214262fc49a26",
+              "adaptive_source_digest": "179bf1404ffeb3fea59129a0a31acdd75c80bd0d72515945ecc029d09d8045e1",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -1.1332075184422399,
               "aum_asof": "2026-11-11",
@@ -2214,7 +2214,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "8cdd1a5f889d2a836ef324efda46bf9bec5aea76b6f407060dc214262fc49a26",
+              "adaptive_source_digest": "179bf1404ffeb3fea59129a0a31acdd75c80bd0d72515945ecc029d09d8045e1",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": 0.5791395358561625,
               "aum_asof": "2026-09-11",
@@ -2266,7 +2266,7 @@
                 "M11_cost_proxy": null,
                 "M12_ensemble": "BEKLE"
               },
-              "adaptive_source_digest": "8cdd1a5f889d2a836ef324efda46bf9bec5aea76b6f407060dc214262fc49a26",
+              "adaptive_source_digest": "179bf1404ffeb3fea59129a0a31acdd75c80bd0d72515945ecc029d09d8045e1",
               "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
               "flow_aum_pct": -6.697034337651877,
               "aum_asof": "2025-12-11",
@@ -2590,8 +2590,8 @@
             "lag_sessions": 0,
             "flow_asof": "2026-12-11",
             "daily_flow_usd": -777286638.1999999,
-            "daily_count": 6302,
-            "coverage_start": "2001-11-26",
+            "daily_count": 6301,
+            "coverage_start": "2001-11-27",
             "coverage_end": "2026-12-11",
             "horizons": {
               "1H": {
@@ -2640,7 +2640,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "8cdd1a5f889d2a836ef324efda46bf9bec5aea76b6f407060dc214262fc49a26",
+                "adaptive_source_digest": "179bf1404ffeb3fea59129a0a31acdd75c80bd0d72515945ecc029d09d8045e1",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": 0.5204329338934625,
                 "aum_asof": "2026-12-04",
@@ -2692,7 +2692,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "8cdd1a5f889d2a836ef324efda46bf9bec5aea76b6f407060dc214262fc49a26",
+                "adaptive_source_digest": "179bf1404ffeb3fea59129a0a31acdd75c80bd0d72515945ecc029d09d8045e1",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -1.1332075184422399,
                 "aum_asof": "2026-11-11",
@@ -2744,7 +2744,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "8cdd1a5f889d2a836ef324efda46bf9bec5aea76b6f407060dc214262fc49a26",
+                "adaptive_source_digest": "179bf1404ffeb3fea59129a0a31acdd75c80bd0d72515945ecc029d09d8045e1",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": 0.5791395358561625,
                 "aum_asof": "2026-09-11",
@@ -2796,7 +2796,7 @@
                   "M11_cost_proxy": null,
                   "M12_ensemble": "BEKLE"
                 },
-                "adaptive_source_digest": "8cdd1a5f889d2a836ef324efda46bf9bec5aea76b6f407060dc214262fc49a26",
+                "adaptive_source_digest": "179bf1404ffeb3fea59129a0a31acdd75c80bd0d72515945ecc029d09d8045e1",
                 "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
                 "flow_aum_pct": -6.697034337651877,
                 "aum_asof": "2025-12-11",
@@ -7889,10 +7889,10 @@
       "cot_code": "13874A",
       "cot_asof": "2026-12-08",
       "cot_change_pp": -1.198,
-      "error": "Primary poll deferred after HTTP 403",
+      "error": "HTTP Error 403: Forbidden",
       "status": "VERİ EKSİK",
       "primary_poll": {
-        "status": "DEFERRED_ACCESS_DENIED",
+        "status": "ACCESS_DENIED",
         "http_status": 403
       },
       "flow_asof": "2026-11-19",
@@ -7973,7 +7973,7 @@
             }
           },
           "total_return_pct": -7.4904317943266685,
-          "excess_sgov_pp": -8.473885859704344,
+          "excess_sgov_pp": -8.47387812206657,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -7998,14 +7998,14 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 3.4431513756975507,
-          "excess_sgov_pp": -0.3249108891238306,
+          "total_return_pct": 3.4431421155950437,
+          "excess_sgov_pp": -0.3249201492263376,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.118815582295812,
+          "breadth_rsp_spy_pp": 7.118816040424169,
           "relative_rank": 3,
           "rank_count": 12
         }
@@ -8026,10 +8026,10 @@
       "cot_code": "209742",
       "cot_asof": "2026-12-08",
       "cot_change_pp": 4.459,
-      "error": "Primary poll deferred after HTTP 403",
+      "error": "HTTP Error 403: Forbidden",
       "status": "VERİ EKSİK",
       "primary_poll": {
-        "status": "DEFERRED_ACCESS_DENIED",
+        "status": "ACCESS_DENIED",
         "http_status": 403
       },
       "flow_asof": "2026-11-19",
@@ -8125,7 +8125,7 @@
             }
           },
           "total_return_pct": -10.30138109784604,
-          "excess_sgov_pp": -11.284835163223715,
+          "excess_sgov_pp": -11.284827425585942,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8159,7 +8159,7 @@
             "price_only": "AZALTMA ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.118815582295812,
+          "breadth_rsp_spy_pp": 7.118816040424169,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -8264,7 +8264,7 @@
             }
           },
           "total_return_pct": -6.4275156399764,
-          "excess_sgov_pp": -7.410969705354076,
+          "excess_sgov_pp": -7.410961967716301,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8289,14 +8289,14 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 1.9353319380410072,
-          "excess_sgov_pp": -1.832730326780374,
+          "total_return_pct": 1.935344875453926,
+          "excess_sgov_pp": -1.8327173893674553,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.118815582295812,
+          "breadth_rsp_spy_pp": 7.118816040424169,
           "relative_rank": 6,
           "rank_count": 12
         }
@@ -8401,7 +8401,7 @@
             }
           },
           "total_return_pct": -8.637363505618534,
-          "excess_sgov_pp": -9.62081757099621,
+          "excess_sgov_pp": -9.620809833358436,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8433,7 +8433,7 @@
             "price_only": "AZALTMA ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.118815582295812,
+          "breadth_rsp_spy_pp": 7.118816040424169,
           "relative_rank": 4,
           "rank_count": 12
         }
@@ -8533,7 +8533,7 @@
               "change": 25.0
             }
           },
-          "total_return_pct": 0.9834540653776758,
+          "total_return_pct": 0.9834463277399008,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -8666,8 +8666,8 @@
               "change": 25.0
             }
           },
-          "total_return_pct": 0.9968252766646035,
-          "excess_sgov_pp": 0.013371211286927753,
+          "total_return_pct": 0.9968157196766025,
+          "excess_sgov_pp": 0.013369391936701724,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -8691,8 +8691,8 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 1.8576930704237826,
-          "excess_sgov_pp": -1.9103691943975987,
+          "total_return_pct": 1.8576833498194167,
+          "excess_sgov_pp": -1.9103789150019646,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8800,7 +8800,7 @@
             }
           },
           "total_return_pct": -14.539705109744894,
-          "excess_sgov_pp": -15.523159175122569,
+          "excess_sgov_pp": -15.523151437484795,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8950,7 +8950,7 @@
             }
           },
           "total_return_pct": -32.346867829598025,
-          "excess_sgov_pp": -33.330321894975704,
+          "excess_sgov_pp": -33.330314157337924,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9102,7 +9102,7 @@
             }
           },
           "total_return_pct": -17.075034646758848,
-          "excess_sgov_pp": -18.058488712136523,
+          "excess_sgov_pp": -18.05848097449875,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9252,7 +9252,7 @@
             }
           },
           "total_return_pct": -16.804389803069995,
-          "excess_sgov_pp": -17.78784386844767,
+          "excess_sgov_pp": -17.787836130809897,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9402,7 +9402,7 @@
             }
           },
           "total_return_pct": -39.95887500160145,
-          "excess_sgov_pp": -40.94232906697913,
+          "excess_sgov_pp": -40.94232132934135,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9537,7 +9537,7 @@
             }
           },
           "total_return_pct": -43.545579294768125,
-          "excess_sgov_pp": -44.5290333601458,
+          "excess_sgov_pp": -44.52902562250802,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9589,7 +9589,7 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-12T14:52:00.868398+00:00",
-    "retry_at": "2026-12-12T16:52:00.868398+00:00"
+    "observed_at": "2026-12-13T10:09:43.865506+00:00",
+    "retry_at": "2026-12-13T12:09:43.865506+00:00"
   }
 }
