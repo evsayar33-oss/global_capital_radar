@@ -4,6 +4,7 @@ Never updates decisions, frozen endpoints, qualification, or order permissions.
 Current-price paths are diagnostic, not new point-in-time evidence.
 """
 from datetime import date, timedelta
+from exit_policy_research import compare as compare_exits, add as add_exits, report as exit_report
 from math import isfinite, isclose
 from statistics import mean, median
 from adaptive_flow import BUY, REDUCE, WAIT, METHODS
@@ -77,7 +78,15 @@ def study(tracks, series):
             else:
                 paths.append((row,path))
         methods={}
+        exit_book={}
         for method in METHODS:
+            for row,path in paths:
+                action=row["methods"].get(method)
+                if action not in (BUY,REDUCE):continue
+                sign=1 if action==BUY else -1
+                values=[sign*x/100 for x in path]
+                # Trigger at an observed close, evaluate at the following close.
+                add_exits(exit_book,method,compare_exits(values[:-1],values,.002))
             marks=[excursions(path,row["methods"][method]) for row,path in paths
                    if row["methods"].get(method) in (BUY,REDUCE)]
             available=sum(row["methods"].get(method) in (BUY,REDUCE,WAIT) for row,_ in paths)
@@ -99,6 +108,7 @@ def study(tracks, series):
                              "ever_adverse_marks":sum(r["ever_adverse"] for r in marks),
                              "recovered_positive_marks":sum(r["recovered_positive"] for r in marks)}
         result[identity]={"frozen_periods":len(rows),"paths":len(paths),
-                          "missing_or_revised_paths":errors,"methods":methods}
+                          "missing_or_revised_paths":errors,"methods":methods,
+                          "exit_reference_study":exit_report(exit_book)}
     return {"schema":VERSION,"research_only":True,"production_unchanged":True,
-            "tracks":result,"limitations":"Gross relative close marks in percentage points, not executable drawdown or portfolio PnL. Current price vintage; observed source sessions, not proof of complete exchange calendar. Missing and revised paths excluded; frozen outcomes unchanged."}
+            "tracks":result,"exit_reference_cost_bps":20,"exit_reference_not_execution":True,"limitations":"Gross relative close marks in percentage points, not executable drawdown or portfolio PnL. Current price vintage; observed source sessions, not proof of complete exchange calendar. Missing and revised paths excluded; frozen outcomes unchanged."}
