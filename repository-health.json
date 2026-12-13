@@ -1,6 +1,6 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-13T20:20:15.677511+00:00",
+  "observed_at": "2026-12-13T20:36:01.626243+00:00",
   "metrics": {
     "repository_bytes": 3933184,
     "cache_bytes": 0,
@@ -265,6 +265,16 @@
           "compressed_bytes": 0
         },
         "sha256": "08ad5af588a4e944190fafabe7505d1a965f3c963c3ffecfd66fbe96fb674493"
+      },
+      "a606baba9558376ef3f730897fd40974546cf538": {
+        "rows": [],
+        "recovery": {
+          "bytes": 0,
+          "files": 0,
+          "max_file_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "sha256": "5eec5135ee31123b535e3d65fa1f48da655fd745f4200da44b54f43155a3d050"
       },
       "eecdbe2b3daddb47d7e7c24631bb62ebecbbfbbf": {
         "rows": [],
@@ -826,7 +836,7 @@
         },
         "sha256": "9a7fb6265e900c967563b92e9ae4bb6de81d6d1ed03bc4a909d05ed7228e4207"
       },
-      "542e95af760f6578edaa063a8017954584bc9cfd": {
+      "c4c459725056c22b101d46dadc833d147b4db623": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -834,7 +844,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "6d3cf1943c8eaa87f19fc521fd0d81a6ddac731da6d7bd9a8d8cbd364c5ddf18"
+        "sha256": "642efd40fcfcff5acd763f11b8a09dcf5688ef101ece442abf158f2a44d6fc55"
       },
       "2f6c1b6be1e878235e5c8046dd5b49f32a883a98": {
         "rows": [],
@@ -866,7 +876,7 @@
         },
         "sha256": "8faff6a284a3198794a5716b4946d288deed25b50b16136d8bc094e16e982a41"
       },
-      "c129eb5244a3b0905abdf707f365ed9b266518fb": {
+      "054c76b29ffd516bfdb8c78149d4872f2690ffd3": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -874,7 +884,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "65063759443e52998bffd2ed26f81cea9fb6fccc472f8ef4a8176ce8380b7f69"
+        "sha256": "eb568b61f12404db6074a091fc174a124d7d9886709cf0fb93fdea6d0a84bc1f"
       },
       "dab3b0801d43b793ade9a064e489b0af728e8d46": {
         "rows": [],
@@ -980,9 +990,9 @@
   },
   "branch_tree_scan": {
     "fetched": 3,
-    "reused": 85,
+    "reused": 86,
     "incomplete": 0,
-    "cached_heads": 88
+    "cached_heads": 89
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
@@ -993,6 +1003,15 @@
     "basis": "largest current branch tree, not sum of copies or Git history"
   },
   "large_files": [],
+  "native_evidence_health": {
+    "schema": 1,
+    "status": "UNVERIFIED",
+    "reason": "ValueError",
+    "unverified_streak": 1,
+    "last_verified": null,
+    "research_effectiveness_verified": false,
+    "trade_authorized": false
+  },
   "capacity_history": {
     "schema": 1,
     "release_inventory_version": 1,
@@ -1014,7 +1033,7 @@
         }
       },
       {
-        "observed_at": "2026-12-13T20:20:15.677511+00:00",
+        "observed_at": "2026-12-13T20:36:01.626243+00:00",
         "metrics": {
           "repository_bytes": 3933184,
           "cache_bytes": 0,
@@ -1069,6 +1088,20 @@
         "basis": "INSUFFICIENT_HISTORY"
       }
     }
+  },
+  "preventive_capacity": {
+    "schema": 1,
+    "scenario_only": true,
+    "forecast_horizons_days": [
+      7,
+      30,
+      90,
+      365,
+      1095,
+      1825
+    ],
+    "account_quota_verified": false,
+    "items": {}
   },
   "default_branch_commit_age_days": 0,
   "status": "ok"
