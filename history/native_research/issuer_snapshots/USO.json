@@ -426,6 +426,32 @@
         "creation_basis": "issuer net created shares times same-date rounded NAV",
         "adjacent_creation_estimate_usd": -38745000.0,
         "first_seen_at": "2026-12-13T12:20:14.985637+00:00"
+      },
+      {
+        "status": "OBSERVED",
+        "symbol": "USO",
+        "source": "USCF",
+        "upstream_id": "USCF",
+        "source_date": "2026-12-11",
+        "nav_usd": 129.15,
+        "shares": 12023603.0,
+        "shares_unit": "shares",
+        "shares_precision": "exact_integer",
+        "reported_aum_usd": 1552818203.43,
+        "calculated_aum_usd": 1552848327.45,
+        "source_url": "https://www.uscfinvestments.com/uso",
+        "publication_intraday_verified": false,
+        "source_sha256": "0d4f012eceb95042bf7184ff35692af93a2e8313c2bec48b2eae2c66f10ca31e",
+        "transport": "RENDERED_HTTP_200",
+        "net_created_shares": 900000,
+        "creation_source_sha256": "ed1a8d607ad00973828f1a235c5afe45f5100b3725db15e3880a463cdedf7f85",
+        "creation_status": "OBSERVED",
+        "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
+        "creation_transport": "RENDERED_HTTP_200",
+        "estimated_creation_usd": 116235000.0,
+        "creation_basis": "issuer net created shares times same-date rounded NAV",
+        "adjacent_creation_estimate_usd": -38745000.0,
+        "first_seen_at": "2026-12-13T12:41:47.556029+00:00"
       }
     ]
   }

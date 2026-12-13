@@ -510,12 +510,12 @@
         "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.053274717161588825,
-    "quoted_spread_bps": 0.020985632186617843,
+    "basis_pct": -0.05634381034966829,
+    "quoted_spread_bps": 0.020957572442163872,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-13T12:19:39.190000+00:00",
+    "basis_asof": "2026-12-13T12:41:13.105000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-13T12:19:39.263000+00:00",
+    "quote_asof": "2026-12-13T12:41:13.262000+00:00",
     "spread_status": "OBSERVED"
   },
   "ETH": {
@@ -1029,12 +1029,12 @@
         "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.04420024752137541,
-    "quoted_spread_bps": 0.0680288306183542,
+    "basis_pct": -0.03394963232548065,
+    "quoted_spread_bps": 0.06792440014257947,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-13T12:19:39.637000+00:00",
+    "basis_asof": "2026-12-13T12:41:13.057000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-13T12:19:39.566000+00:00",
+    "quote_asof": "2026-12-13T12:41:13.166000+00:00",
     "spread_status": "OBSERVED"
   },
   "SHFE_copper_warrant": {
@@ -1046,7 +1046,7 @@
     "change_tonnes": 3901,
     "regions": 4,
     "scope": "SHFE copper warrants only; not COMEX inventories",
-    "source_sha256": "95038f850f4d6430c18659d518522e6970033f8d9f9e358050a1db409d3c30c2",
+    "source_sha256": "c72392b8cddc39ddf608afb2033a1b74feb2553b53fd15b385484edeb0a4706f",
     "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261211&query_params=dailystock",
     "transport": "RENDERED_HTTP_200"
   },
@@ -1087,10 +1087,10 @@
     "calculated_aum_usd": 1552848327.45,
     "source_url": "https://www.uscfinvestments.com/uso",
     "publication_intraday_verified": false,
-    "source_sha256": "9c9ea8921f81e7daa5d2c46c34aba22a6e8c826738c3170ef9c46299b9754b0f",
+    "source_sha256": "0d4f012eceb95042bf7184ff35692af93a2e8313c2bec48b2eae2c66f10ca31e",
     "transport": "RENDERED_HTTP_200",
     "net_created_shares": 900000,
-    "creation_source_sha256": "ca491d7d76f4ba6ed8e9245c134e0f3d9f66f2c5c412dde430dcd67cac9c6e42",
+    "creation_source_sha256": "ed1a8d607ad00973828f1a235c5afe45f5100b3725db15e3880a463cdedf7f85",
     "creation_status": "OBSERVED",
     "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
     "creation_transport": "RENDERED_HTTP_200",
@@ -1112,7 +1112,7 @@
     "calculated_aum_usd": 475245999.99999994,
     "source_url": "https://www.uscfinvestments.com/cper",
     "publication_intraday_verified": false,
-    "source_sha256": "5aeea1d3706b587ebd183621da43bd99ade9ec059e0952d5834d3f31fc3e832a",
+    "source_sha256": "c29d30b8ef778b9b35950ce5bf6c556711084d515d8d8b2e301c83861a308417",
     "transport": "RENDERED_HTTP_200",
     "creation_status": "UNAVAILABLE",
     "creation_error": "creation dated observation missing",
@@ -1135,7 +1135,7 @@
     "flow_eligible": false,
     "source_url": "https://www.invesco.com/qqq-etf/en/about.html",
     "publication_intraday_verified": false,
-    "source_sha256": "d1f397de15333da74014e06d48b827a836d8aff9ceda845ccde4119dcb06dd66",
+    "source_sha256": "8777a9280d10cce273adebdf13e884294c807458fde240379d9ccdb1e950fbce",
     "transport": "RENDERED_HTTP_200",
     "adjacent_creation_estimate_usd": null
   },
@@ -2796,13 +2796,13 @@
       "contract": "CLF27.NYM",
       "delivery_month": "2027-01",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-      "source_sha256": "5644c68656ccc9f77463b17a5064076645a8cfd4e941270c56d69510cc727fd5"
+      "source_sha256": "78c92ac1315d07920ceff47db4669688ccb0b55e8a2642084edb80acb8212799"
     },
     "next_contract": {
       "contract": "CLG27.NYM",
       "delivery_month": "2027-02",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-      "source_sha256": "a0624c36c008715b29536acde03c53d33abe993345ffca08a339746b659e76ab"
+      "source_sha256": "9a955a2144c164f1fed5e94d0afd9a021378c4c31d1d501a29b6297b7829e16c"
     },
     "front_close_usd_per_barrel": 77.19999694824219,
     "next_close_usd_per_barrel": 76.55000305175781,
