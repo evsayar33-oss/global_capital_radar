@@ -153,6 +153,92 @@ def evaluate_tracks(tracks, *, exploratory=False):
     return output
 
 
+EVOLUTION_SCHEMA="GCR_FLOW_EVOLUTION_V1"
+
+
+def evolve_action(methods, parent, partner, mode):
+    a,b=methods.get(parent),methods.get(partner)
+    if a not in (BUY,REDUCE,WAIT) or b not in (BUY,REDUCE,WAIT):return None
+    if mode=="agree":return a if a==b else WAIT
+    if mode=="parent_priority":return a if b==WAIT or a==b else WAIT
+    raise ValueError("unregistered evolution operator")
+
+
+def evolution_result(rows,spec,cost):
+    values=[];base=[];active=0
+    for r in rows:
+        a=evolve_action(r["methods"],spec["parent"],spec["partner"],spec["operator"])
+        x=score(a,r["excess_pp"],cost);y=score(r["methods"].get(BASE),r["excess_pp"],cost)
+        if x is None or y is None:continue
+        values.append(x);base.append(x-y);active+=int(a!=WAIT)
+    return {"n":len(values),"active":active,"absolute":summary(values),"advantage":summary(base)}
+
+
+def evolve_positive(tracks,state,today):
+    """Lock variants from matured development only, then observe new rows.
+    No old holdout reused as development, no backdated registration, no gate.
+    All definitions and compact outcomes are preserved in the separate state.
+    """
+    import hashlib
+    if state.get("schema")!=EVOLUTION_SCHEMA:raise ValueError("evolution schema")
+    def digest(obj):return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(",",":"),allow_nan=False).encode()).hexdigest()
+    result={}
+    for identity,rows in sorted(tracks.items()):
+        history=state["tracks"].setdefault(identity,[])
+        prev=history[-1] if history else None
+        if prev and not prev.get("completed"):
+            lock=prev["lock"]
+            if prev["sha256"]!=digest(lock):raise ValueError("evolution lock digest")
+            train=[r for r in rows if r["day"] in lock["train_days"]]
+            if digest(train)!=lock["train_sha256"]:raise ValueError("evolution training revision")
+            future=[r for r in rows if r["day"]>lock["registered_day"]][:20]
+            current={"status":"FORWARD_PENDING","registered_day":lock["registered_day"],"observations":len(future),
+                     "planned_variants":len(lock["variants"]),"research_only":True,"trade_authorized":False}
+            if len(future)==20:
+                outcome={v["id"]:{str(c):evolution_result(future,v,c) for c in COSTS} for v in lock["variants"]}
+                prev["completed"]={"last_end":future[-1]["end"],"forward_days":[r["day"] for r in future],"results":outcome,"forward_sha256":digest(future)}
+                current.update(status="OBSERVED_RESEARCH_ONLY",completed_variants=len(outcome))
+            result[identity]=current
+            continue
+        after=prev["completed"]["last_end"] if prev else ""
+        train=[r for r in rows if r["day"]>after][:30]
+        if len(train)<30:
+            result[identity]={"status":"WAITING_DEVELOPMENT","observations":len(train),"research_only":True}
+            continue
+        # Original ledger is chronological, with one nonoverlapping window.
+        if any(r["end"]>=str(today) or r["day"]>=r["end"] for r in train):
+            raise ValueError("evolution training clock")
+        parents=[]
+        for m in ELIGIBLE:
+            p=paired(train,m,.30)
+            if len(p)==30 and sum(r["methods"][m]!=WAIT for r in train)>=10 and mean(a for a,b in p)>0 and mean(a-b for a,b in p)>0:
+                parents.append(m)
+        variants=[];seen=set()
+        for parent in parents:
+            for partner in ELIGIBLE:
+                if parent==partner:continue
+                for mode in ("agree","parent_priority"):
+                    # Agreement is symmetric; avoid duplicate definitions.
+                    if mode=="agree" and partner in parents and partner<parent:continue
+                    spec={"parent":parent,"partner":partner,"operator":mode}
+                    key=digest({"schema":EVOLUTION_SCHEMA,**spec})
+                    if key in seen:continue
+                    seen.add(key)
+                    measured=evolution_result(train,spec,.30)
+                    variants.append({"id":key,**spec,"development":measured})
+        # Keep negative and missing trials, not only winners. Reuse common
+        # frozen future input ledger for all generated children.
+        lock={"schema":EVOLUTION_SCHEMA,"registered_day":str(today),"train_days":[r["day"] for r in train],
+              "train_sha256":digest(train),"positive_parents":parents,"variants":variants}
+        if not variants:
+            history.append({"lock":lock,"sha256":digest(lock),"completed":{"last_end":train[-1]["end"],"status":"NO_POSITIVE_PARENT_VARIANTS"}})
+            result[identity]={"status":"NO_POSITIVE_PARENT_VARIANTS","research_only":True}
+        else:
+            history.append({"lock":lock,"sha256":digest(lock)})
+            result[identity]={"status":"REGISTERED_NEW_FORWARD","registered_day":str(today),"planned_variants":len(variants),"research_only":True,"trade_authorized":False}
+    return result
+
+
 def update_alternative(reports,series,today,*,root=ROOT):
     """Advance only provider-native tracks, keeping primary ledgers untouched."""
     ledger=root/"history/adaptive_alternative_forward.json"
@@ -168,6 +254,10 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=
     frozen=json.loads(ledger.read_text()) if ledger.exists() else {}
     prospective=collect(reports,series,today,existing=frozen)
     atomic(ledger,prospective)
+    evolution_ledger=root/"history/adaptive_evolution.json"
+    evolution=json.loads(evolution_ledger.read_text()) if evolution_ledger.exists() else {"schema":EVOLUTION_SCHEMA,"tracks":{}}
+    evolution_results=evolve_positive(prospective,evolution,today)
+    atomic(evolution_ledger,evolution)
     independent_ledger=root/"history/adaptive_independent_ledger.json"
     independent=json.loads(independent_ledger.read_text()) if independent_ledger.exists() else {"schema":independent_forward.SCHEMA,"tracks":{}}
     independent_results=independent_forward.advance(independent,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
@@ -187,6 +277,7 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=
                 version=VERSION,evaluated_at=datetime.now(timezone.utc).isoformat(),
                 cost_assumptions_pp=list(COSTS),price_errors=errors,
                 prospective=evaluate_tracks(prospective),
+                positive_evolution=evolution_results,
                 independent_prospective=independent_results,
                 synthesis_prospective=synthesis_results,
                 alternative_source_prospective=alternate_results,
