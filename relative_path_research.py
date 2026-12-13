@@ -49,7 +49,16 @@ def excursions(path, action):
     for value in signed[1:]:
         underwater=underwater+1 if value<0 else 0
         longest=max(longest,underwater)
-    return dict(adverse_pp=-min(signed),favourable_pp=max(signed),drawdown_pp=drawdown,
+    # First adverse observation to first strictly positive observation.
+    # An unrecovered path is right-censored, not a zero-day recovery.
+    first_adverse = next((i for i,v in enumerate(signed) if v < 0), None)
+    recovery = next((i-first_adverse for i,v in enumerate(signed)
+                     if first_adverse is not None and i > first_adverse and v > 0), None)
+    return dict(first_adverse_to_positive_sessions=recovery,
+                recovery_censored=first_adverse is not None and recovery is None,
+                recovery_followup_sessions=(len(signed)-1-first_adverse
+                                            if first_adverse is not None else None),
+                adverse_pp=-min(signed),favourable_pp=max(signed),drawdown_pp=drawdown,
                 underwater_sessions=sum(v<0 for v in signed[1:]),longest_underwater_sessions=longest,
                 observed_sessions=len(signed)-1,recovered_positive=min(signed)<0 and signed[-1]>0,
                 ever_adverse=min(signed)<0)
@@ -72,7 +81,13 @@ def study(tracks, series):
             marks=[excursions(path,row["methods"][method]) for row,path in paths
                    if row["methods"].get(method) in (BUY,REDUCE)]
             available=sum(row["methods"].get(method) in (BUY,REDUCE,WAIT) for row,_ in paths)
+            recovered = [r["first_adverse_to_positive_sessions"] for r in marks
+                         if r["first_adverse_to_positive_sessions"] is not None]
             methods[method]={"available_with_path":available,"active_with_path":len(marks),
+                             "active_observation_fraction":len(marks)/available if available else None,
+                             "first_recovery_count":len(recovered),
+                             "recovery_censored_count":sum(r["recovery_censored"] for r in marks),
+                             "median_recovered_only_sessions":median(recovered) if recovered else None,
                              "active_total":sum(r["methods"].get(method) in (BUY,REDUCE) for r in rows),
                              "mean_adverse_pp":mean(r["adverse_pp"] for r in marks) if marks else None,
                              "worst_adverse_pp":max(r["adverse_pp"] for r in marks) if marks else None,

@@ -30,6 +30,13 @@ class RelativePath(unittest.TestCase):
         self.assertEqual(m["recovered_positive_marks"],1)
         self.assertEqual(excursions([0,-1,-2,3],BUY)["longest_underwater_sessions"],2)
 
+    def test_recovery_is_censored_and_directional(self):
+        self.assertEqual(excursions([0,-1,-2,3],BUY)["first_adverse_to_positive_sessions"],2)
+        self.assertTrue(excursions([0,-1,-2,0],BUY)["recovery_censored"])
+        self.assertIsNone(excursions([0,1,2],BUY)["first_adverse_to_positive_sessions"])
+        self.assertFalse(excursions([0,1,2],BUY)["recovery_censored"])
+        self.assertEqual(excursions([0,1,2,-3],REDUCE)["first_adverse_to_positive_sessions"],2)
+
     def test_missing_and_revisions_are_unknown(self):
         b=dict(self.asset);del b[self.dates[1]]
         self.assertEqual(relative_path(self.row,b,self.cash),(None,"MISSING_PRICE_PATH"))
