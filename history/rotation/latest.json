@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-13T10:09:43.865506+00:00",
+  "seen_at": "2026-12-13T19:19:43.484130+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -1235,7 +1235,7 @@
               "source_date": "2026-12-10",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "2987fb7a9d714cd63860b831ef774543f694268100f1ac187692436a3852f554",
+              "source_sha256": "661ac80aec46dcd6355ada58380f90f445f119b2abdbdab15a1dfb64ebb67f10",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -2277,7 +2277,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239710&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "cd1542753101fcb436a978dd8df27ab2c75a9b26a52e2852507091565261d571",
+            "source_sha256": "e85aa3c1f5ee523b49470da132c8c14896dfa7d4ef30858bbcd0ad880e8884c7",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2807,7 +2807,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239710&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "cd1542753101fcb436a978dd8df27ab2c75a9b26a52e2852507091565261d571",
+              "source_sha256": "e85aa3c1f5ee523b49470da132c8c14896dfa7d4ef30858bbcd0ad880e8884c7",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3066,7 +3066,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "237677ad1e543e44b407ff614bc513dcbfb55734ada7f7ce7fdfede1a3cc887f",
+            "source_sha256": "fa19a677648de11b3916b56256ca72677dd8d14c96336bab5694a03871258a3c",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3596,7 +3596,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "237677ad1e543e44b407ff614bc513dcbfb55734ada7f7ce7fdfede1a3cc887f",
+              "source_sha256": "fa19a677648de11b3916b56256ca72677dd8d14c96336bab5694a03871258a3c",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3855,7 +3855,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "42e47932bdcfab484a7ea472e286796e0caca7abb1d1eeef8659746508af03f8",
+            "source_sha256": "7aa225ff2e0085d403798a601e11a06575133db0625cb41bcfc01b89fe49c2bb",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -4385,7 +4385,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "42e47932bdcfab484a7ea472e286796e0caca7abb1d1eeef8659746508af03f8",
+              "source_sha256": "7aa225ff2e0085d403798a601e11a06575133db0625cb41bcfc01b89fe49c2bb",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -6537,7 +6537,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=333011&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "e5e4c29fcb6c259f4e64587db7353862fe97f7258659dc18f10879d0f332a52c",
+            "source_sha256": "cf90637333568313d37f31f5d7acfbc14019df247d4434ffe889ba0de2c513e3",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -7067,7 +7067,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=333011&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "e5e4c29fcb6c259f4e64587db7353862fe97f7258659dc18f10879d0f332a52c",
+              "source_sha256": "cf90637333568313d37f31f5d7acfbc14019df247d4434ffe889ba0de2c513e3",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -7326,7 +7326,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=337614&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "c918234f83a5b1c0da9183863fa9355737b80b119069ab7dcebcb3e434a5b444",
+            "source_sha256": "02f629a400a3da182e0f35723d059b908b5b788acefb442da17692241a20217a",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -7856,7 +7856,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=337614&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "c918234f83a5b1c0da9183863fa9355737b80b119069ab7dcebcb3e434a5b444",
+              "source_sha256": "02f629a400a3da182e0f35723d059b908b5b788acefb442da17692241a20217a",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -7973,7 +7973,7 @@
             }
           },
           "total_return_pct": -7.4904317943266685,
-          "excess_sgov_pp": -8.47387812206657,
+          "excess_sgov_pp": -8.473885859704344,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -7999,7 +7999,7 @@
             }
           },
           "total_return_pct": 3.4431421155950437,
-          "excess_sgov_pp": -0.3249201492263376,
+          "excess_sgov_pp": -0.3249364897309315,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8125,7 +8125,7 @@
             }
           },
           "total_return_pct": -10.30138109784604,
-          "excess_sgov_pp": -11.284827425585942,
+          "excess_sgov_pp": -11.284835163223715,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8153,7 +8153,7 @@
             }
           },
           "total_return_pct": 2.877282332299602,
-          "excess_sgov_pp": -0.8907799325217791,
+          "excess_sgov_pp": -0.890796273026373,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8264,7 +8264,7 @@
             }
           },
           "total_return_pct": -6.4275156399764,
-          "excess_sgov_pp": -7.410961967716301,
+          "excess_sgov_pp": -7.410969705354076,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8290,7 +8290,7 @@
             }
           },
           "total_return_pct": 1.935344875453926,
-          "excess_sgov_pp": -1.8327173893674553,
+          "excess_sgov_pp": -1.8327337298720492,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8401,7 +8401,7 @@
             }
           },
           "total_return_pct": -8.637363505618534,
-          "excess_sgov_pp": -9.620809833358436,
+          "excess_sgov_pp": -9.62081757099621,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8426,8 +8426,8 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 3.1515220219103357,
-          "excess_sgov_pp": -0.6165402429110456,
+          "total_return_pct": 3.1515158544985766,
+          "excess_sgov_pp": -0.6165627508273985,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8533,7 +8533,7 @@
               "change": 25.0
             }
           },
-          "total_return_pct": 0.9834463277399008,
+          "total_return_pct": 0.9834540653776758,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -8558,7 +8558,7 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 3.7680622648213813,
+          "total_return_pct": 3.768078605325975,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -8667,7 +8667,7 @@
             }
           },
           "total_return_pct": 0.9968157196766025,
-          "excess_sgov_pp": 0.013369391936701724,
+          "excess_sgov_pp": 0.013361654298926773,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -8691,8 +8691,8 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 1.8576833498194167,
-          "excess_sgov_pp": -1.9103789150019646,
+          "total_return_pct": 1.8577027910300137,
+          "excess_sgov_pp": -1.9103758142959615,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8800,7 +8800,7 @@
             }
           },
           "total_return_pct": -14.539705109744894,
-          "excess_sgov_pp": -15.523151437484795,
+          "excess_sgov_pp": -15.523159175122569,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8825,7 +8825,7 @@
             }
           },
           "total_return_pct": -13.337906365573959,
-          "excess_sgov_pp": -17.10596863039534,
+          "excess_sgov_pp": -17.105984970899932,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8950,7 +8950,7 @@
             }
           },
           "total_return_pct": -32.346867829598025,
-          "excess_sgov_pp": -33.330314157337924,
+          "excess_sgov_pp": -33.330321894975704,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8978,7 +8978,7 @@
             }
           },
           "total_return_pct": -31.759804887698472,
-          "excess_sgov_pp": -35.52786715251985,
+          "excess_sgov_pp": -35.52788349302445,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9102,7 +9102,7 @@
             }
           },
           "total_return_pct": -17.075034646758848,
-          "excess_sgov_pp": -18.05848097449875,
+          "excess_sgov_pp": -18.058488712136523,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9129,7 +9129,7 @@
             }
           },
           "total_return_pct": -3.3323383265271844,
-          "excess_sgov_pp": -7.100400591348565,
+          "excess_sgov_pp": -7.100416931853159,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9252,7 +9252,7 @@
             }
           },
           "total_return_pct": -16.804389803069995,
-          "excess_sgov_pp": -17.787836130809897,
+          "excess_sgov_pp": -17.78784386844767,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9279,7 +9279,7 @@
             }
           },
           "total_return_pct": 86.0938557648917,
-          "excess_sgov_pp": 82.32579350007032,
+          "excess_sgov_pp": 82.32577715956572,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -9402,7 +9402,7 @@
             }
           },
           "total_return_pct": -39.95887500160145,
-          "excess_sgov_pp": -40.94232132934135,
+          "excess_sgov_pp": -40.94232906697913,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9429,7 +9429,7 @@
             }
           },
           "total_return_pct": -49.55853847155254,
-          "excess_sgov_pp": -53.32660073637392,
+          "excess_sgov_pp": -53.32661707687851,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9537,7 +9537,7 @@
             }
           },
           "total_return_pct": -43.545579294768125,
-          "excess_sgov_pp": -44.52902562250802,
+          "excess_sgov_pp": -44.5290333601458,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9562,7 +9562,7 @@
             }
           },
           "total_return_pct": -55.633031126970266,
-          "excess_sgov_pp": -59.40109339179165,
+          "excess_sgov_pp": -59.40110973229624,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9589,7 +9589,7 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-13T10:09:43.865506+00:00",
-    "retry_at": "2026-12-13T12:09:43.865506+00:00"
+    "observed_at": "2026-12-13T19:19:43.484130+00:00",
+    "retry_at": "2026-12-13T21:19:43.484130+00:00"
   }
 }

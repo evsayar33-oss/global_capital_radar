@@ -2,7 +2,7 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 12,
   "alternative_unavailable": 0,
-  "checked_at": "2026-12-13T10:09:58.775193+00:00",
+  "checked_at": "2026-12-13T19:19:58.113338+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -206,11 +206,11 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-12T06:32:52.253604+00:00",
+    "evaluated_at": "2026-12-13T13:48:59.817663+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
-      "SHFE_copper_warrant": "OBSERVED",
+      "SHFE_copper_warrant": "UNAVAILABLE",
       "TBF3_TFF": "NO_CURRENT_COT_SERIES",
       "issuer_USO": "OBSERVED",
       "issuer_CPER": "OBSERVED",
@@ -224,14 +224,14 @@
       "WTI_SPOT": "OBSERVED_CASH_SPOT",
       "US_CRUDE_STOCKS": "OBSERVED_PHYSICAL_STOCKS",
       "TBILL_CASH_CURVE": "OBSERVED_CASH_BILL_CURVE",
-      "COMEX_MONTHLY_USGS": "UNAVAILABLE",
+      "COMEX_MONTHLY_USGS": "OBSERVED_DELAYED_MONTHLY_ARCHIVE",
       "TBF3": "NO_CURRENT_COT_SERIES",
       "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
     },
     "errors": {
+      "SHFE_copper_warrant": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261210/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>",
       "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
-      "WTI_USL_PAIR": "ValueError: USL dated pair unavailable",
-      "COMEX_MONTHLY_USGS": "HTTPError: HTTP Error 502: Bad Gateway"
+      "WTI_USL_PAIR": "ValueError: USL dated pair unavailable"
     },
     "scope": "RESEARCH_ONLY_NOT_PRODUCTION_CONFIRMATION"
   },
@@ -242,8 +242,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-13T10:09:43.865506+00:00",
-    "retry_at": "2026-12-13T12:09:43.865506+00:00"
+    "observed_at": "2026-12-13T19:19:43.484130+00:00",
+    "retry_at": "2026-12-13T21:19:43.484130+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
