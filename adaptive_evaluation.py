@@ -255,9 +255,14 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=
     prospective=collect(reports,series,today,existing=frozen)
     atomic(ledger,prospective)
     evolution_ledger=root/"history/adaptive_evolution.json"
-    evolution=json.loads(evolution_ledger.read_text()) if evolution_ledger.exists() else {"schema":EVOLUTION_SCHEMA,"tracks":{}}
-    evolution_results=evolve_positive(prospective,evolution,today)
-    atomic(evolution_ledger,evolution)
+    try:
+        evolution=json.loads(evolution_ledger.read_text()) if evolution_ledger.exists() else {"schema":EVOLUTION_SCHEMA,"tracks":{}}
+        evolution_results=evolve_positive(prospective,evolution,today)
+        atomic(evolution_ledger,evolution)
+    except (OSError,ValueError,TypeError,KeyError) as exc:
+        # A separate research lane cannot interrupt the frozen source studies.
+        evolution_results={"status":"EVOLUTION_INTEGRITY_BLOCKED","reason":type(exc).__name__,"trade_authorized":False}
+        print("::warning::Positive flow evolution: "+type(exc).__name__,flush=True)
     independent_ledger=root/"history/adaptive_independent_ledger.json"
     independent=json.loads(independent_ledger.read_text()) if independent_ledger.exists() else {"schema":independent_forward.SCHEMA,"tracks":{}}
     independent_results=independent_forward.advance(independent,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
