@@ -17,6 +17,8 @@ on:
       - 'synthesis_forward.py'
       - 'secondary_sources.py'
       - 'rotation.py'
+      - 'rotation_storage.py'
+      - 'test_rotation_storage.py'
       - 'flow_continuity.py'
       - 'issuer_flow_history.py'
       - 'gold_flow_history.py'
