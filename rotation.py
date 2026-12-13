@@ -285,11 +285,12 @@ def main():
         prior = {}
     rows, primary_poll = primary_snapshots(ASSETS, today, positions, now, prior if isinstance(prior, dict) else {})
     missing = {r["symbol"]:r for r in rows if r.get("error")}
-    for path in sorted(archive_folder.glob("2*.json"), reverse=True):
+    from rotation_storage import snapshots,read_snapshot,write_snapshot
+    for path in snapshots(archive_folder,reverse=True):
         if not missing:
             break
         try:
-            prior_report = json.loads(path.read_text())
+            prior_report = read_snapshot(path)
         except (ValueError, OSError) as exc:
             print(f"Invalid historical observation excluded: {path.name}: {exc}")
             continue
@@ -334,9 +335,7 @@ def main():
     # Her çalıştırmanın bilgi kümesi korunur. Tüketiciler latest.json okur.
     data = json.dumps(payload,ensure_ascii=False,indent=2,allow_nan=False)
     archive = folder/(now.strftime("%Y%m%dT%H%M%S%fZ")+".json")
-    temp_archive = archive.with_suffix(".tmp")
-    temp_archive.write_text(data)
-    temp_archive.replace(archive)
+    write_snapshot(archive,data.encode("utf-8"))
     temp = folder/"latest.tmp"
     temp.write_text(data)
     temp.replace(folder/"latest.json")

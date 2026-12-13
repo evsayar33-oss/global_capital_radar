@@ -95,9 +95,10 @@ def main():
     independent_reports = []
     invalid = []
     pending = []
-    for path in sorted(folder.glob("2*.json")):
+    from rotation_storage import snapshots,read_snapshot
+    for path in snapshots(folder):
         try:
-            report = json.loads(path.read_text())
+            report = read_snapshot(path)
         except (ValueError,OSError) as exc:
             invalid.append(path.name)
             print(f"Invalid historical observation excluded: {path.name}: {exc}")
