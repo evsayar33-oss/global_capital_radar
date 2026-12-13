@@ -1,20 +1,27 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-13T20:36:01.626243+00:00",
+  "observed_at": "2026-12-13T22:00:44.066216+00:00",
   "metrics": {
-    "repository_bytes": 3933184,
+    "repository_bytes": 4090880,
     "cache_bytes": 0,
-    "artifact_bytes": 384114,
-    "artifact_count": 40,
-    "release_count": 15,
-    "release_asset_bytes": 1024308,
+    "artifact_bytes": 412774,
+    "artifact_count": 41,
+    "release_count": 16,
+    "release_asset_bytes": 1054514,
     "recovery_store_largest_tree_bytes": 0,
     "recovery_store_max_file_bytes": 0
   },
-  "alerts": [],
+  "alerts": [
+    "Native research receipt: UNVERIFIED"
+  ],
   "errors": [],
   "repaired": [],
-  "archives": [],
+  "archives": [
+    {
+      "id": 16697827644,
+      "tag": "evidence-archive-33395655"
+    }
+  ],
   "billing_quota": "unknown: account billing permission required",
   "cache_inventory": {
     "listed_bytes": 0,
@@ -26,20 +33,20 @@
   },
   "archive_plan": {
     "lookahead_days": 7.0,
-    "baseline_count": 0,
+    "baseline_count": 1,
     "early_selected": 0,
-    "selected_count": 0,
+    "selected_count": 1,
     "assumed_service_per_run": 20,
     "observed_cadence_days": 1.0,
     "service_basis": "BASELINE_ASSUMPTION",
     "projected_shortfall_before_action": 0,
     "required_today": 0,
     "applied": true,
-    "completed": 0,
+    "completed": 1,
     "early_archived": 0,
     "pending_selected": 0
   },
-  "archive_candidates": 0,
+  "archive_candidates": 1,
   "archive_pending": 0,
   "workflow_repair_receipts": [],
   "workflow_states": {
@@ -75,9 +82,9 @@
     "verified_at": "2026-12-11T20:57:54.471649+00:00",
     "bytes": 532534,
     "sha256": "173999c81fd5a1ac33905f389e6b49fffe7e587ef475f78bf059ae9b614429a6",
-    "eligible_count": 15,
+    "eligible_count": 16,
     "sample_interval_days": 7,
-    "nominal_sweep_days": 105,
+    "nominal_sweep_days": 112,
     "sweep_cursor": 15054903316,
     "pending": {},
     "pending_count": 0,
@@ -275,6 +282,16 @@
           "compressed_bytes": 0
         },
         "sha256": "5eec5135ee31123b535e3d65fa1f48da655fd745f4200da44b54f43155a3d050"
+      },
+      "e6ba9ab68f6ce112fbfffc70077d5bc0c5921ed5": {
+        "rows": [],
+        "recovery": {
+          "bytes": 0,
+          "files": 0,
+          "max_file_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "sha256": "6b11dd28593751849f9d4d6cef0122aa9171e07488430fbc837b408c1d008da3"
       },
       "eecdbe2b3daddb47d7e7c24631bb62ebecbbfbbf": {
         "rows": [],
@@ -796,6 +813,16 @@
         },
         "sha256": "29e47a986606e98fa4bda740f1dea68361bf0af25f02f4ce07145d0fb63726d6"
       },
+      "a460420cb913ed8ac746193514de6e768e0b1c26": {
+        "rows": [],
+        "recovery": {
+          "bytes": 0,
+          "files": 0,
+          "max_file_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "sha256": "e3cc6c5f6c66031255ea268a84de1e8e562e272a4c831dce741709d7c9c8a43c"
+      },
       "77d93af1edc34eb44fdc40e197480d8e32710fe6": {
         "rows": [],
         "recovery": {
@@ -876,7 +903,7 @@
         },
         "sha256": "8faff6a284a3198794a5716b4946d288deed25b50b16136d8bc094e16e982a41"
       },
-      "054c76b29ffd516bfdb8c78149d4872f2690ffd3": {
+      "9473d52cf967f6a70ec81c18ff8318e4372cc4b9": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -884,7 +911,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "eb568b61f12404db6074a091fc174a124d7d9886709cf0fb93fdea6d0a84bc1f"
+        "sha256": "c760f8e75af33df6cf147acda68cb77ed580b6181a3f63b2975f60ff2b25ee8b"
       },
       "dab3b0801d43b793ade9a064e489b0af728e8d46": {
         "rows": [],
@@ -990,9 +1017,9 @@
   },
   "branch_tree_scan": {
     "fetched": 3,
-    "reused": 86,
+    "reused": 88,
     "incomplete": 0,
-    "cached_heads": 89
+    "cached_heads": 91
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
@@ -1007,7 +1034,7 @@
     "schema": 1,
     "status": "UNVERIFIED",
     "reason": "ValueError",
-    "unverified_streak": 1,
+    "unverified_streak": 2,
     "last_verified": null,
     "research_effectiveness_verified": false,
     "trade_authorized": false
@@ -1033,12 +1060,12 @@
         }
       },
       {
-        "observed_at": "2026-12-13T20:36:01.626243+00:00",
+        "observed_at": "2026-12-13T22:00:44.066216+00:00",
         "metrics": {
-          "repository_bytes": 3933184,
+          "repository_bytes": 4090880,
           "cache_bytes": 0,
-          "artifact_bytes": 384114,
-          "release_asset_bytes": 1024308,
+          "artifact_bytes": 412774,
+          "release_asset_bytes": 1054514,
           "recovery_store_largest_tree_bytes": 0,
           "recovery_store_max_file_bytes": 0
         }
@@ -1048,7 +1075,7 @@
       "artifact_bytes": {
         "samples": 3,
         "intervals": 2,
-        "current_bytes": 384114,
+        "current_bytes": 412774,
         "warning_budget_bytes": 419430400,
         "basis": "INSUFFICIENT_HISTORY"
       },
@@ -1076,14 +1103,14 @@
       "release_asset_bytes": {
         "samples": 1,
         "intervals": 0,
-        "current_bytes": 1024308,
+        "current_bytes": 1054514,
         "warning_budget_bytes": null,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "repository_bytes": {
         "samples": 3,
         "intervals": 2,
-        "current_bytes": 3933184,
+        "current_bytes": 4090880,
         "warning_budget_bytes": 734003200,
         "basis": "INSUFFICIENT_HISTORY"
       }
@@ -1104,5 +1131,5 @@
     "items": {}
   },
   "default_branch_commit_age_days": 0,
-  "status": "ok"
+  "status": "attention"
 }
