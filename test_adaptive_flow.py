@@ -69,3 +69,29 @@ class AdaptiveFlowTests(unittest.TestCase):
         self.assertEqual(h["action"],WAIT)
         record([r],{"GLD/1H":{"status":"RESEARCH_REVOKED","candidate":method}})
         self.assertEqual(h["adaptive_shadow_method"],BASE)
+
+    def test_positive_evolution_frozen_before_new_observations(self):
+        from adaptive_evaluation import evolve_positive,EVOLUTION_SCHEMA
+        from adaptive_flow import REDUCE
+        start=date(2025,1,1)
+        def row(i,excess=2.):
+            day=start+timedelta(days=i*3)
+            return {"day":str(day),"end":str(day+timedelta(days=2)),"source":str(day),"excess_pp":excess,
+                    "methods":{BASE:WAIT,"M01_raw_percentile":BUY,"M02_aum_percentile":BUY,"M03_zscore":REDUCE}}
+        rows=[row(i) for i in range(30)]
+        state={"schema":EVOLUTION_SCHEMA,"tracks":{}}
+        today=start+timedelta(days=100)
+        result=evolve_positive({"GLD/1H":rows},state,today)
+        self.assertEqual(result["GLD/1H"]["status"],"REGISTERED_NEW_FORWARD")
+        old=state["tracks"]["GLD/1H"][0]
+        self.assertIn("M01_raw_percentile",old["lock"]["positive_parents"])
+        self.assertNotIn("M03_zscore",old["lock"]["positive_parents"])
+        pin=old["sha256"]
+        result=evolve_positive({"GLD/1H":rows+[row(i,-2.) for i in range(30,34)]},state,today)
+        self.assertEqual(result["GLD/1H"]["observations"],0)
+        self.assertEqual(old["sha256"],pin)
+        future=[row(i,-2.) for i in range(34,54)]
+        result=evolve_positive({"GLD/1H":rows+[row(i,-2.) for i in range(30,34)]+future},state,start+timedelta(days=200))
+        self.assertEqual(result["GLD/1H"]["status"],"OBSERVED_RESEARCH_ONLY")
+        self.assertEqual(len(old["completed"]["forward_days"]),20)
+        self.assertEqual(old["sha256"],pin)
