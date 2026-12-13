@@ -7,6 +7,20 @@ import usd_regime_research as u
 T=datetime(2026,12,5,tzinfo=timezone.utc)
 def rec(k,v,period='2026-11-30',age=160):return s.receipt(k,'https://example.test/official',period,v,b'fixture',T,age)
 class Tests(unittest.TestCase):
+ def test_separate_reserve_divergence_proxy(self):
+  c=rec('cofer',{'usd_share_pct':55.,'previous_share_pct':56.},'2026-09-30')
+  cohort={'period':'2026-09-30'}
+  f={'issuer_direct_ust_delta_usd':10.}
+  i={'issuer_direct_ust_delta_usd':{'current':110.,'prior':100.,'current_period':'2026-09-30','prior_period':'2026-06-30'}}
+  x=u.reserve_divergence_proxy(T,c,cohort,f,i)
+  self.assertAlmostEqual(x['value_pct'],10.-100*(55/56-1))
+  self.assertFalse(x['trade_authorized']);self.assertFalse(x['paper_approved'])
+  self.assertEqual(x['event_key'],u.reserve_divergence_proxy(T+timedelta(days=1),c,cohort,f,i)['event_key'])
+  self.assertIsNone(u.reserve_divergence_proxy(T,c,{'period':'2026-06-30'},f,i))
+  self.assertIsNone(u.reserve_divergence_proxy(T-timedelta(days=1),c,cohort,f,i))
+  self.assertIsNone(u.reserve_divergence_proxy(T,c,cohort,{},{}))
+  i['issuer_direct_ust_delta_usd']['prior_period']='2026-03-31'
+  self.assertIsNone(u.reserve_divergence_proxy(T,c,cohort,f,i))
  def test_no_fake_publication_and_future(self):
   x=rec('x',{'value':1});self.assertIsNone(x['published_at']);self.assertEqual(x['first_seen_at'],T.isoformat())
   with self.assertRaises(ValueError):s.receipt('x','https://example.test','2026-12-06',{},b'x',T,4)

@@ -98,6 +98,26 @@ def quarterly_divergence(events,sources):
     v=(cur['stable_growth_pct']-mean(a))/stdev(a)-(cur['cofer_share_change_pp']-mean(b))/stdev(b)
     return v,{'current':cur,'prior_pairs':past,'basis':'exact quarterly first-observed token snapshots vs COFER USD share changes, prior 8+ paired quarters; descriptive z spread'}
 
+def reserve_divergence_proxy(now,cofer,cohort,features,inputs):
+    """Separate, same-quarter direction comparison; not the native supply z-score."""
+    if not cofer or not cohort or 'issuer_direct_ust_delta_usd' not in features:return None
+    d=cofer['period_end'];proof=inputs['issuer_direct_ust_delta_usd']
+    if (d!=cohort['period'] or d!=proof.get('current_period')
+            or not quarter_end(s.day(d)) or str(previous_quarter(s.day(d)))!=proof.get('prior_period')
+            or datetime.fromisoformat(cofer['first_seen_at'])>now):return None
+    a,b=proof['current'],proof['prior']
+    v=cofer['values'];c,p=v['usd_share_pct'],v['previous_share_pct']
+    if not all(type(x) in (float,int) and math.isfinite(x) for x in (a,b,c,p)):return None
+    if a<0 or b<=0 or not 0<c<=100 or not 0<p<=100:return None
+    growth=pct(a,b);share_change=pct(c,p)
+    return {'schema':'GCR.reserve_divergence_proxy.v1','research_only':True,
+            'trade_authorized':False,'paper_approved':False,'period':d,
+            'prior_period':proof['prior_period'],'observed_at':now.isoformat(),
+            'value_pct':growth-share_change,'issuer_treasury_growth_pct':growth,
+            'cofer_share_relative_growth_pct':share_change,'issuer_inputs':proof,
+            'cofer_source_sha256':cofer['source_sha256'],'event_key':sha(['reserve_divergence_proxy.v1',d]),
+            'basis':'same-quarter change in disclosed two-issuer Treasury reserve proxy minus relative change in official USD reserve share; not stablecoin supply, native divergence z-score, actual flow, or causal estimate'}
+
 def assemble(now,sources,histories,errors,v1=None,prior_events=()):
     # Preserve only valid source receipts, explicit stale and absence.
     features={};inputs={}; event_keys={}; missing=[]
@@ -259,6 +279,7 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
         q=quarterly_divergence(prior_events,sources)
         if q and q[1]['current']['period']==get('cofer')['period_end']:
             add('dollarization_divergence_z',q[0],inp=q[1],event=sha(['divergence',q[1]['current']['period']]))
+    alternative=reserve_divergence_proxy(now,get('cofer'),cohort,features,inputs)
     sensitivity=[]
     if 'public_debt_gdp_pct' in features:
         d=features['public_debt_gdp_pct'];
@@ -266,7 +287,7 @@ def assemble(now,sources,histories,errors,v1=None,prior_events=()):
             sensitivity.append({'i_pct':i,'g_pct':g,'primary_balance_gdp_pct':pb,'stock_flow_gdp_pct':0.,'debt_gdp_pct':debt_path(d,i,g,pb,0.)})
     regimes={k:{'available':{f:features[f] for f in fs if f in features},'missing':[f for f in fs if f not in features],'classification':'MULTI_AXIS_ASSOCIATION_ONLY'} for k,fs in REGIMES.items()}
     missing=sorted(set(FACTORS)-features.keys()); unresolved={'cross_currency_basis':None,'auction_tail':None,'treasury_only_official_private_tic':None,'issuer_actual_redemptions':None,'issuer_grouped_hhi':None,'cofer_quarterly_divergence':features.get('dollarization_divergence_z'),'bill_absorption_same_period':features.get('bill_absorption_pct'),'regulatory_effective_date_verified':None,'acm_specific_model':None,'msp_actual_refi_yield':None}
-    return sealed(base()|{'observed_at':now.isoformat(),'status':'PARTIAL' if missing or errors else 'OBSERVED','sources':sources,'source_errors':errors,'features':features,'formula_inputs':inputs,'event_keys':event_keys,'missing_features':missing,'unresolved':unresolved,'regimes':regimes,'scenario_not_forecast':sensitivity,'issuer_cohort':cohort,'substitution_bounds_usd':sorted([0,features['issuer_direct_ust_delta_usd']]) if 'issuer_direct_ust_delta_usd' in features else None,'v1_event_sha256':v1sha,'market_values':marks,'regulatory_context':{'law':'https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm','enacted':'2025-07-18','statutory_18_month_date':'2027-01-18','actual_effective_date':None,'rule':'earlier of 18 months after enactment and 120 days after final implementing regulations; no assumed post regime','did_status':'NOT_IDENTIFIED_NO_CAUSAL_CLAIM'}})
+    return sealed(base()|{'observed_at':now.isoformat(),'status':'PARTIAL' if missing or errors else 'OBSERVED','sources':sources,'source_errors':errors,'features':features,'formula_inputs':inputs,'event_keys':event_keys,'missing_features':missing,'unresolved':unresolved,'regimes':regimes,'scenario_not_forecast':sensitivity,'issuer_cohort':cohort,'reserve_divergence_proxy':alternative,'substitution_bounds_usd':sorted([0,features['issuer_direct_ust_delta_usd']]) if 'issuer_direct_ust_delta_usd' in features else None,'v1_event_sha256':v1sha,'market_values':marks,'regulatory_context':{'law':'https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm','enacted':'2025-07-18','statutory_18_month_date':'2027-01-18','actual_effective_date':None,'rule':'earlier of 18 months after enactment and 120 days after final implementing regulations; no assumed post regime','did_status':'NOT_IDENTIFIED_NO_CAUSAL_CLAIM'}})
 
 def sign(x):return (x>0)-(x<0)
 def response(a,b,mode):return b-a if mode=='diff' else pct(b,a)
@@ -344,7 +365,7 @@ def run(root,now,reader=s.read,v1_path=None):
     sources,histories,errors=s.collect(now,previous,reader)
     try:v1=json.loads((v1_path or V1/'latest.json').read_bytes())
     except (OSError,ValueError):v1=None
-    row=assemble(now,sources,histories,errors,v1,events);p=folder/(now.date().isoformat()+'-'+sha({'features':row['features'],'event_keys':row['event_keys'],'marks':row['market_values'],'errors':errors,'source_periods':{k:(v['period_end'],v['values']) for k,v in sources.items()}})[:16]+'.json')
+    row=assemble(now,sources,histories,errors,v1,events);p=folder/(now.date().isoformat()+'-'+sha({'features':row['features'],'event_keys':row['event_keys'],'marks':row['market_values'],'errors':errors,'source_periods':{k:(v['period_end'],v['values']) for k,v in sources.items()},**({'reserve_divergence_proxy_event':row['reserve_divergence_proxy']['event_key']} if row['reserve_divergence_proxy'] else {})})[:16]+'.json')
     if p.exists():row=verify(json.loads(p.read_bytes()))
     else:atomic(p,row);events.append(row)
     summary=evaluate(events);summary=sealed({k:v for k,v in summary.items() if k!='sha256'}|{'latest_event_sha256':row['sha256']})
