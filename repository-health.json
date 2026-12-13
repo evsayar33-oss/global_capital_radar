@@ -1,8 +1,8 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-13T14:28:45.358498+00:00",
+  "observed_at": "2026-12-13T17:57:25.078479+00:00",
   "metrics": {
-    "repository_bytes": 3453952,
+    "repository_bytes": 3543040,
     "cache_bytes": 0,
     "artifact_bytes": 372673,
     "artifact_count": 39,
@@ -66,6 +66,7 @@
     ".github/workflows/state_street_history_ci.yml": "active",
     ".github/workflows/temel_islem_evidence.yml": "active"
   },
+  "release_inventory_status": "MEASURED",
   "archive_restore": {
     "status": "VERIFIED",
     "artifact_id": 15054903316,
@@ -196,6 +197,16 @@
           "compressed_bytes": 0
         },
         "sha256": "3f2b05ebf58b6a41be8a5d7873258143d69ea71ae09c070b48390077b1a6fb9d"
+      },
+      "5e9e9fef06d7137926a8013bb1e35864d8ecbdce": {
+        "rows": [],
+        "recovery": {
+          "bytes": 0,
+          "files": 0,
+          "max_file_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "sha256": "9dd7e863b9f843aab1d5949ef9dd52e8fc9a0b101cf5b091a00fb74cffab368e"
       },
       "8e3006f077c5eeebc2490024511520aca9b73c78": {
         "rows": [],
@@ -737,7 +748,7 @@
         },
         "sha256": "9a7fb6265e900c967563b92e9ae4bb6de81d6d1ed03bc4a909d05ed7228e4207"
       },
-      "36d4a223af32183a5eeac51391fabfaca8259723": {
+      "6e8a5a6113a61603c3c17611d43f31fcc926b706": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -745,7 +756,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "1d7c115a31e86bc954b768a6ace67dfcbb24ab17c77e6d76d21d04dd7d53f095"
+        "sha256": "a159db8ffe74dc76d6a3e54c9e146e482041b23b0ffa75bf0659fba1c4b5ec73"
       },
       "2f6c1b6be1e878235e5c8046dd5b49f32a883a98": {
         "rows": [],
@@ -777,7 +788,7 @@
         },
         "sha256": "8faff6a284a3198794a5716b4946d288deed25b50b16136d8bc094e16e982a41"
       },
-      "01a7db6dfbc6932d6f34f0ecb2b7b875c7756e4d": {
+      "b731a191d62977ee79bf94ccdb430811ed8512b5": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -785,7 +796,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "6fabe9598971ac6d757d37cce546be37b8fb7cd69e7ed562cab7b93ceb7b9246"
+        "sha256": "5d78bd6b8c12992757b980ca4fc1849092ad848a748eefb7940b9ec596373f78"
       },
       "dab3b0801d43b793ade9a064e489b0af728e8d46": {
         "rows": [],
@@ -890,10 +901,10 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 80,
-    "reused": 0,
+    "fetched": 3,
+    "reused": 78,
     "incomplete": 0,
-    "cached_heads": 80
+    "cached_heads": 81
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
@@ -906,14 +917,14 @@
   "large_files": [],
   "capacity_history": {
     "schema": 1,
+    "release_inventory_version": 1,
     "samples": [
       {
         "observed_at": "2026-12-11T23:48:57.147840+00:00",
         "metrics": {
           "repository_bytes": 2822144,
           "cache_bytes": 0,
-          "artifact_bytes": 350220,
-          "release_asset_bytes": 1024308
+          "artifact_bytes": 350220
         }
       },
       {
@@ -921,14 +932,13 @@
         "metrics": {
           "repository_bytes": 3241984,
           "cache_bytes": 0,
-          "artifact_bytes": 367163,
-          "release_asset_bytes": 1024308
+          "artifact_bytes": 367163
         }
       },
       {
-        "observed_at": "2026-12-13T14:28:45.358498+00:00",
+        "observed_at": "2026-12-13T17:57:25.078479+00:00",
         "metrics": {
-          "repository_bytes": 3453952,
+          "repository_bytes": 3543040,
           "cache_bytes": 0,
           "artifact_bytes": 372673,
           "release_asset_bytes": 1024308,
@@ -967,8 +977,8 @@
         "basis": "INSUFFICIENT_HISTORY"
       },
       "release_asset_bytes": {
-        "samples": 3,
-        "intervals": 2,
+        "samples": 1,
+        "intervals": 0,
         "current_bytes": 1024308,
         "warning_budget_bytes": null,
         "basis": "INSUFFICIENT_HISTORY"
@@ -976,7 +986,7 @@
       "repository_bytes": {
         "samples": 3,
         "intervals": 2,
-        "current_bytes": 3453952,
+        "current_bytes": 3543040,
         "warning_budget_bytes": 734003200,
         "basis": "INSUFFICIENT_HISTORY"
       }
