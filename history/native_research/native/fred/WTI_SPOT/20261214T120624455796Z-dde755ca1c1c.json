@@ -1,0 +1,16 @@
+{
+  "status": "OBSERVED_CASH_SPOT",
+  "source": "US EIA RWTCD",
+  "source_url": "https://www.eia.gov/dnav/pet/hist/rwtcd.htm",
+  "source_sha256": "937699f876b8a3211c81f22eed5afae964661fa8ba0b7b62f9b4fb1aae337306",
+  "source_date": "2026-12-08",
+  "usd_per_barrel": 84.21,
+  "prior_5_observations_date": "2026-12-01",
+  "change_5_observations_usd": -2.510000000000005,
+  "historical_vintage_verified": false,
+  "official_futures_settlement_verified": false,
+  "role": "CASH_SPOT_CONTEXT_ONLY",
+  "production_proxy_allowed": false,
+  "first_seen_at": "2026-12-14T12:06:24.455796+00:00",
+  "source_digest": "7e866c00d57bd845ecd1e30f304234056b7ec10cf7dcdbeebcffa6c8b7f28d53"
+}

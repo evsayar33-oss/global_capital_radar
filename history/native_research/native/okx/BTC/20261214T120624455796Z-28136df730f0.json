@@ -1,0 +1,19 @@
+{
+  "status": "OBSERVED",
+  "source": "OKX",
+  "source_url": "https://www.okx.com/api/v5/",
+  "symbol": "BTC-USDT-SWAP",
+  "funding_asof": "2026-12-14T08:00:00+00:00",
+  "funding_rate": -1.3937952041e-06,
+  "interval_hours": 8.0,
+  "annualized_pct": -0.15262057484895,
+  "basis_pct": -0.04723514123520234,
+  "quoted_spread_bps": 0.021384496453604688,
+  "caveat": "settled funding only; quoted spread is not execution cost",
+  "basis_asof": "2026-12-14T12:06:31.335000+00:00",
+  "basis_status": "OBSERVED",
+  "quote_asof": "2026-12-14T12:06:31.874000+00:00",
+  "spread_status": "OBSERVED",
+  "first_seen_at": "2026-12-14T12:06:24.455796+00:00",
+  "source_digest": "170df48c22ac1ae9f9de0f2311d86b8578e07903a8c1eb23d085d9b24270a590"
+}
