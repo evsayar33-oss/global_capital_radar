@@ -510,12 +510,12 @@
         "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.04723514123520234,
-    "quoted_spread_bps": 0.021384496453604688,
+    "basis_pct": -0.052626308466863225,
+    "quoted_spread_bps": 0.021317393607242968,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-14T12:06:31.335000+00:00",
+    "basis_asof": "2026-12-14T13:44:25.285000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-14T12:06:31.874000+00:00",
+    "quote_asof": "2026-12-14T13:44:26.167000+00:00",
     "spread_status": "OBSERVED"
   },
   "ETH": {
@@ -1029,26 +1029,18 @@
         "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.05661732213875226,
-    "quoted_spread_bps": 0.06908343551918554,
+    "basis_pct": -0.04955503706304265,
+    "quoted_spread_bps": 0.06886032715535167,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-14T12:06:32.134000+00:00",
+    "basis_asof": "2026-12-14T13:44:25.074000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-14T12:06:32.064000+00:00",
+    "quote_asof": "2026-12-14T13:44:25.569000+00:00",
     "spread_status": "OBSERVED"
   },
   "SHFE_copper_warrant": {
-    "status": "OBSERVED",
+    "status": "UNAVAILABLE",
     "source": "SHFE",
-    "source_date": "2026-12-11",
-    "units": "metric tonnes",
-    "on_warrant_tonnes": 11280,
-    "change_tonnes": 3901,
-    "regions": 4,
-    "scope": "SHFE copper warrants only; not COMEX inventories",
-    "source_sha256": "082b665185b05e84c828ec46b75ff91d8fa542c467e2f57f802c0018f4515e35",
-    "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261211&query_params=dailystock",
-    "transport": "RENDERED_HTTP_200"
+    "error": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261211/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   "TBF3_TFF": {
     "status": "NO_CURRENT_COT_SERIES",
@@ -1087,10 +1079,10 @@
     "calculated_aum_usd": 1552848327.45,
     "source_url": "https://www.uscfinvestments.com/uso",
     "publication_intraday_verified": false,
-    "source_sha256": "e748a1795ac79a238ce73632d00775a75d5f63af19998e6336f60ab5a95e4062",
+    "source_sha256": "90e1a8b5095c89f73b2e3923ef191c95392243d1777e467612996e1442bea810",
     "transport": "RENDERED_HTTP_200",
     "net_created_shares": 900000,
-    "creation_source_sha256": "94661430a71ea1a3a25e6e9446996aa0c575adfd23fb5a2d44bc24f546002512",
+    "creation_source_sha256": "8770b0dc866d35600c51d0d0b0ae20d19fce149a8d4025a1de655f58a0e76f31",
     "creation_status": "OBSERVED",
     "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
     "creation_transport": "RENDERED_HTTP_200",
@@ -1112,7 +1104,7 @@
     "calculated_aum_usd": 475245999.99999994,
     "source_url": "https://www.uscfinvestments.com/cper",
     "publication_intraday_verified": false,
-    "source_sha256": "b7f98f470f7964613a044af7ceade5667b9f5855826e4fdd759a2ca8220b861d",
+    "source_sha256": "56beba4091e2af4404a01c495eec75c1fd6dde796e7b4d25d985348e4bc92953",
     "transport": "RENDERED_HTTP_200",
     "creation_status": "UNAVAILABLE",
     "creation_error": "creation dated observation missing",
@@ -1135,7 +1127,7 @@
     "flow_eligible": false,
     "source_url": "https://www.invesco.com/qqq-etf/en/about.html",
     "publication_intraday_verified": false,
-    "source_sha256": "f6f61e763a7c9cb07b755c4300618c10ec76f4928b9ef2886b7f8b16397e67b8",
+    "source_sha256": "340e727f0ca055dccb1beb69feb19686767c7cee07e4ac70dbc1c7a081a6496b",
     "transport": "RENDERED_HTTP_200",
     "adjacent_creation_estimate_usd": null
   },
@@ -2790,13 +2782,13 @@
       "contract": "CLF27.NYM",
       "delivery_month": "2027-01",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-      "source_sha256": "e91a826aff85e5c3ca66e903d5bd1e923cdb3b8858dabcd5e104f0cdfb089207"
+      "source_sha256": "8b23368d14036bf9109fe31b0c4e10265426584dcffc18aea0d3be4d0e93bbc3"
     },
     "next_contract": {
       "contract": "CLG27.NYM",
       "delivery_month": "2027-02",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-      "source_sha256": "4370611131656f390dd4ab3e34b0a02ae8ffa97877298eb574027146a58c1366"
+      "source_sha256": "4b4d2db1abab7a98f890e4e4d05b383009ee348a74936d586f5bb7be5d622f9d"
     },
     "front_close_usd_per_barrel": 77.19999694824219,
     "next_close_usd_per_barrel": 76.55000305175781,
@@ -2844,7 +2836,7 @@
     "status": "OBSERVED_CASH_SPOT",
     "source": "US EIA RWTCD",
     "source_url": "https://www.eia.gov/dnav/pet/hist/rwtcd.htm",
-    "source_sha256": "937699f876b8a3211c81f22eed5afae964661fa8ba0b7b62f9b4fb1aae337306",
+    "source_sha256": "efacb0b0a5962d531e04cfcc49ae9977c5bd9fc92cfc8dd073a7a11613391f72",
     "source_date": "2026-12-08",
     "usd_per_barrel": 84.21,
     "prior_5_observations_date": "2026-12-01",

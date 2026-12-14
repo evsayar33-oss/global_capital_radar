@@ -1,0 +1,7 @@
+{
+  "status": "UNAVAILABLE",
+  "source": "SHFE",
+  "error": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261211/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "first_seen_at": "2026-12-14T13:44:19.903429+00:00",
+  "source_digest": "73b09121337fed55a0e8128e4d2b9aa781f06aa502c25b2f62bb8782080e895f"
+}

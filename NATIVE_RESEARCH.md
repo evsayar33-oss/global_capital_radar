@@ -1,6 +1,6 @@
 # ETFIQ independent research / native evidence
 
-2026-12-14T12:06:24.455796+00:00
+2026-12-14T13:44:19.903429+00:00
 
 Separate ETFIQ source history; no production override, no mixing with ETFdb. Current vintage replay is exploratory.
 
@@ -23,7 +23,7 @@ Separate ETFIQ source history; no production override, no mixing with ETFdb. Cur
 |---|---|
 |BTC|OBSERVED|
 |ETH|OBSERVED|
-|SHFE_copper_warrant|OBSERVED|
+|SHFE_copper_warrant|UNAVAILABLE|
 |TBF3_TFF|NO_CURRENT_COT_SERIES|
 |issuer_USO|OBSERVED|
 |issuer_CPER|OBSERVED|
