@@ -2,15 +2,15 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 12,
   "alternative_unavailable": 0,
-  "checked_at": "2026-12-14T13:44:32.059934+00:00",
+  "checked_at": "2026-12-14T15:31:03.492562+00:00",
   "assets": [
     {
       "asset": "SPY",
       "flow_date": "2026-11-19",
-      "source_error": "Primary poll deferred after HTTP 403",
+      "source_error": "HTTP Error 403: Forbidden",
       "cached": false,
       "primary_poll": {
-        "status": "DEFERRED_ACCESS_DENIED",
+        "status": "ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -25,10 +25,10 @@
     {
       "asset": "QQQ",
       "flow_date": "2026-11-19",
-      "source_error": "Primary poll deferred after HTTP 403",
+      "source_error": "HTTP Error 403: Forbidden",
       "cached": false,
       "primary_poll": {
-        "status": "DEFERRED_ACCESS_DENIED",
+        "status": "ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -206,11 +206,11 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-14T12:06:24.455796+00:00",
+    "evaluated_at": "2026-12-14T13:44:19.903429+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
-      "SHFE_copper_warrant": "OBSERVED",
+      "SHFE_copper_warrant": "UNAVAILABLE",
       "TBF3_TFF": "NO_CURRENT_COT_SERIES",
       "issuer_USO": "OBSERVED",
       "issuer_CPER": "OBSERVED",
@@ -229,6 +229,7 @@
       "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
     },
     "errors": {
+      "SHFE_copper_warrant": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261211/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>",
       "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
       "WTI_USL_PAIR": "ValueError: USL dated pair unavailable"
     },
@@ -241,8 +242,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-14T12:06:18.218128+00:00",
-    "retry_at": "2026-12-14T14:06:18.218128+00:00"
+    "observed_at": "2026-12-14T15:30:46.892631+00:00",
+    "retry_at": "2026-12-14T17:30:46.892631+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -453,7 +454,7 @@
     "primary_blocked_assets": {
       "SPY": {
         "causes": [
-          "PRIMARY_POLL_DEFERRED_HTTP_403"
+          "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "STATE_STREET_HISTORY",
         "research_only_date": "2026-12-11",
@@ -463,7 +464,7 @@
       },
       "QQQ": {
         "causes": [
-          "PRIMARY_POLL_DEFERRED_HTTP_403"
+          "PRIMARY_HTTP_403"
         ],
         "research_only_provider": "ETFIQ_HISTORY",
         "research_only_date": "2026-12-11",

@@ -20013,18 +20013,791 @@
           "waiting": "WAITING_DATA"
         }
       }
+    },
+    "ETFIQ_FIRST_SEEN_DAILY": {
+      "schema": "global-independent-forward-v1",
+      "tracks": {
+        "QQQ/1H/M00_flow_position": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M01_raw_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M02_aum_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M03_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M04_robust_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M05_ewma_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M06_acceleration": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M07_persistence": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M08_cot_anomaly": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M09_cross_asset": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M10_regime": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M12_ensemble": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/M11_cost_proxy": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/R01_raw_robust_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/R02_raw_ewma_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1H/R03_raw_persistence_rank_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M00_flow_position": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M01_raw_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M02_aum_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M03_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M04_robust_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M05_ewma_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M06_acceleration": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M07_persistence": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M08_cot_anomaly": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M09_cross_asset": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M10_regime": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M12_ensemble": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/M11_cost_proxy": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/R01_raw_robust_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/R02_raw_ewma_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1A/R03_raw_persistence_rank_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M00_flow_position": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M01_raw_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M02_aum_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M03_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M04_robust_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M05_ewma_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M06_acceleration": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M07_persistence": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M08_cot_anomaly": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M09_cross_asset": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M10_regime": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M12_ensemble": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/M11_cost_proxy": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/R01_raw_robust_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/R02_raw_ewma_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/3A/R03_raw_persistence_rank_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M00_flow_position": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M01_raw_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M02_aum_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M03_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M04_robust_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M05_ewma_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M06_acceleration": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M07_persistence": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M08_cot_anomaly": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M09_cross_asset": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M10_regime": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M12_ensemble": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/M11_cost_proxy": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/R01_raw_robust_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/R02_raw_ewma_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "QQQ/1Y/R03_raw_persistence_rank_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M00_flow_position": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M01_raw_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M02_aum_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M03_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M04_robust_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M05_ewma_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M06_acceleration": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M07_persistence": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M08_cot_anomaly": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M09_cross_asset": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M10_regime": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M12_ensemble": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/M11_cost_proxy": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/R01_raw_robust_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/R02_raw_ewma_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1H/R03_raw_persistence_rank_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M00_flow_position": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M01_raw_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M02_aum_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M03_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M04_robust_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M05_ewma_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M06_acceleration": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M07_persistence": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M08_cot_anomaly": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M09_cross_asset": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M10_regime": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M12_ensemble": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/M11_cost_proxy": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/R01_raw_robust_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/R02_raw_ewma_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1A/R03_raw_persistence_rank_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M00_flow_position": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M01_raw_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M02_aum_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M03_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M04_robust_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M05_ewma_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M06_acceleration": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M07_persistence": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M08_cot_anomaly": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M09_cross_asset": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M10_regime": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M12_ensemble": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/M11_cost_proxy": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/R01_raw_robust_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/R02_raw_ewma_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/3A/R03_raw_persistence_rank_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M00_flow_position": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M01_raw_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M02_aum_percentile": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M03_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M04_robust_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M05_ewma_zscore": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M06_acceleration": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M07_persistence": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M08_cot_anomaly": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M09_cross_asset": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M10_regime": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M12_ensemble": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/M11_cost_proxy": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/R01_raw_robust_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/R02_raw_ewma_anomaly_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        },
+        "USO/1Y/R03_raw_persistence_rank_v1": {
+          "last_source": null,
+          "pending": null,
+          "completed": [],
+          "waiting": "WAITING_DATA"
+        }
+      }
     }
   },
   "peer_learning": {
     "schema": "GCR.peer-flow-admissions.v1",
     "last_source_status": "WAITING_LOCAL_OUTCOMES",
-    "last_observed_at": "2026-12-14T13:44:29.670794+00:00",
+    "last_observed_at": "2026-12-14T15:31:01.474780+00:00",
     "last_source_proof": {
-      "commit": "b6703de38e958d818e4427fe83aefbd137726edf",
-      "blob_sha": "dec6024f1ad3f08e4a1fa7a446c611decb49108a",
-      "report_sha256": "61c1fbdeb32ae69ccec21f2e6f9f857679f71c2b0ef7e68b68e9694c208f1bc7",
-      "report_observed_at": 1797255745,
-      "commit_published_at": "2026-12-14T13:42:30+00:00",
+      "commit": "37a21728f1e25a953db8061d01a14d68d8973f3a",
+      "blob_sha": "19796073da9baed9467b2431498777121695cd30",
+      "report_sha256": "92e2c48818238b163acf79205ae38991353e2d376fbf2e0a62b927c17ab26255",
+      "report_observed_at": 1797262195,
+      "commit_published_at": "2026-12-14T15:29:59+00:00",
       "catalogue_sha": "7efa87b0537d5e8e825400679b320795ea6c56adb0b256702348318fabfbfb39",
       "source_path": "state/coverage_publisher_agreement_v1/report.json"
     },

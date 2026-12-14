@@ -94,7 +94,7 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 
 ## Birincil kaynak erişimi
 
-HTTP 403 · sonraki yoklama en erken 2026-12-14T14:06:18.218128+00:00.
+HTTP 403 · sonraki yoklama en erken 2026-12-14T17:30:46.892631+00:00.
 
 ## Alternatif kaynak sürekliliği
 

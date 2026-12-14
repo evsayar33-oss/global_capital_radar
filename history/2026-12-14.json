@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T13:44:05.071420+00:00",
+  "as_of": "2026-12-14T15:30:30.201201+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -188,14 +188,14 @@
       "source_series": "BAMLH0A0HYM2",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-10",
-      "value": 3.76,
+      "period": "2026-12-11",
+      "value": 3.8,
       "changes": {
-        "1G": 11.0,
-        "1H": 28.0,
-        "1A": 46.0,
-        "3A": 106.0,
-        "1Y": 85.0
+        "1G": 4.0,
+        "1H": 25.0,
+        "1A": 50.0,
+        "3A": 115.0,
+        "1Y": 92.0
       },
       "stale": false
     },
@@ -209,14 +209,14 @@
       "source_series": "VIXCLS",
       "observation_basis": "CURRENT_VINTAGE",
       "historical_vintage_verified": false,
-      "period": "2026-12-10",
-      "value": 26.23,
+      "period": "2026-12-11",
+      "value": 23.25,
       "changes": {
-        "1G": 5.5,
-        "1H": 7.77,
-        "1A": 6.77,
-        "3A": 8.39,
-        "1Y": 10.46
+        "1G": -2.98,
+        "1H": 1.58,
+        "1A": 5.76,
+        "3A": 7.41,
+        "1Y": 8.4
       },
       "stale": false
     },
@@ -723,13 +723,13 @@
       "contract": "ZQF27.CBT",
       "target": "2027-01-01",
       "period": "2026-12-14",
-      "value": 4.165000915527344,
+      "value": 4.1699981689453125,
       "changes": {
-        "1G": 0.0,
-        "1H": -0.4997,
-        "1A": -1.4999,
-        "3A": 1.0002,
-        "1Y": 107.0
+        "1G": 0.4997,
+        "1H": 0.0,
+        "1A": -1.0002,
+        "3A": 1.4999,
+        "1Y": 107.4997
       },
       "stale": false
     },
