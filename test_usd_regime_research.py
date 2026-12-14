@@ -205,6 +205,35 @@ class FundFilingTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'not reconciled'):s.fund_parse(xml('105.21'),T,s.FUND_SEEDS[1])
   with self.assertRaisesRegex(ValueError,'wrong SEC'):s.fund_parse(xml('104.21').replace(b'S000077205',b'S000000000'),T,s.FUND_SEEDS[1])
 
+ def test_nmfp_new_individual_filing_does_not_discard_bulk_matched_quarter(self):
+  from unittest.mock import patch
+  from datetime import datetime,timezone
+  now=datetime(2026,12,14,9,tzinfo=timezone.utc)
+  old={'period_end':'2026-09-30','published_at':'2026-10-07','source_type':'SEC_N-MFP_BULK'}
+  october={'period_end':'2026-10-31','published_at':'2026-11-06','source_type':'SEC_N-MFP_BULK'}
+  november={'period_end':'2026-11-30','published_at':None,'source_type':'SEC_N-MFP'}
+  visited=[]
+  def read(url):
+   visited.append(url)
+   if url==s.SEC_FUND:raise ValueError('index unavailable')
+   return url.encode()
+  def parse(raw,when,url,published):
+   if url==s.FUND_RECENT_SEEDS[0]:return november
+   raise ValueError('not needed')
+  with patch.object(s,'fund_bulk',return_value={old['period_end']:old,october['period_end']:october}),patch.object(s,'fund_parse',side_effect=parse):
+   row=s.fund(now,read)
+   self.assertEqual(row['period_end'],'2026-11-30')
+   self.assertEqual(row['matched_period_receipts'],[old,october])
+   self.assertIn(s.FUND_RECENT_SEEDS[0],visited)
+  from urllib.error import HTTPError
+  def denied(url):
+   if url==s.SEC_FUND:raise ValueError('index unavailable')
+   raise HTTPError(url,403,'denied',None,None)
+  with patch.object(s,'fund_bulk',return_value={old['period_end']:old}),patch.object(s,'fund_parse') as parse:
+   row=s.fund(now,denied)
+   self.assertEqual(row['period_end'],'2026-09-30')
+   parse.assert_not_called()
+
  def test_verified_fund_excerpt_on_sec_http_403_not_backfilled_or_extended(self):
   from unittest.mock import patch
   from urllib.error import HTTPError
