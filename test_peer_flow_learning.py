@@ -16,7 +16,7 @@ def fixture(gross=.02,n=3):
 
 def source(report):
     raw=json.dumps(report).encode()
-    return lambda url,limit: {"sha":"a"*40,"commit":{"committer":{"date":NOW.isoformat()}}} if url.endswith("/commits/main") else {
+    return lambda url,limit: {"object":{"sha":"a"*40,"type":"commit"}} if url.endswith("/git/ref/heads/main") else {"sha":"a"*40,"committer":{"date":NOW.isoformat()}} if "/git/commits/" in url else {
         "path":PATH,"type":"file","encoding":"base64","size":len(raw),
         "sha":hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest(),"content":base64.b64encode(raw).decode()}
 

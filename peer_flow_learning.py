@@ -96,9 +96,15 @@ def fetch(now,reader=read):
     result={"schema":"GCR.peer-flow-feedback.v1","source_repo":REPO,"observed_at":now.isoformat(),
             "research_only":True,"trade_authorized":False,"status":"SOURCE_UNAVAILABLE","suggestions":[]}
     try:
-        head=reader(API+"/commits/main",256*1024)
-        pin=head["sha"];published=clock(head["commit"]["committer"]["date"])
-        if not re.fullmatch(r"[a-f0-9]{40}",pin) or published is None or published>now:
+        # Commit-list endpoints include unbounded diffs. Resolve a small ref
+        # and a git commit object instead; never increase the report byte cap.
+        ref=reader(API+"/git/ref/heads/main",32*1024)
+        pin=ref["object"]["sha"]
+        if ref["object"]["type"]!="commit" or not re.fullmatch(r"[a-f0-9]{40}",pin):
+            raise ValueError("peer ref pin")
+        head=reader(API+"/git/commits/"+pin,64*1024)
+        published=clock(head["committer"]["date"])
+        if head["sha"]!=pin or published is None or published>now:
             raise ValueError("peer commit clock/pin")
         item=reader(f"{API}/contents/{PATH}?ref={pin}",MAX_BYTES*2)
         if item.get("encoding")!="base64" or item.get("path")!=PATH or item.get("type")!="file":raise ValueError("peer file contract")
