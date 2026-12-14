@@ -220,3 +220,37 @@ class BlockedPrimaryTests(unittest.TestCase):
         self.assertIsNone(out["primary_blocked_assets"]["CPER"]["research_only_provider"])
         self.assertEqual(out["primary_blocked_assets"]["CPER"]["last_stale_date"],"2026-11-30")
         self.assertEqual(out["primary_blocked_assets"]["SPY"]["research_only_provider"],"PWD_DAILY_ROUNDED")
+
+
+
+class FirstSeenArchiveTests(unittest.TestCase):
+    def test_exact_capture_history_never_revises_or_bridges(self):
+        import hashlib
+        from flow_continuity import etfiq_first_seen_archive,etfiq_first_seen_history
+        from secondary_sources import ETFIQ_URL
+        days=[date(2026,12,d) for d in (1,2,3,4,7,8,9)]
+        now=datetime(2026,12,10,20,tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);folder=root/"history/secondary_flow";folder.mkdir(parents=True)
+            def capture(day,prev,flow,clock,tamper=False):
+                obj={"source":"ETFIQ (etfiq.com)","source_url":ETFIQ_URL,"source_date":str(day),
+                     "funds":{"CPER":{"status":"OBSERVED","flow_usd":flow,"start_aum_usd":1000,
+                                      "start_aum_date":str(prev)}}}
+                h=hashlib.sha256(json.dumps(obj,sort_keys=True,ensure_ascii=False,allow_nan=False).encode()).hexdigest()
+                p=folder/f"{day}-{h[:16]}.json"
+                obj.update(captured_at_utc=clock.isoformat(),content_sha256=h)
+                if tamper:obj["funds"]["CPER"]["flow_usd"]=999
+                p.write_text(json.dumps(obj))
+            for i,d in enumerate(days[1:],1):
+                capture(d,days[i-1],10,datetime(d.year,d.month,d.day,23,tzinfo=timezone.utc))
+            capture(days[-1],days[-2],500,now)
+            capture(days[-2],days[-3],800,now,tamper=True)
+            rec=etfiq_first_seen_archive(root,now.date(),days,now)
+            r=etfiq_first_seen_history("CPER",rec,now.date(),days)
+            self.assertEqual(r["daily_count"],6)
+            self.assertEqual(r["daily_flow_usd"],10)
+            self.assertFalse(r["provenance"]["independent_corroboration"])
+            self.assertEqual(r["role"],"SOURCE_SEPARATE_RESEARCH_ONLY")
+            rec["CPER"]=[x for x in rec["CPER"] if x[0]!=days[3]]
+            with self.assertRaises(ValueError):
+                etfiq_first_seen_history("CPER",rec,now.date(),days)

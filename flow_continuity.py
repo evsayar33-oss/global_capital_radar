@@ -107,6 +107,63 @@ def etfiq_daily(symbol,today,calendar,daily):
     result["daily_observation"].update(flow_aum_pct=100*r["flow_usd"]/r["start_aum_usd"],aum_asof=r["start_aum_date"])
     return result
 
+def etfiq_first_seen_archive(root, today, calendar, now):
+    """Recover only actual previously captured same-publisher daily observations.
+    Never backdate a signal or splice the publisher's retrospective history.
+    """
+    import hashlib
+    import re
+    from collections import defaultdict
+    folder=root/"history/secondary_flow"
+    if not folder.is_dir():return {}
+    # Bound scan to the newest 512 immutable captures; missing sessions remain gaps.
+    files=sorted(folder.glob("*.json"))[-512:]
+    rows=defaultdict(list)
+    for path in files:
+        try:
+            if path.stat().st_size>256*1024:continue
+            record=json.loads(path.read_text())
+            captured=datetime.fromisoformat(record["captured_at_utc"])
+            day=date.fromisoformat(record["source_date"])
+            raw={k:v for k,v in record.items() if k not in ("captured_at_utc","content_sha256")}
+            digest=hashlib.sha256(json.dumps(raw,sort_keys=True,ensure_ascii=False,allow_nan=False).encode()).hexdigest()
+            if (record["content_sha256"]!=digest or path.name!=f"{day}-{digest[:16]}.json"
+                    or record.get("source_url")!=ETFIQ_URL or record.get("source")!="ETFIQ (etfiq.com)"
+                    or captured.tzinfo is None or captured>now or captured.astimezone(NY).date()<day
+                    or day>today or day not in calendar):continue
+            previous=max((d for d in calendar if d<day),default=None)
+            if previous is None:continue
+            for symbol,fund in record["funds"].items():
+                if (fund.get("status")=="OBSERVED" and number(fund.get("flow_usd"))
+                        and number(fund.get("start_aum_usd")) and fund["start_aum_usd"]>0
+                        and fund.get("start_aum_date")==str(previous)):
+                    rows[symbol].append((day,captured,digest,fund["flow_usd"],previous,fund["start_aum_usd"]))
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):continue
+    return dict(rows)
+
+
+def etfiq_first_seen_history(symbol, records, today, calendar):
+    first={}
+    for day,clock,digest,flow,previous,aum in sorted(records.get(symbol,[])):
+        # Earliest captured observation wins; later source revisions are not
+        # retroactively substituted into the first-seen research lane.
+        if day not in first:first[day]=(clock,digest,flow,previous,aum)
+    raw={day:v[2] for day,v in first.items()}
+    contiguous=suffix(raw,calendar)
+    if len(contiguous)<5:raise ValueError("first-seen contiguous history incomplete")
+    end=max(contiguous)
+    # AUM is the actual previous-session value observed with this capture.
+    aum={first[d][3]:first[d][4] for d in contiguous}
+    result=observed(symbol,"ETFIQ_FIRST_SEEN_DAILY",contiguous,today,calendar,
+                    dict(source="ETFIQ (etfiq.com)",source_url=ETFIQ_URL,units="USD",
+                         first_seen_archive_only=True,independent_corroboration=False,
+                         historical_publication_time_verified=False,
+                         latest_captured_at=first[end][0].isoformat(),
+                         capture_digests=[first[d][1] for d in sorted(contiguous)]),
+                    retain_stale=True,aum_history=aum)
+    return result
+
+
 def issuer_history(root,symbol,today,calendar,now):
     # Use only first-observed dated issuer evidence, not retrospective revised values.
     path=root/"history/native_research/issuer_snapshots"/(symbol+".json")
@@ -194,7 +251,7 @@ def choose(candidates):
     # Prefer the most recent observed source; at the same date prefer a
     # complete source-native history, then exact published issuer creation.
     # The non-selected observations are retained for comparison, not merged.
-    order={"ETFIQ_HISTORY":1,"ETFIQ_DAILY":0,"USCF_CREATION":2,"PWD_DAILY_ROUNDED":-1,"FARSIDE_DAILY":0,"ISHARES_HISTORY":3,"SPDR_GOLD_HISTORY":3,"STATE_STREET_HISTORY":3}
+    order={"ETFIQ_HISTORY":1,"ETFIQ_DAILY":0,"ETFIQ_FIRST_SEEN_DAILY":0,"USCF_CREATION":2,"PWD_DAILY_ROUNDED":-1,"FARSIDE_DAILY":0,"ISHARES_HISTORY":3,"SPDR_GOLD_HISTORY":3,"STATE_STREET_HISTORY":3}
     candidates=[c for c in candidates if c.get("status")=="OBSERVED" and not c.get("stale")]
     return max(candidates,key=lambda x:(x["flow_asof"],x["daily_count"]>=5,
                                        order[x["provider"]])) if candidates else None
@@ -205,6 +262,7 @@ def collect(root,assets,today,calendar,reader,now,*,state_street_reader=None):
         return dict(status="UNAVAILABLE",reason="US session calendar missing/stale",assets={})
     try:daily=parse_etfiq(json.loads(reader(ETFIQ_URL)),today,symbols)
     except Exception as exc:daily=None;daily_error=type(exc).__name__+": "+str(exc)
+    first_seen=etfiq_first_seen_archive(root,today,calendar,now)
     def one(row):
         sym=row["symbol"]; candidates=[];errors={}
         def attempt(name,fn):
@@ -224,6 +282,8 @@ def collect(root,assets,today,calendar,reader,now,*,state_street_reader=None):
         if sym in STATE_STREET_FUNDS and state_street_reader is not None:
             attempt("STATE_STREET_HISTORY",lambda:state_street_collect(sym,today,calendar,state_street_reader))
         enrich_matching_daily(candidates)
+        if sym in first_seen and (not choose(candidates) or missing_horizons(candidates)):
+            attempt("ETFIQ_FIRST_SEEN_DAILY",lambda:etfiq_first_seen_history(sym,first_seen,today,calendar))
         if not choose(candidates) or missing_horizons(candidates):
             from public_flow_source import collect as public_collect
             attempt("PWD_DAILY_ROUNDED",lambda:public_collect(sym,today,calendar,reader))
