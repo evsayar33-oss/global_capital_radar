@@ -32,6 +32,9 @@ CIRCLE_IR_DETAIL='https://investor.circle.com/financials/sec-filings/sec-filings
 CIRCLE_IR_PDF='https://d18rn0p25nwr6d.cloudfront.net/CIK-0001876042/b3ce97a8-6be6-4a55-bf46-b670adcb57f1.pdf'
 CIRCLE_IR_PUBLISHED='2026-11-04'
 FUND_SEEDS=[SEC+'844779/000119312526451092/primary_doc.xml',SEC+'844779/000119312526416631/primary_doc.xml']
+# Official November 2026 filing; independently verify the actual XML, never
+# assume its acceptance clock or copy data from an older quarter.
+FUND_RECENT_SEEDS=[SEC+'844779/000119312526488688/primary_doc.xml']
 # series -> period cadence, as-of max age (days), source unit
 FRED={
  'CPIAUCSL':('monthly',100,'index'), 'CPIAUCNS':('monthly',100,'index'),
@@ -580,7 +583,11 @@ def fund_bulk(now,r):
 def fund(now,r):
     try:out=fund_bulk(now,r)
     except (ValueError,TypeError,KeyError,OSError):out={}
-    if out:
+    # The bulk publication can lag individual filings. A valid older bulk
+    # period is not proof the current completed month is unavailable. Keep
+    # bulk matched-quarter evidence while checking the individual filings.
+    expected=str(now.date().replace(day=1)-timedelta(days=1))
+    if out and (max(out)>=expected or now.day<=10):
         latest=max(out)
         return {**out[latest],'matched_period_receipts':[x for d,x in sorted(out.items()) if d!=latest]}
     # Retrieve only known series filings; use SEC acceptance times when provided.
@@ -600,8 +607,7 @@ def fund(now,r):
             except (IndexError,ValueError,TypeError): pass
             if len(candidates)<6: candidates.append(url)
     except Exception: pass
-    out={}
-    for url in dict.fromkeys(FUND_SEEDS+candidates):
+    for url in dict.fromkeys(FUND_RECENT_SEEDS+candidates+FUND_SEEDS):
         try:
             row=fund_parse(r(url),now,url,published.get(url))
             key=row['period_end']; old=out.get(key)
