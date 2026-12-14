@@ -176,7 +176,7 @@ jobs:
       - id: evaluation
         if: github.event_name != 'schedule' || github.event.schedule == '27 23 * * *'
         continue-on-error: true
-        run: python3 evaluate_rotation.py
+        run: PEER_EXIT_LEARNING=1 python3 evaluate_rotation.py
       - id: alternative_evaluation
         if: github.event_name == 'schedule' && github.event.schedule != '27 23 * * *'
         continue-on-error: true

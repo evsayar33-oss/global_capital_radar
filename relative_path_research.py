@@ -4,7 +4,7 @@ Never updates decisions, frozen endpoints, qualification, or order permissions.
 Current-price paths are diagnostic, not new point-in-time evidence.
 """
 from datetime import date, timedelta
-from exit_policy_research import compare as compare_exits, add as add_exits, report as exit_report
+from exit_policy_research import compare_peer as compare_exits, add as add_exits, report as exit_report
 from math import isfinite, isclose
 from statistics import mean, median
 from adaptive_flow import BUY, REDUCE, WAIT, METHODS
