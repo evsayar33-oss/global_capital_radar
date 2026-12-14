@@ -20014,5 +20014,23 @@
         }
       }
     }
+  },
+  "peer_learning": {
+    "schema": "GCR.peer-flow-admissions.v1",
+    "last_source_status": "WAITING_LOCAL_OUTCOMES",
+    "last_observed_at": "2026-12-14T12:06:34.701870+00:00",
+    "last_source_proof": {
+      "commit": "11c8561a8ef2ec7e14d940dea1657129cab40df0",
+      "blob_sha": "0235c7026d8d35ceb97d407b5ed894c8e428669b",
+      "report_sha256": "bf1643122dff67b05d49fdb2d4dbed79058396768a408236a8579d755860efd3",
+      "report_observed_at": 1797249503,
+      "commit_published_at": "2026-12-14T11:58:29+00:00",
+      "catalogue_sha": "7efa87b0537d5e8e825400679b320795ea6c56adb0b256702348318fabfbfb39",
+      "source_path": "state/coverage_publisher_agreement_v1/report.json"
+    },
+    "last_source_reason": null,
+    "admissions": {},
+    "research_only": true,
+    "trade_authorized": false
   }
 }
