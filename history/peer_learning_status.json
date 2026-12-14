@@ -1,13 +1,13 @@
 {
   "schema": "GCR.peer-flow-admissions.v1",
   "last_source_status": "WAITING_LOCAL_OUTCOMES",
-  "last_observed_at": "2026-12-14T12:08:09.482796+00:00",
+  "last_observed_at": "2026-12-14T13:44:29.670794+00:00",
   "last_source_proof": {
-    "commit": "ddffd2797a9bcce188eee524eef116a3472e74dc",
-    "blob_sha": "c67386cfebddf4fa3126ebde3d577bc158544cf2",
-    "report_sha256": "98d308e37b4245cb40e55445066e0e1eb9d5b7eee9177e822877e8122958bdaa",
-    "report_observed_at": 1797250078,
-    "commit_published_at": "2026-12-14T12:08:03+00:00",
+    "commit": "b6703de38e958d818e4427fe83aefbd137726edf",
+    "blob_sha": "dec6024f1ad3f08e4a1fa7a446c611decb49108a",
+    "report_sha256": "61c1fbdeb32ae69ccec21f2e6f9f857679f71c2b0ef7e68b68e9694c208f1bc7",
+    "report_observed_at": 1797255745,
+    "commit_published_at": "2026-12-14T13:42:30+00:00",
     "catalogue_sha": "7efa87b0537d5e8e825400679b320795ea6c56adb0b256702348318fabfbfb39",
     "source_path": "state/coverage_publisher_agreement_v1/report.json"
   },
