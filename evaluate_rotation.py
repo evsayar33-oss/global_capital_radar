@@ -73,7 +73,9 @@ def alternative_only(*,root=ROOT,now=None,price_loader=prices):
                     errors[sym]="NO_PRICE_BARS"
             except Exception as exc:
                 errors[sym]=str(exc)
-    results=update_alternative([(day,report)],series,today,root=root)
+    from peer_flow_learning import fetch
+    feedback=fetch(now) if Path(root).resolve()==ROOT else None
+    results=update_alternative([(day,report)],series,today,root=root,peer_feedback=feedback)
     result_path=root/"history/adaptive_results.json"
     existing=json.loads(result_path.read_text()) if result_path.exists() else {}
     existing.update(alternative_source_prospective=results,alternative_evaluated_at=now.isoformat(),
@@ -163,7 +165,8 @@ def main():
         lines.append("Fiyat kaynağı erişim sorunu: "+", ".join(errors))
     (ROOT/"FORWARD.md").write_text("\n".join(lines)+"\n")
     from adaptive_evaluation import run as run_adaptive
-    run_adaptive(adaptive_reports,series,today,replay,errors,root=ROOT,independent_reports=independent_reports)
+    from peer_flow_learning import fetch
+    run_adaptive(adaptive_reports,series,today,replay,errors,root=ROOT,independent_reports=independent_reports,peer_feedback=fetch(now))
     return int(bool(errors or invalid))
 
 

@@ -10,6 +10,7 @@ from independent_forward import advance,SCHEMA
 from raw_flow_research import METHODS as RAW_METHODS, candidates as raw_candidates
 from adaptive_flow import METHODS
 from source_agreement import PROVIDER as AGREEMENT_PROVIDER, METHODS as AGREEMENT_METHODS, forward_rows
+import peer_flow_learning as peer
 
 VERSION_ALT="alternative-provider-forward-v1"
 
@@ -51,12 +52,16 @@ def pending_inputs(state):
             for p in state['providers'].values() for key,t in p['tracks'].items() if t.get('pending')]
 
 
-def run(state,reports,series,today,*,outcome,score,summary,costs):
+def run(state,reports,series,today,*,outcome,score,summary,costs,peer_feedback=None):
     if state.get('schema')!=VERSION_ALT:raise ValueError('alternative provider ledger schema')
     reports=list(reports);providers=state['providers'];groups={};latest=None
     if reports:
         day,report=max(reports,key=lambda item:(item[0],item[1].get('seen_at','')))
         latest=(day,report);groups=current_provider_rows(report)
+    admissions=peer.admit(state,peer_feedback,today)
+    if admissions and latest:
+        new=peer.rows(latest[1],admissions)
+        if new:groups[peer.PROVIDER]=new
     results={}
     for provider in sorted(set(providers)|set(groups)):
         p=providers.setdefault(provider,{'schema':SCHEMA,'tracks':{}})
@@ -64,5 +69,5 @@ def run(state,reports,series,today,*,outcome,score,summary,costs):
         symbols={r['symbol'] for r in rows}|{k.split('/')[0] for k in p['tracks']}|{'SGOV'}
         marks={k:v for k,v in series.items() if k in symbols}
         snaps=[(latest[0],{'assets':rows,'seen_at':latest[1].get('seen_at','')})] if latest else []
-        results[provider]=advance(p,snaps,marks,today,outcome=outcome,score=score,summary=summary,costs=costs,methods=AGREEMENT_METHODS if provider==AGREEMENT_PROVIDER else METHODS+RAW_METHODS)
+        results[provider]=advance(p,snaps,marks,today,outcome=outcome,score=score,summary=summary,costs=costs,methods=peer.METHODS if provider==peer.PROVIDER else AGREEMENT_METHODS if provider==AGREEMENT_PROVIDER else METHODS+RAW_METHODS)
     return results

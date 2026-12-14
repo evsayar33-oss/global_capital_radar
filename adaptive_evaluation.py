@@ -239,16 +239,18 @@ def evolve_positive(tracks,state,today):
     return result
 
 
-def update_alternative(reports,series,today,*,root=ROOT):
+def update_alternative(reports,series,today,*,root=ROOT,peer_feedback=None):
     """Advance only provider-native tracks, keeping primary ledgers untouched."""
     ledger=root/"history/adaptive_alternative_forward.json"
     state=json.loads(ledger.read_text()) if ledger.exists() else {"schema":alternative_forward.VERSION_ALT,"providers":{}}
-    results=alternative_forward.run(state,list(reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
+    results=alternative_forward.run(state,list(reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS,peer_feedback=peer_feedback)
     atomic(ledger,state)
+    if "peer_learning" in state:
+        atomic(root/"history/peer_learning_status.json",state["peer_learning"])
     return results
 
 
-def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=None):
+def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=None,peer_feedback=None):
     reports=list(reports)
     ledger=root/"history/adaptive_forward_ledger.json"
     frozen=json.loads(ledger.read_text()) if ledger.exists() else {}
@@ -267,7 +269,7 @@ def run(reports,series,today,replay_data,errors,*,root=ROOT,independent_reports=
     independent=json.loads(independent_ledger.read_text()) if independent_ledger.exists() else {"schema":independent_forward.SCHEMA,"tracks":{}}
     independent_results=independent_forward.advance(independent,reports if independent_reports is None else list(independent_reports),series,today,outcome=outcome,score=score,summary=summary,costs=COSTS)
     atomic(independent_ledger,independent)
-    alternate_results=update_alternative(reports if independent_reports is None else independent_reports,series,today,root=root)
+    alternate_results=update_alternative(reports if independent_reports is None else independent_reports,series,today,root=root,peer_feedback=peer_feedback)
     synthesis_ledger=root/"history/adaptive_synthesis_forward.json"
     try:
         combined=json.loads(synthesis_ledger.read_text()) if synthesis_ledger.exists() else {"schema":synthesis_forward.VERSION,"tracks":{}}
