@@ -65,6 +65,8 @@ def main():
     payload={"continuity_status":continuity.get("status","UNAVAILABLE"),"alternative_count":continuity.get("alternative_count",0),"alternative_unavailable":continuity.get("unavailable_count"),"checked_at":datetime.now(timezone.utc).isoformat(),"assets":checks,"open_integrations":gaps,"native_context":native_context,"primary_source_poll":report.get("primary_source_poll"),
              "telegram":"Teslimat yalnız API yanıtı başarılıysa kaydedilir",
              "selection":"30 bağımsız örnek öncesi yöntem seçilmez"}
+    from source_agreement import diagnostics
+    payload["publisher_agreement"]=diagnostics(report)
     payload["flow_quality"]=flow_quality(checks,continuity)
     print("PRIMARY_FLOW_QUALITY "+json.dumps(payload["flow_quality"],ensure_ascii=False),flush=True)
     (ROOT/"history/validation.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2))
