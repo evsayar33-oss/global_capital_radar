@@ -90,7 +90,9 @@ def advance(state,reports,series,today,*,outcome,score,summary,costs,methods=MET
                         track["pending"]={"registered":str(today),"source":source,"action":action}
                         if r.get("research_provider"):
                             track["pending"].update(provider=r["research_provider"],source_digest=hs.get("adaptive_source_digest"),
-                                                    acquisition_seen_at=report.get("seen_at"),source_scope="SOURCE_SEPARATE_RESEARCH_ONLY")
+                                                    acquisition_seen_at=report.get("seen_at"),source_scope=r.get("research_scope","SOURCE_SEPARATE_RESEARCH_ONLY"))
+                            if hs.get("agreement_evidence"):
+                                track["pending"]["agreement_evidence"]=hs["agreement_evidence"]
                         track["last_source"]=source
                         track["waiting"]="OBSERVING"
     result={}
