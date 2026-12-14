@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-14T09:41:44.287800+00:00",
+  "seen_at": "2026-12-14T10:42:53.092850+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -74,7 +74,15 @@
                 "acceleration_z": -0.48552932956360123,
                 "persistence": 0.8,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -11398.897224749999,
+                  "robust": -1.6268140604193635,
+                  "ewma": -1.2268489451122198,
+                  "rank": 78.84615384615384,
+                  "persistence": 0.8,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -126,7 +134,15 @@
                 "acceleration_z": -0.538953305886402,
                 "persistence": 0.47619047619047616,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -9547.2804149,
+                  "robust": -0.8320679948442007,
+                  "ewma": -1.0811581504893553,
+                  "rank": 61.53846153846154,
+                  "persistence": 0.47619047619047616,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -178,7 +194,15 @@
                 "acceleration_z": -0.3370344100303107,
                 "persistence": 0.53125,
                 "flow_regime": "high",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -8708.366473349997,
+                  "robust": -0.8757876544955027,
+                  "ewma": -0.6335704689112495,
+                  "rank": 57.4468085106383,
+                  "persistence": 0.53125,
+                  "reference_count": 47
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -230,7 +254,15 @@
                 "acceleration_z": null,
                 "persistence": 0.5059760956175299,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 2672.6820881000112,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.5059760956175299,
+                  "reference_count": 11
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -323,7 +355,15 @@
                   "acceleration_z": null,
                   "persistence": 0.8,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": -11042.600095,
+                    "robust": -1.6884940866497362,
+                    "ewma": -1.2275903840778737,
+                    "rank": 80.76923076923077,
+                    "persistence": 0.8,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -372,7 +412,15 @@
                   "acceleration_z": null,
                   "persistence": 0.42857142857142855,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": -2876.318819000002,
+                    "robust": -0.40840705402417765,
+                    "ewma": -0.5809289786609502,
+                    "rank": 27.77777777777778,
+                    "persistence": 0.42857142857142855,
+                    "reference_count": 18
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -421,7 +469,15 @@
                   "acceleration_z": null,
                   "persistence": 0.515625,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": -280.00227600000835,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.515625,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -470,7 +526,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5059760956175299,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": 6485.660721000002,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5059760956175299,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -562,7 +626,15 @@
                   "acceleration_z": -0.48552932956360123,
                   "persistence": 0.8,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -11398.897224749999,
+                    "robust": -1.6268140604193635,
+                    "ewma": -1.2268489451122198,
+                    "rank": 78.84615384615384,
+                    "persistence": 0.8,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -614,7 +686,15 @@
                   "acceleration_z": -0.538953305886402,
                   "persistence": 0.47619047619047616,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -9547.2804149,
+                    "robust": -0.8320679948442007,
+                    "ewma": -1.0811581504893553,
+                    "rank": 61.53846153846154,
+                    "persistence": 0.47619047619047616,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -666,7 +746,15 @@
                   "acceleration_z": -0.3370344100303107,
                   "persistence": 0.53125,
                   "flow_regime": "high",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -8708.366473349997,
+                    "robust": -0.8757876544955027,
+                    "ewma": -0.6335704689112495,
+                    "rank": 57.4468085106383,
+                    "persistence": 0.53125,
+                    "reference_count": 47
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -718,7 +806,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5059760956175299,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 2672.6820881000112,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5059760956175299,
+                    "reference_count": 11
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -822,7 +918,15 @@
                 "acceleration_z": null,
                 "persistence": 0.6,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 1656.2050699999998,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.6,
+                  "reference_count": 0
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -946,7 +1050,15 @@
                   "acceleration_z": null,
                   "persistence": 0.6,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 1656.2050699999998,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.6,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1099,7 +1211,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": 1401.3000000000002,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.4,
+                    "reference_count": 3
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1148,7 +1268,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5238095238095238,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": 6832.299999999999,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5238095238095238,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1195,7 +1323,7 @@
               "source_date": "2026-12-10",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "72b90ffa356f661b203a04e7ba4cd0016c257c86927abaafae6be37f26ea09fa",
+              "source_sha256": "db4d32a7d20df84d6b9801c6eb3571f5b9d27e65b8658e61eca0f92e3729a778",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -1264,7 +1392,15 @@
                 "acceleration_z": -0.23761417007357563,
                 "persistence": 0.6,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 134.60245005,
+                  "robust": 0.22624204909494156,
+                  "ewma": 0.12008637811413173,
+                  "rank": 11.538461538461538,
+                  "persistence": 0.6,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -1316,7 +1452,15 @@
                 "acceleration_z": 0.6709695506774158,
                 "persistence": 0.47619047619047616,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 947.2321512499999,
+                  "robust": 1.3910349889085964,
+                  "ewma": 1.4170621054188943,
+                  "rank": 86.53846153846153,
+                  "persistence": 0.47619047619047616,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -1368,7 +1512,15 @@
                 "acceleration_z": 0.5345956806553925,
                 "persistence": 0.453125,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 1305.5852885999996,
+                  "robust": 1.1471949830769457,
+                  "ewma": 1.3176154351704064,
+                  "rank": 87.23404255319149,
+                  "persistence": 0.453125,
+                  "reference_count": 47
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -1420,7 +1572,15 @@
                 "acceleration_z": null,
                 "persistence": 0.4262948207171315,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 72.10882754999832,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.4262948207171315,
+                  "reference_count": 11
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -1513,7 +1673,15 @@
                   "acceleration_z": null,
                   "persistence": 0.6,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": 252.49226499999997,
+                    "robust": 0.2852940145071339,
+                    "ewma": 0.29078372196940966,
+                    "rank": 32.69230769230769,
+                    "persistence": 0.6,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1562,7 +1730,15 @@
                   "acceleration_z": null,
                   "persistence": 0.47619047619047616,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": 1178.8003789999998,
+                    "robust": 2.5604659091319384,
+                    "ewma": 1.8122480739249687,
+                    "rank": 88.88888888888889,
+                    "persistence": 0.47619047619047616,
+                    "reference_count": 18
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1611,7 +1787,15 @@
                   "acceleration_z": null,
                   "persistence": 0.453125,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": 1324.0006200000003,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.453125,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1660,7 +1844,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4262948207171315,
                   "flow_regime": null,
-                  "source_end": "2026-12-10"
+                  "source_end": "2026-12-10",
+                  "raw_only_v1": {
+                    "raw": 268.7385419999997,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.4262948207171315,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1752,7 +1944,15 @@
                   "acceleration_z": -0.23761417007357563,
                   "persistence": 0.6,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 134.60245005,
+                    "robust": 0.22624204909494156,
+                    "ewma": 0.12008637811413173,
+                    "rank": 11.538461538461538,
+                    "persistence": 0.6,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1804,7 +2004,15 @@
                   "acceleration_z": 0.6709695506774158,
                   "persistence": 0.47619047619047616,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 947.2321512499999,
+                    "robust": 1.3910349889085964,
+                    "ewma": 1.4170621054188943,
+                    "rank": 86.53846153846153,
+                    "persistence": 0.47619047619047616,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1856,7 +2064,15 @@
                   "acceleration_z": 0.5345956806553925,
                   "persistence": 0.453125,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 1305.5852885999996,
+                    "robust": 1.1471949830769457,
+                    "ewma": 1.3176154351704064,
+                    "rank": 87.23404255319149,
+                    "persistence": 0.453125,
+                    "reference_count": 47
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -1908,7 +2124,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4262948207171315,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 72.10882754999832,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.4262948207171315,
+                    "reference_count": 11
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2013,7 +2237,15 @@
                 "acceleration_z": 1.1544488112873712,
                 "persistence": 0.6,
                 "flow_regime": "high",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 389.89713974999995,
+                  "robust": 0.411133374548954,
+                  "ewma": 0.35496417131331887,
+                  "rank": 17.307692307692307,
+                  "persistence": 0.6,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -2065,7 +2297,15 @@
                 "acceleration_z": 0.25635970250141854,
                 "persistence": 0.5714285714285714,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -884.5806055500002,
+                  "robust": -0.4945561028487215,
+                  "ewma": -0.31648482098279507,
+                  "rank": 48.07692307692308,
+                  "persistence": 0.5714285714285714,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -2117,7 +2357,15 @@
                 "acceleration_z": -0.017563608227609148,
                 "persistence": 0.53125,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 453.9148448000003,
+                  "robust": 0.22871981060143745,
+                  "ewma": 0.20512524523804607,
+                  "rank": 11.538461538461538,
+                  "persistence": 0.53125,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -2169,7 +2417,15 @@
                 "acceleration_z": 0.3312430676692015,
                 "persistence": 0.5219123505976095,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -5038.187590299997,
+                  "robust": -3.283797128017058,
+                  "ewma": -1.1834147331555869,
+                  "rank": 87.5,
+                  "persistence": 0.5219123505976095,
+                  "reference_count": 24
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -2264,7 +2520,15 @@
                   "acceleration_z": null,
                   "persistence": 0.6,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 408.41018500000007,
+                    "robust": 0.4394270526312133,
+                    "ewma": 0.3648991383835424,
+                    "rank": 17.307692307692307,
+                    "persistence": 0.6,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2315,7 +2579,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5714285714285714,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -888.5114799999998,
+                    "robust": -0.37320173596414635,
+                    "ewma": -0.33527339903064635,
+                    "rank": 47.05882352941177,
+                    "persistence": 0.5714285714285714,
+                    "reference_count": 17
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2366,7 +2638,15 @@
                   "acceleration_z": null,
                   "persistence": 0.53125,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 539.0934389999987,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.53125,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2417,7 +2697,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5219123505976095,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -4922.120205999998,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5219123505976095,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2543,7 +2831,15 @@
                   "acceleration_z": 1.1544488112873712,
                   "persistence": 0.6,
                   "flow_regime": "high",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 389.89713974999995,
+                    "robust": 0.411133374548954,
+                    "ewma": 0.35496417131331887,
+                    "rank": 17.307692307692307,
+                    "persistence": 0.6,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2595,7 +2891,15 @@
                   "acceleration_z": 0.25635970250141854,
                   "persistence": 0.5714285714285714,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -884.5806055500002,
+                    "robust": -0.4945561028487215,
+                    "ewma": -0.31648482098279507,
+                    "rank": 48.07692307692308,
+                    "persistence": 0.5714285714285714,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2647,7 +2951,15 @@
                   "acceleration_z": -0.017563608227609148,
                   "persistence": 0.53125,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 453.9148448000003,
+                    "robust": 0.22871981060143745,
+                    "ewma": 0.20512524523804607,
+                    "rank": 11.538461538461538,
+                    "persistence": 0.53125,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2699,7 +3011,15 @@
                   "acceleration_z": 0.3312430676692015,
                   "persistence": 0.5219123505976095,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -5038.187590299997,
+                    "robust": -3.283797128017058,
+                    "ewma": -1.1834147331555869,
+                    "rank": 87.5,
+                    "persistence": 0.5219123505976095,
+                    "reference_count": 24
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -2802,7 +3122,15 @@
                 "acceleration_z": 1.3837737840402589,
                 "persistence": 1.0,
                 "flow_regime": "high",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 2271.0675070999996,
+                  "robust": 1.3802093169587202,
+                  "ewma": 1.4658885144164193,
+                  "rank": 94.23076923076923,
+                  "persistence": 1.0,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -2854,7 +3182,15 @@
                 "acceleration_z": 0.7409034282848441,
                 "persistence": 0.8095238095238095,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 7411.7381501,
+                  "robust": 3.6541514592861777,
+                  "ewma": 1.7579778074673007,
+                  "rank": 94.23076923076923,
+                  "persistence": 0.8095238095238095,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -2906,7 +3242,15 @@
                 "acceleration_z": 0.04402454048781423,
                 "persistence": 0.796875,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 14921.0976546,
+                  "robust": 3.5444840121597263,
+                  "ewma": 1.5971285164497857,
+                  "rank": 96.0,
+                  "persistence": 0.796875,
+                  "reference_count": 25
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -2958,7 +3302,15 @@
                 "acceleration_z": null,
                 "persistence": 0.8366533864541833,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 57657.95052994998,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.8366533864541833,
+                  "reference_count": 5
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -3053,7 +3405,15 @@
                   "acceleration_z": null,
                   "persistence": 1.0,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 2270.7735310000003,
+                    "robust": 1.3792015459354618,
+                    "ewma": 1.4663997357623584,
+                    "rank": 94.23076923076923,
+                    "persistence": 1.0,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3104,7 +3464,15 @@
                   "acceleration_z": null,
                   "persistence": 0.8095238095238095,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 7406.078561,
+                    "robust": 1.9123940677992128,
+                    "ewma": 1.483469697748107,
+                    "rank": 82.3529411764706,
+                    "persistence": 0.8095238095238095,
+                    "reference_count": 17
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3155,7 +3523,15 @@
                   "acceleration_z": null,
                   "persistence": 0.796875,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 14909.147348999997,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.796875,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3206,7 +3582,15 @@
                   "acceleration_z": null,
                   "persistence": 0.8366533864541833,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 57620.153641000004,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.8366533864541833,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3332,7 +3716,15 @@
                   "acceleration_z": 1.3837737840402589,
                   "persistence": 1.0,
                   "flow_regime": "high",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 2271.0675070999996,
+                    "robust": 1.3802093169587202,
+                    "ewma": 1.4658885144164193,
+                    "rank": 94.23076923076923,
+                    "persistence": 1.0,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3384,7 +3776,15 @@
                   "acceleration_z": 0.7409034282848441,
                   "persistence": 0.8095238095238095,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 7411.7381501,
+                    "robust": 3.6541514592861777,
+                    "ewma": 1.7579778074673007,
+                    "rank": 94.23076923076923,
+                    "persistence": 0.8095238095238095,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3436,7 +3836,15 @@
                   "acceleration_z": 0.04402454048781423,
                   "persistence": 0.796875,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 14921.0976546,
+                    "robust": 3.5444840121597263,
+                    "ewma": 1.5971285164497857,
+                    "rank": 96.0,
+                    "persistence": 0.796875,
+                    "reference_count": 25
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3488,7 +3896,15 @@
                   "acceleration_z": null,
                   "persistence": 0.8366533864541833,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 57657.95052994998,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.8366533864541833,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3591,7 +4007,15 @@
                 "acceleration_z": -0.9092584356778433,
                 "persistence": 1.0,
                 "flow_regime": "high",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -341.330217,
+                  "robust": -2.17767542231056,
+                  "ewma": -1.3851185335552267,
+                  "rank": 76.92307692307692,
+                  "persistence": 1.0,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -3643,7 +4067,15 @@
                 "acceleration_z": -1.6349374774547054,
                 "persistence": 0.6190476190476191,
                 "flow_regime": "high",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -1167.5501378000001,
+                  "robust": -1.6495902138697425,
+                  "ewma": -2.0547815234052567,
+                  "rank": 88.46153846153847,
+                  "persistence": 0.6190476190476191,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -3695,7 +4127,15 @@
                 "acceleration_z": -0.18738192027455,
                 "persistence": 0.5625,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 741.8103338000003,
+                  "robust": 0.5603733439949911,
+                  "ewma": 0.3372709353771843,
+                  "rank": 42.30769230769231,
+                  "persistence": 0.5625,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -3747,7 +4187,15 @@
                 "acceleration_z": 0.0973710030830857,
                 "persistence": 0.44223107569721115,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 3633.273944800001,
+                  "robust": 2.367919277402189,
+                  "ewma": 0.9282775171734147,
+                  "rank": 91.30434782608695,
+                  "persistence": 0.44223107569721115,
+                  "reference_count": 23
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -3842,7 +4290,15 @@
                   "acceleration_z": null,
                   "persistence": 1.0,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -341.29668300000003,
+                    "robust": -2.1759047098050512,
+                    "ewma": -1.3860128250078134,
+                    "rank": 76.92307692307692,
+                    "persistence": 1.0,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3893,7 +4349,15 @@
                   "acceleration_z": null,
                   "persistence": 0.6190476190476191,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -1167.086828,
+                    "robust": -1.7358596457219388,
+                    "ewma": -2.6230892317903125,
+                    "rank": 94.11764705882354,
+                    "persistence": 0.6190476190476191,
+                    "reference_count": 17
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3944,7 +4408,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5625,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 743.3388999999995,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5625,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -3995,7 +4467,15 @@
                   "acceleration_z": null,
                   "persistence": 0.44223107569721115,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 3635.6989169999983,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.44223107569721115,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4121,7 +4601,15 @@
                   "acceleration_z": -0.9092584356778433,
                   "persistence": 1.0,
                   "flow_regime": "high",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -341.330217,
+                    "robust": -2.17767542231056,
+                    "ewma": -1.3851185335552267,
+                    "rank": 76.92307692307692,
+                    "persistence": 1.0,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4173,7 +4661,15 @@
                   "acceleration_z": -1.6349374774547054,
                   "persistence": 0.6190476190476191,
                   "flow_regime": "high",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -1167.5501378000001,
+                    "robust": -1.6495902138697425,
+                    "ewma": -2.0547815234052567,
+                    "rank": 88.46153846153847,
+                    "persistence": 0.6190476190476191,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4225,7 +4721,15 @@
                   "acceleration_z": -0.18738192027455,
                   "persistence": 0.5625,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 741.8103338000003,
+                    "robust": 0.5603733439949911,
+                    "ewma": 0.3372709353771843,
+                    "rank": 42.30769230769231,
+                    "persistence": 0.5625,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4277,7 +4781,15 @@
                   "acceleration_z": 0.0973710030830857,
                   "persistence": 0.44223107569721115,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 3633.273944800001,
+                    "robust": 2.367919277402189,
+                    "ewma": 0.9282775171734147,
+                    "rank": 91.30434782608695,
+                    "persistence": 0.44223107569721115,
+                    "reference_count": 23
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4379,7 +4891,15 @@
                 "acceleration_z": -0.6099929271739518,
                 "persistence": 0.6,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -67.44656595046997,
+                  "robust": 0.012514606652654702,
+                  "ewma": -0.03660232491721648,
+                  "rank": 3.8461538461538463,
+                  "persistence": 0.6,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -4431,7 +4951,15 @@
                 "acceleration_z": 0.2637463040712262,
                 "persistence": 0.5238095238095238,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -749.1450638229982,
+                  "robust": -0.458796158364674,
+                  "ewma": -0.5387286619481133,
+                  "rank": 32.69230769230769,
+                  "persistence": 0.5238095238095238,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -4483,7 +5011,15 @@
                 "acceleration_z": -0.5076004785019957,
                 "persistence": 0.515625,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -1422.570222495056,
+                  "robust": -0.45355181116946397,
+                  "ewma": -0.5337991076059534,
+                  "rank": 40.38461538461539,
+                  "persistence": 0.515625,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -4535,7 +5071,15 @@
                 "acceleration_z": -1.1583474192162848,
                 "persistence": 0.5219123505976095,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -1546.6278834775403,
+                  "robust": -0.3634530382735393,
+                  "ewma": -0.3665699424116323,
+                  "rank": 16.666666666666668,
+                  "persistence": 0.5219123505976095,
+                  "reference_count": 18
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -4629,7 +5173,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -68.37991499999998,
+                    "robust": 0.01121272913169235,
+                    "ewma": -0.03160560959701596,
+                    "rank": 3.8461538461538463,
+                    "persistence": 0.4,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4680,7 +5232,15 @@
                   "acceleration_z": null,
                   "persistence": 0.42857142857142855,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -793.6021970000002,
+                    "robust": -0.7489670221027466,
+                    "ewma": -0.5273740255699785,
+                    "rank": 11.764705882352942,
+                    "persistence": 0.42857142857142855,
+                    "reference_count": 17
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4731,7 +5291,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4375,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -1490.4564329999996,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.4375,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4782,7 +5350,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4262948207171315,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -1921.0131619999988,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.4262948207171315,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4907,7 +5483,15 @@
                   "acceleration_z": -0.6099929271739518,
                   "persistence": 0.6,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -67.44656595046997,
+                    "robust": 0.012514606652654702,
+                    "ewma": -0.03660232491721648,
+                    "rank": 3.8461538461538463,
+                    "persistence": 0.6,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -4959,7 +5543,15 @@
                   "acceleration_z": 0.2637463040712262,
                   "persistence": 0.5238095238095238,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -749.1450638229982,
+                    "robust": -0.458796158364674,
+                    "ewma": -0.5387286619481133,
+                    "rank": 32.69230769230769,
+                    "persistence": 0.5238095238095238,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5011,7 +5603,15 @@
                   "acceleration_z": -0.5076004785019957,
                   "persistence": 0.515625,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -1422.570222495056,
+                    "robust": -0.45355181116946397,
+                    "ewma": -0.5337991076059534,
+                    "rank": 40.38461538461539,
+                    "persistence": 0.515625,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5063,7 +5663,15 @@
                   "acceleration_z": -1.1583474192162848,
                   "persistence": 0.5219123505976095,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -1546.6278834775403,
+                    "robust": -0.3634530382735393,
+                    "ewma": -0.3665699424116323,
+                    "rank": 16.666666666666668,
+                    "persistence": 0.5219123505976095,
+                    "reference_count": 18
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5165,7 +5773,15 @@
                 "acceleration_z": 0.0734080385762936,
                 "persistence": 0.6,
                 "flow_regime": "high",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -150.9812624,
+                  "robust": -0.5229514080325208,
+                  "ewma": -0.5544205646361668,
+                  "rank": 48.07692307692308,
+                  "persistence": 0.6,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -5217,7 +5833,15 @@
                 "acceleration_z": -0.9061658131439255,
                 "persistence": 0.47619047619047616,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -353.42282259999996,
+                  "robust": -0.9554465892300436,
+                  "ewma": -0.6047835962532373,
+                  "rank": 59.61538461538461,
+                  "persistence": 0.47619047619047616,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -5269,7 +5893,15 @@
                 "acceleration_z": -0.44802664310225676,
                 "persistence": 0.328125,
                 "flow_regime": "high",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 320.92436445000016,
+                  "robust": 0.9921670888021811,
+                  "ewma": 0.3156829368351214,
+                  "rank": 62.745098039215684,
+                  "persistence": 0.328125,
+                  "reference_count": 51
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -5321,7 +5953,15 @@
                 "acceleration_z": null,
                 "persistence": 0.4541832669322709,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -2311.0872412499984,
+                  "robust": -3.1375842219457795,
+                  "ewma": -2.1631591694914776,
+                  "rank": 83.33333333333333,
+                  "persistence": 0.4541832669322709,
+                  "reference_count": 12
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -5416,7 +6056,15 @@
                   "acceleration_z": null,
                   "persistence": 0.6,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -150.441151,
+                    "robust": -0.4989622695332727,
+                    "ewma": -0.531729845218862,
+                    "rank": 48.07692307692308,
+                    "persistence": 0.6,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5467,7 +6115,15 @@
                   "acceleration_z": null,
                   "persistence": 0.47619047619047616,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -357.8514210000001,
+                    "robust": -0.6202983921650428,
+                    "ewma": -0.5841607990897025,
+                    "rank": 41.1764705882353,
+                    "persistence": 0.47619047619047616,
+                    "reference_count": 17
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5518,7 +6174,15 @@
                   "acceleration_z": null,
                   "persistence": 0.328125,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 340.1569390000001,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.328125,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5569,7 +6233,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4541832669322709,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -1680.4985989999998,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.4541832669322709,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5695,7 +6367,15 @@
                   "acceleration_z": 0.0734080385762936,
                   "persistence": 0.6,
                   "flow_regime": "high",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -150.9812624,
+                    "robust": -0.5229514080325208,
+                    "ewma": -0.5544205646361668,
+                    "rank": 48.07692307692308,
+                    "persistence": 0.6,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5747,7 +6427,15 @@
                   "acceleration_z": -0.9061658131439255,
                   "persistence": 0.47619047619047616,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -353.42282259999996,
+                    "robust": -0.9554465892300436,
+                    "ewma": -0.6047835962532373,
+                    "rank": 59.61538461538461,
+                    "persistence": 0.47619047619047616,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5799,7 +6487,15 @@
                   "acceleration_z": -0.44802664310225676,
                   "persistence": 0.328125,
                   "flow_regime": "high",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 320.92436445000016,
+                    "robust": 0.9921670888021811,
+                    "ewma": 0.3156829368351214,
+                    "rank": 62.745098039215684,
+                    "persistence": 0.328125,
+                    "reference_count": 51
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -5851,7 +6547,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4541832669322709,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -2311.0872412499984,
+                    "robust": -3.1375842219457795,
+                    "ewma": -2.1631591694914776,
+                    "rank": 83.33333333333333,
+                    "persistence": 0.4541832669322709,
+                    "reference_count": 12
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -6036,7 +6740,15 @@
                 "acceleration_z": null,
                 "persistence": 0.4,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -41.342,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.4,
+                  "reference_count": 2
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -6160,7 +6872,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -41.342,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.4,
+                    "reference_count": 2
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -6361,7 +7081,15 @@
                 "acceleration_z": 2.236388353518557,
                 "persistence": 0.4,
                 "flow_regime": "high",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -401.12384764,
+                  "robust": -0.6456231728340841,
+                  "ewma": -0.25655935299392113,
+                  "rank": 44.23076923076923,
+                  "persistence": 0.4,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -6413,7 +7141,15 @@
                 "acceleration_z": -0.9311037657539589,
                 "persistence": 0.7619047619047619,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -4683.024877799998,
+                  "robust": -2.444569305319347,
+                  "ewma": -2.293905233754008,
+                  "rank": 79.41176470588235,
+                  "persistence": 0.7619047619047619,
+                  "reference_count": 34
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -6465,7 +7201,15 @@
                 "acceleration_z": null,
                 "persistence": 0.546875,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -3885.4550306,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.546875,
+                  "reference_count": 10
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -6517,7 +7261,15 @@
                 "acceleration_z": null,
                 "persistence": 0.5059760956175299,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -2342.052817280001,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.5059760956175299,
+                  "reference_count": 1
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -6612,7 +7364,15 @@
                   "acceleration_z": null,
                   "persistence": 0.4,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -410.401625,
+                    "robust": -0.6623873354447373,
+                    "ewma": -0.2612821677461055,
+                    "rank": 44.23076923076923,
+                    "persistence": 0.4,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -6663,7 +7423,15 @@
                   "acceleration_z": null,
                   "persistence": 0.7619047619047619,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -4743.795492000002,
+                    "robust": -2.1455808175536957,
+                    "ewma": -2.2930332147005323,
+                    "rank": 94.11764705882354,
+                    "persistence": 0.7619047619047619,
+                    "reference_count": 17
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -6714,7 +7482,15 @@
                   "acceleration_z": null,
                   "persistence": 0.546875,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -3957.4253080000003,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.546875,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -6765,7 +7541,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5059760956175299,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -2537.931793,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5059760956175299,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -6891,7 +7675,15 @@
                   "acceleration_z": 2.236388353518557,
                   "persistence": 0.4,
                   "flow_regime": "high",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -401.12384764,
+                    "robust": -0.6456231728340841,
+                    "ewma": -0.25655935299392113,
+                    "rank": 44.23076923076923,
+                    "persistence": 0.4,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -6943,7 +7735,15 @@
                   "acceleration_z": -0.9311037657539589,
                   "persistence": 0.7619047619047619,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -4683.024877799998,
+                    "robust": -2.444569305319347,
+                    "ewma": -2.293905233754008,
+                    "rank": 79.41176470588235,
+                    "persistence": 0.7619047619047619,
+                    "reference_count": 34
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -6995,7 +7795,15 @@
                   "acceleration_z": null,
                   "persistence": 0.546875,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -3885.4550306,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.546875,
+                    "reference_count": 10
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7047,7 +7855,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5059760956175299,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -2342.052817280001,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5059760956175299,
+                    "reference_count": 1
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7150,7 +7966,15 @@
                 "acceleration_z": 3.898704256333424,
                 "persistence": 0.8,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": 138.40309492,
+                  "robust": 0.8112296161738043,
+                  "ewma": 0.9167743049319904,
+                  "rank": 46.15384615384615,
+                  "persistence": 0.8,
+                  "reference_count": 52
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -7202,7 +8026,15 @@
                 "acceleration_z": 0.2692375136060145,
                 "persistence": 0.6666666666666666,
                 "flow_regime": "normal",
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -726.9877044799998,
+                  "robust": -1.032452151048706,
+                  "ewma": -0.8779442896948669,
+                  "rank": 60.714285714285715,
+                  "persistence": 0.6666666666666666,
+                  "reference_count": 28
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -7254,7 +8086,15 @@
                 "acceleration_z": null,
                 "persistence": 0.65625,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -2180.9297613359286,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.65625,
+                  "reference_count": 8
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -7306,7 +8146,15 @@
                 "acceleration_z": null,
                 "persistence": 0.5378486055776892,
                 "flow_regime": null,
-                "source_end": "2026-12-11"
+                "source_end": "2026-12-11",
+                "raw_only_v1": {
+                  "raw": -2469.553279662216,
+                  "robust": null,
+                  "ewma": null,
+                  "rank": null,
+                  "persistence": 0.5378486055776892,
+                  "reference_count": 1
+                }
               },
               "adaptive_methods": {
                 "M00_flow_position": null,
@@ -7401,7 +8249,15 @@
                   "acceleration_z": null,
                   "persistence": 0.8,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 136.104062,
+                    "robust": 0.7503543502611654,
+                    "ewma": 0.9146490183272761,
+                    "rank": 46.15384615384615,
+                    "persistence": 0.8,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7452,7 +8308,15 @@
                   "acceleration_z": null,
                   "persistence": 0.6666666666666666,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -747.188882,
+                    "robust": -0.7332577787103463,
+                    "ewma": -0.7785535492821848,
+                    "rank": 58.8235294117647,
+                    "persistence": 0.6666666666666666,
+                    "reference_count": 17
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7503,7 +8367,15 @@
                   "acceleration_z": null,
                   "persistence": 0.65625,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -2207.524921,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.65625,
+                    "reference_count": 5
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7554,7 +8426,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5378486055776892,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -2549.6939980000006,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5378486055776892,
+                    "reference_count": 0
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7680,7 +8560,15 @@
                   "acceleration_z": 3.898704256333424,
                   "persistence": 0.8,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": 138.40309492,
+                    "robust": 0.8112296161738043,
+                    "ewma": 0.9167743049319904,
+                    "rank": 46.15384615384615,
+                    "persistence": 0.8,
+                    "reference_count": 52
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7732,7 +8620,15 @@
                   "acceleration_z": 0.2692375136060145,
                   "persistence": 0.6666666666666666,
                   "flow_regime": "normal",
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -726.9877044799998,
+                    "robust": -1.032452151048706,
+                    "ewma": -0.8779442896948669,
+                    "rank": 60.714285714285715,
+                    "persistence": 0.6666666666666666,
+                    "reference_count": 28
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7784,7 +8680,15 @@
                   "acceleration_z": null,
                   "persistence": 0.65625,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -2180.9297613359286,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.65625,
+                    "reference_count": 8
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7836,7 +8740,15 @@
                   "acceleration_z": null,
                   "persistence": 0.5378486055776892,
                   "flow_regime": null,
-                  "source_end": "2026-12-11"
+                  "source_end": "2026-12-11",
+                  "raw_only_v1": {
+                    "raw": -2469.553279662216,
+                    "robust": null,
+                    "ewma": null,
+                    "rank": null,
+                    "persistence": 0.5378486055776892,
+                    "reference_count": 1
+                  }
                 },
                 "adaptive_methods": {
                   "M00_flow_position": null,
@@ -7897,10 +8809,10 @@
       "cot_code": "13874A",
       "cot_asof": "2026-12-08",
       "cot_change_pp": -1.198,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "flow_asof": "2026-11-19",
@@ -8007,7 +8919,7 @@
             }
           },
           "total_return_pct": 3.4431513756975507,
-          "excess_sgov_pp": -0.32490271887346545,
+          "excess_sgov_pp": -0.3249108891238306,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8034,10 +8946,10 @@
       "cot_code": "209742",
       "cot_asof": "2026-12-08",
       "cot_change_pp": 4.459,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "flow_asof": "2026-11-19",
@@ -8161,7 +9073,7 @@
             }
           },
           "total_return_pct": 2.877282332299602,
-          "excess_sgov_pp": -0.890771762271414,
+          "excess_sgov_pp": -0.8907799325217791,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8297,8 +9209,8 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 1.9353384067470447,
-          "excess_sgov_pp": -1.8327156878239714,
+          "total_return_pct": 1.935344875453926,
+          "excess_sgov_pp": -1.8327173893674553,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8434,8 +9346,8 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 3.1515158544985766,
-          "excess_sgov_pp": -0.6165382400724395,
+          "total_return_pct": 3.1515220219103357,
+          "excess_sgov_pp": -0.6165402429110456,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8566,7 +9478,7 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 3.768054094571016,
+          "total_return_pct": 3.7680622648213813,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -8699,8 +9611,8 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 1.8577027910300137,
-          "excess_sgov_pp": -1.9103513035410025,
+          "total_return_pct": 1.8576833498194167,
+          "excess_sgov_pp": -1.9103789150019646,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8833,7 +9745,7 @@
             }
           },
           "total_return_pct": -13.337906365573959,
-          "excess_sgov_pp": -17.105960460144974,
+          "excess_sgov_pp": -17.10596863039534,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8986,7 +9898,7 @@
             }
           },
           "total_return_pct": -31.759804887698472,
-          "excess_sgov_pp": -35.527858982269485,
+          "excess_sgov_pp": -35.52786715251985,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9137,7 +10049,7 @@
             }
           },
           "total_return_pct": -3.3323383265271844,
-          "excess_sgov_pp": -7.100392421098201,
+          "excess_sgov_pp": -7.100400591348565,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9287,7 +10199,7 @@
             }
           },
           "total_return_pct": 86.0938557648917,
-          "excess_sgov_pp": 82.32580167032069,
+          "excess_sgov_pp": 82.32579350007032,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -9437,7 +10349,7 @@
             }
           },
           "total_return_pct": -49.55853847155254,
-          "excess_sgov_pp": -53.32659256612355,
+          "excess_sgov_pp": -53.32660073637392,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9570,7 +10482,7 @@
             }
           },
           "total_return_pct": -55.633031126970266,
-          "excess_sgov_pp": -59.40108522154128,
+          "excess_sgov_pp": -59.40109339179165,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
