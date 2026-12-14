@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-14T12:06:18.218128+00:00",
+  "seen_at": "2026-12-14T12:07:59.273246+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -1323,7 +1323,7 @@
               "source_date": "2026-12-10",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "e14fa40f0e8d0dada1b7e17ba76c4cbbb11ddb75c2a28f4e468e4eb8383c660e",
+              "source_sha256": "29764aac206312930ecbe053222be5bf1aad5a23f110233569550b1f19626205",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -8809,10 +8809,10 @@
       "cot_code": "13874A",
       "cot_asof": "2026-12-08",
       "cot_change_pp": -1.198,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "flow_asof": "2026-11-19",
@@ -8919,7 +8919,7 @@
             }
           },
           "total_return_pct": 3.4431513756975507,
-          "excess_sgov_pp": -0.32490271887346545,
+          "excess_sgov_pp": -0.32489454862438816,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -8946,10 +8946,10 @@
       "cot_code": "209742",
       "cot_asof": "2026-12-08",
       "cot_change_pp": 4.459,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "Primary poll deferred after HTTP 403",
       "status": "VERİ EKSİK",
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "flow_asof": "2026-11-19",
@@ -9073,7 +9073,7 @@
             }
           },
           "total_return_pct": 2.87727224784573,
-          "excess_sgov_pp": -0.8907818467252859,
+          "excess_sgov_pp": -0.8907736764762086,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9210,7 +9210,7 @@
             }
           },
           "total_return_pct": 1.9353384067470447,
-          "excess_sgov_pp": -1.8327156878239714,
+          "excess_sgov_pp": -1.8327075175748941,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9346,8 +9346,8 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 3.1515281893228497,
-          "excess_sgov_pp": -0.6165259052481664,
+          "total_return_pct": 3.1515158544985766,
+          "excess_sgov_pp": -0.6165300698233622,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9478,7 +9478,7 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 3.768054094571016,
+          "total_return_pct": 3.768045924321939,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -9586,8 +9586,8 @@
               "change": 25.0
             }
           },
-          "total_return_pct": 0.9968157196766025,
-          "excess_sgov_pp": 0.013369391936701724,
+          "total_return_pct": 0.9968252766646035,
+          "excess_sgov_pp": 0.013378948924702705,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -9611,8 +9611,8 @@
               "change": 92.0
             }
           },
-          "total_return_pct": 1.8577027910300137,
-          "excess_sgov_pp": -1.9103513035410025,
+          "total_return_pct": 1.8576930704237826,
+          "excess_sgov_pp": -1.9103528538981562,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9745,7 +9745,7 @@
             }
           },
           "total_return_pct": -13.337906365573959,
-          "excess_sgov_pp": -17.105960460144974,
+          "excess_sgov_pp": -17.105952289895896,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9898,7 +9898,7 @@
             }
           },
           "total_return_pct": -31.759804887698472,
-          "excess_sgov_pp": -35.527858982269485,
+          "excess_sgov_pp": -35.52785081202041,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -10049,7 +10049,7 @@
             }
           },
           "total_return_pct": -3.3323383265271844,
-          "excess_sgov_pp": -7.100392421098201,
+          "excess_sgov_pp": -7.100384250849123,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -10199,7 +10199,7 @@
             }
           },
           "total_return_pct": 86.0938557648917,
-          "excess_sgov_pp": 82.32580167032069,
+          "excess_sgov_pp": 82.32580984056976,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -10349,7 +10349,7 @@
             }
           },
           "total_return_pct": -49.55853847155254,
-          "excess_sgov_pp": -53.32659256612355,
+          "excess_sgov_pp": -53.32658439587448,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -10482,7 +10482,7 @@
             }
           },
           "total_return_pct": -55.633031126970266,
-          "excess_sgov_pp": -59.40108522154128,
+          "excess_sgov_pp": -59.401077051292205,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
