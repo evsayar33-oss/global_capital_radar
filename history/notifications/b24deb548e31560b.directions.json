@@ -1,21 +1,21 @@
 {
   "SPY/1G": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Çıkış",
     "source": "STATE_STREET_HISTORY",
     "telegram_message_id": 54
   },
   "QQQ/1G": {
-    "asof": "2026-12-10",
-    "direction": "Çıkış",
+    "asof": "2026-12-11",
+    "direction": "Giriş",
     "source": "ETFIQ_HISTORY",
-    "telegram_message_id": 64
+    "telegram_message_id": 68
   },
   "DIA/1G": {
-    "asof": "2026-12-10",
-    "direction": "Net sıfır",
+    "asof": "2026-12-11",
+    "direction": "Çıkış",
     "source": "STATE_STREET_HISTORY",
-    "telegram_message_id": 60
+    "telegram_message_id": 68
   },
   "IWM/1G": {
     "asof": "2026-12-11",
@@ -36,7 +36,7 @@
     "telegram_message_id": 40
   },
   "GLD/1G": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY",
     "telegram_message_id": 60
@@ -55,9 +55,9 @@
   },
   "USO/1G": {
     "asof": "2026-12-11",
-    "direction": "Giriş",
-    "source": "USCF_CREATION",
-    "telegram_message_id": 66
+    "direction": "Çıkış",
+    "source": "ETFIQ_HISTORY",
+    "telegram_message_id": 68
   },
   "IBIT/1G": {
     "asof": "2026-12-11",
@@ -72,19 +72,19 @@
     "telegram_message_id": 54
   },
   "SPY/1H": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Çıkış",
     "source": "STATE_STREET_HISTORY",
     "telegram_message_id": 58
   },
   "QQQ/1H": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Giriş",
     "source": "ETFIQ_HISTORY",
     "telegram_message_id": 60
   },
   "DIA/1H": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Giriş",
     "source": "STATE_STREET_HISTORY",
     "telegram_message_id": 34
@@ -108,10 +108,10 @@
     "telegram_message_id": 40
   },
   "GLD/1H": {
-    "asof": "2026-12-10",
-    "direction": "Giriş",
+    "asof": "2026-12-11",
+    "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY",
-    "telegram_message_id": 26
+    "telegram_message_id": 68
   },
   "SLV/1H": {
     "asof": "2026-12-11",
@@ -131,13 +131,13 @@
     "telegram_message_id": 64
   },
   "SPY/1A": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Çıkış",
     "source": "STATE_STREET_HISTORY",
     "telegram_message_id": 60
   },
   "DIA/1A": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Giriş",
     "source": "STATE_STREET_HISTORY",
     "telegram_message_id": 30
@@ -159,7 +159,7 @@
     "source": "ISHARES_HISTORY"
   },
   "GLD/1A": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY"
   },
@@ -180,12 +180,13 @@
     "source": "ISHARES_HISTORY"
   },
   "SPY/3A": {
-    "asof": "2026-12-10",
-    "direction": "Giriş",
-    "source": "STATE_STREET_HISTORY"
+    "asof": "2026-12-11",
+    "direction": "Çıkış",
+    "source": "STATE_STREET_HISTORY",
+    "telegram_message_id": 68
   },
   "DIA/3A": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Giriş",
     "source": "STATE_STREET_HISTORY"
   },
@@ -206,7 +207,7 @@
     "source": "ISHARES_HISTORY"
   },
   "GLD/3A": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY"
   },
@@ -226,12 +227,12 @@
     "source": "ISHARES_HISTORY"
   },
   "SPY/1Y": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Giriş",
     "source": "STATE_STREET_HISTORY"
   },
   "DIA/1Y": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Giriş",
     "source": "STATE_STREET_HISTORY",
     "telegram_message_id": 50
@@ -252,7 +253,7 @@
     "source": "ISHARES_HISTORY"
   },
   "GLD/1Y": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Çıkış",
     "source": "SPDR_GOLD_HISTORY"
   },
@@ -277,7 +278,7 @@
     "source": "PWD_DAILY_ROUNDED"
   },
   "USO/1H": {
-    "asof": "2026-12-10",
+    "asof": "2026-12-11",
     "direction": "Çıkış",
     "source": "ETFIQ_HISTORY",
     "telegram_message_id": 38

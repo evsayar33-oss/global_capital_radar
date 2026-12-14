@@ -1,6 +1,6 @@
 # Varlıklar arası sermaye takibi
 
-2026-12-13 · Araştırma
+2026-12-14 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 
@@ -94,7 +94,7 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 
 ## Birincil kaynak erişimi
 
-HTTP 403 · sonraki yoklama en erken 2026-12-14T00:11:56.883191+00:00.
+HTTP 403 · sonraki yoklama en erken 2026-12-14T11:41:44.287800+00:00.
 
 ## Alternatif kaynak sürekliliği
 
@@ -104,15 +104,15 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
-|SPY|STATE_STREET_HISTORY|2026-12-10|-3342162220.25|3061|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|QQQ|ETFIQ_HISTORY|2026-12-10|-1699770990|6|BEKLE · alternatif kaynak araştırma aşamasında|
-|DIA|STATE_STREET_HISTORY|2026-12-10|0.0|3061|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|SPY|STATE_STREET_HISTORY|2026-12-11|-5362584008.4|3062|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|QQQ|ETFIQ_HISTORY|2026-12-11|126503852|7|BEKLE · alternatif kaynak araştırma aşamasında|
+|DIA|STATE_STREET_HISTORY|2026-12-11|-245126067.5|3062|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |IWM|ISHARES_HISTORY|2026-12-11|-777286638.1999999|6301|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SGOV|ISHARES_HISTORY|2026-12-11|211134470.39999998|1646|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SHY|ISHARES_HISTORY|2026-12-11|-73220607.89999999|6138|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|GLD|SPDR_GOLD_HISTORY|2026-12-10|-115.10612487792969|4798|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
+|GLD|SPDR_GOLD_HISTORY|2026-12-11|-67630455.8400116|4799|BEKLE · resmî NAV/varlık kaynaklı akış tahmini|
 |SLV|ISHARES_HISTORY|2026-12-11|0.0|3324|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |CPER|USCF_CREATION|2026-12-10|-1648500.0|1|BEKLE · alternatif kaynak araştırma aşamasında|
-|USO|USCF_CREATION|2026-12-11|116235000.0|2|BEKLE · alternatif kaynak araştırma aşamasında|
+|USO|ETFIQ_HISTORY|2026-12-11|-41130000|16|BEKLE · alternatif kaynak araştırma aşamasında|
 |IBIT|ISHARES_HISTORY|2026-12-11|40016614.400000006|736|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |ETHA|ISHARES_HISTORY|2026-12-11|84534819.2|620|BEKLE · resmî pay/NAV kaynaklı akış tahmini|

@@ -3853,7 +3853,7 @@
               "status": "EXACT"
             }
           ],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "DIA/1H/M10_regime": {
           "last_source": null,
@@ -3947,7 +3947,7 @@
             "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
           },
           "completed": [],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "DIA/1A/M10_regime": {
           "last_source": null,
@@ -4041,7 +4041,7 @@
             "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
           },
           "completed": [],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "DIA/3A/M10_regime": {
           "last_source": null,
@@ -4127,7 +4127,7 @@
             "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
           },
           "completed": [],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "DIA/1Y/M10_regime": {
           "last_source": null,
@@ -6944,7 +6944,7 @@
               "status": "EXACT"
             }
           ],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "SPY/1H/M10_regime": {
           "last_source": null,
@@ -7038,7 +7038,7 @@
             "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
           },
           "completed": [],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "SPY/1A/M10_regime": {
           "last_source": null,
@@ -7132,7 +7132,7 @@
             "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
           },
           "completed": [],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "SPY/3A/M10_regime": {
           "last_source": null,
@@ -7218,7 +7218,7 @@
             "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
           },
           "completed": [],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "SPY/1Y/M10_regime": {
           "last_source": null,
