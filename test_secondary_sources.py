@@ -1,7 +1,7 @@
 import json
 import tempfile
 import unittest
-from datetime import date,timedelta
+from datetime import date, timedelta,timedelta
 from pathlib import Path
 from secondary_sources import cot_api,combine_cot,parse_etfiq,capture_etfiq
 
@@ -15,6 +15,16 @@ class SecondarySourcesTests(unittest.TestCase):
         self.assertEqual(data["ABC"][today],20)
         self.assertTrue(combine_cot(data,data)[1])
         self.assertFalse(combine_cot(data,{"ABC":{today:30}})[1])
+
+    def test_overlap_is_not_transferable_between_contract_codes(self):
+        day=date(2026,11,20);old=day-timedelta(days=7)
+        a={"A":{day:10},"B":{day:20}}
+        b={"A":{day:10,old:9},"B":{old:19},"C":{day:4}}
+        joined,ok=combine_cot(a,b)
+        self.assertTrue(ok)
+        self.assertEqual(joined,{"A":{day:10,old:9},"B":{day:20}})
+        self.assertEqual(combine_cot(a,{"A":{day:float("nan")}}),(a,False))
+        self.assertEqual(combine_cot(a,{"B":{old:19}}),(a,False))
 
     def test_etfiq_no_zero_substitution_and_idempotence(self):
         today=date(2026,11,20)

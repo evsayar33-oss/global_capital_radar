@@ -3,7 +3,7 @@ on:
   push:
     branches: ['fix/native-exit-discovery-*', 'fix/causal-adaptive-exit-*']
   pull_request:
-    paths: ['relative_path_research.py', 'exit_policy_research.py', 'tests/test_exit_policy_research.py', '.github/workflows/native_exit_discovery_ci.yml']
+    paths: ['secondary_sources.py', 'test_secondary_sources.py', 'relative_path_research.py', 'exit_policy_research.py', 'tests/test_exit_policy_research.py', '.github/workflows/native_exit_discovery_ci.yml']
 permissions:
   contents: read
 jobs:
@@ -16,3 +16,5 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -p test_exit_policy_research.py -v
       - run: python -m py_compile relative_path_research.py exit_policy_research.py
+
+      - run: python -m unittest discover -s . -p test_secondary_sources.py -v

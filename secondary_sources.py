@@ -49,20 +49,22 @@ def cot_api(today,codes,read,*,allow_empty=False):
 
 
 def combine_cot(primary,secondary):
-    # The API and annual archive are two transports of the same CFTC series.
-    # Never splice if an overlapping observation disagrees.
-    overlap=0
+    # Same publisher, not two independent observations. A matched code
+    # cannot authorize splicing a different code with no shared history.
+    verified=set()
     for code,history in primary.items():
-        for day,v in history.items():
-            if day in secondary.get(code,{}):
-                overlap+=1
-                if abs(v-secondary[code][day])>1e-6:
-                    return primary,False
-    if not overlap:
+        alternate=secondary.get(code,{})
+        overlap=history.keys() & alternate.keys()
+        if any(not number(history[day]) or not number(alternate[day]) or
+               abs(history[day]-alternate[day])>1e-6 for day in overlap):
+            return primary,False
+        if overlap and all(number(x) for x in alternate.values()):
+            verified.add(code)
+    if not verified:
         return primary,False
-    result={c:dict(h) for c,h in secondary.items()}
-    for code,history in primary.items():
-        result.setdefault(code,{}).update(history)
+    result={c:dict(h) for c,h in primary.items()}
+    for code in verified:
+        result[code]={**secondary[code],**primary[code]}
     return result,True
 
 
