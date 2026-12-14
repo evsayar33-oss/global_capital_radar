@@ -134,6 +134,8 @@ def main():
         for sym in sorted({"SGOV"} | {s for _,s in alt_inputs} | {r["symbol"] for _,_,r in pending} | {a["symbol"] for _,report in reports+adaptive_reports for a in report["assets"]} | {x["symbol"] for x in replay}):
             try:
                 series[sym] = prices(sym,start,today)
+                if not series[sym]:
+                    errors[sym] = "NO_PRICE_BARS"
             except Exception as exc:
                 errors[sym] = str(exc)
         for day,key,r in pending:
