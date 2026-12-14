@@ -2,7 +2,7 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 12,
   "alternative_unavailable": 0,
-  "checked_at": "2026-12-14T10:55:33.502161+00:00",
+  "checked_at": "2026-12-14T11:16:19.516641+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -247,6 +247,208 @@
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
+  "publisher_agreement": {
+    "schema": "GCR.publisher-agreement.v1",
+    "assets": {
+      "SPY": {
+        "status": "DATE_MISMATCH",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "STATE_STREET_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-10",
+          "2026-12-11"
+        ]
+      },
+      "QQQ": {
+        "status": "NO_COMPARABLE_PUBLISHER_PAIR",
+        "independent_upstream_proven": false
+      },
+      "DIA": {
+        "status": "DATE_MISMATCH",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "STATE_STREET_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-10",
+          "2026-12-11"
+        ]
+      },
+      "IWM": {
+        "status": "DIRECTION_AGREES",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "ISHARES_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-11",
+          "2026-12-11"
+        ],
+        "daily": {
+          "values_usd": [
+            -779264174,
+            -777286638.1999999
+          ],
+          "sign_agreement": true,
+          "symmetric_relative_difference": 0.0025409203278177078
+        }
+      },
+      "SGOV": {
+        "status": "DIRECTION_AGREES",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "ISHARES_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-11",
+          "2026-12-11"
+        ],
+        "daily": {
+          "values_usd": [
+            211065196,
+            211134470.39999998
+          ],
+          "sign_agreement": true,
+          "symmetric_relative_difference": 0.0003281594255659325
+        }
+      },
+      "SHY": {
+        "status": "DIRECTION_AGREES",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "ISHARES_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-11",
+          "2026-12-11"
+        ],
+        "daily": {
+          "values_usd": [
+            -73189402,
+            -73220607.89999999
+          ],
+          "sign_agreement": true,
+          "symmetric_relative_difference": 0.0004262809629110074
+        }
+      },
+      "GLD": {
+        "status": "DIRECTION_AGREES",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "SPDR_GOLD_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-11",
+          "2026-12-11"
+        ],
+        "daily": {
+          "values_usd": [
+            -68579634,
+            -67630455.8400116
+          ],
+          "sign_agreement": true,
+          "symmetric_relative_difference": 0.01393697282049047
+        }
+      },
+      "SLV": {
+        "status": "DIRECTION_AGREES",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "ISHARES_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-11",
+          "2026-12-11"
+        ],
+        "daily": {
+          "values_usd": [
+            0,
+            0.0
+          ],
+          "sign_agreement": true,
+          "symmetric_relative_difference": 0.0
+        }
+      },
+      "CPER": {
+        "status": "NO_COMPARABLE_PUBLISHER_PAIR",
+        "independent_upstream_proven": false
+      },
+      "USO": {
+        "status": "DIRECTION_CONFLICT",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "USCF_CREATION"
+        ],
+        "source_dates": [
+          "2026-12-11",
+          "2026-12-11"
+        ],
+        "daily": {
+          "values_usd": [
+            -41130000,
+            116235000.0
+          ],
+          "sign_agreement": false,
+          "symmetric_relative_difference": 2.0
+        }
+      },
+      "IBIT": {
+        "status": "DIRECTION_AGREES",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "ISHARES_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-11",
+          "2026-12-11"
+        ],
+        "daily": {
+          "values_usd": [
+            40798774,
+            40016614.400000006
+          ],
+          "sign_agreement": true,
+          "symmetric_relative_difference": 0.019356699645583685
+        }
+      },
+      "ETHA": {
+        "status": "DIRECTION_AGREES",
+        "independent_upstream_proven": false,
+        "providers": [
+          "ETFIQ_HISTORY",
+          "ISHARES_HISTORY"
+        ],
+        "source_dates": [
+          "2026-12-11",
+          "2026-12-11"
+        ],
+        "daily": {
+          "values_usd": [
+            86418067,
+            84534819.2
+          ],
+          "sign_agreement": true,
+          "symmetric_relative_difference": 0.022032360398955314
+        }
+      }
+    },
+    "research_only": true,
+    "production_eligible": false,
+    "independent_upstream_proven": false,
+    "matched_assets": 8,
+    "direction_conflicts": 1
+  },
   "flow_quality": {
     "primary_blocked_count": 12,
     "primary_blocked_assets": {
