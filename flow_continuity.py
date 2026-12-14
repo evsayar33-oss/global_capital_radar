@@ -61,6 +61,8 @@ def observed(symbol,provider,raw,today,calendar,meta,aum=None,*,retain_stale=Fal
         if f:
             # The calendar-aligned raw sum must agree with the reported total.
             if number(v.get("net_usd_m")) and abs(f["raw"]-v["net_usd_m"])<=.001:
+                from raw_flow_research import features as raw_features
+                f["raw_only_v1"]=raw_features(scaled,days,end,key)
                 v.update(adaptive_version=VERSION,adaptive_features=f,adaptive_methods=candidates(f),
                          adaptive_source_digest=source_digest,adaptive_scope="SOURCE_SEPARATE_RESEARCH_ONLY")
 
