@@ -36,7 +36,7 @@ def normal_cost_followthrough(exact, pending, *, score, summary):
     return out
 
 
-def advance(state,reports,series,today,*,outcome,score,summary,costs):
+def advance(state,reports,series,today,*,outcome,score,summary,costs,methods=METHODS):
     if state.get("schema")!=SCHEMA:raise ValueError("independent forward schema")
     tracks=state["tracks"]
     # The catalog is not conditional on a successful provider response or a
@@ -47,7 +47,7 @@ def advance(state,reports,series,today,*,outcome,score,summary,costs):
         symbols.update(report.get("continuity",{}).get("assets",{}))
     for sym in sorted(symbols-{"SGOV"}):
         for h in PERIODS:
-            for method in METHODS:
+            for method in methods:
                 tracks.setdefault("/".join((sym,h,method)),{"last_source":None,"pending":None,"completed":[],"waiting":"WAITING_DATA"})
     # Settle once per frozen mark; allow delay until the originally specified
     # window ends, then record unavailable evidence explicitly and move on.
@@ -75,7 +75,7 @@ def advance(state,reports,series,today,*,outcome,score,summary,costs):
                     if hs.get("adaptive_version")!=VERSION or h not in PERIODS:continue
                     source=r.get("flow_asof")
                     if not source:continue
-                    for method in METHODS:
+                    for method in methods:
                         key="/".join((r["symbol"],h,method))
                         track=tracks.setdefault(key,{"last_source":None,"pending":None,"completed":[],"waiting":"WAITING_DATA"})
                         action=(hs.get("adaptive_methods") or {}).get(method)

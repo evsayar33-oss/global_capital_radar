@@ -7,6 +7,8 @@ with source-native features starts a future price observation.
 from datetime import date
 from adaptive_flow import candidates,cross_scores,VERSION
 from independent_forward import advance,SCHEMA
+from raw_flow_research import METHODS as RAW_METHODS, candidates as raw_candidates
+from adaptive_flow import METHODS
 
 VERSION_ALT="alternative-provider-forward-v1"
 
@@ -36,6 +38,7 @@ def current_provider_rows(report):
         for row in rows:
             for h,v in row['horizons'].items():
                 v['adaptive_methods']=candidates(v['adaptive_features'],cross=cross.get((row['symbol'],h)))
+                v['adaptive_methods'].update(raw_candidates(v['adaptive_features'].get('raw_only_v1',{})))
     return groups
 
 
@@ -58,5 +61,5 @@ def run(state,reports,series,today,*,outcome,score,summary,costs):
         symbols={r['symbol'] for r in rows}|{k.split('/')[0] for k in p['tracks']}|{'SGOV'}
         marks={k:v for k,v in series.items() if k in symbols}
         snaps=[(latest[0],{'assets':rows,'seen_at':latest[1].get('seen_at','')})] if latest else []
-        results[provider]=advance(p,snaps,marks,today,outcome=outcome,score=score,summary=summary,costs=costs)
+        results[provider]=advance(p,snaps,marks,today,outcome=outcome,score=score,summary=summary,costs=costs,methods=METHODS+RAW_METHODS)
     return results
