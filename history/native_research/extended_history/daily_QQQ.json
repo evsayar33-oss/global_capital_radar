@@ -408,5 +408,25 @@
     "source_url": "https://etfiq.com/data/flows/funds/qqq.json",
     "role": "SPARSE_ARCHIVE_NOT_CONTIGUOUS_OR_PIT_VERIFIED",
     "first_seen_at": "2026-12-12T07:16:20.536532+00:00"
+  },
+  "2026-12-10": {
+    "symbol": "QQQ",
+    "source_date": "2026-12-10",
+    "prior_nav_date": "2026-12-09",
+    "flow_usd": -1699770990,
+    "source": "ETFIQ (etfiq.com)",
+    "source_url": "https://etfiq.com/data/flows/funds/qqq.json",
+    "role": "SPARSE_ARCHIVE_NOT_CONTIGUOUS_OR_PIT_VERIFIED",
+    "first_seen_at": "2026-12-15T11:43:37.727605+00:00"
+  },
+  "2026-12-11": {
+    "symbol": "QQQ",
+    "source_date": "2026-12-11",
+    "prior_nav_date": "2026-12-10",
+    "flow_usd": 126503852,
+    "source": "ETFIQ (etfiq.com)",
+    "source_url": "https://etfiq.com/data/flows/funds/qqq.json",
+    "role": "SPARSE_ARCHIVE_NOT_CONTIGUOUS_OR_PIT_VERIFIED",
+    "first_seen_at": "2026-12-15T11:43:37.727605+00:00"
   }
 }
