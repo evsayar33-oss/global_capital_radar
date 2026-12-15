@@ -1,7 +1,7 @@
 {
   "price_errors": {},
   "schema_version": 5,
-  "seen_at": "2026-12-15T10:47:53.814487+00:00",
+  "seen_at": "2026-12-15T16:55:20.620005+00:00",
   "cot_error": null,
   "cot_source": {
     "transport": "CFTC archive + matched API",
@@ -16,9 +16,9 @@
   },
   "continuity": {
     "status": "DEGRADED_RESEARCH_AVAILABLE",
-    "alternative_count": 11,
-    "unavailable_count": 1,
-    "stale_reference_count": 1,
+    "alternative_count": 12,
+    "unavailable_count": 0,
+    "stale_reference_count": 0,
     "assets": {
       "SPY": {
         "status": "ALTERNATIVE_OBSERVED",
@@ -1363,7 +1363,7 @@
               "source_date": "2026-12-11",
               "units": "USD",
               "precision": "PUBLISHER_ROUNDED",
-              "source_sha256": "d7badb9e78ccb4ae8e5b8852018034b7f149ef728f044981aceb0881d259574d",
+              "source_sha256": "eda55b1f2c7f11b8921a90d14a25f6763652462b6da2606a26c4386113578c7b",
               "historical_publication_time_verified": false,
               "independent_corroboration": false,
               "caveat": "Published rounded daily amounts; observation only, not exact cash flows or strategy evidence"
@@ -2535,7 +2535,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239710&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "8a25466efd040a427949fbd0790a2e309cf3ec21dcec39905a929b169d8e1c2a",
+            "source_sha256": "b1a38072cbed86768e7084365b8c3026f09b3eddff93348f55960d4daf72a50b",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3129,7 +3129,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239710&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "8a25466efd040a427949fbd0790a2e309cf3ec21dcec39905a929b169d8e1c2a",
+              "source_sha256": "b1a38072cbed86768e7084365b8c3026f09b3eddff93348f55960d4daf72a50b",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3420,7 +3420,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "e7d953d29d79c92d58d3421538ad893f0d33f0e968ae92e6c2c10ee479cb3011",
+            "source_sha256": "12a7ed8226989ad9d94830a628cda0b5bc7746589f97907e41a8c5e0a6f1d772",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -4014,7 +4014,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "e7d953d29d79c92d58d3421538ad893f0d33f0e968ae92e6c2c10ee479cb3011",
+              "source_sha256": "12a7ed8226989ad9d94830a628cda0b5bc7746589f97907e41a8c5e0a6f1d772",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -4305,7 +4305,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "07b103f6d742beb1f1fc981730a675c9262a36264e1a2fffbc713c3c67a7155c",
+            "source_sha256": "1eea001521033148cba2de924a20ff715f2f29837e0cb3a13aa0d2d934699dcd",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -4899,7 +4899,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=239452&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "07b103f6d742beb1f1fc981730a675c9262a36264e1a2fffbc713c3c67a7155c",
+              "source_sha256": "1eea001521033148cba2de924a20ff715f2f29837e0cb3a13aa0d2d934699dcd",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -6687,8 +6687,42 @@
         "production_eligible": false
       },
       "CPER": {
-        "status": "UNAVAILABLE",
-        "selected": null,
+        "status": "ALTERNATIVE_OBSERVED",
+        "selected": {
+          "daily_observation": {
+            "strength": "Geçmiş yetersiz",
+            "magnitude_percentile": null,
+            "reference_count": 0,
+            "robust_z_signed": null,
+            "robust_z_reference_count": 0,
+            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+          },
+          "status": "OBSERVED",
+          "symbol": "CPER",
+          "provider": "USCF_CREATION",
+          "stale": false,
+          "lag_sessions": 0,
+          "flow_asof": "2026-12-14",
+          "daily_flow_usd": -4728000.0,
+          "daily_count": 1,
+          "coverage_start": "2026-12-14",
+          "coverage_end": "2026-12-14",
+          "horizons": {},
+          "provenance": {
+            "first_seen_at": "2026-12-15T10:49:31.608777+00:00",
+            "source_url": "https://www.uscfinvestments.com/cper",
+            "creation_source_url": "https://www.uscfinvestments.com/holdings/cper",
+            "source_sha256": "fd032f95937fbdd740f1889df38c2aa9a0c1bf6194203c98be704d097a7d5d82",
+            "creation_source_sha256": "328b14b3351091a314b0d6c079fa8ba16431fa6c6f9e7a68340b497b8d8c1d2a",
+            "source": "USCF",
+            "units": "USD",
+            "estimate_basis": "published net created shares times same-date rounded NAV",
+            "publication_intraday_verified": false
+          },
+          "start_aum_usd": null,
+          "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
+          "action": "BEKLE · alternatif kaynak araştırma aşamasında"
+        },
         "candidates": [
           {
             "daily_observation": {
@@ -6699,23 +6733,23 @@
               "robust_z_reference_count": 0,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
             },
-            "status": "STALE_REFERENCE",
+            "status": "OBSERVED",
             "symbol": "CPER",
             "provider": "USCF_CREATION",
-            "stale": true,
-            "lag_sessions": 2,
-            "flow_asof": "2026-12-10",
-            "daily_flow_usd": -1648500.0,
+            "stale": false,
+            "lag_sessions": 0,
+            "flow_asof": "2026-12-14",
+            "daily_flow_usd": -4728000.0,
             "daily_count": 1,
-            "coverage_start": "2026-12-10",
-            "coverage_end": "2026-12-10",
+            "coverage_start": "2026-12-14",
+            "coverage_end": "2026-12-14",
             "horizons": {},
             "provenance": {
-              "first_seen_at": "2026-12-11T06:36:24.751857+00:00",
+              "first_seen_at": "2026-12-15T10:49:31.608777+00:00",
               "source_url": "https://www.uscfinvestments.com/cper",
               "creation_source_url": "https://www.uscfinvestments.com/holdings/cper",
-              "source_sha256": "28df4c08adb19c720eba87519c48f789068084266cc94a0b9a24cdfc32b44679",
-              "creation_source_sha256": "23843285f5d06c8edcb7eca3fbb81f5d0f7ad0c6538cf8f81cf1c1e7f2b22abf",
+              "source_sha256": "fd032f95937fbdd740f1889df38c2aa9a0c1bf6194203c98be704d097a7d5d82",
+              "creation_source_sha256": "328b14b3351091a314b0d6c079fa8ba16431fa6c6f9e7a68340b497b8d8c1d2a",
               "source": "USCF",
               "units": "USD",
               "estimate_basis": "published net created shares times same-date rounded NAV",
@@ -6723,7 +6757,7 @@
             },
             "start_aum_usd": null,
             "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-            "action": "BEKLE · alternatif veri eski"
+            "action": "BEKLE · alternatif kaynak araştırma aşamasında"
           }
         ],
         "errors": {
@@ -6731,184 +6765,42 @@
           "ETFIQ_DAILY": "ValueError: daily fund unavailable",
           "PWD_DAILY_ROUNDED": "ValueError: flow publication date missing"
         },
-        "stale_reference": {
-          "daily_observation": {
-            "strength": "Geçmiş yetersiz",
-            "magnitude_percentile": null,
-            "reference_count": 0,
-            "robust_z_signed": null,
-            "robust_z_reference_count": 0,
-            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
-          },
-          "status": "STALE_REFERENCE",
-          "symbol": "CPER",
-          "provider": "USCF_CREATION",
-          "stale": true,
-          "lag_sessions": 2,
-          "flow_asof": "2026-12-10",
-          "daily_flow_usd": -1648500.0,
-          "daily_count": 1,
-          "coverage_start": "2026-12-10",
-          "coverage_end": "2026-12-10",
-          "horizons": {},
-          "provenance": {
-            "first_seen_at": "2026-12-11T06:36:24.751857+00:00",
-            "source_url": "https://www.uscfinvestments.com/cper",
-            "creation_source_url": "https://www.uscfinvestments.com/holdings/cper",
-            "source_sha256": "28df4c08adb19c720eba87519c48f789068084266cc94a0b9a24cdfc32b44679",
-            "creation_source_sha256": "23843285f5d06c8edcb7eca3fbb81f5d0f7ad0c6538cf8f81cf1c1e7f2b22abf",
-            "source": "USCF",
-            "units": "USD",
-            "estimate_basis": "published net created shares times same-date rounded NAV",
-            "publication_intraday_verified": false
-          },
-          "start_aum_usd": null,
-          "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
-          "action": "BEKLE · alternatif veri eski"
-        },
+        "stale_reference": null,
         "primary_usable": false,
-        "production_eligible": false,
-        "issuer_share_context": {
-          "role": "SHARES_NAV_ESTIMATE_ONLY",
-          "asof": "2026-12-11",
-          "previous_date": "2026-12-10",
-          "fresh": true,
-          "share_change": -50000.0,
-          "estimated_usd": -1622000.0,
-          "source_sha256s": [
-            "28df4c08adb19c720eba87519c48f789068084266cc94a0b9a24cdfc32b44679",
-            "29a77e37fd8a5af970c9f4a2cd6e043e3ffe2f7a0ac7c1bd6beba281e72d97cd"
-          ]
-        }
+        "production_eligible": false
       },
       "USO": {
         "status": "ALTERNATIVE_OBSERVED",
         "selected": {
           "daily_observation": {
-            "strength": "Olağan çıkış",
-            "magnitude_percentile": 56.7,
-            "reference_count": 15,
-            "robust_z_signed": -0.449091,
-            "robust_z_reference_count": 15,
-            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-            "flow_aum_pct": -2.434355387469777,
-            "aum_asof": "2026-12-10"
+            "strength": "Geçmiş yetersiz",
+            "magnitude_percentile": null,
+            "reference_count": 2,
+            "robust_z_signed": null,
+            "robust_z_reference_count": 2,
+            "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
           },
           "status": "OBSERVED",
           "symbol": "USO",
-          "provider": "ETFIQ_HISTORY",
+          "provider": "USCF_CREATION",
           "stale": false,
-          "lag_sessions": 1,
-          "flow_asof": "2026-12-11",
-          "daily_flow_usd": -41130000,
-          "daily_count": 16,
-          "coverage_start": "2026-11-19",
-          "coverage_end": "2026-12-11",
-          "horizons": {
-            "1H": {
-              "net_usd_m": -41.342,
-              "strength": "Geçmiş yetersiz",
-              "magnitude_percentile": null,
-              "reference_count": 2,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 2,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": -42.942,
-              "directional_sessions": 5,
-              "positive_sessions_pct": 20.0,
-              "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-12-04",
-              "pressure_end": "2026-12-11",
-              "action": "BEKLE · alternatif kaynak araştırma aşamasında",
-              "adaptive_version": "adaptive-flow-v2.0",
-              "adaptive_features": {
-                "raw": -41.342,
-                "normalized": -2.4240176746502344,
-                "raw_rank": null,
-                "normalized_rank": null,
-                "normalized_n": 0,
-                "z": null,
-                "robust_z": null,
-                "ewma_z": null,
-                "acceleration": null,
-                "acceleration_z": null,
-                "persistence": 0.4,
-                "flow_regime": null,
-                "source_end": "2026-12-11",
-                "raw_only_v1": {
-                  "raw": -41.342,
-                  "robust": null,
-                  "ewma": null,
-                  "rank": null,
-                  "persistence": 0.4,
-                  "reference_count": 2
-                }
-              },
-              "adaptive_methods": {
-                "M00_flow_position": null,
-                "M01_raw_percentile": null,
-                "M02_aum_percentile": null,
-                "M03_zscore": null,
-                "M04_robust_zscore": null,
-                "M05_ewma_zscore": null,
-                "M06_acceleration": null,
-                "M07_persistence": null,
-                "M08_cot_anomaly": null,
-                "M09_cross_asset": null,
-                "M10_regime": null,
-                "M11_cost_proxy": null,
-                "M12_ensemble": null
-              },
-              "adaptive_source_digest": "ad5115da1aa29abca922612af5ed09971a0040db9abe2a58e347132d98169265",
-              "adaptive_scope": "SOURCE_SEPARATE_RESEARCH_ONLY",
-              "flow_aum_pct": -2.4240176746502344,
-              "aum_asof": "2026-12-04"
-            },
-            "1A": {
-              "net_usd_m": null,
-              "strength": "Veri eksik",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
-            },
-            "3A": {
-              "net_usd_m": null,
-              "strength": "Veri eksik",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
-            },
-            "1Y": {
-              "net_usd_m": null,
-              "strength": "Veri eksik",
-              "magnitude_percentile": null,
-              "reference_count": 0,
-              "robust_z_signed": null,
-              "robust_z_reference_count": 0,
-              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "action": "BEKLE · alternatif kaynak araştırma aşamasında"
-            }
-          },
+          "lag_sessions": 0,
+          "flow_asof": "2026-12-14",
+          "daily_flow_usd": -90811000.0,
+          "daily_count": 3,
+          "coverage_start": "2026-12-10",
+          "coverage_end": "2026-12-14",
+          "horizons": {},
           "provenance": {
-            "source": "ETFIQ",
-            "source_url": "https://etfiq.com/data/flows/funds/uso.json",
-            "source_date": "2026-12-11",
-            "coverage_start": "2026-11-19",
-            "coverage_end": "2026-12-11",
-            "daily_count": 16,
-            "skipped_count": 2,
+            "first_seen_at": "2026-12-15T10:49:31.608031+00:00",
+            "source_url": "https://www.uscfinvestments.com/uso",
+            "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
+            "source_sha256": "19efaf015e30969e8939650a7210be8b1f96b8a94ba17cc7cbd5625e03f9af30",
+            "creation_source_sha256": "357a9a409d3c88aa8bdab162567c68764386b7f3214c5af37ad5cb680dbc536f",
+            "source": "USCF",
             "units": "USD",
-            "aum_basis": "ETFIQ-derived; not independently verified",
-            "source_digest": "0267d629145064d5fc848b1c6af925a3f93c3b4a85794f26da5c8c42cb9ca249",
-            "historical_publication_time_verified": false,
-            "license": "ETFIQ computed, attribution required",
-            "role": "INDEPENDENT_SHADOW_NOT_PRODUCTION"
+            "estimate_basis": "published net created shares times same-date rounded NAV",
+            "publication_intraday_verified": false
           },
           "start_aum_usd": null,
           "role": "SOURCE_SEPARATE_RESEARCH_ONLY",
@@ -7082,28 +6974,28 @@
             "daily_observation": {
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
-              "reference_count": 1,
+              "reference_count": 2,
               "robust_z_signed": null,
-              "robust_z_reference_count": 1,
+              "robust_z_reference_count": 2,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
             },
             "status": "OBSERVED",
             "symbol": "USO",
             "provider": "USCF_CREATION",
             "stale": false,
-            "lag_sessions": 1,
-            "flow_asof": "2026-12-11",
-            "daily_flow_usd": 116235000.0,
-            "daily_count": 2,
+            "lag_sessions": 0,
+            "flow_asof": "2026-12-14",
+            "daily_flow_usd": -90811000.0,
+            "daily_count": 3,
             "coverage_start": "2026-12-10",
-            "coverage_end": "2026-12-11",
+            "coverage_end": "2026-12-14",
             "horizons": {},
             "provenance": {
-              "first_seen_at": "2026-12-12T06:33:30.770017+00:00",
+              "first_seen_at": "2026-12-15T10:49:31.608031+00:00",
               "source_url": "https://www.uscfinvestments.com/uso",
               "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
-              "source_sha256": "064f874dc6b29e9007f37d003e62618abea6af23afad379232e924983dcd94e1",
-              "creation_source_sha256": "10b2863f3e07c3708798ebe2d1bffec80d190edd88b7d6532b949df04f21d395",
+              "source_sha256": "19efaf015e30969e8939650a7210be8b1f96b8a94ba17cc7cbd5625e03f9af30",
+              "creation_source_sha256": "357a9a409d3c88aa8bdab162567c68764386b7f3214c5af37ad5cb680dbc536f",
               "source": "USCF",
               "units": "USD",
               "estimate_basis": "published net created shares times same-date rounded NAV",
@@ -7392,7 +7284,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=333011&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "3fcabbe28f0f56b3b905cadf4e4efbf735dcb4cd79535eb9a68ecebf9bd384b3",
+            "source_sha256": "e4ddb053952681c47fa46c18ae848155a3d35e5ad48a40808ff0fd3a804a9316",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -7986,7 +7878,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=333011&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "3fcabbe28f0f56b3b905cadf4e4efbf735dcb4cd79535eb9a68ecebf9bd384b3",
+              "source_sha256": "e4ddb053952681c47fa46c18ae848155a3d35e5ad48a40808ff0fd3a804a9316",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -8277,7 +8169,7 @@
             "source": "BlackRock / iShares official workbook",
             "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=337614&component=fundDownload&userType=individual",
             "units": "USD",
-            "source_sha256": "0197428de5d237639fa9fe9d1027ed3a5750cf16f1cb73be30ab60667f1661ca",
+            "source_sha256": "ad1681d092acde0cba3ab85f62c55fa48816791ded804b5af62ea67e1188629f",
             "precision": "ISSUER_DERIVED_ESTIMATE",
             "estimate_basis": "change in official shares outstanding times same-day NAV",
             "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -8871,7 +8763,7 @@
               "source": "BlackRock / iShares official workbook",
               "source_url": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=us-ishares&locale=en_US&portfolioId=337614&component=fundDownload&userType=individual",
               "units": "USD",
-              "source_sha256": "0197428de5d237639fa9fe9d1027ed3a5750cf16f1cb73be30ab60667f1661ca",
+              "source_sha256": "ad1681d092acde0cba3ab85f62c55fa48816791ded804b5af62ea67e1188629f",
               "precision": "ISSUER_DERIVED_ESTIMATE",
               "estimate_basis": "change in official shares outstanding times same-day NAV",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -8926,9 +8818,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -3.2878527735304086,
@@ -8948,9 +8844,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -7.548020574779213,
@@ -8970,9 +8870,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -8.111414063971356,
@@ -8992,19 +8896,23 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
-          "total_return_pct": 3.4021179045663485,
-          "excess_sgov_pp": -0.33496228141207673,
+          "total_return_pct": 3.4021272616033604,
+          "excess_sgov_pp": -0.3349365952548311,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.031898217401955,
+          "breadth_rsp_spy_pp": 7.031888860364943,
           "relative_rank": 5,
           "rank_count": 12
         }
@@ -9052,9 +8960,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -1.9187757493260515,
@@ -9079,9 +8991,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -7.073206815713496,
@@ -9106,9 +9022,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -10.818360470435795,
@@ -9130,19 +9050,23 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
-          "total_return_pct": 3.446507707213331,
-          "excess_sgov_pp": -0.2905724787650943,
+          "total_return_pct": 3.4465283830073856,
+          "excess_sgov_pp": -0.2905354738508059,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.031898217401955,
+          "breadth_rsp_spy_pp": 7.031888860364943,
           "relative_rank": 4,
           "rank_count": 12
         }
@@ -9185,9 +9109,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -3.7885126205204456,
@@ -9207,9 +9135,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -7.129789059578218,
@@ -9229,9 +9161,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -7.133227463308822,
@@ -9251,19 +9187,23 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
-          "total_return_pct": 1.4299376354008464,
-          "excess_sgov_pp": -2.307142550577579,
+          "total_return_pct": 1.4299311660140868,
+          "excess_sgov_pp": -2.3071326908441048,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.031898217401955,
+          "breadth_rsp_spy_pp": 7.031888860364943,
           "relative_rank": 7,
           "rank_count": 12
         }
@@ -9306,9 +9246,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -3.8756222071368196,
@@ -9328,9 +9272,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -5.9883240633746055,
@@ -9350,9 +9298,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -9.137759402333279,
@@ -9372,19 +9324,23 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
           "total_return_pct": 3.829409321968691,
-          "excess_sgov_pp": 0.0923291359902656,
+          "excess_sgov_pp": 0.09234546511049935,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "ALIM ADAYI",
             "price_flow": "BEKLE"
           },
-          "breadth_rsp_spy_pp": 7.031898217401955,
+          "breadth_rsp_spy_pp": 7.031888860364943,
           "relative_rank": 2,
           "rank_count": 12
         }
@@ -9425,9 +9381,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": 0.08957533273332707,
@@ -9446,9 +9406,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": 0.32175329476880066,
@@ -9467,9 +9431,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": 0.9834404656549722,
@@ -9488,12 +9456,16 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
-          "total_return_pct": 3.7370801859784253,
+          "total_return_pct": 3.7370638568581915,
           "excess_sgov_pp": 0.0,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
@@ -9542,9 +9514,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": 0.24615009014423705,
@@ -9563,9 +9539,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": 0.656067235954727,
@@ -9584,9 +9564,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": 1.058893389624127,
@@ -9605,13 +9589,17 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
-          "total_return_pct": 1.8704274519821373,
-          "excess_sgov_pp": -1.866652733996288,
+          "total_return_pct": 1.8704177313341397,
+          "excess_sgov_pp": -1.8666461255240518,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9659,9 +9647,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -3.1814825844171613,
@@ -9680,9 +9672,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -5.651997795900298,
@@ -9701,9 +9697,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -14.631914143713676,
@@ -9722,13 +9722,17 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
           "total_return_pct": -15.193206736525354,
-          "excess_sgov_pp": -18.93028692250378,
+          "excess_sgov_pp": -18.930270593383547,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9781,9 +9785,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -7.679137775784239,
@@ -9808,9 +9816,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -14.457287363912863,
@@ -9835,9 +9847,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -33.58550334507473,
@@ -9859,13 +9875,17 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
           "total_return_pct": -32.70944558507598,
-          "excess_sgov_pp": -36.44652577105441,
+          "excess_sgov_pp": -36.446509441934175,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -9919,9 +9939,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -4.895741407564492,
@@ -9945,9 +9969,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -13.851627799150389,
@@ -9971,9 +9999,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -17.746992436111043,
@@ -9994,13 +10026,17 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
           "total_return_pct": -4.142559981259996,
-          "excess_sgov_pp": -7.8796401672384215,
+          "excess_sgov_pp": -7.879623838118188,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -10053,9 +10089,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -4.355203250402506,
@@ -10079,9 +10119,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -10.997385839722341,
@@ -10105,9 +10149,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -17.292222459230512,
@@ -10128,13 +10176,17 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
           "total_return_pct": 88.30113634851688,
-          "excess_sgov_pp": 84.56405616253845,
+          "excess_sgov_pp": 84.56407249165869,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "ALIM ADAYI",
@@ -10187,9 +10239,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -2.4480707337717567,
@@ -10213,9 +10269,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -32.460194749412885,
@@ -10239,9 +10299,13 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -41.21591808138299,
@@ -10262,13 +10326,17 @@
           "confirmation": "TEYİTSİZ · kaynak okunamadı",
           "action": "BEKLE · kaynak kullanılamıyor",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
           "total_return_pct": -48.632814755546825,
-          "excess_sgov_pp": -52.36989494152525,
+          "excess_sgov_pp": -52.36987861240502,
           "price_confirmation": "TEYİTSİZ · fiyat yönü desteklemiyor",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -10316,9 +10384,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 0.4583
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": -15.0
+              "asof": "2026-12-11",
+              "change": -11.0
             }
           },
           "total_return_pct": -1.791135935596233,
@@ -10337,9 +10409,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 2.4943
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 2.0
+              "asof": "2026-12-11",
+              "change": 1.0
             }
           },
           "total_return_pct": -26.510681195561816,
@@ -10358,9 +10434,13 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 5.8772
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 25.0
+              "asof": "2026-12-11",
+              "change": 19.0
             }
           },
           "total_return_pct": -43.74891424399775,
@@ -10379,13 +10459,17 @@
           "action": "BEKLE · kaynak kullanılamıyor",
           "strength": "Güç ölçülemedi",
           "macro_context": {
+            "dollar": {
+              "asof": "2026-12-11",
+              "change": 4.3176
+            },
             "real_yield": {
-              "asof": "2026-12-10",
-              "change": 92.0
+              "asof": "2026-12-11",
+              "change": 90.0
             }
           },
           "total_return_pct": -53.65993467200924,
-          "excess_sgov_pp": -57.39701485798767,
+          "excess_sgov_pp": -57.396998528867435,
           "price_confirmation": "YÖN UYUMLU",
           "models": {
             "price_only": "AZALTMA ADAYI",
@@ -10412,7 +10496,7 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-15T10:47:53.814487+00:00",
-    "retry_at": "2026-12-15T12:47:53.814487+00:00"
+    "observed_at": "2026-12-15T16:55:20.620005+00:00",
+    "retry_at": "2026-12-15T18:55:20.620005+00:00"
   }
 }

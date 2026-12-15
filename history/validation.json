@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 11,
-  "alternative_unavailable": 1,
-  "checked_at": "2026-12-15T10:48:13.267598+00:00",
+  "alternative_count": 12,
+  "alternative_unavailable": 0,
+  "checked_at": "2026-12-15T16:55:38.726231+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -206,7 +206,7 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-14T13:44:19.903429+00:00",
+    "evaluated_at": "2026-12-15T10:48:20.036208+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
@@ -229,7 +229,7 @@
       "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
     },
     "errors": {
-      "SHFE_copper_warrant": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261211/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>",
+      "SHFE_copper_warrant": "ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation",
       "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
       "WTI_USL_PAIR": "ValueError: USL dated pair unavailable"
     },
@@ -242,8 +242,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-15T10:47:53.814487+00:00",
-    "retry_at": "2026-12-15T12:47:53.814487+00:00"
+    "observed_at": "2026-12-15T16:55:20.620005+00:00",
+    "retry_at": "2026-12-15T18:55:20.620005+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -343,7 +343,7 @@
         "independent_upstream_proven": false
       },
       "USO": {
-        "status": "DIRECTION_CONFLICT",
+        "status": "DATE_MISMATCH",
         "independent_upstream_proven": false,
         "providers": [
           "ETFIQ_HISTORY",
@@ -351,16 +351,8 @@
         ],
         "source_dates": [
           "2026-12-11",
-          "2026-12-11"
-        ],
-        "daily": {
-          "values_usd": [
-            -41130000,
-            116235000.0
-          ],
-          "sign_agreement": false,
-          "symmetric_relative_difference": 2.0
-        }
+          "2026-12-14"
+        ]
       },
       "IBIT": {
         "status": "DATE_MISMATCH",
@@ -390,8 +382,8 @@
     "research_only": true,
     "production_eligible": false,
     "independent_upstream_proven": false,
-    "matched_assets": 1,
-    "direction_conflicts": 1
+    "matched_assets": 0,
+    "direction_conflicts": 0
   },
   "flow_quality": {
     "primary_blocked_count": 12,
@@ -480,29 +472,18 @@
         "causes": [
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
-        "last_stale_provider": "USCF_CREATION",
-        "last_stale_date": "2026-12-10",
-        "issuer_share_context": {
-          "role": "SHARES_NAV_ESTIMATE_ONLY",
-          "asof": "2026-12-11",
-          "previous_date": "2026-12-10",
-          "fresh": true,
-          "share_change": -50000.0,
-          "estimated_usd": -1622000.0,
-          "source_sha256s": [
-            "28df4c08adb19c720eba87519c48f789068084266cc94a0b9a24cdfc32b44679",
-            "29a77e37fd8a5af970c9f4a2cd6e043e3ffe2f7a0ac7c1bd6beba281e72d97cd"
-          ]
-        }
+        "research_only_provider": "USCF_CREATION",
+        "research_only_date": "2026-12-14",
+        "last_stale_provider": null,
+        "last_stale_date": null,
+        "issuer_share_context": null
       },
       "USO": {
         "causes": [
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
-        "research_only_provider": "ETFIQ_HISTORY",
-        "research_only_date": "2026-12-11",
+        "research_only_provider": "USCF_CREATION",
+        "research_only_date": "2026-12-14",
         "last_stale_provider": null,
         "last_stale_date": null,
         "issuer_share_context": null
