@@ -3,15 +3,15 @@
     "schema": "ops-critical.v1",
     "repository": "evsayar33-oss/global_capital_radar",
     "incident_id": "062c12972362d05bd3b1c2f2",
-    "state": "OPEN",
+    "state": "RESOLVED",
     "reason": "GUARDIAN_FAILED",
     "component": "repository_guardian",
-    "observed_at_utc": "2026-12-15T02:22:08.464604+00:00",
+    "observed_at_utc": "2026-12-15T08:24:33.556548+00:00",
     "evidence_url": "https://github.com/evsayar33-oss/global_capital_radar/actions/runs/49446086049",
     "repair_attempts": 2
   },
   "delivery": "SENT",
   "message_id": 69,
-  "recorded_at_utc": "2026-12-15T02:22:08.464604+00:00",
+  "recorded_at_utc": "2026-12-15T08:24:33.556548+00:00",
   "chatgpt_fallback": false
 }
