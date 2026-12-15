@@ -67,6 +67,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-13T12:19:35.360683+00:00"
+    },
+    "2026-12-10": {
+      "value": 741806710000,
+      "source_date": "2026-12-11",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-15T10:48:20.036208+00:00"
     }
   },
   "QQQ": {
@@ -949,6 +956,13 @@
       "source": "ETFIQ",
       "source_url": "https://etfiq.com/data/flows/daily/latest.json",
       "first_seen": "2026-12-13T12:19:35.360683+00:00"
+    },
+    "2026-12-10": {
+      "value": 44060720000,
+      "source_date": "2026-12-11",
+      "source": "ETFIQ",
+      "source_url": "https://etfiq.com/data/flows/daily/latest.json",
+      "first_seen": "2026-12-15T10:48:20.036208+00:00"
     }
   }
 }
