@@ -1,6 +1,6 @@
 # ETFIQ independent research / native evidence
 
-2026-12-15T10:48:20.036208+00:00
+2026-12-16T06:32:55.428868+00:00
 
 Separate ETFIQ source history; no production override, no mixing with ETFdb. Current vintage replay is exploratory.
 
@@ -30,7 +30,7 @@ Separate ETFIQ source history; no production override, no mixing with ETFdb. Cur
 |issuer_QQQ|OBSERVED|
 |COMEX_copper|UNAVAILABLE|
 |ALFRED|OBSERVED_DATE_VINTAGE|
-|WTI_CLOSE_PAIR|OBSERVED_DELAYED_CLOSE_PAIR|
+|WTI_CLOSE_PAIR|UNAVAILABLE|
 |TBILL_AUCTION|OBSERVED_AUCTION_CONTEXT|
 |TREASURY_REAL_YIELD|OBSERVED_CURRENT_PUBLICATION|
 |WTI_USL_PAIR|UNAVAILABLE|

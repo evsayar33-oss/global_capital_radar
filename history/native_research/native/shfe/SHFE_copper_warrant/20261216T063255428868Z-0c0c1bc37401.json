@@ -1,0 +1,7 @@
+{
+  "status": "UNAVAILABLE",
+  "source": "SHFE",
+  "error": "HTTPError: HTTP Error 404: Not Found; ValueError: SHFE report title/date mismatch; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261215&query_params=dailystock\nCall log:\n  - navigating to \"https://www.shfe.com.cn/; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "first_seen_at": "2026-12-16T06:32:55.428868+00:00",
+  "source_digest": "1e85b682cf1551c4728627e5f7c2f62bdd41a477a3d22dcca05704d6cd6220af"
+}
