@@ -16,7 +16,7 @@ Alım için fonun SGOV’u geçmesi, azaltma için SGOV’un fonu geçmesi başa
 |Vade|Karar|Doğru / tamamlanan|Ortalama yönlü fark (puan)|
 |---|---|---:|---:|
 |1H|ALIM ADAYI|0 / 0|—|
-|1H|AZALTMA ADAYI|1 / 1|5.10|
+|1H|AZALTMA ADAYI|0 / 0|—|
 |1A|ALIM ADAYI|0 / 0|—|
 |1A|AZALTMA ADAYI|0 / 0|—|
 |3A|ALIM ADAYI|0 / 0|—|
@@ -32,8 +32,8 @@ Alım için fonun SGOV’u geçmesi, azaltma için SGOV’un fonu geçmesi başa
 
 |Vade|Karar|Doğru / tamamlanan|Ortalama yönlü fark (puan)|
 |---|---|---:|---:|
-|1H|ALIM ADAYI|0 / 1|-0.49|
-|1H|AZALTMA ADAYI|0 / 10|-5.78|
+|1H|ALIM ADAYI|0 / 0|—|
+|1H|AZALTMA ADAYI|0 / 0|—|
 |1A|ALIM ADAYI|0 / 0|—|
 |1A|AZALTMA ADAYI|0 / 0|—|
 |3A|ALIM ADAYI|0 / 0|—|
@@ -61,3 +61,4 @@ Alım için fonun SGOV’u geçmesi, azaltma için SGOV’un fonu geçmesi başa
 ## Öncü yöntem seçimi
 
 {}
+Fiyat kaynağı erişim sorunu: CPER, DIA, ETHA, GLD, IBIT, IWM, QQQ, SGOV, SHY, SLV, SPY, USO

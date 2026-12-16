@@ -20790,10 +20790,18 @@
   },
   "peer_learning": {
     "schema": "GCR.peer-flow-admissions.v1",
-    "last_source_status": "SOURCE_UNAVAILABLE",
-    "last_observed_at": "2026-12-16T06:33:18.322784+00:00",
-    "last_source_proof": null,
-    "last_source_reason": "HTTPError: HTTP Error 403: rate limit exceeded",
+    "last_source_status": "WAITING_LOCAL_OUTCOMES",
+    "last_observed_at": "2026-12-16T10:16:19.133959+00:00",
+    "last_source_proof": {
+      "commit": "4972d4b0a4b192d1588f8e6850655e7559aa6e4a",
+      "blob_sha": "2cc1ede546b3069f63cc857cdb6cebee637c166c",
+      "report_sha256": "e5fe99504cef94f3c1ab27d0750a3af6a23ead061118941c9287107739d48beb",
+      "report_observed_at": 1797412430,
+      "commit_published_at": "2026-12-16T09:13:55+00:00",
+      "catalogue_sha": "7efa87b0537d5e8e825400679b320795ea6c56adb0b256702348318fabfbfb39",
+      "source_path": "state/coverage_publisher_agreement_v1/report.json"
+    },
+    "last_source_reason": null,
     "admissions": {},
     "research_only": true,
     "trade_authorized": false
