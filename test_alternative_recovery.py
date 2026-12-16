@@ -28,4 +28,29 @@ class AlternativeRecoveryTests(unittest.TestCase):
             self.assertTrue(all(out[k]==v for k,v in primary.items()))
             self.assertEqual(out["alternative_price_errors"],{"SGOV":"NO_PRICE_BARS","SPY":"NO_PRICE_BARS"})
 
+    def test_explicit_provider_denial_stops_remaining_requests(self):
+        from urllib.error import HTTPError
+        from datetime import date
+        day=date(2026,12,16)
+        for code in (403,429):
+            called=[]
+            def loader(sym,*args):
+                called.append(sym)
+                if sym=="B":raise HTTPError("https://example.invalid",code,"blocked",{},None)
+                return {day:(100,101)}
+            series,errors=ev.load_prices(["A","B","C","D"],day,day,loader)
+            self.assertEqual(called,["A","B"])
+            self.assertEqual(series,{"A":{day:(100,101)}})
+            self.assertIn(str(code),errors["B"])
+            self.assertEqual(errors["C"],f"NOT_REQUESTED_PROVIDER_HTTP_{code}")
+            self.assertEqual(errors["D"],errors["C"])
+        called=[]
+        def missing(sym,*args):
+            called.append(sym)
+            return {}
+        _,errors=ev.load_prices(["A","B"],day,day,missing)
+        self.assertEqual(called,["A","B"])
+        self.assertEqual(errors,{"A":"NO_PRICE_BARS","B":"NO_PRICE_BARS"})
+
+
 if __name__=="__main__":unittest.main()
