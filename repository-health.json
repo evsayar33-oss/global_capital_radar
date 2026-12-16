@@ -1,11 +1,11 @@
 {
   "repository": "evsayar33-oss/global_capital_radar",
-  "observed_at": "2026-12-16T10:32:01.123178+00:00",
+  "observed_at": "2026-12-16T17:27:14.748571+00:00",
   "metrics": {
-    "repository_bytes": 3223552,
+    "repository_bytes": 3625984,
     "cache_bytes": 0,
-    "artifact_bytes": 654937,
-    "artifact_count": 52,
+    "artifact_bytes": 666422,
+    "artifact_count": 53,
     "release_count": 21,
     "release_asset_bytes": 1205387,
     "recovery_store_largest_tree_bytes": 0,
@@ -842,6 +842,16 @@
         },
         "sha256": "700781ea4b044689315d67a34d9da90671e3cbee3956b9494a1d9dbcea93d82f"
       },
+      "ebbe2a58f4387a1b2f2103849fcf9bc938283f53": {
+        "rows": [],
+        "recovery": {
+          "bytes": 0,
+          "files": 0,
+          "max_file_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "sha256": "cf716b8feea3411ac00da891ec536bfbacca983397494c310f512638a5cb8f29"
+      },
       "ac6a738747679652046100b093c19a34487367a7": {
         "rows": [],
         "recovery": {
@@ -1072,7 +1082,7 @@
         },
         "sha256": "9a7fb6265e900c967563b92e9ae4bb6de81d6d1ed03bc4a909d05ed7228e4207"
       },
-      "fa04e6306a47134648fc272deb4b78c0a6c13c4d": {
+      "44d5c8ef010509ecabadf6f5bafb429a2cfa88f2": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -1080,7 +1090,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "6789cb245a8b4709dc35c55ecb75e9ec43a296131612ec0460645cac6ac0bcbc"
+        "sha256": "14710a41a775d1face9c1f3c0d3abe1e9166f967ad1aa001149575d43e7363a4"
       },
       "2f6c1b6be1e878235e5c8046dd5b49f32a883a98": {
         "rows": [],
@@ -1112,7 +1122,7 @@
         },
         "sha256": "8faff6a284a3198794a5716b4946d288deed25b50b16136d8bc094e16e982a41"
       },
-      "dd89f3a0b11450f095d074e0b28e014fde54df8f": {
+      "f69d3049a7d8a0713ac666d7616e5366dd243944": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -1120,7 +1130,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "833b71493ca6f7c246e429f91f8eb401421f67c481b3c3a858f18d8af8872193"
+        "sha256": "d0d105eb88a35a5727ca903b31ac3cdf474570df8ddd0248e230189cb45209f3"
       },
       "dab3b0801d43b793ade9a064e489b0af728e8d46": {
         "rows": [],
@@ -1226,9 +1236,9 @@
   },
   "branch_tree_scan": {
     "fetched": 3,
-    "reused": 106,
+    "reused": 107,
     "incomplete": 0,
-    "cached_heads": 109
+    "cached_heads": 110
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
@@ -1244,9 +1254,9 @@
     "status": "SOURCE_REPORTED_DEGRADED",
     "source_ref": "main",
     "source_path": "history/rotation/latest.json",
-    "receipt_pin": "856f4781d4b540d3d3855b1855adb4e18ff8f7bf",
-    "observed_at": "2026-12-16T10:15:46.927892+00:00",
-    "age_hours": 0.27,
+    "receipt_pin": "957c68bd6d0b597bf3d6b0fe4837e97ba42f7b54",
+    "observed_at": "2026-12-16T11:46:24.880499+00:00",
+    "age_hours": 5.68,
     "freshness_budget_hours": 36,
     "source_counts": {
       "continuity.unavailable_count": 0,
@@ -1261,7 +1271,7 @@
     "source_degraded": true,
     "research_effectiveness_verified": false,
     "trade_authorized": false,
-    "receipt_identity": "0523a0ccc8d6f0731fd9ce5941d8b68a0b8692574ad0764375195148028f94f3",
+    "receipt_identity": "87466663217f5e98f9422526093940fc830c52d6b963f136c28f84bfac043d88",
     "new_independent_evidence_proven": false,
     "cross_repo_trial_count_verified": false,
     "receipt_scope": [
@@ -1272,20 +1282,20 @@
     "publication_progress": "NEW_RECEIPT",
     "counter_deltas": {
       "continuity.unavailable_count": 0,
-      "continuity.stale_reference_count": 11,
+      "continuity.stale_reference_count": 0,
       "continuity.alternative_count": 0
     },
     "unverified_streak": 0,
     "last_verified": {
-      "receipt_pin": "856f4781d4b540d3d3855b1855adb4e18ff8f7bf",
-      "observed_at": "2026-12-16T10:15:46.927892+00:00",
+      "receipt_pin": "957c68bd6d0b597bf3d6b0fe4837e97ba42f7b54",
+      "observed_at": "2026-12-16T11:46:24.880499+00:00",
       "status": "SOURCE_REPORTED_DEGRADED",
       "source_counts": {
         "continuity.unavailable_count": 0,
         "continuity.stale_reference_count": 11,
         "continuity.alternative_count": 12
       },
-      "receipt_identity": "0523a0ccc8d6f0731fd9ce5941d8b68a0b8692574ad0764375195148028f94f3",
+      "receipt_identity": "87466663217f5e98f9422526093940fc830c52d6b963f136c28f84bfac043d88",
       "source_scope": [
         "evsayar33-oss/global_capital_radar",
         "main",
@@ -1349,11 +1359,11 @@
         }
       },
       {
-        "observed_at": "2026-12-16T10:32:01.123178+00:00",
+        "observed_at": "2026-12-16T17:27:14.748571+00:00",
         "metrics": {
-          "repository_bytes": 3223552,
+          "repository_bytes": 3625984,
           "cache_bytes": 0,
-          "artifact_bytes": 654937,
+          "artifact_bytes": 666422,
           "release_asset_bytes": 1205387,
           "recovery_store_largest_tree_bytes": 0,
           "recovery_store_max_file_bytes": 0
@@ -1364,39 +1374,39 @@
       "artifact_bytes": {
         "samples": 6,
         "intervals": 5,
-        "current_bytes": 654937,
+        "current_bytes": 666422,
         "warning_budget_bytes": 419430400,
         "basis": "MEASURED_DAILY_SCENARIOS",
         "median_growth_bytes_per_day": 46676,
         "stress_growth_bytes_per_day": 286805,
         "projected_bytes": {
           "7": {
-            "baseline": 981668,
-            "stress": 2662574
+            "baseline": 993153,
+            "stress": 2674059
           },
           "30": {
-            "baseline": 2055211,
-            "stress": 9259097
+            "baseline": 2066696,
+            "stress": 9270582
           },
           "90": {
-            "baseline": 4855759,
-            "stress": 26467416
+            "baseline": 4867244,
+            "stress": 26478901
           },
           "365": {
-            "baseline": 17691604,
-            "stress": 105338879
+            "baseline": 17703089,
+            "stress": 105350364
           },
           "1095": {
-            "baseline": 51764938,
-            "stress": 314706764
+            "baseline": 51776423,
+            "stress": 314718249
           },
           "1825": {
-            "baseline": 85838271,
-            "stress": 524074648
+            "baseline": 85849756,
+            "stress": 524086133
           }
         },
-        "days_to_warning_budget": 8972.0,
-        "stress_days_to_warning_budget": 1460.14
+        "days_to_warning_budget": 8971.76,
+        "stress_days_to_warning_budget": 1460.1
       },
       "cache_bytes": {
         "samples": 6,
@@ -1459,39 +1469,39 @@
       "repository_bytes": {
         "samples": 6,
         "intervals": 5,
-        "current_bytes": 3223552,
+        "current_bytes": 3625984,
         "warning_budget_bytes": 734003200,
         "basis": "MEASURED_DAILY_SCENARIOS",
         "median_growth_bytes_per_day": 868714,
         "stress_growth_bytes_per_day": 2476287,
         "projected_bytes": {
           "7": {
-            "baseline": 9304548,
-            "stress": 20557563
+            "baseline": 9706980,
+            "stress": 20959995
           },
           "30": {
-            "baseline": 29284962,
-            "stress": 77512169
+            "baseline": 29687394,
+            "stress": 77914601
           },
           "90": {
-            "baseline": 81407783,
-            "stress": 226089404
+            "baseline": 81810215,
+            "stress": 226491836
           },
           "365": {
-            "baseline": 320304045,
-            "stress": 907068398
+            "baseline": 320706477,
+            "stress": 907470830
           },
           "1095": {
-            "baseline": 954465032,
-            "stress": 2714758089
+            "baseline": 954867464,
+            "stress": 2715160521
           },
           "1825": {
-            "baseline": 1588626019,
-            "stress": 4522447780
+            "baseline": 1589028451,
+            "stress": 4522850212
           }
         },
-        "days_to_warning_budget": 841.22,
-        "stress_days_to_warning_budget": 295.11
+        "days_to_warning_budget": 840.76,
+        "stress_days_to_warning_budget": 294.95
       }
     }
   },
