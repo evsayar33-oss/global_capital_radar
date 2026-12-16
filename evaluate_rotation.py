@@ -30,6 +30,29 @@ def prices(symbol, start, today):
     return bars
 
 
+def load_prices(symbols,start,today,price_loader=prices):
+    """Stop same-provider requests on explicit access denial/rate limit.
+
+    Unrequested symbols are not missing price observations. They remain
+    pending and are reported separately from the actual HTTP failure.
+    """
+    from urllib.error import HTTPError
+    series,errors={},{}
+    blocked=None
+    for sym in sorted(set(symbols)):
+        if blocked is not None:
+            errors[sym]=f"NOT_REQUESTED_PROVIDER_HTTP_{blocked}"
+            continue
+        try:
+            series[sym]=price_loader(sym,start,today)
+            if not series[sym]:errors[sym]="NO_PRICE_BARS"
+        except Exception as exc:
+            errors[sym]=str(exc)
+            if isinstance(exc,HTTPError) and exc.code in (403,429):
+                blocked=exc.code
+    return series,errors
+
+
 def measure(bars, cash, signal_day):
     dates = sorted(d for d in cash if d > signal_day)[:5]
     if len(dates) < 5 or any(not bars.get(d) or not cash[d] for d in dates):
@@ -66,13 +89,7 @@ def alternative_only(*,root=ROOT,now=None,price_loader=prices):
     series,errors={},{}
     if inputs:
         start=min(d for d,_ in inputs)
-        for sym in sorted({"SGOV"}|{s for _,s in inputs}):
-            try:
-                series[sym]=price_loader(sym,start,today)
-                if not series[sym]:
-                    errors[sym]="NO_PRICE_BARS"
-            except Exception as exc:
-                errors[sym]=str(exc)
+        series,errors=load_prices({"SGOV"}|{s for _,s in inputs},start,today,price_loader)
     from peer_flow_learning import fetch
     feedback=fetch(now) if Path(root).resolve()==ROOT else None
     results=update_alternative([(day,report)],series,today,root=root,peer_feedback=feedback)
@@ -131,13 +148,7 @@ def main():
     starts=[d for d,_ in alt_inputs]+[d for d,_,_ in pending]+[d for d,_ in reports]+[d for d,_ in adaptive_reports]+[date.fromisoformat(x["assumed_signal_day"]) for x in replay]
     if starts:
         start=min(starts)
-        for sym in sorted({"SGOV"} | {s for _,s in alt_inputs} | {r["symbol"] for _,_,r in pending} | {a["symbol"] for _,report in reports+adaptive_reports for a in report["assets"]} | {x["symbol"] for x in replay}):
-            try:
-                series[sym] = prices(sym,start,today)
-                if not series[sym]:
-                    errors[sym] = "NO_PRICE_BARS"
-            except Exception as exc:
-                errors[sym] = str(exc)
+        series,errors=load_prices({"SGOV"} | {s for _,s in alt_inputs} | {r["symbol"] for _,_,r in pending} | {a["symbol"] for _,report in reports+adaptive_reports for a in report["assets"]} | {x["symbol"] for x in replay},start,today,prices)
         for day,key,r in pending:
             sym = r["symbol"]
             if any(v["symbol"]==sym and v["decision_day"] <= str(day) <= v["exit"] for v in results.values()):

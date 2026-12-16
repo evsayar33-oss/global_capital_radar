@@ -2,7 +2,7 @@ name: Küresel sermaye radarı
 on:
   workflow_dispatch:
   push:
-    branches: ['main','fix/usd-fiscal-*']
+    branches: ['main','fix/usd-fiscal-*','fix/rotation-provider-cooldown-*']
     paths:
       - 'usd_regime_sources.py'
       - 'usd_regime_research.py'
@@ -66,7 +66,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   unit-tests:
-    if: github.event_name == 'pull_request' || startsWith(github.ref, 'refs/heads/fix/usd-fiscal-')
+    if: github.event_name == 'pull_request' || startsWith(github.ref, 'refs/heads/fix/usd-fiscal-') || startsWith(github.ref, 'refs/heads/fix/rotation-provider-cooldown-')
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -83,24 +83,24 @@ jobs:
         if: startsWith(github.ref, 'refs/heads/fix/usd-fiscal-peer-learning-') || startsWith(github.head_ref, 'fix/usd-fiscal-peer-learning-')
         run: python3 peer_flow_learning.py --require-source
       - name: Live read-only USD fiscal core-source check
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/fix/usd-fiscal-')
         timeout-minutes: 5
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 usd_fiscal_research.py --require-core --out "$RUNNER_TEMP/usd-fiscal-smoke"
       - name: Public adapter diagnostics (branch only)
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/fix/usd-fiscal-')
         timeout-minutes: 2
         run: python3 usd_regime_sources.py
       - name: Live official USD regime read-only check
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/fix/usd-fiscal-')
         timeout-minutes: 5
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python3 usd_regime_research.py --require-core --v1 "$RUNNER_TEMP/usd-fiscal-smoke/latest.json" --out "$RUNNER_TEMP/usd-regime-smoke"
       - name: Archive compact regime source diagnostics
-        if: always() && github.event_name == 'push'
+        if: always() && github.event_name == 'push' && startsWith(github.ref, 'refs/heads/fix/usd-fiscal-')
         uses: actions/upload-artifact@v4
         with:
           name: usd-regime-smoke
