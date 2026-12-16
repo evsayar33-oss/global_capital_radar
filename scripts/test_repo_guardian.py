@@ -736,6 +736,21 @@ class NativeEvidenceHealthTests(unittest.TestCase):
         self.assertEqual(row["status"],"SOURCE_REPORTED_FAILURE")
         self.assertNotIn("untrusted",json.dumps(row))
 
+    def test_gcr_fresh_degraded_primary_is_not_healthy(self):
+        now=datetime(2026,12,16,2,tzinfo=timezone.utc)
+        for poll,continuity in (("ACCESS_DENIED","READY"),("READY","DEGRADED_RESEARCH_AVAILABLE")):
+            data={"seen_at":now.isoformat(),"primary_source_poll":{"status":poll},"continuity":{"status":continuity}}
+            with patch.object(guardian,"native_read_blob",return_value=(json.dumps(data).encode(),"a"*40)):
+                row=guardian.native_contract_receipt("owner/global_capital_radar","main",now)
+                self.assertEqual(row["status"],"SOURCE_REPORTED_DEGRADED")
+                self.assertTrue(row["source_degraded"])
+                self.assertFalse(row["source_failure"])
+                self.assertFalse(row["trade_authorized"])
+                self.assertEqual(guardian.native_contract_receipt("owner/global_capital_radar","main",now+timedelta(hours=37))["status"],"STALE_RECEIPT")
+        data={"seen_at":now.isoformat(),"primary_source_poll":{"status":"READY"},"continuity":{"status":"READY"}}
+        with patch.object(guardian,"native_read_blob",return_value=(json.dumps(data).encode(),"b"*40)):
+            self.assertEqual(guardian.native_contract_receipt("owner/global_capital_radar","main",now)["status"],"FRESH_RECEIPT")
+
     def test_missing_native_receipt_retains_prior_verification(self):
         now=datetime(2026,12,13,12,tzinfo=timezone.utc)
         prior={"receipt_pin":"a"*40,"observed_at":now.isoformat()}
