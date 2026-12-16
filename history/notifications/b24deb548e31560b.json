@@ -539,15 +539,15 @@
     "telegram_message_id": 6
   },
   "QQQ/1A/PWD_DAILY_ROUNDED": {
-    "asof": "2026-12-11",
-    "start": "2026-11-11",
+    "asof": "2026-12-14",
+    "start": "2026-11-14",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-    "net_usd_m": 7718.0,
+    "net_usd_m": -1972.2,
     "percentile": null,
     "references": 0,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "SPY/1G/PWD_DAILY_ROUNDED": {
     "asof": "2026-12-03",
@@ -561,15 +561,15 @@
     "telegram_message_id": 39
   },
   "QQQ/1G/PWD_DAILY_ROUNDED": {
-    "asof": "2026-12-10",
-    "start": "2026-12-10",
+    "asof": "2026-12-14",
+    "start": "2026-12-14",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-    "net_usd_m": -1700.0,
+    "net_usd_m": -990.2,
     "percentile": null,
-    "references": 21,
+    "references": 19,
     "confirmation": null,
-    "telegram_message_id": 63
+    "telegram_message_id": 73
   },
   "DIA/1G/PWD_DAILY_ROUNDED": {
     "asof": "2026-12-03",
@@ -660,15 +660,15 @@
     "telegram_message_id": 39
   },
   "QQQ/1H/PWD_DAILY_ROUNDED": {
-    "asof": "2026-12-10",
-    "start": "2026-12-03",
+    "asof": "2026-12-14",
+    "start": "2026-12-07",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-    "net_usd_m": 1401.3,
+    "net_usd_m": 3137.4,
     "percentile": null,
     "references": 3,
     "confirmation": null,
-    "telegram_message_id": 63
+    "telegram_message_id": 73
   },
   "DIA/1H/PWD_DAILY_ROUNDED": {
     "asof": "2026-12-03",
@@ -814,59 +814,59 @@
     "telegram_message_id": 11
   },
   "IWM/1G/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf çıkış",
-    "net_usd_m": -300.0637178,
-    "percentile": 36.5,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SGOV/1G/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-14",
+    "asof": "2026-12-15",
+    "start": "2026-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Güçlü giriş",
-    "net_usd_m": 477.62016175,
+    "net_usd_m": 1167.0358427,
+    "percentile": 88.5,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SGOV/1G/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Güçlü giriş",
+    "net_usd_m": 517.893888,
     "percentile": 76.9,
     "references": 52,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "SHY/1G/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-14",
+    "asof": "2026-12-15",
+    "start": "2026-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Güçlü çıkış",
-    "net_usd_m": -114.0192116,
+    "strength": "Güçlü giriş",
+    "net_usd_m": 114.1018158,
     "percentile": 84.6,
     "references": 52,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "GLD/1G/SPDR_GOLD_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-14",
+    "asof": "2026-12-15",
+    "start": "2026-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağanüstü çıkış",
-    "net_usd_m": -607.0448728717499,
-    "percentile": 92.3,
+    "strength": "Yatay",
+    "net_usd_m": -0.0001560413818359375,
+    "percentile": 5.8,
     "references": 52,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "SLV/1G/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-14",
+    "asof": "2026-12-15",
+    "start": "2026-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf çıkış",
-    "net_usd_m": -7.7010286,
-    "percentile": 30.8,
+    "strength": "Yatay",
+    "net_usd_m": 0.0,
+    "percentile": 15.4,
     "references": 52,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "USO/1G/ETFIQ_DAILY": {
     "asof": "2026-11-24",
@@ -880,334 +880,334 @@
     "telegram_message_id": 14
   },
   "IBIT/1G/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf çıkış",
-    "net_usd_m": -75.89117087999999,
-    "percentile": 26.9,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "ETHA/1G/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf giriş",
-    "net_usd_m": 42.895314000000006,
-    "percentile": 38.5,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "IWM/1H/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-07",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf giriş",
-    "net_usd_m": 578.174,
-    "percentile": 23.1,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SGOV/1H/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-07",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Güçlü giriş",
-    "net_usd_m": 2090.59,
-    "percentile": 86.5,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SHY/1H/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-07",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Güçlü çıkış",
-    "net_usd_m": -414.723,
-    "percentile": 82.7,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "GLD/1H/SPDR_GOLD_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-07",
+    "asof": "2026-12-15",
+    "start": "2026-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Olağan çıkış",
-    "net_usd_m": -674.492,
-    "percentile": 42.3,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SLV/1H/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-07",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf çıkış",
-    "net_usd_m": -121.775,
-    "percentile": 38.5,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "IBIT/1H/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-07",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Yatay",
-    "net_usd_m": 44.545,
-    "percentile": 5.8,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "ETHA/1H/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-12-07",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağan giriş",
-    "net_usd_m": 241.888,
-    "percentile": 73.1,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "IWM/1A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-11-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağan çıkış",
-    "net_usd_m": -1461.563,
-    "percentile": 51.9,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SGOV/1A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-11-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağanüstü giriş",
-    "net_usd_m": 7632.997,
-    "percentile": 100.0,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SHY/1A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-11-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf çıkış",
-    "net_usd_m": -121.082,
-    "percentile": 17.3,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "GLD/1A/SPDR_GOLD_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-11-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Güçlü çıkış",
-    "net_usd_m": -1819.673,
-    "percentile": 76.9,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SLV/1A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-11-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağan çıkış",
-    "net_usd_m": -361.124,
-    "percentile": 65.4,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "IBIT/1A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-11-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Güçlü çıkış",
-    "net_usd_m": -4303.572,
-    "percentile": 76.5,
-    "references": 34,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "ETHA/1A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-11-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağan çıkış",
-    "net_usd_m": -498.291,
-    "percentile": 46.4,
-    "references": 28,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "IWM/3A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-09-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf çıkış",
-    "net_usd_m": -1673.874,
-    "percentile": 38.5,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SGOV/3A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-09-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağanüstü giriş",
-    "net_usd_m": 15263.018,
-    "percentile": 96.0,
-    "references": 25,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "SHY/3A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-09-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Zayıf giriş",
-    "net_usd_m": 587.127,
-    "percentile": 36.5,
-    "references": 52,
-    "confirmation": null,
-    "telegram_message_id": 70
-  },
-  "GLD/3A/SPDR_GOLD_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-09-14",
-    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağan çıkış",
-    "net_usd_m": -2029.615,
+    "net_usd_m": -149.90872952,
     "percentile": 50.0,
     "references": 52,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
-  "SLV/3A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-09-14",
+  "ETHA/1G/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Yatay",
+    "net_usd_m": 0.0,
+    "percentile": 6.7,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "IWM/1H/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-08",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Olağan giriş",
-    "net_usd_m": 364.287,
+    "net_usd_m": 1488.297,
+    "percentile": 73.1,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SGOV/1H/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-08",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Güçlü giriş",
+    "net_usd_m": 1784.521,
+    "percentile": 80.8,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SHY/1H/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-08",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan çıkış",
+    "net_usd_m": -146.304,
+    "percentile": 42.3,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "GLD/1H/SPDR_GOLD_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-08",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Zayıf çıkış",
+    "net_usd_m": -501.018,
+    "percentile": 26.9,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SLV/1H/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-08",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan çıkış",
+    "net_usd_m": -177.409,
+    "percentile": 53.8,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "IBIT/1H/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-08",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Yatay",
+    "net_usd_m": 14.326,
+    "percentile": 1.9,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "ETHA/1H/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-12-08",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan giriş",
+    "net_usd_m": 214.607,
+    "percentile": 65.4,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "IWM/1A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-11-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Yatay",
+    "net_usd_m": -294.527,
+    "percentile": 11.5,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SGOV/1A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-11-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağanüstü giriş",
+    "net_usd_m": 8150.891,
+    "percentile": 100.0,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SHY/1A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-11-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Yatay",
+    "net_usd_m": -6.98,
+    "percentile": 0.0,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "GLD/1A/SPDR_GOLD_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-11-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan çıkış",
+    "net_usd_m": -1819.673,
+    "percentile": 73.1,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SLV/1A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-11-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan çıkış",
+    "net_usd_m": -361.124,
+    "percentile": 69.2,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "IBIT/1A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-11-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Güçlü çıkış",
+    "net_usd_m": -4453.481,
+    "percentile": 76.5,
+    "references": 34,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "ETHA/1A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-11-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan çıkış",
+    "net_usd_m": -498.291,
+    "percentile": 50.0,
+    "references": 28,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "IWM/3A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-09-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Yatay",
+    "net_usd_m": -207.641,
+    "percentile": 7.7,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SGOV/3A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-09-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağanüstü giriş",
+    "net_usd_m": 15464.243,
+    "percentile": 96.0,
+    "references": 25,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SHY/3A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-09-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan giriş",
+    "net_usd_m": 636.176,
+    "percentile": 42.3,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "GLD/3A/SPDR_GOLD_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-09-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan çıkış",
+    "net_usd_m": -2423.547,
+    "percentile": 51.9,
+    "references": 52,
+    "confirmation": null,
+    "telegram_message_id": 73
+  },
+  "SLV/3A/ISHARES_HISTORY": {
+    "asof": "2026-12-15",
+    "start": "2026-09-15",
+    "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
+    "strength": "Olağan giriş",
+    "net_usd_m": 415.642,
     "percentile": 66.7,
     "references": 51,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "IBIT/3A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-09-14",
+    "asof": "2026-12-15",
+    "start": "2026-09-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Olağan çıkış",
-    "net_usd_m": -3941.642,
+    "net_usd_m": -4220.56,
     "percentile": 60.0,
     "references": 10,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "ETHA/3A/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2026-09-14",
+    "asof": "2026-12-15",
+    "start": "2026-09-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Güçlü çıkış",
-    "net_usd_m": -2286.777,
+    "net_usd_m": -2362.978,
     "percentile": 87.5,
     "references": 8,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "IWM/1Y/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2025-12-14",
+    "asof": "2026-12-15",
+    "start": "2025-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
-    "strength": "Olağanüstü çıkış",
-    "net_usd_m": -7139.959,
-    "percentile": 91.7,
+    "strength": "Güçlü çıkış",
+    "net_usd_m": -5620.461,
+    "percentile": 83.3,
     "references": 24,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "SGOV/1Y/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2025-12-14",
+    "asof": "2026-12-15",
+    "start": "2025-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Olağanüstü giriş",
-    "net_usd_m": 58618.08,
+    "net_usd_m": 59115.867,
     "percentile": 100.0,
     "references": 5,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "SHY/1Y/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2025-12-14",
+    "asof": "2026-12-15",
+    "start": "2025-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Güçlü giriş",
-    "net_usd_m": 3519.255,
+    "net_usd_m": 3567.033,
     "percentile": 87.0,
     "references": 23,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "GLD/1Y/SPDR_GOLD_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2025-12-14",
+    "asof": "2026-12-15",
+    "start": "2025-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Zayıf çıkış",
-    "net_usd_m": -2473.506,
+    "net_usd_m": -2275.047,
     "percentile": 22.2,
     "references": 18,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "SLV/1Y/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2025-12-14",
+    "asof": "2026-12-15",
+    "start": "2025-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Güçlü çıkış",
-    "net_usd_m": -2359.736,
+    "net_usd_m": -2272.865,
     "percentile": 83.3,
     "references": 12,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "IBIT/1Y/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2025-12-14",
+    "asof": "2026-12-15",
+    "start": "2025-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Geçmiş yetersiz",
-    "net_usd_m": -2493.613,
+    "net_usd_m": -2692.222,
     "percentile": null,
     "references": 1,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "ETHA/1Y/ISHARES_HISTORY": {
-    "asof": "2026-12-14",
-    "start": "2025-12-14",
+    "asof": "2026-12-15",
+    "start": "2025-12-15",
     "action": "BEKLE · araştırma gözlemi; üretim onayı yok",
     "strength": "Geçmiş yetersiz",
-    "net_usd_m": -2426.658,
+    "net_usd_m": -2448.807,
     "percentile": null,
     "references": 1,
     "confirmation": null,
-    "telegram_message_id": 70
+    "telegram_message_id": 73
   },
   "USO/1G/ETFIQ_HISTORY": {
     "asof": "2026-12-08",
