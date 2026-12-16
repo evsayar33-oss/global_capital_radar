@@ -1,0 +1,6 @@
+{
+  "status": "UNAVAILABLE",
+  "error": "ValueError: roll interval requires official expiration calendar",
+  "first_seen_at": "2026-12-16T21:42:45.274649+00:00",
+  "source_digest": "da414842b06b6569f7f7efc8e2f8b84851a99de176d832d0aa0889d5b165fd49"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "OBSERVED",
+  "symbol": "USO",
+  "source": "USCF",
+  "upstream_id": "USCF",
+  "source_date": "2026-12-15",
+  "nav_usd": 127.74,
+  "shares": 12223603.0,
+  "shares_unit": "shares",
+  "shares_precision": "exact_integer",
+  "reported_aum_usd": 1561415428.93,
+  "calculated_aum_usd": 1561443047.22,
+  "source_url": "https://www.uscfinvestments.com/uso",
+  "publication_intraday_verified": false,
+  "source_sha256": "266a76d38cc346c3c574d70f0c4837fe3c4aad40fbe33f45f6a77469ba74c71d",
+  "transport": "RENDERED_HTTP_200",
+  "creation_status": "UNAVAILABLE",
+  "creation_error": "creation dated observation missing",
+  "adjacent_creation_estimate_usd": -89418000.0,
+  "first_seen_at": "2026-12-16T21:42:45.274649+00:00",
+  "source_digest": "ad3893cc4b6f5b3b710f13e6b4d2814eb6558486d9d36e1ee5e14fa4e178fe14"
+}
