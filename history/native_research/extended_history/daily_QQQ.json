@@ -428,5 +428,15 @@
     "source_url": "https://etfiq.com/data/flows/funds/qqq.json",
     "role": "SPARSE_ARCHIVE_NOT_CONTIGUOUS_OR_PIT_VERIFIED",
     "first_seen_at": "2026-12-15T11:43:37.727605+00:00"
+  },
+  "2026-12-14": {
+    "symbol": "QQQ",
+    "source_date": "2026-12-14",
+    "prior_nav_date": "2026-12-11",
+    "flow_usd": -993062677,
+    "source": "ETFIQ (etfiq.com)",
+    "source_url": "https://etfiq.com/data/flows/funds/qqq.json",
+    "role": "SPARSE_ARCHIVE_NOT_CONTIGUOUS_OR_PIT_VERIFIED",
+    "first_seen_at": "2026-12-16T22:23:25.428286+00:00"
   }
 }
