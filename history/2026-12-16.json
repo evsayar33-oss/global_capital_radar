@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T10:15:26.990461+00:00",
+  "as_of": "2026-12-16T10:47:07.338806+00:00",
   "indicators": [
     {
       "id": "FORTREASNET69995",
@@ -717,7 +717,21 @@
       "2029": 3.6
     },
     "Vadeli Fed fonları (%)": {
-      "error": "HTTP Error 429: Too Many Requests"
+      "freq": "D",
+      "change": "bp",
+      "max_age": 7,
+      "contract": "ZQF27.CBT",
+      "target": "2027-01-01",
+      "period": "2026-12-16",
+      "value": 4.1699981689453125,
+      "changes": {
+        "1G": 0.4997,
+        "1H": 0.4997,
+        "1A": 0.4997,
+        "3A": -4.0001,
+        "1Y": 112.5
+      },
+      "stale": false
     },
     "Dünya geniş para / GSYH (%)": {
       "freq": "Y",
