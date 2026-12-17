@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 9,
-  "alternative_unavailable": 3,
-  "checked_at": "2026-12-16T21:42:47.366334+00:00",
+  "alternative_count": 10,
+  "alternative_unavailable": 2,
+  "checked_at": "2026-12-17T02:22:04.055154+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -206,7 +206,7 @@
     "Gerçek komisyon ve kayma kalibrasyonu"
   ],
   "native_context": {
-    "evaluated_at": "2026-12-16T06:32:55.428868+00:00",
+    "evaluated_at": "2026-12-16T21:42:45.274649+00:00",
     "status": {
       "BTC": "OBSERVED",
       "ETH": "OBSERVED",
@@ -229,7 +229,7 @@
       "WTI": "UNAVAILABLE_CURRENT_OFFICIAL"
     },
     "errors": {
-      "SHFE_copper_warrant": "HTTPError: HTTP Error 404: Not Found; ValueError: SHFE report title/date mismatch; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261215&query_params=dailystock\nCall log:\n  - navigating to \"https://www.shfe.com.cn/; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>",
+      "SHFE_copper_warrant": "HTTPError: HTTP Error 404: Not Found; ValueError: SHFE report title/date mismatch; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; URLError: <urlopen error [Errno 104] Connection reset by peer>; ValueError: SHFE copper unit/header/total reconciliation; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation",
       "COMEX_copper": "HTTPError: HTTP Error 403: Forbidden",
       "WTI_CLOSE_PAIR": "ValueError: roll interval requires official expiration calendar",
       "WTI_USL_PAIR": "ValueError: roll interval requires official expiration calendar"
@@ -243,8 +243,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-16T21:42:31.627783+00:00",
-    "retry_at": "2026-12-16T23:42:31.627783+00:00"
+    "observed_at": "2026-12-17T02:21:46.524138+00:00",
+    "retry_at": "2026-12-17T04:21:46.524138+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -323,8 +323,8 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-15",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-14",
         "issuer_share_context": null
@@ -344,7 +344,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-15",
+        "research_only_date": "2026-12-16",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-14",
         "issuer_share_context": null
@@ -354,7 +354,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-15",
+        "research_only_date": "2026-12-16",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-14",
         "issuer_share_context": null
@@ -364,7 +364,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-15",
+        "research_only_date": "2026-12-16",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-14",
         "issuer_share_context": null
@@ -374,7 +374,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "SPDR_GOLD_HISTORY",
-        "research_only_date": "2026-12-15",
+        "research_only_date": "2026-12-16",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-14",
         "issuer_share_context": null
@@ -384,7 +384,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-15",
+        "research_only_date": "2026-12-16",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-14",
         "issuer_share_context": null
@@ -436,7 +436,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-15",
+        "research_only_date": "2026-12-16",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-14",
         "issuer_share_context": null
@@ -446,7 +446,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-15",
+        "research_only_date": "2026-12-16",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-14",
         "issuer_share_context": null
