@@ -62999,196 +62999,259 @@
         "promotion_allowed": false
       },
       "DIA/1H/M01_raw_percentile": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "DIA/1H/M02_aum_percentile": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "DIA/1H/M03_zscore": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "DIA/1H/M04_robust_zscore": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "DIA/1H/M05_ewma_zscore": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "DIA/1H/M06_acceleration": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "DIA/1H/M07_persistence": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "ALIM ADAYI",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": -5.471888781402556,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": -5.671888781402556,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": -5.871888781402556,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
@@ -63235,28 +63298,37 @@
         "promotion_allowed": false
       },
       "DIA/1H/M10_regime": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
@@ -63283,28 +63355,37 @@
         "promotion_allowed": false
       },
       "DIA/1H/M12_ensemble": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "08d324c86dab78721414f967d59bca1521376352b536a55d396ab7a7c561058e",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "f0a4649943f8be5c9124e97a4a8edbee1484d37ec3ff31e9875a2d49d9460e89",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
@@ -64575,196 +64656,259 @@
         "promotion_allowed": false
       },
       "SPY/1H/M01_raw_percentile": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "BEKLE",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "AZALTMA ADAYI",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "SPY/1H/M02_aum_percentile": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "BEKLE",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "AZALTMA ADAYI",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "SPY/1H/M03_zscore": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "BEKLE",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "AZALTMA ADAYI",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "SPY/1H/M04_robust_zscore": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "BEKLE",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "AZALTMA ADAYI",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "SPY/1H/M05_ewma_zscore": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "BEKLE",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "AZALTMA ADAYI",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "SPY/1H/M06_acceleration": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
           "action": "BEKLE",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
         "promotion_allowed": false
       },
       "SPY/1H/M07_persistence": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "BEKLE",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "AZALTMA ADAYI",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
@@ -64811,28 +64955,37 @@
         "promotion_allowed": false
       },
       "SPY/1H/M10_regime": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "BEKLE",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "AZALTMA ADAYI",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
@@ -64859,28 +65012,37 @@
         "promotion_allowed": false
       },
       "SPY/1H/M12_ensemble": {
-        "registered": 1,
-        "exact": 0,
+        "registered": 2,
+        "exact": 1,
         "unresolved": 0,
         "pending": {
-          "registered": "2026-12-08",
-          "source": "2026-12-07",
-          "action": "BEKLE",
+          "registered": "2026-12-17",
+          "source": "2026-12-15",
+          "action": "AZALTMA ADAYI",
           "provider": "STATE_STREET_HISTORY",
-          "source_digest": "730154a9976c2f73526ba649af4820780e2be8edff33da1a78cb8bc520848047",
-          "acquisition_seen_at": "2026-12-08T07:44:47.988784+00:00",
+          "source_digest": "7ff719a5308a82834617cef3ba0ed46430b3cb69b4d4f1b5cc0509523851ebf1",
+          "acquisition_seen_at": "2026-12-17T05:57:39.374366+00:00",
           "source_scope": "SOURCE_SEPARATE_RESEARCH_ONLY"
         },
         "status": "OBSERVING",
         "cost_stress": {
           "0.1": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.3": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           },
           "0.5": {
-            "n": 0
+            "n": 1,
+            "mean_pp": 0.0,
+            "positive": 0,
+            "lower95_pp": null
           }
         },
         "research_only": true,
@@ -68278,8 +68440,9 @@
       }
     }
   },
-  "alternative_evaluated_at": "2026-12-17T03:25:05.584964+00:00",
+  "alternative_evaluated_at": "2026-12-17T05:57:58.230733+00:00",
   "exploratory_current_vintage": {},
   "promotion": "SHADOW_ONLY_NO_PRODUCTION_CHANGE",
-  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method."
+  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.",
+  "alternative_price_errors": {}
 }
