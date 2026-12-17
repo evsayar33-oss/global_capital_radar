@@ -9770,7 +9770,7 @@
               "status": "EXACT"
             }
           ],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "ETHA/1H/M10_regime": {
           "last_source": "2026-12-09",
@@ -10396,7 +10396,7 @@
               "status": "EXACT"
             }
           ],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "IBIT/1H/M10_regime": {
           "last_source": "2026-12-09",
@@ -11022,7 +11022,7 @@
               "status": "EXACT"
             }
           ],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "IWM/1H/M10_regime": {
           "last_source": "2026-12-09",
@@ -11784,7 +11784,7 @@
               "status": "EXACT"
             }
           ],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "SHY/1H/M10_regime": {
           "last_source": "2026-12-09",
@@ -12538,7 +12538,7 @@
               "status": "EXACT"
             }
           ],
-          "waiting": "OBSERVING"
+          "waiting": "WAITING_DATA"
         },
         "SLV/1H/M10_regime": {
           "last_source": "2026-12-09",
@@ -21025,13 +21025,13 @@
   "peer_learning": {
     "schema": "GCR.peer-flow-admissions.v1",
     "last_source_status": "WAITING_LOCAL_OUTCOMES",
-    "last_observed_at": "2026-12-17T18:25:07.466256+00:00",
+    "last_observed_at": "2026-12-17T22:48:19.017373+00:00",
     "last_source_proof": {
-      "commit": "45023c3f93eb156996101b19d9814938dbaaa84f",
-      "blob_sha": "8d7a028af86f90e31669c5f60cd3bf5504587da6",
-      "report_sha256": "21b08bd244e09709ac59f36c35fa09de1416a425f4a6b7648d1fa8f62ae9e9f7",
-      "report_observed_at": 1797520254,
-      "commit_published_at": "2026-12-17T15:11:00+00:00",
+      "commit": "49e25d4e5507e1c710becb9422687f3a65bd0fdd",
+      "blob_sha": "c77d56d56deeb255e23338e1dca419e6c156819c",
+      "report_sha256": "5cd608eca17c94b35919652140baf09a97435c3aba4079da1654fc71bd16ac66",
+      "report_observed_at": 1797546658,
+      "commit_published_at": "2026-12-17T22:31:02+00:00",
       "catalogue_sha": "7efa87b0537d5e8e825400679b320795ea6c56adb0b256702348318fabfbfb39",
       "source_path": "state/coverage_publisher_agreement_v1/report.json"
     },
