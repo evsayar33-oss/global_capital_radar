@@ -1,0 +1,7 @@
+{
+  "status": "UNAVAILABLE",
+  "source": "SHFE",
+  "error": "HTTPError: HTTP Error 404: Not Found; ValueError: SHFE report title/date mismatch; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation",
+  "first_seen_at": "2026-12-17T18:25:12.031818+00:00",
+  "source_digest": "ab8fcc499f921029489e951ba72f560cb081aea9b39f63360da5f1f546595d29"
+}
