@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-17T19:23:07.666192+00:00",
+  "evaluated_at": "2026-12-18T19:17:45.234375+00:00",
   "policy": "MONTHLY_RESEARCH_ONLY_NO_DAILY_INTERPOLATION",
   "symbols": {
     "QQQ": {
@@ -32,10 +32,10 @@
       "production_eligible": false
     },
     "USO": {
-      "sparse_daily_count": 49,
-      "live_daily_count": 49,
+      "sparse_daily_count": 50,
+      "live_daily_count": 50,
       "daily_start": "2026-10-06",
-      "daily_end": "2026-12-15",
+      "daily_end": "2026-12-16",
       "monthly_count": 24,
       "live_monthly_count": 0,
       "monthly_start": "2024-11",
