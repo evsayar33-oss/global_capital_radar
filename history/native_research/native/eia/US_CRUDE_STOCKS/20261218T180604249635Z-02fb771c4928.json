@@ -1,0 +1,15 @@
+{
+  "status": "OBSERVED_PHYSICAL_STOCKS",
+  "source": "US EIA weekly WCESTUS1",
+  "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCESTUS1",
+  "source_sha256": "4bfab2d433665ae26445e96e12156c906d606d7fef15558528a235e306893127",
+  "source_date": "2026-12-11",
+  "thousand_barrels": 422481,
+  "change_1_week_thousand_barrels": -2074,
+  "change_4_weeks_thousand_barrels": 4684,
+  "historical_vintage_verified": false,
+  "role": "US_CRUDE_EXCLUDING_SPR_CONTEXT_ONLY",
+  "production_proxy_allowed": false,
+  "first_seen_at": "2026-12-18T18:06:04.249635+00:00",
+  "source_digest": "c159bf284aff4cf7188c2a9d67faa5b082c7e26d72f2be0e9f539cce037b0588"
+}

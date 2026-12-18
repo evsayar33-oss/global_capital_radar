@@ -4,30 +4,15 @@
     "source": "OKX",
     "source_url": "https://www.okx.com/api/v5/",
     "symbol": "BTC-USDT-SWAP",
-    "funding_asof": "2026-12-17T16:00:00+00:00",
-    "funding_rate": 5.90258748552e-05,
+    "funding_asof": "2026-12-18T16:00:00+00:00",
+    "funding_rate": 4.3362080802e-05,
     "interval_hours": 8.0,
-    "annualized_pct": 6.463333296644399,
+    "annualized_pct": 4.748147847818999,
     "history": [
-      {
-        "time": "2026-11-14T16:00:00+00:00",
-        "rate": 4.65375388426e-05,
-        "interval_hours": null
-      },
-      {
-        "time": "2026-11-15T00:00:00+00:00",
-        "rate": -3.78743771102e-05,
-        "interval_hours": 8.0
-      },
-      {
-        "time": "2026-11-15T08:00:00+00:00",
-        "rate": -4.970281698e-07,
-        "interval_hours": 8.0
-      },
       {
         "time": "2026-11-15T16:00:00+00:00",
         "rate": 1.17815109256e-05,
-        "interval_hours": 8.0
+        "interval_hours": null
       },
       {
         "time": "2026-11-16T00:00:00+00:00",
@@ -508,14 +493,29 @@
         "time": "2026-12-17T16:00:00+00:00",
         "rate": 5.90258748552e-05,
         "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-18T00:00:00+00:00",
+        "rate": 5.19994429449e-05,
+        "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-18T08:00:00+00:00",
+        "rate": -1.31120806986e-05,
+        "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-18T16:00:00+00:00",
+        "rate": 4.3362080802e-05,
+        "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.06016039887642988,
-    "quoted_spread_bps": 0.021654747533972674,
+    "basis_pct": -0.047556822767946816,
+    "quoted_spread_bps": 0.021825411981615327,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-17T18:25:19.354000+00:00",
+    "basis_asof": "2026-12-18T18:06:08.285000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-17T18:25:18.737000+00:00",
+    "quote_asof": "2026-12-18T18:06:08.558000+00:00",
     "spread_status": "OBSERVED"
   },
   "ETH": {
@@ -523,30 +523,15 @@
     "source": "OKX",
     "source_url": "https://www.okx.com/api/v5/",
     "symbol": "ETH-USDT-SWAP",
-    "funding_asof": "2026-12-17T16:00:00+00:00",
-    "funding_rate": 0.0001,
+    "funding_asof": "2026-12-18T16:00:00+00:00",
+    "funding_rate": 2.01290214333e-05,
     "interval_hours": 8.0,
-    "annualized_pct": 10.950000000000001,
+    "annualized_pct": 2.20412784694635,
     "history": [
-      {
-        "time": "2026-11-14T16:00:00+00:00",
-        "rate": -2.90890485325e-05,
-        "interval_hours": null
-      },
-      {
-        "time": "2026-11-15T00:00:00+00:00",
-        "rate": -9.59490152185e-05,
-        "interval_hours": 8.0
-      },
-      {
-        "time": "2026-11-15T08:00:00+00:00",
-        "rate": -4.31848561172e-05,
-        "interval_hours": 8.0
-      },
       {
         "time": "2026-11-15T16:00:00+00:00",
         "rate": -6.40014518145e-05,
-        "interval_hours": 8.0
+        "interval_hours": null
       },
       {
         "time": "2026-11-16T00:00:00+00:00",
@@ -1027,20 +1012,35 @@
         "time": "2026-12-17T16:00:00+00:00",
         "rate": 0.0001,
         "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-18T00:00:00+00:00",
+        "rate": 4.70350506251e-05,
+        "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-18T08:00:00+00:00",
+        "rate": -5.84178526154e-05,
+        "interval_hours": 8.0
+      },
+      {
+        "time": "2026-12-18T16:00:00+00:00",
+        "rate": 2.01290214333e-05,
+        "interval_hours": 8.0
       }
     ],
-    "basis_pct": -0.041077164463532156,
-    "quoted_spread_bps": 0.06735753040344404,
+    "basis_pct": -0.053980207257331436,
+    "quoted_spread_bps": 0.06667577902307252,
     "caveat": "settled funding only; quoted spread is not execution cost",
-    "basis_asof": "2026-12-17T18:25:18.979000+00:00",
+    "basis_asof": "2026-12-18T18:06:08.097000+00:00",
     "basis_status": "OBSERVED",
-    "quote_asof": "2026-12-17T18:25:19.566000+00:00",
+    "quote_asof": "2026-12-18T18:06:08.165000+00:00",
     "spread_status": "OBSERVED"
   },
   "SHFE_copper_warrant": {
     "status": "UNAVAILABLE",
     "source": "SHFE",
-    "error": "HTTPError: HTTP Error 404: Not Found; ValueError: SHFE report title/date mismatch; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation"
+    "error": "ValueError: SHFE Chinese report date/title missing; URLError: <urlopen error [Errno 104] Connection reset by peer>; Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261217/ZH/all.html\nCall log:\n  - navigating to \"https://www.shfe.com.cn/data/tradedata/futu; URLError: <urlopen error [Errno 104] Connection reset by peer>; ValueError: SHFE Chinese report date/title missing; ValueError: SHFE copper unit/header/total reconciliation"
   },
   "TBF3_TFF": {
     "status": "NO_CURRENT_COT_SERIES",
@@ -1070,69 +1070,64 @@
     "symbol": "USO",
     "source": "USCF",
     "upstream_id": "USCF",
-    "source_date": "2026-12-16",
-    "nav_usd": 131.55,
-    "shares": 12223603.0,
+    "source_date": "2026-12-17",
+    "nav_usd": 136.57,
+    "shares": 12523603.0,
     "shares_unit": "shares",
     "shares_precision": "exact_integer",
-    "reported_aum_usd": 1607969999.58,
-    "calculated_aum_usd": 1608014974.65,
+    "reported_aum_usd": 1710356575.89,
+    "calculated_aum_usd": 1710348461.7099998,
     "source_url": "https://www.uscfinvestments.com/uso",
     "publication_intraday_verified": false,
-    "source_sha256": "575d986b3c1e944eca6f17dcfb46db7b28c8191c86ec0aee1577e21f694505cc",
+    "source_sha256": "0fc163d25f52d4ac2216a0d844b0729d5287b7166a4870054f6a103c4d91aff4",
     "transport": "RENDERED_HTTP_200",
-    "net_created_shares": 300000,
-    "creation_source_sha256": "81145501ed57a59c8fc03a0daf6cadffb413512dfbf8be2289e9e02e3124aa79",
-    "creation_status": "OBSERVED",
-    "creation_source_url": "https://www.uscfinvestments.com/holdings/uso",
-    "creation_transport": "RENDERED_HTTP_200",
-    "estimated_creation_usd": 39465000.0,
-    "creation_basis": "issuer net created shares times same-date rounded NAV",
-    "adjacent_creation_estimate_usd": 0.0
+    "creation_status": "UNAVAILABLE",
+    "creation_error": "creation dated observation missing",
+    "adjacent_creation_estimate_usd": 40971000.0
   },
   "issuer_CPER": {
     "status": "OBSERVED",
     "symbol": "CPER",
     "source": "USCF",
     "upstream_id": "USCF",
-    "source_date": "2026-12-16",
-    "nav_usd": 31.43,
-    "shares": 14500000.0,
+    "source_date": "2026-12-17",
+    "nav_usd": 32.57,
+    "shares": 14350000.0,
     "shares_unit": "shares",
     "shares_precision": "exact_integer",
-    "reported_aum_usd": 455760768.13,
-    "calculated_aum_usd": 455735000.0,
+    "reported_aum_usd": 467333844.27,
+    "calculated_aum_usd": 467379500.0,
     "source_url": "https://www.uscfinvestments.com/cper",
     "publication_intraday_verified": false,
-    "source_sha256": "b7c0335df44bd6e4930f135ac5eb9d1164373507a5b1e1dbb6b64b1e48387fb9",
+    "source_sha256": "4ddb340defe9d3ea625e58f8c09d941f778ac1f23fdd136a7de6be65ac23b0db",
     "transport": "RENDERED_HTTP_200",
-    "net_created_shares": -150000,
-    "creation_source_sha256": "0c4207fd5e4aadbb62279df00151b42386408f7b198ac2f0e1580a43b643677a",
+    "net_created_shares": -100000,
+    "creation_source_sha256": "7fe3be20e53991b50411077a43312e6d8469a69e15ebb43074e817ee2df67ced",
     "creation_status": "OBSERVED",
     "creation_source_url": "https://www.uscfinvestments.com/holdings/cper",
     "creation_transport": "RENDERED_HTTP_200",
-    "estimated_creation_usd": -4714500.0,
+    "estimated_creation_usd": -3257000.0,
     "creation_basis": "issuer net created shares times same-date rounded NAV",
-    "adjacent_creation_estimate_usd": 0.0
+    "adjacent_creation_estimate_usd": -4885500.0
   },
   "issuer_QQQ": {
     "status": "OBSERVED",
     "symbol": "QQQ",
     "source": "Invesco",
     "upstream_id": "Invesco",
-    "source_date": "2026-12-16",
+    "source_date": "2026-12-17",
     "nav_usd": null,
-    "shares": 699750000.0,
+    "shares": 700250000.0,
     "shares_unit": "shares",
     "shares_precision": "rounded",
-    "reported_aum_usd": 447320000000.0,
+    "reported_aum_usd": 467300000000.0,
     "calculated_aum_usd": null,
     "aum_precision": "rounded",
     "snapshot_only": true,
     "flow_eligible": false,
     "source_url": "https://www.invesco.com/qqq-etf/en/about.html",
     "publication_intraday_verified": false,
-    "source_sha256": "fd2bce5dfd544c4931e2fbd24f96f937548fed170ff87f73ca12f968fbd602a7",
+    "source_sha256": "089e2ad891739bffdac60a376c1d93a15f77c23ae8d97c0c93dda38a7afe7ea1",
     "transport": "RENDERED_HTTP_200",
     "adjacent_creation_estimate_usd": null
   },
@@ -1143,1648 +1138,1654 @@
   "ALFRED": {
     "status": "OBSERVED_DATE_VINTAGE",
     "series": "DFII10",
-    "vintage": "2026-12-16",
+    "vintage": "2026-12-17",
     "source": "FRED API / ALFRED",
     "source_url": "https://api.stlouisfed.org/fred/series/observations",
-    "source_sha256": "f9b3fdf986fc18f956112456693d29524733f6528354c141b7ef7d4229ce7ff6",
+    "source_sha256": "c19217c32644c7a7b00321a190875f78d1c88f1172b22145d8a79da87746f6df",
     "observations": [
       {
         "observation_date": "2025-11-12",
         "value": 1.81,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-13",
         "value": 1.83,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-14",
         "value": 1.86,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-17",
         "value": 1.85,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-18",
         "value": 1.85,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-19",
         "value": 1.86,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-20",
         "value": 1.86,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-21",
         "value": 1.82,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-24",
         "value": 1.81,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-25",
         "value": 1.79,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-26",
         "value": 1.77,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-11-28",
         "value": 1.79,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-01",
         "value": 1.85,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-02",
         "value": 1.85,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-03",
         "value": 1.82,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-04",
         "value": 1.85,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-05",
         "value": 1.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-08",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-09",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-10",
         "value": 1.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-11",
         "value": 1.89,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-12",
         "value": 1.93,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-15",
         "value": 1.93,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-16",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-17",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-18",
         "value": 1.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-19",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-22",
         "value": 1.94,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-23",
         "value": 1.94,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-24",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-26",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-29",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-30",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2025-12-31",
         "value": 1.93,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-02",
         "value": 1.94,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-05",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-06",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-07",
         "value": 1.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-08",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-09",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-12",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-13",
         "value": 1.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-14",
         "value": 1.86,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-15",
         "value": 1.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-16",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-20",
         "value": 1.97,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-21",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-22",
         "value": 1.95,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-23",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-26",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-27",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-28",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-29",
         "value": 1.89,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-01-30",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-02",
         "value": 1.94,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-03",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-04",
         "value": 1.94,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-05",
         "value": 1.89,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-06",
         "value": 1.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-09",
         "value": 1.87,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-10",
         "value": 1.84,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-11",
         "value": 1.86,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-12",
         "value": 1.8,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-13",
         "value": 1.77,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-17",
         "value": 1.79,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-18",
         "value": 1.8,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-19",
         "value": 1.79,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-20",
         "value": 1.8,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-23",
         "value": 1.77,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-24",
         "value": 1.78,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-25",
         "value": 1.77,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-26",
         "value": 1.74,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-02-27",
         "value": 1.72,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-02",
         "value": 1.76,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-03",
         "value": 1.77,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-04",
         "value": 1.8,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-05",
         "value": 1.82,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-06",
         "value": 1.8,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-09",
         "value": 1.78,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-10",
         "value": 1.82,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-11",
         "value": 1.85,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-12",
         "value": 1.89,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-13",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-16",
         "value": 1.87,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-17",
         "value": 1.83,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-18",
         "value": 1.86,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-19",
         "value": 1.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-20",
         "value": 2.01,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-23",
         "value": 2.01,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-24",
         "value": 2.06,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-25",
         "value": 2.02,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-26",
         "value": 2.08,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-27",
         "value": 2.13,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-30",
         "value": 2.04,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-03-31",
         "value": 2.0,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-01",
         "value": 2.02,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-02",
         "value": 1.97,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-03",
         "value": 1.99,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-06",
         "value": 1.98,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-07",
         "value": 1.96,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-08",
         "value": 1.96,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-09",
         "value": 1.95,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-10",
         "value": 1.95,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-13",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-14",
         "value": 1.89,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-15",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-16",
         "value": 1.93,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-17",
         "value": 1.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-20",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-21",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-22",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-23",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-24",
         "value": 1.89,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-27",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-28",
         "value": 1.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-29",
         "value": 1.96,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-04-30",
         "value": 1.94,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-01",
         "value": 1.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-04",
         "value": 1.95,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-05",
         "value": 1.96,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-06",
         "value": 1.94,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-07",
         "value": 1.96,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-08",
         "value": 1.93,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-11",
         "value": 1.95,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-12",
         "value": 1.99,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-13",
         "value": 1.99,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-14",
         "value": 2.0,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-15",
         "value": 2.1,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-18",
         "value": 2.13,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-19",
         "value": 2.18,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-20",
         "value": 2.13,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-21",
         "value": 2.18,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-22",
         "value": 2.16,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-26",
         "value": 2.1,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-27",
         "value": 2.09,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-28",
         "value": 2.06,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-05-29",
         "value": 2.07,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-01",
         "value": 2.07,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-02",
         "value": 2.07,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-03",
         "value": 2.11,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-04",
         "value": 2.11,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-05",
         "value": 2.19,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-08",
         "value": 2.21,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-09",
         "value": 2.2,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-10",
         "value": 2.21,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-11",
         "value": 2.16,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-12",
         "value": 2.17,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-15",
         "value": 2.15,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-16",
         "value": 2.14,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-17",
         "value": 2.23,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-18",
         "value": 2.21,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-22",
         "value": 2.28,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-23",
         "value": 2.29,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-24",
         "value": 2.23,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-25",
         "value": 2.19,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-26",
         "value": 2.18,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-29",
         "value": 2.16,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-06-30",
         "value": 2.2,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-01",
         "value": 2.25,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-02",
         "value": 2.26,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-06",
         "value": 2.24,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-07",
         "value": 2.3,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-08",
         "value": 2.31,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-09",
         "value": 2.31,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-10",
         "value": 2.32,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-13",
         "value": 2.36,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-14",
         "value": 2.33,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-15",
         "value": 2.32,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-16",
         "value": 2.35,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-17",
         "value": 2.31,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-20",
         "value": 2.35,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-21",
         "value": 2.37,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-22",
         "value": 2.39,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-23",
         "value": 2.43,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-24",
         "value": 2.43,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-27",
         "value": 2.44,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-28",
         "value": 2.41,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-29",
         "value": 2.41,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-30",
         "value": 2.41,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-07-31",
         "value": 2.47,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-03",
         "value": 2.43,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-04",
         "value": 2.4,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-05",
         "value": 2.41,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-06",
         "value": 2.43,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-07",
         "value": 2.4,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-10",
         "value": 2.43,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-11",
         "value": 2.43,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-12",
         "value": 2.42,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-13",
         "value": 2.39,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-14",
         "value": 2.41,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-17",
         "value": 2.44,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-18",
         "value": 2.41,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-19",
         "value": 2.35,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-20",
         "value": 2.35,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-21",
         "value": 2.4,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-24",
         "value": 2.38,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-25",
         "value": 2.32,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-26",
         "value": 2.34,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-27",
         "value": 2.34,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-28",
         "value": 2.42,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-08-31",
         "value": 2.44,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-01",
         "value": 2.44,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-02",
         "value": 2.45,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-03",
         "value": 2.42,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-04",
         "value": 2.43,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-08",
         "value": 2.43,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-09",
         "value": 2.46,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-10",
         "value": 2.55,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-11",
         "value": 2.6,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-14",
         "value": 2.6,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-15",
         "value": 2.62,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-16",
         "value": 2.68,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-17",
         "value": 2.61,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-18",
         "value": 2.68,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-21",
         "value": 2.62,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-22",
         "value": 2.63,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-23",
         "value": 2.76,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-24",
         "value": 2.85,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-25",
         "value": 2.83,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-28",
         "value": 2.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-29",
         "value": 2.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-09-30",
         "value": 2.93,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-01",
         "value": 2.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-02",
         "value": 2.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-05",
         "value": 2.95,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-06",
         "value": 2.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-07",
         "value": 2.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-08",
         "value": 2.87,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-09",
         "value": 2.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-13",
         "value": 2.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-14",
         "value": 2.84,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-15",
         "value": 2.78,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-16",
         "value": 2.74,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-19",
         "value": 2.8,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-20",
         "value": 2.77,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-21",
         "value": 2.76,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-22",
         "value": 2.64,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-23",
         "value": 2.66,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-26",
         "value": 2.66,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-27",
         "value": 2.64,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-28",
         "value": 2.67,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-29",
         "value": 2.63,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-10-30",
         "value": 2.6,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-02",
         "value": 2.62,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-03",
         "value": 2.65,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-04",
         "value": 2.64,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-05",
         "value": 2.6,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-06",
         "value": 2.63,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-09",
         "value": 2.66,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-10",
         "value": 2.78,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-12",
         "value": 2.86,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-13",
         "value": 2.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-16",
         "value": 2.92,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-17",
         "value": 2.89,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-18",
         "value": 2.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-19",
         "value": 2.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-20",
         "value": 2.77,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-23",
         "value": 2.79,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-24",
         "value": 2.79,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-25",
         "value": 2.73,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-27",
         "value": 2.79,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-11-30",
         "value": 2.78,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-01",
         "value": 2.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-02",
         "value": 2.91,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-03",
         "value": 2.95,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-04",
         "value": 2.9,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-07",
         "value": 2.89,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-08",
         "value": 2.88,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-09",
         "value": 2.81,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-10",
         "value": 2.8,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-11",
         "value": 2.79,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-14",
         "value": 2.78,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       },
       {
         "observation_date": "2026-12-15",
         "value": 2.77,
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16"
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
+      },
+      {
+        "observation_date": "2026-12-16",
+        "value": 2.81,
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17"
       }
     ],
     "realtime_interval_verified": true,
@@ -2817,9 +2818,9 @@
     "status": "OBSERVED_CURRENT_PUBLICATION",
     "source": "US Treasury daily par real yield curve",
     "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_real_yield_curve",
-    "source_sha256": "bc567d3184f3d7b531f9a8607d99723c929e948cffa0ba0197dee1886c035d78",
-    "source_date": "2026-12-16",
-    "real_yield_10y_pct": 2.81,
+    "source_sha256": "9af78e36cf5fbc0be37843ec0f1dd0bdf6b1b043dfc4f1bb596fed8a9bfe2f96",
+    "source_date": "2026-12-17",
+    "real_yield_10y_pct": 2.86,
     "historical_vintage_verified": false,
     "publication_intraday_verified": false,
     "role": "CURRENT_MACRO_CONTEXT_ONLY",
@@ -2847,7 +2848,7 @@
     "status": "OBSERVED_PHYSICAL_STOCKS",
     "source": "US EIA weekly WCESTUS1",
     "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCESTUS1",
-    "source_sha256": "82d40cc9202fe0191b7a683fae424a1da54f6bb010c96ccb31805f30abdaf02f",
+    "source_sha256": "4bfab2d433665ae26445e96e12156c906d606d7fef15558528a235e306893127",
     "source_date": "2026-12-11",
     "thousand_barrels": 422481,
     "change_1_week_thousand_barrels": -2074,
@@ -2860,14 +2861,14 @@
     "status": "OBSERVED_CASH_BILL_CURVE",
     "source": "US Treasury secondary-market bill discount rates",
     "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_bill_rates",
-    "source_sha256": "a5d3c8097bf7c59439d6f7ac62240bcd055aed7df29a02908631d7669d12bc57",
-    "source_date": "2026-12-16",
-    "discount_4w_pct": 4.11,
-    "discount_13w_pct": 4.28,
-    "discount_26w_pct": 4.43,
-    "spread_13w_minus_4w_bps": 16.999999999999993,
-    "spread_26w_minus_13w_bps": 14.999999999999947,
-    "cash_index_13w": 95.72,
+    "source_sha256": "10f469883ffadf0131487bb2374101ef19a1549558c45608fac6dbd0fabfe136",
+    "source_date": "2026-12-17",
+    "discount_4w_pct": 4.13,
+    "discount_13w_pct": 4.29,
+    "discount_26w_pct": 4.45,
+    "spread_13w_minus_4w_bps": 16.000000000000014,
+    "spread_26w_minus_13w_bps": 16.000000000000014,
+    "cash_index_13w": 95.71,
     "actual_tbf3_settlement_verified": false,
     "cot_verified": false,
     "historical_vintage_verified": false,
@@ -2880,7 +2881,7 @@
     "source_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/mis-20250709-coppe.pdf",
     "source_sha256": "7557067fc331a3b01ea8d24935e274edd6d075fb9e9315d2684d78948849f822",
     "source_date": "2025-09-30",
-    "source_age_days": 443,
+    "source_age_days": 444,
     "monthly_observations": [
       {
         "month_end": "2024-09-30",
