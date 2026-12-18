@@ -1,7 +1,7 @@
 {
   "schema": "GCR.peer-flow-admissions.v1",
   "last_source_status": "SOURCE_UNAVAILABLE",
-  "last_observed_at": "2026-12-18T02:35:55.427531+00:00",
+  "last_observed_at": "2026-12-18T05:29:11.663568+00:00",
   "last_source_proof": null,
   "last_source_reason": "HTTPError: HTTP Error 403: rate limit exceeded",
   "admissions": {},

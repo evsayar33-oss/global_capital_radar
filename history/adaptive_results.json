@@ -68440,8 +68440,9 @@
       }
     }
   },
-  "alternative_evaluated_at": "2026-12-18T02:35:56.571698+00:00",
+  "alternative_evaluated_at": "2026-12-18T05:29:11.663568+00:00",
   "exploratory_current_vintage": {},
   "promotion": "SHADOW_ONLY_NO_PRODUCTION_CHANGE",
-  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method."
+  "note": "Directional relative SGOV score, not executable portfolio PnL. Replay uses current vintage and assumed seven-day lag; never qualifies a method.",
+  "alternative_price_errors": {}
 }
