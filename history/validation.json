@@ -2,15 +2,15 @@
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
   "alternative_count": 11,
   "alternative_unavailable": 1,
-  "checked_at": "2026-12-19T01:15:32.504917+00:00",
+  "checked_at": "2026-12-19T02:27:36.016016+00:00",
   "assets": [
     {
       "asset": "SPY",
       "flow_date": "2026-11-19",
-      "source_error": "HTTP Error 403: Forbidden",
+      "source_error": "Primary poll deferred after HTTP 403",
       "cached": false,
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -25,10 +25,10 @@
     {
       "asset": "QQQ",
       "flow_date": "2026-11-19",
-      "source_error": "HTTP Error 403: Forbidden",
+      "source_error": "Primary poll deferred after HTTP 403",
       "cached": false,
       "primary_poll": {
-        "status": "ACCESS_DENIED",
+        "status": "DEFERRED_ACCESS_DENIED",
         "http_status": 403
       },
       "stale": false,
@@ -311,7 +311,7 @@
     "primary_blocked_assets": {
       "SPY": {
         "causes": [
-          "PRIMARY_HTTP_403"
+          "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "STATE_STREET_HISTORY",
         "research_only_date": "2026-12-17",
@@ -321,7 +321,7 @@
       },
       "QQQ": {
         "causes": [
-          "PRIMARY_HTTP_403"
+          "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "PWD_DAILY_ROUNDED",
         "research_only_date": "2026-12-17",
@@ -344,7 +344,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-17",
+        "research_only_date": "2026-12-18",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-16",
         "issuer_share_context": null
@@ -354,7 +354,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-17",
+        "research_only_date": "2026-12-18",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-16",
         "issuer_share_context": null
@@ -364,7 +364,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-17",
+        "research_only_date": "2026-12-18",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-16",
         "issuer_share_context": null

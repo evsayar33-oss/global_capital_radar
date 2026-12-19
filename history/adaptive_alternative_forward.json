@@ -21025,7 +21025,7 @@
   "peer_learning": {
     "schema": "GCR.peer-flow-admissions.v1",
     "last_source_status": "WAITING_LOCAL_OUTCOMES",
-    "last_observed_at": "2026-12-19T01:15:30.231131+00:00",
+    "last_observed_at": "2026-12-19T02:27:34.085273+00:00",
     "last_source_proof": {
       "commit": "8c923c0da1f81c540f63e7b74f8f11f613fb2afe",
       "blob_sha": "3afde8e49f8f82810d99486219386c5f971b8bd2",
