@@ -6,10 +6,10 @@
     "telegram_message_id": 80
   },
   "QQQ/1G": {
-    "asof": "2026-12-16",
-    "direction": "Giriş",
+    "asof": "2026-12-17",
+    "direction": "Net sıfır",
     "source": "PWD_DAILY_ROUNDED",
-    "telegram_message_id": 78
+    "telegram_message_id": 90
   },
   "DIA/1G": {
     "asof": "2026-12-17",
@@ -60,16 +60,16 @@
     "telegram_message_id": 86
   },
   "IBIT/1G": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Çıkış",
     "source": "ISHARES_HISTORY",
     "telegram_message_id": 71
   },
   "ETHA/1G": {
-    "asof": "2026-12-17",
-    "direction": "Net sıfır",
+    "asof": "2026-12-18",
+    "direction": "Giriş",
     "source": "ISHARES_HISTORY",
-    "telegram_message_id": 84
+    "telegram_message_id": 90
   },
   "SPY/1H": {
     "asof": "2026-12-17",
@@ -78,10 +78,10 @@
     "telegram_message_id": 58
   },
   "QQQ/1H": {
-    "asof": "2026-12-16",
-    "direction": "Çıkış",
+    "asof": "2026-12-17",
+    "direction": "Giriş",
     "source": "PWD_DAILY_ROUNDED",
-    "telegram_message_id": 84
+    "telegram_message_id": 90
   },
   "DIA/1H": {
     "asof": "2026-12-17",
@@ -120,13 +120,13 @@
     "telegram_message_id": 88
   },
   "IBIT/1H": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Çıkış",
     "source": "ISHARES_HISTORY",
     "telegram_message_id": 78
   },
   "ETHA/1H": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Giriş",
     "source": "ISHARES_HISTORY",
     "telegram_message_id": 64
@@ -171,12 +171,12 @@
     "telegram_message_id": 34
   },
   "IBIT/1A": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Çıkış",
     "source": "ISHARES_HISTORY"
   },
   "ETHA/1A": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Çıkış",
     "source": "ISHARES_HISTORY"
   },
@@ -218,12 +218,12 @@
     "source": "ISHARES_HISTORY"
   },
   "IBIT/3A": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Çıkış",
     "source": "ISHARES_HISTORY"
   },
   "ETHA/3A": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Çıkış",
     "source": "ISHARES_HISTORY"
   },
@@ -265,20 +265,20 @@
     "source": "ISHARES_HISTORY"
   },
   "IBIT/1Y": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Çıkış",
     "source": "ISHARES_HISTORY"
   },
   "ETHA/1Y": {
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "direction": "Çıkış",
     "source": "ISHARES_HISTORY"
   },
   "QQQ/1A": {
-    "asof": "2026-12-16",
-    "direction": "Çıkış",
+    "asof": "2026-12-17",
+    "direction": "Giriş",
     "source": "PWD_DAILY_ROUNDED",
-    "telegram_message_id": 74
+    "telegram_message_id": 90
   },
   "USO/1H": {
     "asof": "2026-12-16",

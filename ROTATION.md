@@ -1,6 +1,6 @@
 # Varlıklar arası sermaye takibi
 
-2026-12-18 · Araştırma
+2026-12-19 · Araştırma
 
 Akışlar seçili ABD fonunda milyon USD. COT farkı haftalık yüzde puan.
 
@@ -94,7 +94,7 @@ Yüzdelik, bu fonun mutlak net akışını aynı uzunluktaki geçmiş dönemlerl
 
 ## Birincil kaynak erişimi
 
-HTTP 403 · sonraki yoklama en erken 2026-12-18T23:55:12.975226+00:00.
+HTTP 403 · sonraki yoklama en erken 2026-12-19T03:15:14.570319+00:00.
 
 ## Alternatif kaynak sürekliliği
 
@@ -105,7 +105,7 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 |Fon|Kaynak|Tarih|Günlük net USD|Ardışık gün|Karar|
 |---|---|---|---:|---:|---|
 |SPY|STATE_STREET_HISTORY|2026-12-17|-6073420616.900001|3066|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|QQQ|—|—|—|—|—|
+|QQQ|PWD_DAILY_ROUNDED|2026-12-17|0.0|22|BEKLE · yuvarlanmış alternatif gözlem|
 |DIA|STATE_STREET_HISTORY|2026-12-17|220581393.75|3066|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |IWM|ISHARES_HISTORY|2026-12-17|-2633427088.05|6302|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |SGOV|ISHARES_HISTORY|2026-12-17|120701059.2|1650|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
@@ -114,5 +114,5 @@ Durum: DEGRADED_RESEARCH_AVAILABLE
 |SLV|ISHARES_HISTORY|2026-12-18|17263433.7|3329|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
 |CPER|USCF_CREATION|2026-12-17|-3257000.0|2|BEKLE · alternatif kaynak araştırma aşamasında|
 |USO|—|—|—|—|—|
-|IBIT|ISHARES_HISTORY|2026-12-17|-126960383.36|740|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
-|ETHA|ISHARES_HISTORY|2026-12-17|0.0|624|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|IBIT|ISHARES_HISTORY|2026-12-18|-36107226.4|741|BEKLE · resmî pay/NAV kaynaklı akış tahmini|
+|ETHA|ISHARES_HISTORY|2026-12-18|48732827.04|625|BEKLE · resmî pay/NAV kaynaklı akış tahmini|

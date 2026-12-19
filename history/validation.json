@@ -1,8 +1,8 @@
 {
   "continuity_status": "DEGRADED_RESEARCH_AVAILABLE",
-  "alternative_count": 10,
-  "alternative_unavailable": 2,
-  "checked_at": "2026-12-18T21:55:28.744002+00:00",
+  "alternative_count": 11,
+  "alternative_unavailable": 1,
+  "checked_at": "2026-12-19T01:15:32.504917+00:00",
   "assets": [
     {
       "asset": "SPY",
@@ -243,8 +243,8 @@
       "SPY",
       "QQQ"
     ],
-    "observed_at": "2026-12-18T21:55:12.975226+00:00",
-    "retry_at": "2026-12-18T23:55:12.975226+00:00"
+    "observed_at": "2026-12-19T01:15:14.570319+00:00",
+    "retry_at": "2026-12-19T03:15:14.570319+00:00"
   },
   "telegram": "Teslimat yalnız API yanıtı başarılıysa kaydedilir",
   "selection": "30 bağımsız örnek öncesi yöntem seçilmez",
@@ -323,8 +323,8 @@
         "causes": [
           "PRIMARY_HTTP_403"
         ],
-        "research_only_provider": null,
-        "research_only_date": null,
+        "research_only_provider": "PWD_DAILY_ROUNDED",
+        "research_only_date": "2026-12-17",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-15",
         "issuer_share_context": null
@@ -425,7 +425,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-17",
+        "research_only_date": "2026-12-18",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-16",
         "issuer_share_context": null
@@ -435,7 +435,7 @@
           "PRIMARY_POLL_DEFERRED_HTTP_403"
         ],
         "research_only_provider": "ISHARES_HISTORY",
-        "research_only_date": "2026-12-17",
+        "research_only_date": "2026-12-18",
         "last_stale_provider": "ETFIQ_HISTORY",
         "last_stale_date": "2026-12-16",
         "issuer_share_context": null
